@@ -486,7 +486,6 @@
         simPill.href = `/simulator?scope=CONSTITUENCY&seat=${encodeURIComponent(currentSeat.slug)}`;
         simPill.innerHTML = `Make Your Own Prediction for ${currentSeat.name} &rarr;`;
       }
-          if (activeMemberId) { getMpBundle().catch(() => {}); }
       renderConstituencyFanChart();
       } else {
         document.getElementById('profileMapGrid').style.display = 'none';
@@ -502,6 +501,15 @@
           renderSwingAnalysis(currentSeat, currentHistory, modelParam);
         }
         renderHistory(currentHistory);
+      }
+
+      if (activeMemberId) {
+        const bgPrefetch = () => { getMpBundle().catch(() => {}); };
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(bgPrefetch, { timeout: 1500 });
+        } else {
+          setTimeout(bgPrefetch, 350);
+        }
       }
     }
 
