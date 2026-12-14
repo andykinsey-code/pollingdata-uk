@@ -381,3 +381,54 @@ dialog article footer {
     height: 240px;
   }
 }
+
+
+/* Interactive Hero Chart View Switcher */
+.chart-mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+.chart-mode-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  background: #f1f5f9;
+  padding: 0.25rem;
+  border-radius: 0.55rem;
+  border: 1px solid #cbd5e1;
+}
+.chart-mode-btn {
+  padding: 0.3rem 0.72rem;
+  border-radius: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  background: transparent !important;
+  color: #475569 !important;
+  margin: 0;
+  width: auto;
+  box-shadow: none;
+  transition: all 0.15s ease;
+}
+.chart-mode-btn:hover {
+  color: #0f172a !important;
+  background: rgba(255, 255, 255, 0.65) !important;
+}
+.chart-mode-btn.active {
+  background: #0f172a !important;
+  color: #ffffff !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.2);
+}
+.poll-window-select {
+  padding: 0.22rem 0.6rem !important;
+  font-size: 0.78rem !important;
+  height: auto !important;
+  margin: 0 !important;
+  width: auto !important;
+  border-radius: 0.4rem !important;
+}

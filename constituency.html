@@ -22,6 +22,7 @@
         <p class="subtitle">Next UK General Election Projections (If Held Today) • All 650 Constituencies &amp; 1964–Present Archive</p>
         <nav class="site-nav" aria-label="Primary Navigation">
           <a href="/">National Overview</a>
+          <a href="/maps">Interactive Maps</a>
           <a href="/voter-breakdown">Voter Breakdown</a>
           <a href="/poll-archive">Poll Archive</a>
         </nav>
@@ -219,7 +220,8 @@
           <strong style="color:#ffffff; display:block; margin-bottom:0.5rem;">Explore</strong>
           <ul style="list-style:none; padding:0; margin:0; line-height:1.9;">
             <li><a href="/">National Overview &amp; 650 Seats</a></li>
-            <li><a href="/voter-breakdown">Voter Breakdown (Gender, Age &amp; Past Vote)</a></li>
+            <li><a href="/maps">Interactive Maps</a>
+          <a href="/voter-breakdown">Voter Breakdown (Gender, Age &amp; Past Vote)</a></li>
             <li><a href="/poll-archive">Full BPC Poll Archive &amp; Weights</a></li>
           </ul>
         </div>
@@ -281,11 +283,14 @@
       }).join('');
     }
 
+    document.getElementById('pageModelSelect').addEventListener('change', () => setTimeout(renderConstituencyFanChart, 0));
     document.getElementById('pageModelSelect').addEventListener('change', () => {
       if (currentSeat) {
         const m = document.getElementById('pageModelSelect').value;
         renderModelTable(currentSeat, m);
-        renderRangeChart(currentSeat, m);
+        cachedSeatObj = currentSeat;
+      renderRangeChart(currentSeat, m);
+      renderConstituencyFanChart();
         if (currentHistory.length) renderSwingAnalysis(currentSeat, currentHistory, m);
       }
     });
@@ -385,7 +390,9 @@
 
         renderBoundaryMap(currentSeat.slug, currentSeat.winner_2024);
         renderModelTable(currentSeat, modelParam);
-        renderRangeChart(currentSeat, modelParam);
+        cachedSeatObj = currentSeat;
+      renderRangeChart(currentSeat, modelParam);
+      renderConstituencyFanChart();
       } else {
         document.getElementById('profileMapGrid').style.display = 'none';
         document.getElementById('projectionChartCard').style.display = 'none';

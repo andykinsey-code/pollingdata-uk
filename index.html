@@ -55,6 +55,7 @@
                 <p class="subtitle">Next UK General Election Projections (If Held Today) • All 650 Constituencies &amp; 1964–Present Archive</p>
         <nav class="site-nav" aria-label="Primary Navigation">
           <a href="/" aria-current="page">National Overview</a>
+          <a href="/maps">Interactive Maps</a>
           <a href="/voter-breakdown">Voter Breakdown</a>
           <a href="/poll-archive">Poll Archive</a>
         </nav>
@@ -84,11 +85,26 @@
             <!-- Split Hero: Historical + Forecast Confidence Fan (Left) & Automated Summary (Right) -->
       <article class="hero-split-card">
         <div class="hero-chart-pane">
-          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.4rem;">
-            <strong style="font-size:0.86rem; text-transform:uppercase; letter-spacing:0.04em; color:#0284c7;">
-              Seat Trajectory &amp; Forecast Confidence Fan
-            </strong>
-            <small class="muted">2010–2024 Actual &rarr; Next GE Range</small>
+          <div class="chart-mode-bar">
+            <div class="chart-mode-tabs" role="tablist" aria-label="Homepage Chart View">
+              <button type="button" class="chart-mode-btn active" data-chart-view="FAN" role="tab" aria-selected="true">
+                Seat Forecast Fan
+              </button>
+              <button type="button" class="chart-mode-btn" data-chart-view="POLLS" role="tab" aria-selected="false">
+                Poll of Polls (Scatter &amp; Trend)
+              </button>
+              <button type="button" class="chart-mode-btn" data-chart-view="SWING" role="tab" aria-selected="false">
+                Vote Swing vs 2024
+              </button>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.4rem;">
+              <select id="pollWindowSelect" class="poll-window-select hidden" aria-label="Poll of Polls Window">
+                <option value="30" selected>Last 30 Polls</option>
+                <option value="60">Last 60 Polls</option>
+                <option value="ALL">All Archived Polls</option>
+              </select>
+              <small id="heroChartCaption" class="muted">2010–2024 Actual &rarr; Next GE Range</small>
+            </div>
           </div>
           <div class="hero-chart-box">
             <canvas id="nationalFanChart"></canvas>
@@ -217,7 +233,8 @@
           <strong style="color:#ffffff; display:block; margin-bottom:0.5rem;">Explore</strong>
           <ul style="list-style:none; padding:0; margin:0; line-height:1.9;">
             <li><a href="/">National Overview &amp; 650 Seats</a></li>
-            <li><a href="/voter-breakdown">Voter Breakdown (Gender, Age &amp; Past Vote)</a></li>
+            <li><a href="/maps">Interactive Maps</a>
+          <a href="/voter-breakdown">Voter Breakdown (Gender, Age &amp; Past Vote)</a></li>
             <li><a href="/poll-archive">Full BPC Poll Archive &amp; Weights</a></li>
           </ul>
         </div>
@@ -616,10 +633,67 @@
 
 
     let nationalFanChartInstance = null;
+    let archivePollsCache = null;
+    let activeHeroChartView = 'FAN';
 
-    function renderNationalFanChart() {
+    document.querySelectorAll('.chart-mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chart-mode-btn').forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        activeHeroChartView = btn.dataset.chartView;
+        renderNationalFanChart();
+      });
+    });
+
+    const pollWinEl = document.getElementById('pollWindowSelect');
+    if (pollWinEl) {
+      pollWinEl.addEventListener('change', () => renderNationalFanChart());
+    }
+
+    async function ensureArchivePolls() {
+      if (archivePollsCache) return archivePollsCache;
+      try {
+        const res = await fetch(`/data/output/archive.json?v=${Date.now()}`);
+        const data = await res.json();
+        archivePollsCache = data.polls || [];
+      } catch (e) {
+        archivePollsCache = nationalData?.recent_polls || [];
+      }
+      return archivePollsCache;
+    }
+
+    async function renderNationalFanChart() {
       const canvas = document.getElementById('nationalFanChart');
       if (!canvas || !nationalData) return;
+
+      const captionEl = document.getElementById('heroChartCaption');
+      const winSelect = document.getElementById('pollWindowSelect');
+
+      if (activeHeroChartView === 'POLLS') {
+        if (winSelect) winSelect.classList.remove('hidden');
+        if (captionEl) captionEl.textContent = 'BPC Surveys + Weighted Trend';
+        const polls = await ensureArchivePolls();
+        drawPollOfPollsChart(canvas, polls);
+        return;
+      }
+
+      if (winSelect) winSelect.classList.add('hidden');
+
+      if (activeHeroChartView === 'SWING') {
+        if (captionEl) captionEl.textContent = 'Percentage-Point Change Since July 2024';
+        drawVoteSwingChart(canvas);
+        return;
+      }
+
+      if (captionEl) captionEl.textContent = '2010–2024 Actual → Next GE Range';
+      drawSeatForecastFan(canvas);
+    }
+
+    function drawSeatForecastFan(canvas) {
       const ctx = canvas.getContext('2d');
       if (nationalFanChartInstance) nationalFanChartInstance.destroy();
 
@@ -627,7 +701,6 @@
       const seatsByModel = nationalData.seat_projections || {};
       const activeSeats = seatsByModel[modelKey] || seatsByModel.COMBO || {};
 
-      // Historical UK General Election seat totals (2010-2024)
       const histYears = ['2010', '2015', '2017', '2019', '2024', 'Next GE'];
       const histSeats = {
         LAB: [258, 232, 262, 202, 411],
@@ -657,7 +730,6 @@
         const upperBand = [null, null, null, null, base2024, Math.round(high)];
         const series = [...histSeats[key], center];
 
-        // Lower bound (invisible line)
         datasets.push({
           label: `${label} Low`,
           data: lowerBand,
@@ -667,7 +739,6 @@
           tension: 0,
           fill: false
         });
-        // Upper bound filling down to Lower bound (creates shaded forecast fan)
         datasets.push({
           label: `${label} Range`,
           data: upperBand,
@@ -679,18 +750,17 @@
           tension: 0,
           fill: '-1'
         });
-        // Main historical + projected trajectory line
         datasets.push({
           label: label,
           data: series,
           borderColor: hex,
           backgroundColor: hex,
           borderWidth: 2.6,
-          pointRadius: (ctx) => ctx.dataIndex === 5 ? 5 : 3.5,
+          pointRadius: (c) => c.dataIndex === 5 ? 5 : 3.5,
           pointBackgroundColor: hex,
           tension: 0.15,
           segment: {
-            borderDash: (ctx) => ctx.p0DataIndex >= 4 ? [6, 4] : undefined
+            borderDash: (c) => c.p0DataIndex >= 4 ? [6, 4] : undefined
           }
         });
       });
@@ -723,13 +793,178 @@
             tooltip: {
               filter: (item) => !item.dataset.label.endsWith('Low') && !item.dataset.label.endsWith('Range'),
               callbacks: {
-                afterLabel: (ctx) => {
-                  if (ctx.dataIndex === 5) {
-                    const lowDs = datasets[ctx.datasetIndex - 2];
-                    const highDs = datasets[ctx.datasetIndex - 1];
+                afterLabel: (c) => {
+                  if (c.dataIndex === 5) {
+                    const lowDs = datasets[c.datasetIndex - 2];
+                    const highDs = datasets[c.datasetIndex - 1];
                     return `Forecast Cone: ${lowDs.data[5]} – ${highDs.data[5]} seats`;
                   }
                   return '';
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function drawPollOfPollsChart(canvas, rawPolls) {
+      const ctx = canvas.getContext('2d');
+      if (nationalFanChartInstance) nationalFanChartInstance.destroy();
+
+      const winVal = document.getElementById('pollWindowSelect')?.value || '30';
+      const limit = winVal === 'ALL' ? rawPolls.length : parseInt(winVal, 10);
+      // Reverse so oldest is on left, newest on right
+      const chronological = rawPolls.slice(0, limit).reverse();
+
+      const labels = chronological.map((p, i) => {
+        const d = (p.raw_date || '').split(',')[0].trim();
+        return `${d || '#' + (i + 1)} (${p.pollster})`;
+      });
+      const shortLabels = chronological.map(p => (p.raw_date || '').split(',')[0].trim());
+
+      const trackedParties = [
+        { key: 'LAB', label: 'Labour',        hex: '#dc2626', dot: 'rgba(220, 38, 38, 0.28)' },
+        { key: 'CON', label: 'Conservatives', hex: '#1d4ed8', dot: 'rgba(29, 78, 216, 0.28)' },
+        { key: 'REF', label: 'Reform UK',     hex: '#06b6d4', dot: 'rgba(6, 182, 212, 0.32)' },
+        { key: 'LD',  label: 'Lib Dems',      hex: '#f59e0b', dot: 'rgba(245, 158, 11, 0.30)' },
+        { key: 'GRN', label: 'Greens',        hex: '#059669', dot: 'rgba(5, 150, 105, 0.28)' }
+      ];
+
+      // Exponentially smoothed rolling trendline at each point in time
+      const computeTrend = (vals) => {
+        return vals.map((_, idx) => {
+          let wSum = 0;
+          let vSum = 0;
+          const start = Math.max(0, idx - 14);
+          for (let j = idx; j >= start; j--) {
+            const w = Math.pow(0.86, idx - j);
+            vSum += vals[j] * w;
+            wSum += w;
+          }
+          return Number((vSum / (wSum || 1)).toFixed(1));
+        });
+      };
+
+      const datasets = [];
+      trackedParties.forEach(({ key, label, hex, dot }) => {
+        const rawVals = chronological.map(p => Number(p[key] || 0));
+        const trendVals = computeTrend(rawVals);
+
+        // Smoothed Trendline
+        datasets.push({
+          type: 'line',
+          label: label,
+          data: trendVals,
+          borderColor: hex,
+          backgroundColor: hex,
+          borderWidth: 2.6,
+          pointRadius: 0,
+          pointHoverRadius: 4,
+          tension: 0.35,
+          order: 1
+        });
+        // Individual Poll Scatter Dots
+        datasets.push({
+          type: 'scatter',
+          label: `${label} Poll`,
+          data: rawVals.map((v, idx) => ({ x: idx, y: v })),
+          backgroundColor: dot,
+          borderColor: hex,
+          borderWidth: 1,
+          pointRadius: limit > 60 ? 2.5 : 3.5,
+          pointHoverRadius: 5,
+          order: 2
+        });
+      });
+
+      nationalFanChartInstance = new Chart(ctx, {
+        type: 'line',
+        data: { labels: shortLabels, datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 45,
+              grid: { color: '#f1f5f9' },
+              title: { display: true, text: 'Voting Intention (%)' }
+            },
+            x: {
+              grid: { display: false },
+              ticks: { maxTicksLimit: 8 }
+            }
+          },
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                usePointStyle: true,
+                boxWidth: 8,
+                filter: (item) => !item.text.endsWith(' Poll')
+              }
+            },
+            tooltip: {
+              callbacks: {
+                title: (items) => {
+                  const idx = items[0]?.dataIndex ?? 0;
+                  return labels[idx] || '';
+                },
+                label: (c) => {
+                  const isScatter = c.dataset.label.endsWith(' Poll');
+                  const val = typeof c.raw === 'object' ? c.raw.y : c.raw;
+                  return isScatter
+                    ? `${c.dataset.label.replace(' Poll', '')} (Survey): ${val}%`
+                    : `${c.dataset.label} (Trend): ${val}%`;
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function drawVoteSwingChart(canvas) {
+      const ctx = canvas.getContext('2d');
+      if (nationalFanChartInstance) nationalFanChartInstance.destroy();
+
+      const avg = nationalData.polling_average || {};
+      const base2024 = { LAB: 33.7, CON: 23.7, REF: 14.3, LD: 12.2, GRN: 6.4, SNP: 2.5, PC: 0.7 };
+      const keys = ['LAB', 'CON', 'REF', 'LD', 'GRN', 'SNP', 'PC'];
+      const swings = keys.map(k => Number(((avg[k] || 0) - base2024[k]).toFixed(1)));
+
+      nationalFanChartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: keys.map(k => PARTY_NAMES[k]),
+          datasets: [{
+            label: 'Vote Share Swing vs July 2024 (pts)',
+            data: swings,
+            backgroundColor: keys.map(k => PARTY_COLORS[k]),
+            borderRadius: 5
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: {
+              grid: { color: '#f1f5f9' },
+              title: { display: true, text: 'Swing Since 2024 General Election (Percentage Points)' }
+            },
+            y: { grid: { display: false } }
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (c) => {
+                  const k = keys[c.dataIndex];
+                  const sign = c.raw > 0 ? '+' : '';
+                  return `Current Avg: ${avg[k]}% (${sign}${c.raw} pts vs 2024's ${base2024[k]}%)`;
                 }
               }
             }
