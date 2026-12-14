@@ -481,6 +481,7 @@
       renderRangeChart(currentSeat, modelParam);
       updateTacticalMetrics(currentSeat, modelParam);
       initMpTabs(mpInfo);
+          if (activeMemberId) { getMpBundle().catch(() => {}); }
       renderConstituencyFanChart();
       } else {
         document.getElementById('profileMapGrid').style.display = 'none';

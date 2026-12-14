@@ -51,7 +51,7 @@ async function fetchSingleMpBundle(memberId) {
 
 async function refreshMpShard(env, scheduledTime, explicitShard = null) {
   if (!env.MP_CACHE || !env.ASSETS) return 0;
-  const parlResp = await env.ASSETS.fetch(new Request('https://pollingdata.uk/data/output/parliament.json'));
+  const parlResp = await env.ASSETS.fetch(new Request('https://pollingdata.uk/data/parliament_meta.json'));
   if (!parlResp.ok) return 0;
   const parlData = await parlResp.json();
 
