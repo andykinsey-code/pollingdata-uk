@@ -1,5 +1,6 @@
 import os
 import json
+import math
 import pandas as pd
 import numpy as np
 from datetime import datetime, timezone
@@ -17,6 +18,13 @@ DEMO_ELASTICITY = {
     'GRN': 0.12, 'SNP': 0.01, 'PC': 0.02, 'OTH': 0.0
 }
 
+def safe_float(val, default=0.0):
+    try:
+        v = float(val)
+        return default if (math.isnan(v) or math.isinf(v)) else v
+    except (ValueError, TypeError):
+        return default
+
 def compute_weighted_average(polls):
     if not polls:
         return NAT_2024.copy()
@@ -24,13 +32,13 @@ def compute_weighted_average(polls):
     weights = []
     for idx, p in enumerate(polls[:30]):
         recency = 0.90 ** idx
-        size = np.sqrt(min(p.get('sample_size', 1500), 10000) / 1500.0)
+        size = np.sqrt(min(safe_float(p.get('sample_size'), 1500), 10000) / 1500.0)
         weights.append(recency * size)
     
     total_w = sum(weights) or 1.0
     avg = {}
     for party in PARTIES:
-        avg[party] = round(sum(polls[i].get(party, 0.0) * weights[i] for i in range(len(weights))) / total_w, 1)
+        avg[party] = round(sum(safe_float(polls[i].get(party), 0.0) * weights[i] for i in range(len(weights))) / total_w, 1)
     return avg
 
 def generate_projections(baseline_df, current_avg):
@@ -38,10 +46,14 @@ def generate_projections(baseline_df, current_avg):
     seat_counts = {m: {p: 0 for p in PARTIES} for m in ['UNS', 'RPS', 'DEM', 'COMBO']}
 
     for _, row in baseline_df.iterrows():
+        name = str(row.get('constituency_name', '')).strip()
+        if not name or name.lower() == 'nan':
+            continue
+
         models = {'UNS': {}, 'RPS': {}, 'DEM': {}}
 
         for p in PARTIES:
-            base = float(row.get(f'{p}_2024', 0.0))
+            base = safe_float(row.get(f'{p}_2024'), 0.0)
             nat_base = NAT_2024.get(p, 1.0)
             nat_curr = current_avg.get(p, nat_base)
 
@@ -56,7 +68,7 @@ def generate_projections(baseline_df, current_avg):
                 models['RPS'][p] = base * (1.0 - drop_ratio)
 
             # 3. Demographic / MRP-Lite (DEM)
-            deg_z = float(row.get('degree_zscore', 0.0))
+            deg_z = safe_float(row.get('degree_zscore'), 0.0)
             factor = 1.0 + (deg_z * DEMO_ELASTICITY.get(p, 0.0))
             models['DEM'][p] = max(0.0, models['RPS'][p] * factor)
 
@@ -75,27 +87,30 @@ def generate_projections(baseline_df, current_avg):
         for m in ['UNS', 'RPS', 'DEM', 'COMBO']:
             seat_counts[m][winners[m]] += 1
 
-        incumbent = str(row.get('winner_2024', 'LAB'))
+        incumbent = str(row.get('winner_2024', 'OTH')).strip().upper()
+        if incumbent not in PARTIES:
+            incumbent = 'OTH'
+
         proj_w = winners['COMBO']
         sorted_c = sorted(combo.items(), key=lambda x: x[1], reverse=True)
         margin = round(sorted_c[0][1] - sorted_c[1][1], 1)
         is_split = len({winners['UNS'], winners['RPS'], winners['DEM']}) > 1
 
         if proj_w == incumbent:
-            blurb = f"{incumbent} is projected to hold {row['constituency_name']} with {sorted_c[0][1]}%, ahead of {sorted_c[1][0]} ({sorted_c[1][1]}%) by {margin} pts."
+            blurb = f"{incumbent} is projected to hold {name} with {sorted_c[0][1]}%, ahead of {sorted_c[1][0]} ({sorted_c[1][1]}%) by {margin} pts."
         else:
-            blurb = f"{proj_w} is projected to gain {row['constituency_name']} from {incumbent} with {sorted_c[0][1]}% vs {sorted_c[1][0]} on {sorted_c[1][1]}% (+{margin} pts)."
+            blurb = f"{proj_w} is projected to gain {name} from {incumbent} with {sorted_c[0][1]}% vs {sorted_c[1][0]} on {sorted_c[1][1]}% (+{margin} pts)."
         
         if is_split:
             blurb += f" Battleground alert: models diverge (UNS: {winners['UNS']}, RPS: {winners['RPS']}, DEM: {winners['DEM']})."
 
-        baseline_shares = {p: round(float(row.get(f'{p}_2024', 0.0)), 1) for p in PARTIES}
+        baseline_shares = {p: round(safe_float(row.get(f'{p}_2024'), 0.0), 1) for p in PARTIES}
 
         seats_output.append({
-            "id": str(row['ons_id']),
-            "slug": str(row['constituency_name']).lower().replace(' ', '-').replace(',', '').replace("'", ""),
-            "name": str(row['constituency_name']),
-            "region": str(row['region']),
+            "id": str(row.get('ons_id', '')).strip(),
+            "slug": name.lower().replace(' ', '-').replace(',', '').replace("'", ""),
+            "name": name,
+            "region": str(row.get('region', 'UK')).strip(),
             "winner_2024": incumbent,
             "baseline_2024": baseline_shares,
             "is_tossup": is_split,
@@ -116,10 +131,10 @@ def main():
     print("Fetching latest polls...")
     polls = fetch_latest_polls()
     with open("data/polls.json", "w") as f:
-        json.dump(polls, f, indent=2)
+        json.dump(polls, f, indent=2, allow_nan=False)
 
     current_avg = compute_weighted_average(polls)
-    baseline_df = pd.read_csv("data/baseline_2024.csv")
+    baseline_df = pd.read_csv("data/baseline_2024.csv").fillna(0)
     
     seats_output, seat_counts = generate_projections(baseline_df, current_avg)
 
@@ -151,10 +166,10 @@ def main():
     }
 
     with open("data/output/national.json", "w") as f:
-        json.dump(national_summary, f, indent=2)
+        json.dump(national_summary, f, indent=2, allow_nan=False)
 
     with open("data/output/seats.json", "w") as f:
-        json.dump(seats_output, f, indent=2)
+        json.dump(seats_output, f, indent=2, allow_nan=False)
 
     print(f"Done! Processed {len(polls)} polls across {len(seats_output)} constituencies.")
 

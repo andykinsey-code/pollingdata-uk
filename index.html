@@ -31,7 +31,7 @@
         <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Latest Automated Briefing</span>
         <span id="updatedAt" class="text-xs text-slate-400">Loading...</span>
       </div>
-      <p id="macroCommentary" class="text-slate-700 leading-relaxed"></p>
+      <p id="macroCommentary" class="text-slate-700 leading-relaxed">Loading projection data...</p>
     </section>
 
     <section class="bg-white rounded-lg shadow-sm border border-slate-200 overflow-hidden">
@@ -59,7 +59,7 @@
     <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
       <div class="flex flex-col sm:flex-row justify-between gap-4 mb-4">
         <div>
-          <h2 class="text-lg font-bold">Constituency Projections & Historical Baseline</h2>
+          <h2 class="text-lg font-bold">Constituency Projections & Historical Baseline (<span id="seatCountBadge">0</span>)</h2>
           <p class="text-xs text-slate-500">Click any constituency row to inspect full 2024 vs. model breakdown</p>
         </div>
         <div class="flex flex-wrap gap-3">
@@ -159,23 +159,37 @@
       return `<span class="px-2 py-0.5 rounded text-xs font-bold ${BADGES[party] || 'bg-slate-400 text-white'}">${party}</span>`;
     }
 
+    document.getElementById('modelSelect').addEventListener('change', renderSeatsTable);
+    document.getElementById('seatSearch').addEventListener('input', renderSeatsTable);
+    document.getElementById('tossupOnly').addEventListener('change', renderSeatsTable);
+
     async function init() {
-      const [natRes, seatsRes] = await Promise.all([
-        fetch('./data/output/national.json'),
-        fetch('./data/output/seats.json')
-      ]);
-      nationalData = await natRes.json();
-      seatsData = await seatsRes.json();
+      try {
+        const bust = `?v=${Date.now()}`;
+        const [natRes, seatsRes] = await Promise.all([
+          fetch(`./data/output/national.json${bust}`),
+          fetch(`./data/output/seats.json${bust}`)
+        ]);
+        if (!natRes.ok || !seatsRes.ok) {
+          throw new Error(`HTTP ${natRes.status} / ${seatsRes.status}`);
+        }
+        nationalData = await natRes.json();
+        seatsData = await seatsRes.json();
 
-      document.getElementById('updatedAt').textContent = `Last updated: ${nationalData.updated_at}`;
-      document.getElementById('macroCommentary').textContent = nationalData.macro_commentary;
+        document.getElementById('updatedAt').textContent = `Last updated: ${nationalData.updated_at}`;
+        document.getElementById('macroCommentary').textContent = nationalData.macro_commentary;
 
-      renderNationalTable();
-      renderSeatsTable();
-      renderPollsTable();
+        renderNationalTable();
+        renderSeatsTable();
+        renderPollsTable();
+      } catch (err) {
+        console.error('Failed to load projection data:', err);
+        document.getElementById('macroCommentary').textContent = `Error loading projection data (${err.message}). Re-run the GitHub Action to regenerate valid JSON.`;
+      }
     }
 
     function renderNationalTable() {
+      if (!nationalData) return;
       const tbody = document.getElementById('nationalTableBody');
       const sp = nationalData.seat_projections;
       const avg = nationalData.polling_average;
@@ -193,17 +207,20 @@
     }
 
     function renderSeatsTable() {
+      if (!seatsData.length) return;
       const model = document.getElementById('modelSelect').value;
-      const query = document.getElementById('seatSearch').value.toLowerCase();
+      const query = document.getElementById('seatSearch').value.toLowerCase().trim();
       const tossupOnly = document.getElementById('tossupOnly').checked;
 
       const filtered = seatsData.filter(s => {
-        const matchesQuery = s.name.toLowerCase().includes(query) || s.region.toLowerCase().includes(query);
+        const matchesQuery = !query || s.name.toLowerCase().includes(query) || s.region.toLowerCase().includes(query);
         const matchesTossup = !tossupOnly || s.is_tossup;
         return matchesQuery && matchesTossup;
-      }).slice(0, 150);
+      });
 
-      document.getElementById('seatsTableBody').innerHTML = filtered.map(s => {
+      document.getElementById('seatCountBadge').textContent = `${filtered.length} of ${seatsData.length} seats`;
+
+      document.getElementById('seatsTableBody').innerHTML = filtered.slice(0, 150).map(s => {
         const sel = s.models[model];
         const topShare = sel.shares[sel.winner];
         return `
@@ -227,12 +244,13 @@
     }
 
     function renderPollsTable() {
+      if (!nationalData) return;
       const polls = nationalData.recent_polls || [];
       document.getElementById('pollsTableBody').innerHTML = polls.map(p => `
         <tr class="hover:bg-slate-50">
           <td class="py-2.5 px-4 font-semibold">${p.pollster}</td>
           <td class="py-2.5 px-4 text-slate-500">${p.raw_date}</td>
-          <td class="py-2.5 px-4 font-mono">${p.sample_size.toLocaleString()}</td>
+          <td class="py-2.5 px-4 font-mono">${Number(p.sample_size || 0).toLocaleString()}</td>
           <td class="py-2.5 px-4 font-mono">${p.LAB}%</td>
           <td class="py-2.5 px-4 font-mono">${p.CON}%</td>
           <td class="py-2.5 px-4 font-mono">${p.REF}%</td>
@@ -266,10 +284,6 @@
     function closeModal() {
       document.getElementById('seatModal').classList.add('hidden');
     }
-
-    document.getElementById('modelSelect').addEventListener('change', renderSeatsTable);
-    document.getElementById('seatSearch').addEventListener('input', renderSeatsTable);
-    document.getElementById('tossupOnly').addEventListener('change', renderSeatsTable);
 
     init();
   </script>
