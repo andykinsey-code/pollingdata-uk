@@ -105,7 +105,7 @@ export default {
 
       return new Response(svg, {
         headers: {
-          "Content-Type": "image/svg+xml",
+          "Content-Type": "image/svg+xml; charset=utf-8",
           "Cache-Control": "public, max-age=3600"
         }
       });
@@ -153,7 +153,6 @@ export default {
       });
     }
 
-    // 3. Serve all other static files (index.html, parties.css, data/output/*.json, sitemap.xml, favicon.svg)
     return env.ASSETS.fetch(request);
   }
 };

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PollingData.uk | UK Constituency Polling Projections &amp; History (1964–Present)</title>
-    <meta name="description" content="Live UK constituency polling projections across all 650 seats, multi-model confidence ranges (UNS, RPS, DEM, Combo), and UK General Election archive from 1964 to present." />
+  <meta name="description" content="Live UK constituency polling projections across all 650 seats, multi-model confidence ranges (UNS, RPS, DEM, Combo), and UK General Election archive from 1964 to present." />
   <link rel="canonical" href="https://pollingdata.uk/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta property="og:type" content="website" />
@@ -16,14 +16,16 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://pollingdata.uk/og-default.svg" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
-  <link rel="stylesheet" href="./parties.css" />
+  <link rel="stylesheet" href="/parties.css" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-flex">
       <div>
-        <h1>PollingData<span>.uk</span></h1>
+        <a href="/" style="text-decoration:none; color:inherit;">
+          <h1>PollingData<span>.uk</span></h1>
+        </a>
         <p class="subtitle">UK Constituency Polling Projections, Multi-Model Ranges &amp; Electoral Archive (1964–Present)</p>
       </div>
       <div class="header-controls">
@@ -56,6 +58,35 @@
       <p id="macroCommentary" style="margin-bottom:0;">Loading projection data...</p>
     </article>
 
+    <!-- Front-and-Centre Constituency Search + Top 10 Spotlight -->
+    <article>
+      <div style="text-align:center; max-width:640px; margin:0.25rem auto 1.25rem auto;">
+        <h3 style="margin-bottom:0.25rem;">Find Any UK Constituency</h3>
+        <p class="muted" style="margin-bottom:0.75rem;">Search across all 650 seats for MP profiles, boundary maps, model ranges, and 1964–2024 election history</p>
+        <div class="search-wrap" style="width:100%; max-width:540px; margin:0 auto;">
+          <input id="seatSearch" type="search" autocomplete="off" placeholder="Type a constituency or region (e.g. Worsley, Clacton, Richmond)..." style="font-size:0.95rem; padding:0.65rem 1rem;" />
+          <div id="predictiveDropdown" class="predictive-menu hidden" style="text-align:left;"></div>
+        </div>
+      </div>
+
+      <header class="header-flex" style="margin-bottom:0.65rem; border-top:1px solid var(--pico-muted-border-color); padding-top:0.85rem;">
+        <div>
+          <strong id="seatsSectionTitle">Most-Watched &amp; Key Battleground Constituencies (Top 10)</strong><br/>
+          <small id="seatsSubNote" class="muted">Showing 10 key seats • Use search above to filter or jump to all 650 seats</small>
+        </div>
+        <label id="tossupWrapper" style="margin-bottom:0; font-size:0.84rem; white-space:nowrap;">
+          <input id="tossupOnly" type="checkbox" /> Split models only
+        </label>
+      </header>
+
+      <div class="overflow-auto">
+        <table>
+          <thead id="seatsTableHead"></thead>
+          <tbody id="seatsTableBody"></tbody>
+        </table>
+      </div>
+    </article>
+
     <!-- National Seat & Vote Comparison -->
     <article>
       <header class="header-flex" style="margin-bottom:0.5rem;">
@@ -70,35 +101,16 @@
       </div>
     </article>
 
-    <!-- Constituency Explorer with Predictive Autocomplete -->
-    <article>
-      <header class="header-flex" style="margin-bottom:0.75rem;">
-        <div>
-          <h3 id="seatsSectionTitle" style="margin:0;">Constituency Projections &amp; Historical Baseline (<span id="seatCountBadge">0</span>)</h3>
-          <small class="muted">Type to jump via predictive search, click any row for a quick range preview, or open its dedicated constituency page</small>
-        </div>
-        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.75rem;">
-          <div class="search-wrap">
-            <input id="seatSearch" type="search" autocomplete="off" placeholder="Search constituency or region..." />
-            <div id="predictiveDropdown" class="predictive-menu hidden"></div>
-          </div>
-          <label id="tossupWrapper" style="margin-bottom:0; font-size:0.85rem; white-space:nowrap;">
-            <input id="tossupOnly" type="checkbox" /> Split models only
-          </label>
-        </div>
-      </header>
-      <div class="overflow-auto">
-        <table>
-          <thead id="seatsTableHead"></thead>
-          <tbody id="seatsTableBody"></tbody>
-        </table>
-      </div>
-    </article>
-
-    <!-- Recent Public BPC Polls -->
+    <!-- Latest Public BPC Polls (5 Shown + Accordion Toggle) -->
     <article id="pollsSection">
-      <header style="margin-bottom:0.5rem;">
-        <h3 style="margin:0;">Latest Public BPC Polls</h3>
+      <header class="header-flex" style="margin-bottom:0.5rem;">
+        <div>
+          <h3 style="margin:0;">Latest Public BPC Polls</h3>
+          <small id="pollsCountNote" class="muted">Showing 5 most recent surveys</small>
+        </div>
+        <button type="button" id="togglePollsBtn" class="secondary outline" style="padding:0.3rem 0.75rem; font-size:0.8rem; margin:0;">
+          Show all 25 recent polls &#9662;
+        </button>
       </header>
       <div class="overflow-auto">
         <table class="striped">
@@ -120,7 +132,7 @@
     </article>
   </main>
 
-  <!-- Native Pico <dialog> Modal (Compact, Non-Scrolling, Accessible) -->
+  <!-- Native Pico <dialog> Modal (Quick Preview with Intuitive Grouped Horizontal Chart) -->
   <dialog id="seatModal" onclick="if(event.target === this) closeModal()">
     <article>
       <header>
@@ -137,12 +149,12 @@
 
       <div>
         <div class="header-flex" style="margin-bottom:0.4rem;">
-          <strong style="font-size:0.82rem;">Projection &amp; Confidence Range (%)</strong>
+          <strong style="font-size:0.82rem;">2024 Actual vs. Projected Vote Share (%)</strong>
           <select id="modalModelSelect" style="width:auto; padding:0.25rem 0.6rem; font-size:0.8rem; margin:0;">
-            <option value="COMBO">Combo Consensus Range</option>
-            <option value="RPS">Regional Swing Range</option>
-            <option value="DEM">Demographic / MRP Range</option>
-            <option value="UNS">Uniform Swing Range</option>
+            <option value="COMBO">Combo Consensus</option>
+            <option value="RPS">Regional Swing</option>
+            <option value="DEM">Demographic / MRP</option>
+            <option value="UNS">Uniform Swing</option>
           </select>
         </div>
         <div class="chart-box-sm">
@@ -153,7 +165,7 @@
       <footer>
         <small class="muted">Press Esc or click outside to close</small>
         <a id="modalFullPageLink" href="/constituency/" role="button" style="padding:0.4rem 0.85rem; font-size:0.82rem;">
-          Open Full Page &amp; 1964–2024 History &rarr;
+          Open Full Profile, Map &amp; MP &rarr;
         </a>
       </footer>
     </article>
@@ -169,11 +181,18 @@
       GRN: '#059669', SNP: '#eab308', PC: '#15803d', OTH: '#64748b'
     };
 
+    const SPOTLIGHT_SLUGS = [
+      'clacton', 'holborn-and-st-pancras', 'richmond-and-northallerton',
+      'kingston-and-surbiton', 'bristol-central', 'worsley-and-eccles',
+      'ashfield', 'boston-and-skegness', 'aberdeen-north', 'ynys-môn'
+    ];
+
     let nationalData = null;
     let seatsData = [];
     let historyData = null;
     let activeSeatObj = null;
     let rangeChartInstance = null;
+    let showAllPolls = false;
 
     function badge(party) {
       return `<span class="party-badge party-${party || 'OTH'}">${party || 'OTH'}</span>`;
@@ -191,6 +210,11 @@
         renderSeatChart(activeSeatObj, m);
         document.getElementById('modalFullPageLink').href = `/constituency/${encodeURIComponent(activeSeatObj.slug)}?model=${m}`;
       }
+    });
+
+    document.getElementById('togglePollsBtn').addEventListener('click', () => {
+      showAllPolls = !showAllPolls;
+      renderPollsTable();
     });
 
     const searchInput = document.getElementById('seatSearch');
@@ -237,14 +261,17 @@
         if (!matches.length) {
           predDropdown.innerHTML = '<div class="predictive-item muted">No matching constituency</div>';
         } else {
-          predDropdown.innerHTML = matches.map(s => `
-            <a href="/constituency/${encodeURIComponent(s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))}?name=${encodeURIComponent(s.name)}" class="predictive-item">
+          predDropdown.innerHTML = matches.map(s => {
+            const slugGuess = s.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+            return `
+            <a href="/constituency/${encodeURIComponent(slugGuess)}?name=${encodeURIComponent(s.name)}" class="predictive-item">
               <div>
                 <strong>${s.name}</strong><br/>
                 <small class="muted">${s.region} (${year})</small>
               </div>
               <div>${badge(s.winner)}</div>
-            </a>`).join('');
+            </a>`;
+          }).join('');
         }
       }
       predDropdown.classList.remove('hidden');
@@ -254,9 +281,9 @@
       try {
         const bust = `?v=${Date.now()}`;
         const [natRes, seatsRes, histRes] = await Promise.all([
-          fetch(`./data/output/national.json${bust}`),
-          fetch(`./data/output/seats.json${bust}`),
-          fetch(`./data/output/history.json${bust}`).catch(() => null)
+          fetch(`/data/output/national.json${bust}`),
+          fetch(`/data/output/seats.json${bust}`),
+          fetch(`/data/output/history.json${bust}`).catch(() => null)
         ]);
         if (!natRes.ok || !seatsRes.ok) throw new Error(`HTTP ${natRes.status}/${seatsRes.status}`);
 
@@ -294,15 +321,26 @@
       if (isLive) {
         document.getElementById('briefingBadge').textContent = 'Latest Automated Briefing';
         document.getElementById('updatedAt').textContent = `Last updated: ${nationalData.updated_at}`;
-        document.getElementById('macroCommentary').textContent = nationalData.macro_commentary;
+        const commEl = document.getElementById('macroCommentary');
+        if (nationalData.macro_body && nationalData.macro_outcome) {
+          commEl.innerHTML = `${nationalData.macro_body} <strong>${nationalData.macro_outcome}</strong>`;
+        } else {
+          commEl.textContent = nationalData.macro_commentary;
+        }
         document.getElementById('nationalTableTitle').textContent = 'National Seat Projection — Multi-Model Combo Table';
       } else {
         const el = historyData.elections[year];
         const topP = Object.keys(el.seat_totals).reduce((a, b) => el.seat_totals[a] > el.seat_totals[b] ? a : b);
+        const topSeats = el.seat_totals[topP];
+        const majThreshold = Math.floor(el.seats.length / 2) + 1;
+        const majDiff = topSeats - (majThreshold - 1);
+        const outcomeStr = majDiff > 0
+          ? `Result: ${PARTY_NAMES[topP] || topP} Majority (${topSeats} of ${el.seats.length} seats, majority of ${majDiff}).`
+          : `Result: Hung Parliament (${PARTY_NAMES[topP] || topP} largest party on ${topSeats} of ${el.seats.length} seats).`;
         document.getElementById('briefingBadge').textContent = `Historical Archive • ${year} General Election`;
         document.getElementById('updatedAt').textContent = `${el.seats.length} constituencies recorded`;
-        document.getElementById('macroCommentary').textContent =
-          `In the ${year} UK General Election, ${PARTY_NAMES[topP] || topP} won the most seats with ${el.seat_totals[topP]} out of ${el.seats.length} constituencies.`;
+        document.getElementById('macroCommentary').innerHTML =
+          `In the ${year} UK General Election, Labour took ${el.vote_shares.LAB ?? 0}% (${el.seat_totals.LAB ?? 0} seats), Conservatives ${el.vote_shares.CON ?? 0}% (${el.seat_totals.CON ?? 0} seats), and Lib Dems / Liberals ${el.vote_shares.LD ?? 0}% (${el.seat_totals.LD ?? 0} seats). <strong>${outcomeStr}</strong>`;
         document.getElementById('nationalTableTitle').textContent = `${year} General Election — National Result`;
       }
 
@@ -363,12 +401,26 @@
       if (year === 'LIVE') {
         const model = document.getElementById('modelSelect').value;
         const tossupOnly = document.getElementById('tossupOnly').checked;
-        const filtered = seatsData.filter(s => {
-          const mq = !query || s.name.toLowerCase().includes(query) || s.region.toLowerCase().includes(query);
-          const mt = !tossupOnly || s.is_tossup;
-          return mq && mt;
-        });
-        document.getElementById('seatCountBadge').textContent = `${filtered.length} of ${seatsData.length} seats`;
+
+        let displaySeats = [];
+        if (!query && !tossupOnly) {
+          displaySeats = SPOTLIGHT_SLUGS.map(sl => seatsData.find(s => s.slug === sl)).filter(Boolean);
+          if (displaySeats.length < 10) {
+            const extra = seatsData.filter(s => !displaySeats.includes(s)).slice(0, 10 - displaySeats.length);
+            displaySeats = displaySeats.concat(extra);
+          }
+          document.getElementById('seatsSectionTitle').textContent = 'Most-Watched & Key Battleground Constituencies (Top 10)';
+          document.getElementById('seatsSubNote').textContent = 'Showing 10 key seats • Use search above to filter or jump to all 650 seats';
+        } else {
+          const matched = seatsData.filter(s => {
+            const mq = !query || s.name.toLowerCase().includes(query) || s.region.toLowerCase().includes(query);
+            const mt = !tossupOnly || s.is_tossup;
+            return mq && mt;
+          });
+          displaySeats = matched.slice(0, 25);
+          document.getElementById('seatsSectionTitle').textContent = `Matching Constituencies (${matched.length} found)`;
+          document.getElementById('seatsSubNote').textContent = matched.length > 25 ? 'Showing top 25 matches — refine your search to narrow further' : 'Click a seat name for its full profile or row for a quick preview';
+        }
 
         thead.innerHTML = `
           <tr>
@@ -381,7 +433,7 @@
             <th>Profile</th>
           </tr>`;
 
-        tbody.innerHTML = filtered.slice(0, 150).map(s => {
+        tbody.innerHTML = displaySeats.map(s => {
           const sel = s.models[model];
           const topShare = sel.shares[sel.winner];
           const rng = sel.ranges ? sel.ranges[sel.winner] : null;
@@ -409,7 +461,11 @@
       } else {
         const el = historyData.elections[year];
         const filtered = el.seats.filter(s => !query || s.name.toLowerCase().includes(query) || s.region.toLowerCase().includes(query));
-        document.getElementById('seatCountBadge').textContent = `${filtered.length} of ${el.seats.length} seats`;
+        const shown = filtered.slice(0, 10);
+        document.getElementById('seatsSectionTitle').textContent = query
+          ? `Matching ${year} Constituencies (${filtered.length} found)`
+          : `${year} General Election — Featured Constituencies (10 of ${el.seats.length})`;
+        document.getElementById('seatsSubNote').textContent = 'Type in the search box above to look up any historical constituency';
 
         thead.innerHTML = `
           <tr>
@@ -424,10 +480,12 @@
             <th>Timeline</th>
           </tr>`;
 
-        tbody.innerHTML = filtered.slice(0, 150).map(s => `
+        tbody.innerHTML = shown.map(s => {
+          const slugGuess = s.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+          return `
           <tr>
             <td>
-              <strong>${s.name}</strong><br/>
+              <a href="/constituency/${encodeURIComponent(slugGuess)}?name=${encodeURIComponent(s.name)}" style="font-weight:700; text-decoration:underline;">${s.name}</a><br/>
               <small class="muted">${s.region}</small>
             </td>
             <td>${badge(s.winner)}</td>
@@ -438,17 +496,26 @@
             <td class="mono">${s.shares.GRN}%</td>
             <td class="mono">${(s.shares.SNP || s.shares.PC || 0)}%</td>
             <td>
-              <a href="/constituency/${encodeURIComponent(s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))}?name=${encodeURIComponent(s.name)}" style="font-size:0.82rem; font-weight:600;">
+              <a href="/constituency/${encodeURIComponent(slugGuess)}?name=${encodeURIComponent(s.name)}" style="font-size:0.82rem; font-weight:600;">
                 History &rarr;
               </a>
             </td>
-          </tr>`).join('');
+          </tr>`;
+        }).join('');
       }
     }
 
     function renderPollsTable() {
       if (!nationalData) return;
-      const polls = nationalData.recent_polls || [];
+      const allPolls = nationalData.recent_polls || [];
+      const polls = showAllPolls ? allPolls : allPolls.slice(0, 5);
+      document.getElementById('pollsCountNote').textContent = showAllPolls
+        ? `Showing all ${allPolls.length} recent surveys`
+        : `Showing 5 most recent surveys (of ${allPolls.length})`;
+      document.getElementById('togglePollsBtn').innerHTML = showAllPolls
+        ? 'Show fewer polls (top 5) &#9652;'
+        : `Show all ${allPolls.length} recent polls &#9662;`;
+
       document.getElementById('pollsTableBody').innerHTML = polls.map(p => `
         <tr>
           <td><strong>${p.pollster}</strong></td>
@@ -466,16 +533,13 @@
       const ctx = document.getElementById('seatRangeChart').getContext('2d');
       if (rangeChartInstance) rangeChartInstance.destroy();
 
-      const activeParties = Object.keys(PARTY_NAMES).filter(p =>
-        (seat.baseline_2024[p] || 0) > 0.5 || (seat.models[modelKey].shares[p] || 0) > 0.5
-      );
+      const activeParties = Object.keys(PARTY_NAMES)
+        .filter(p => (seat.baseline_2024[p] || 0) > 0.5 || (seat.models[modelKey].shares[p] || 0) > 0.5)
+        .sort((a, b) => (seat.models[modelKey].shares[b] || 0) - (seat.models[modelKey].shares[a] || 0));
 
       const labels = activeParties.map(p => PARTY_NAMES[p]);
       const baseData = activeParties.map(p => seat.baseline_2024[p] || 0);
       const pointData = activeParties.map(p => seat.models[modelKey].shares[p] || 0);
-      const rangeFloating = activeParties.map(p => {
-        return seat.models[modelKey].ranges ? seat.models[modelKey].ranges[p] : [pointData[p], pointData[p]];
-      });
 
       rangeChartInstance = new Chart(ctx, {
         type: 'bar',
@@ -485,45 +549,37 @@
             {
               label: '2024 Actual (%)',
               data: baseData,
-              backgroundColor: '#94a3b866',
-              borderColor: '#64748b',
-              borderWidth: 1,
-              barPercentage: 0.45,
-              order: 3
+              backgroundColor: '#cbd5e1',
+              borderRadius: 4,
+              barPercentage: 0.75
             },
             {
-              label: `${modelKey} Range (Min–Max %)`,
-              data: rangeFloating,
-              backgroundColor: activeParties.map(p => PARTY_COLORS[p] + '33'),
-              borderColor: activeParties.map(p => PARTY_COLORS[p]),
-              borderWidth: 1.5,
-              borderSkipped: false,
-              barPercentage: 0.75,
-              order: 2
-            },
-            {
-              type: 'line',
               label: `${modelKey} Projected (%)`,
               data: pointData,
-              borderColor: '#0f172a',
               backgroundColor: activeParties.map(p => PARTY_COLORS[p]),
-              pointRadius: 6,
-              pointStyle: 'rectRot',
-              showLine: false,
-              order: 1
+              borderRadius: 4,
+              barPercentage: 0.75
             }
           ]
         },
         options: {
+          indexAxis: 'y',
           responsive: true,
           maintainAspectRatio: false,
-          scales: { y: { beginAtZero: true, max: 75 } },
+          scales: {
+            x: { beginAtZero: true, max: 75, grid: { color: '#f1f5f9' } },
+            y: { grid: { display: false } }
+          },
           plugins: {
             tooltip: {
               callbacks: {
-                label: (ctx) => {
-                  const v = ctx.raw;
-                  return Array.isArray(v) ? `${ctx.dataset.label}: ${v[0]}% – ${v[1]}%` : `${ctx.dataset.label}: ${v}%`;
+                afterLabel: (ctx) => {
+                  if (ctx.datasetIndex === 1) {
+                    const p = activeParties[ctx.dataIndex];
+                    const rng = seat.models[modelKey].ranges?.[p];
+                    return rng ? `Confidence Range: ${rng[0]}% – ${rng[1]}%` : '';
+                  }
+                  return '';
                 }
               }
             }
@@ -542,7 +598,7 @@
       document.getElementById('modalSubtitle').textContent = `${s.region} • 2024 Winner: ${s.winner_2024}`;
       document.getElementById('modalCommentary').textContent = s.commentary;
       document.getElementById('modalModelSelect').value = currentModel;
-      document.getElementById('modalFullPageLink').href = `./constituency.html?seat=${encodeURIComponent(s.slug)}&model=${currentModel}`;
+      document.getElementById('modalFullPageLink').href = `/constituency/${encodeURIComponent(s.slug)}?model=${currentModel}`;
 
       renderSeatChart(s, currentModel);
       document.getElementById('seatModal').setAttribute('open', 'true');

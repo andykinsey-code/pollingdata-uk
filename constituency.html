@@ -4,23 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Constituency Profile | PollingData.uk</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
   <link rel="stylesheet" href="/parties.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
 </head>
 <body>
+  <!-- Consistent PollingData.uk Logo & Tagline Header -->
   <header class="site-header">
     <div class="container header-flex">
       <div>
-        <a href="./index.html" style="color:#38bdf8; font-size:0.8rem; font-weight:600;">&larr; Back to National Overview &amp; All 650 Seats</a>
-        <h1 id="seatTitle" style="margin-top:0.25rem;">Loading Constituency...</h1>
-        <p id="seatSubtitle" class="subtitle"></p>
+        <a href="/" style="text-decoration:none; color:inherit;">
+          <h1>PollingData<span>.uk</span></h1>
+        </a>
+        <p class="subtitle">UK Constituency Polling Projections, Multi-Model Ranges &amp; Electoral Archive (1964–Present)</p>
       </div>
       <div class="header-controls">
         <div class="search-wrap">
           <label for="quickJumpInput">Jump to Constituency</label>
-          <input id="quickJumpInput" type="search" autocomplete="off" placeholder="Search seat..." />
+          <input id="quickJumpInput" type="search" autocomplete="off" placeholder="Search all 650 seats..." />
           <div id="quickJumpDropdown" class="predictive-menu hidden"></div>
         </div>
         <div>
@@ -37,19 +41,70 @@
   </header>
 
   <main class="container">
-    <!-- Automated Commentary -->
+    <!-- Clean Breadcrumb Navigation -->
+    <nav aria-label="breadcrumb" style="margin-bottom:0.75rem;">
+      <ul>
+        <li><a href="/"><strong>&larr; Home (All 650 Constituencies)</strong></a></li>
+        <li id="breadcrumbRegion" class="muted">United Kingdom</li>
+        <li id="breadcrumbSeat" style="font-weight:600;">Constituency</li>
+      </ul>
+    </nav>
+
+    <!-- Constituency Title + Automated Commentary -->
     <article class="briefing-card">
-      <div class="briefing-meta">
+      <div class="header-flex" style="margin-bottom:0.35rem;">
+        <div>
+          <h2 id="seatTitle" style="margin:0;">Loading Constituency...</h2>
+          <small id="seatSubtitle" class="muted"></small>
+        </div>
         <span class="briefing-badge">Automated Constituency Analysis</span>
       </div>
       <p id="seatCommentary" style="margin-bottom:0;">Loading analysis...</p>
     </article>
 
-    <!-- Projection & Range Chart -->
+    <!-- Current MP Card (UK Parliament Portrait & Details) + Constituency Boundary Map -->
+    <div id="profileMapGrid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
+      <!-- Official Current MP Card -->
+      <article id="mpProfileCard" style="margin-bottom:0; display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <header style="margin-bottom:0.65rem;">
+            <strong style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.04em; color:#0284c7;">Current Member of Parliament</strong>
+          </header>
+          <div style="display:flex; gap:1rem; align-items:center;">
+            <img id="mpPortrait" src="/favicon.svg" alt="Official MP Portrait"
+                 style="width:92px; height:122px; object-fit:cover; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); background:#e2e8f0; flex-shrink:0;" />
+            <div>
+              <h4 id="mpName" style="margin:0 0 0.25rem 0;">Loading MP...</h4>
+              <div id="mpPartyBadge" style="margin-bottom:0.4rem;"></div>
+              <small id="mpMeta" class="muted" style="display:block; line-height:1.4;"></small>
+            </div>
+          </div>
+        </div>
+        <footer style="margin-top:0.85rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color); display:flex; justify-content:space-between; align-items:center;">
+          <small class="muted">Source: UK Parliament Members API</small>
+          <a id="mpParliamentLink" href="https://members.parliament.uk" target="_blank" rel="noopener" style="font-size:0.8rem; font-weight:600;">
+            Parliament Profile &nearr;
+          </a>
+        </footer>
+      </article>
+
+      <!-- Official Constituency Boundary Map -->
+      <article id="boundaryMapCard" style="margin-bottom:0;">
+        <header class="header-flex" style="margin-bottom:0.5rem;">
+          <strong style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.04em; color:#0284c7;">Constituency Boundary Map</strong>
+          <small class="muted">2024 Westminster Boundaries</small>
+        </header>
+        <div id="constituencyMap" style="height:210px; width:100%; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); z-index:1;"></div>
+      </article>
+    </div>
+
+    <!-- Intuitive Grouped Horizontal Projection Chart -->
     <article id="projectionChartCard">
-      <header style="margin-bottom:0.5rem;">
-        <h3 style="margin:0;">Projected Vote Share &amp; Model Confidence Range (%)</h3>
-        <small class="muted">Grey bar = 2024 baseline • Diamond = projected point share • Shaded bar = min–max projection interval</small>
+      <header class="header-flex" style="margin-bottom:0.5rem;">
+        <div>
+          <h3 style="margin:0;">2024 Actual vs. Projected Vote Share (%)</h3>
+          <small class="muted">Hover over any projected bar to view the model's min–max confidence interval</small>
+        </div>
       </header>
       <div class="chart-box-lg">
         <canvas id="rangeChart"></canvas>
@@ -180,13 +235,15 @@
       document.getElementById('pageModelSelect').value = modelParam;
 
       const bust = `?v=${Date.now()}`;
-      const [seatsRes, histRes] = await Promise.all([
+      const [seatsRes, histRes, parlRes] = await Promise.all([
         fetch(`/data/output/seats.json${bust}`),
-        fetch(`/data/output/history.json${bust}`).catch(() => null)
+        fetch(`/data/output/history.json${bust}`).catch(() => null),
+        fetch(`/data/parliament_meta.json${bust}`).catch(() => null)
       ]);
 
       allSeats = await seatsRes.json();
       const historyData = (histRes && histRes.ok) ? await histRes.json() : null;
+      const parliamentData = (parlRes && parlRes.ok) ? await parlRes.json() : {};
 
       currentSeat = allSeats.find(s =>
         (idParam && s.id === idParam) ||
@@ -197,10 +254,34 @@
       const displayName = currentSeat ? currentSeat.name : (nameParam || seatParam || 'Unknown Constituency');
       document.title = `${displayName} — Polling Projection & History | PollingData.uk`;
       document.getElementById('seatTitle').textContent = displayName;
+      document.getElementById('breadcrumbSeat').textContent = displayName;
 
       if (currentSeat) {
+        document.getElementById('breadcrumbRegion').textContent = currentSeat.region;
         document.getElementById('seatSubtitle').textContent = `${currentSeat.region} • ONS ID: ${currentSeat.id} • 2024 Winner: ${currentSeat.winner_2024}`;
         document.getElementById('seatCommentary').textContent = currentSeat.commentary;
+
+        // Populate Official UK Parliament MP Profile & Map
+        const mpInfo = parliamentData[currentSeat.slug];
+        if (mpInfo) {
+          document.getElementById('mpName').textContent = mpInfo.mp_name || 'Current MP';
+          document.getElementById('mpPartyBadge').innerHTML = `${badge(currentSeat.winner_2024)} <span style="font-size:0.82rem; font-weight:600;">${mpInfo.mp_party || ''}</span>`;
+          document.getElementById('mpMeta').textContent = mpInfo.mp_since ? `In office since: ${mpInfo.mp_since}` : 'House of Commons Representative';
+          if (mpInfo.portrait_url) {
+            const img = document.getElementById('mpPortrait');
+            img.src = mpInfo.portrait_url;
+            img.onerror = () => { img.src = '/favicon.svg'; };
+          }
+          if (mpInfo.parliament_url) {
+            document.getElementById('mpParliamentLink').href = mpInfo.parliament_url;
+          }
+        } else {
+          document.getElementById('mpName').textContent = `${PARTY_NAMES[currentSeat.winner_2024] || currentSeat.winner_2024} Held`;
+          document.getElementById('mpPartyBadge').innerHTML = badge(currentSeat.winner_2024);
+          document.getElementById('mpMeta').textContent = '2024 General Election Winner';
+        }
+
+        renderBoundaryMap(currentSeat.slug, currentSeat.winner_2024);
 
         document.getElementById('modelTableBody').innerHTML = Object.keys(PARTY_NAMES).map(p => {
           const rng = currentSeat.models.COMBO.ranges ? currentSeat.models.COMBO.ranges[p] : null;
@@ -219,6 +300,7 @@
 
         renderRangeChart(currentSeat, modelParam);
       } else {
+        document.getElementById('profileMapGrid').style.display = 'none';
         document.getElementById('projectionChartCard').style.display = 'none';
         document.getElementById('modelTableCard').style.display = 'none';
         document.getElementById('seatSubtitle').textContent = 'Historical Constituency Archive';
@@ -231,20 +313,44 @@
       }
     }
 
+    async function renderBoundaryMap(slug, winnerCode) {
+      const mapEl = document.getElementById('constituencyMap');
+      if (!window.L) return;
+      const map = L.map(mapEl, { zoomControl: true, scrollWheelZoom: false }).setView([54.5, -2.5], 6);
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+        attribution: '&copy; OpenStreetMap &copy; CARTO',
+        maxZoom: 14
+      }).addTo(map);
+
+      try {
+        const res = await fetch(`/data/boundaries/${encodeURIComponent(slug)}.json`);
+        if (res.ok) {
+          const geo = await res.json();
+          const color = PARTY_COLORS[winnerCode] || '#0284c7';
+          const layer = L.geoJSON(geo, {
+            style: {
+              color: color,
+              weight: 2.5,
+              fillColor: color,
+              fillOpacity: 0.25
+            }
+          }).addTo(map);
+          map.fitBounds(layer.getBounds(), { padding: [18, 18] });
+        }
+      } catch (e) {}
+    }
+
     function renderRangeChart(seat, modelKey) {
       const ctx = document.getElementById('rangeChart').getContext('2d');
       if (rangeChart) rangeChart.destroy();
 
-      const activeParties = Object.keys(PARTY_NAMES).filter(p =>
-        (seat.baseline_2024[p] || 0) > 0.5 || (seat.models[modelKey].shares[p] || 0) > 0.5
-      );
+      const activeParties = Object.keys(PARTY_NAMES)
+        .filter(p => (seat.baseline_2024[p] || 0) > 0.5 || (seat.models[modelKey].shares[p] || 0) > 0.5)
+        .sort((a, b) => (seat.models[modelKey].shares[b] || 0) - (seat.models[modelKey].shares[a] || 0));
 
       const labels = activeParties.map(p => PARTY_NAMES[p]);
       const baseData = activeParties.map(p => seat.baseline_2024[p] || 0);
       const pointData = activeParties.map(p => seat.models[modelKey].shares[p] || 0);
-      const rangeFloating = activeParties.map(p => {
-        return seat.models[modelKey].ranges ? seat.models[modelKey].ranges[p] : [pointData[p], pointData[p]];
-      });
 
       rangeChart = new Chart(ctx, {
         type: 'bar',
@@ -254,48 +360,37 @@
             {
               label: '2024 Actual (%)',
               data: baseData,
-              backgroundColor: '#94a3b866',
-              borderColor: '#64748b',
-              borderWidth: 1,
-              barPercentage: 0.45,
-              order: 3
+              backgroundColor: '#cbd5e1',
+              borderRadius: 5,
+              barPercentage: 0.72
             },
             {
-              label: `${modelKey} Range (Min–Max %)`,
-              data: rangeFloating,
-              backgroundColor: activeParties.map(p => PARTY_COLORS[p] + '33'),
-              borderColor: activeParties.map(p => PARTY_COLORS[p]),
-              borderWidth: 1.5,
-              borderSkipped: false,
-              barPercentage: 0.75,
-              order: 2
-            },
-            {
-              type: 'line',
-              label: `${modelKey} Projected Share (%)`,
+              label: `${modelKey} Projected (%)`,
               data: pointData,
-              borderColor: '#0f172a',
               backgroundColor: activeParties.map(p => PARTY_COLORS[p]),
-              pointRadius: 7,
-              pointHoverRadius: 9,
-              pointStyle: 'rectRot',
-              showLine: false,
-              order: 1
+              borderRadius: 5,
+              barPercentage: 0.72
             }
           ]
         },
         options: {
+          indexAxis: 'y',
           responsive: true,
           maintainAspectRatio: false,
           scales: {
-            y: { beginAtZero: true, max: 75, title: { display: true, text: 'Vote Share (%)' } }
+            x: { beginAtZero: true, max: 75, grid: { color: '#f1f5f9' }, title: { display: true, text: 'Vote Share (%)' } },
+            y: { grid: { display: false } }
           },
           plugins: {
             tooltip: {
               callbacks: {
-                label: (ctx) => {
-                  const v = ctx.raw;
-                  return Array.isArray(v) ? `${ctx.dataset.label}: ${v[0]}% – ${v[1]}%` : `${ctx.dataset.label}: ${v}%`;
+                afterLabel: (ctx) => {
+                  if (ctx.datasetIndex === 1) {
+                    const p = activeParties[ctx.dataIndex];
+                    const rng = seat.models[modelKey].ranges?.[p];
+                    return rng ? `Confidence Range: ${rng[0]}% – ${rng[1]}%` : '';
+                  }
+                  return '';
                 }
               }
             }
@@ -338,7 +433,8 @@
               data: records.map(r => r.shares[p] || 0),
               borderColor: PARTY_COLORS[p],
               backgroundColor: PARTY_COLORS[p],
-              tension: 0.2,
+              tension: 0.25,
+              borderWidth: 2.5,
               pointRadius: 4
             }))
           },
