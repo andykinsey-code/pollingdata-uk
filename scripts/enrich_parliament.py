@@ -2,6 +2,7 @@ import json, os, re, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 os.makedirs("data/boundaries", exist_ok=True)
+os.makedirs("images/mps", exist_ok=True)
 
 def norm_name(s):
     s = str(s or "").lower().strip()
@@ -37,7 +38,8 @@ while True:
                 "mp_party": val.get("latestParty", {}).get("name", ""),
                 "mp_party_abbr": val.get("latestParty", {}).get("abbreviation", ""),
                 "mp_since": (membership.get("membershipStartDate") or "")[:10],
-                "portrait_url": f"https://members-api.parliament.uk/api/Members/{mp_id}/Portrait?cropType=ThreeFour",
+                "remote_portrait_url": val.get("thumbnailUrl") or f"https://members-api.parliament.uk/api/Members/{mp_id}/Portrait?cropType=ThreeFour",
+                "portrait_url": f"/images/mps/{mp_id}.jpg",
                 "parliament_url": f"https://members.parliament.uk/member/{mp_id}/contact",
                 "constituency_id": const_id,
                 "official_roles": []
@@ -125,6 +127,32 @@ with ThreadPoolExecutor(max_workers=12) as pool:
     for fut in as_completed(futures):
         if fut.result():
             ok_count += 1
+
+
+def download_portrait(mp_id, url):
+    out_path = f"images/mps/{mp_id}.jpg"
+    if os.path.exists(out_path) and os.path.getsize(out_path) > 500:
+        return True
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = resp.read()
+            if len(data) > 500:
+                with open(out_path, "wb") as img_f:
+                    img_f.write(data)
+                return True
+    except Exception:
+        pass
+    return False
+
+print("4. Downloading official MP portraits to images/mps/...")
+mp_ok = 0
+with ThreadPoolExecutor(max_workers=14) as pool:
+    futs = [pool.submit(download_portrait, info["mp_id"], info["remote_portrait_url"]) for info in parliament_meta.values()]
+    for fut in as_completed(futs):
+        if fut.result():
+            mp_ok += 1
+print(f"   Downloaded {mp_ok} MP portraits.")
 
 with open("data/parliament_meta.json", "w", encoding="utf-8") as f:
     json.dump(parliament_meta, f, separators=(",", ":"))
