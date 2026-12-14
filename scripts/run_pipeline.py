@@ -8,6 +8,12 @@ from fetch_polls import fetch_latest_polls
 
 PARTIES = ['LAB', 'CON', 'REF', 'LD', 'GRN', 'SNP', 'PC', 'OTH']
 
+PARTY_FULL_NAMES = {
+    'LAB': 'Labour', 'CON': 'Conservatives', 'REF': 'Reform UK',
+    'LD': 'Lib Dems', 'GRN': 'Greens', 'SNP': 'SNP',
+    'PC': 'Plaid Cymru', 'OTH': 'Others'
+}
+
 NAT_2024 = {
     'LAB': 33.7, 'CON': 23.7, 'REF': 14.3, 'LD': 12.2,
     'GRN': 6.4, 'SNP': 2.5, 'PC': 0.7, 'OTH': 6.5
@@ -116,9 +122,9 @@ def generate_projections(baseline_df, current_avg):
         is_split = len({winners['UNS'], winners['RPS'], winners['DEM']}) > 1
 
         if proj_w == incumbent:
-            blurb = f"{incumbent} is projected to hold {name} with {sorted_c[0][1]}% (range {ranges['COMBO'][proj_w][0]}–{ranges['COMBO'][proj_w][1]}%), ahead of {sorted_c[1][0]} ({sorted_c[1][1]}%) by {margin} pts."
+            blurb = f"{incumbent} HOLD: Projected to retain {name} with {sorted_c[0][1]}% (range {ranges['COMBO'][proj_w][0]}–{ranges['COMBO'][proj_w][1]}%), ahead of {sorted_c[1][0]} ({sorted_c[1][1]}%) by {margin} pts."
         else:
-            blurb = f"{proj_w} is projected to gain {name} from {incumbent} with {sorted_c[0][1]}% (range {ranges['COMBO'][proj_w][0]}–{ranges['COMBO'][proj_w][1]}%) vs {sorted_c[1][0]} on {sorted_c[1][1]}%."
+            blurb = f"{proj_w} GAIN from {incumbent}: Projected to win {name} with {sorted_c[0][1]}% (range {ranges['COMBO'][proj_w][0]}–{ranges['COMBO'][proj_w][1]}%) vs {sorted_c[1][0]} on {sorted_c[1][1]}%."
         
         if is_split:
             blurb += f" Battleground alert: models diverge (UNS: {winners['UNS']}, RPS: {winners['RPS']}, DEM: {winners['DEM']})."
@@ -158,17 +164,32 @@ def main():
     seats_output, seat_counts = generate_projections(baseline_df, current_avg)
 
     latest_poll = polls[0] if polls else {}
-    top_party = max(seat_counts['COMBO'], key=seat_counts['COMBO'].get)
-    top_seats = seat_counts['COMBO'][top_party]
-    total_seats = sum(seat_counts['COMBO'].values())
+    combo_seats = seat_counts['COMBO']
+    top_party = max(combo_seats, key=combo_seats.get)
+    top_party_name = PARTY_FULL_NAMES.get(top_party, top_party)
+    top_seats = combo_seats[top_party]
+    total_seats = sum(combo_seats.values())
     majority_margin = top_seats - 325
 
     if majority_margin > 0:
-        majority_note = f"{top_party} is projected to win {top_seats} of {total_seats} seats (an overall majority of {majority_margin})."
+        outcome_headline = f"Projected Outcome: {top_party_name} Majority ({top_seats} of {total_seats} seats, overall majority of {majority_margin})."
     elif majority_margin == 0:
-        majority_note = f"{top_party} is projected to win {top_seats} of {total_seats} seats (exact tie at 325; 1 short of 326)."
+        outcome_headline = f"Projected Outcome: Hung Parliament — Exact Tie ({top_party_name} on {top_seats} seats, 1 short of a 326 majority)."
     else:
-        majority_note = f"Hung Parliament: {top_party} leads on {top_seats} of {total_seats} seats, falling {326 - top_seats} short of a 326 majority."
+        outcome_headline = f"Projected Outcome: Hung Parliament ({top_party_name} largest party on {top_seats} seats, {326 - top_seats} short of a 326 majority)."
+
+    party_summary = (
+        f"Labour on {current_avg['LAB']}% ({combo_seats['LAB']} seats), "
+        f"Conservatives on {current_avg['CON']}% ({combo_seats['CON']} seats), "
+        f"Reform UK on {current_avg['REF']}% ({combo_seats['REF']} seats), "
+        f"Lib Dems on {current_avg['LD']}% ({combo_seats['LD']} seats), "
+        f"and Greens on {current_avg['GRN']}% ({combo_seats['GRN']} seats)."
+    )
+
+    macro_body = (
+        f"Following the latest {latest_poll.get('pollster', 'BPC')} survey ({latest_poll.get('raw_date', 'recent')}), "
+        f"our rolling polling average and Combo Consensus model put {party_summary}"
+    )
 
     national_summary = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -176,11 +197,9 @@ def main():
         "latest_poll": latest_poll,
         "polling_average": current_avg,
         "seat_projections": seat_counts,
-        "macro_commentary": (
-            f"Following the latest {latest_poll.get('pollster', 'BPC')} survey ({latest_poll.get('raw_date', 'recent')}), "
-            f"our rolling polling average puts Labour on {current_avg['LAB']}%, Conservatives on {current_avg['CON']}%, "
-            f"Reform UK on {current_avg['REF']}%, and Lib Dems on {current_avg['LD']}%. {majority_note}"
-        ),
+        "macro_body": macro_body,
+        "macro_outcome": outcome_headline,
+        "macro_commentary": f"{macro_body} {outcome_headline}",
         "recent_polls": polls[:25]
     }
 
