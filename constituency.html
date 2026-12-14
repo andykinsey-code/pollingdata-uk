@@ -922,6 +922,13 @@
 
         if (!bundle) {
           bundle = await fetchDirectParliamentBundle(activeMemberId);
+          if (bundle && (bundle.contacts?.length || bundle.speeches?.length || bundle.votes?.length)) {
+            fetch(`/api/mp/${encodeURIComponent(activeMemberId)}`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(bundle)
+            }).catch(() => {});
+          }
         }
 
         if (bundle && (bundle.contacts?.length || bundle.speeches?.length || bundle.votes?.length)) {
