@@ -5,6 +5,17 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/constituency", "/constituency/*", "/og/*", "/favicon.svg", "/favicon.ico"]
+    "run_worker_first": [
+      "/constituency",
+      "/constituency/*",
+      "/voter-breakdown",
+      "/voter-breakdown/*",
+      "/poll-archive",
+      "/poll-archive/*",
+      "/llms.txt",
+      "/og/*",
+      "/favicon.svg",
+      "/favicon.ico"
+    ]
   }
 }

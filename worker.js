@@ -9,6 +9,15 @@ const PARTY_META = {
   OTH: { name: "Others", color: "#64748b" }
 };
 
+const FAVICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <rect x="10" y="34" width="9" height="18" rx="2" fill="#dc2626"/>
+  <rect x="23" y="24" width="9" height="28" rx="2" fill="#1d4ed8"/>
+  <rect x="36" y="16" width="9" height="36" rx="2" fill="#06b6d4"/>
+  <rect x="49" y="28" width="9" height="24" rx="2" fill="#f59e0b"/>
+  <circle cx="52" cy="14" r="5" fill="#38bdf8"/>
+</svg>`;
+
 function escXml(str) {
   return String(str || "")
     .replace(/&/g, "&amp;")
@@ -33,24 +42,49 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
 
-    // 0. Serve Favicon cleanly for both /favicon.svg and /favicon.ico
     if (path === "/favicon.svg" || path === "/favicon.ico") {
-      return new Response(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0f172a"/>
-  <rect x="10" y="34" width="9" height="18" rx="2" fill="#dc2626"/>
-  <rect x="23" y="24" width="9" height="28" rx="2" fill="#1d4ed8"/>
-  <rect x="36" y="16" width="9" height="36" rx="2" fill="#06b6d4"/>
-  <rect x="49" y="28" width="9" height="24" rx="2" fill="#f59e0b"/>
-  <circle cx="52" cy="14" r="5" fill="#38bdf8"/>
-</svg>`, {
-        headers: {
-          "Content-Type": "image/svg+xml; charset=utf-8",
-          "Cache-Control": "public, max-age=86400"
-        }
+      return new Response(FAVICON_SVG, {
+        headers: { "Content-Type": "image/svg+xml; charset=utf-8", "Cache-Control": "public, max-age=86400" }
       });
     }
 
-    // 1. Dynamic OpenGraph SVG Card: /og/<slug>.svg
+    if (path === "/llms.txt") {
+      let summaryLine = "Live UK constituency polling projections across 650 seats.";
+      try {
+        const natRes = await env.ASSETS.fetch(new Request(`${url.origin}/data/output/national.json`));
+        if (natRes.ok) {
+          const nat = await natRes.json();
+          summaryLine = nat.macro_commentary || summaryLine;
+        }
+      } catch (e) {}
+      const llms = `# PollingData.uk
+> UK Constituency Polling Projections, Multi-Model Confidence Ranges & General Election Archive (1964–Present)
+
+## Latest National Projection Summary
+${summaryLine}
+
+## Core Pages & Machine-Readable Endpoints
+- Homepage & 650-Seat Explorer: https://pollingdata.uk/
+- Voter Breakdown (Gender, Age, 2024 Vote, Social Grade, Region): https://pollingdata.uk/voter-breakdown
+- Full BPC Poll Archive & Source Weights: https://pollingdata.uk/poll-archive
+- Constituency Profile Template: https://pollingdata.uk/constituency/{slug}
+- National Projection JSON: https://pollingdata.uk/data/output/national.json
+- All 650 Constituencies JSON: https://pollingdata.uk/data/output/seats.json
+- Sitemap: https://pollingdata.uk/sitemap.xml
+`;
+      return new Response(llms, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=1800" } });
+    }
+
+    if (path === "/voter-breakdown" || path === "/voter-breakdown/") {
+      const res = await env.ASSETS.fetch(new Request(`${url.origin}/voter-breakdown.html`));
+      return new Response(await res.text(), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=600" } });
+    }
+
+    if (path === "/poll-archive" || path === "/poll-archive/") {
+      const res = await env.ASSETS.fetch(new Request(`${url.origin}/poll-archive.html`));
+      return new Response(await res.text(), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=600" } });
+    }
+
     if (path.startsWith("/og/")) {
       const rawSlug = decodeURIComponent(path.slice(4)).replace(/\.svg$|\.png$/i, "");
       const seat = await getSeatBySlug(env, url.origin, rawSlug);
@@ -69,9 +103,7 @@ export default {
 
       let barsSvg = "";
       if (seat && seat.models?.COMBO?.shares) {
-        const sorted = Object.entries(seat.models.COMBO.shares)
-          .sort((a, b) => b[1] - a[1])
-          .slice(0, 4);
+        const sorted = Object.entries(seat.models.COMBO.shares).sort((a, b) => b[1] - a[1]).slice(0, 4);
         sorted.forEach(([p, pct], idx) => {
           const y = 355 + idx * 44;
           const w = Math.max(12, Math.round(pct * 8.5));
@@ -120,15 +152,9 @@ export default {
         </text>
       </svg>`;
 
-      return new Response(svg, {
-        headers: {
-          "Content-Type": "image/svg+xml; charset=utf-8",
-          "Cache-Control": "public, max-age=3600"
-        }
-      });
+      return new Response(svg, { headers: { "Content-Type": "image/svg+xml; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
     }
 
-    // 2. Clean SEO Constituency Routes: /constituency/<slug>
     if (path === "/constituency" || path.startsWith("/constituency/")) {
       const slug = decodeURIComponent(path.replace(/^\/constituency\/?/, "").split("/")[0] || "").trim();
       const assetRes = await env.ASSETS.fetch(new Request(`${url.origin}/constituency.html`));
@@ -139,10 +165,30 @@ export default {
         const displayName = seat ? seat.name : slug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
         const pageTitle = `${displayName} Polling Projection & Election History (1964–2026) | PollingData.uk`;
         const pageDesc = seat
-          ? `${seat.commentary} View multi-model vote share ranges and 1964–2024 General Election history for ${displayName}.`
+          ? `${seat.commentary} View multi-model vote share ranges, MP profile, boundary map, and 1964–2024 General Election history for ${displayName}.`
           : `Live UK polling projections, confidence ranges, and 1964–2024 General Election results for ${displayName}.`;
         const canonical = `${url.origin}/constituency/${encodeURIComponent(slug)}`;
         const ogImage = `${url.origin}/og/${encodeURIComponent(slug)}.svg`;
+
+        const jsonLd = JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": `${url.origin}/` },
+                { "@type": "ListItem", "position": 2, "name": displayName, "item": canonical }
+              ]
+            },
+            {
+              "@type": "Dataset",
+              "name": `${displayName} UK Parliamentary Constituency Polling Projection & Election History`,
+              "description": pageDesc,
+              "url": canonical,
+              "spatialCoverage": { "@type": "Place", "name": `${displayName}, ${seat ? seat.region : "United Kingdom"}` }
+            }
+          ]
+        });
 
         const metaTags = `
   <title>${escXml(pageTitle)}</title>
@@ -157,17 +203,13 @@ export default {
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escXml(pageTitle)}" />
   <meta name="twitter:description" content="${escXml(pageDesc)}" />
-  <meta name="twitter:image" content="${escXml(ogImage)}" />`;
+  <meta name="twitter:image" content="${escXml(ogImage)}" />
+  <script type="application/ld+json">${jsonLd}</script>`;
 
         html = html.replace(/<title>[\s\S]*?<\/title>/i, metaTags);
       }
 
-      return new Response(html, {
-        headers: {
-          "Content-Type": "text/html; charset=utf-8",
-          "Cache-Control": "public, max-age=600"
-        }
-      });
+      return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=600" } });
     }
 
     return env.ASSETS.fetch(request);

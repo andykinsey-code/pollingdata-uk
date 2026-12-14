@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pollingdata.uk/sitemap.xml

@@ -56,7 +56,9 @@ with open("_redirects", "w", encoding="utf-8") as f:
 # 4. Generate sitemap.xml and robots.txt for all 650 constituencies
 today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 urls = [
-    f"  <url><loc>https://pollingdata.uk/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"
+    f"  <url><loc>https://pollingdata.uk/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>",
+    f"  <url><loc>https://pollingdata.uk/voter-breakdown</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
+    f"  <url><loc>https://pollingdata.uk/poll-archive</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>"
 ]
 
 if os.path.exists("data/output/seats.json"):
