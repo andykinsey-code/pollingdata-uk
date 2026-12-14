@@ -863,10 +863,13 @@
         box.innerHTML = items.map(c => {
           const emailHtml = c.email ? `<div><strong>Email:</strong> <a href="mailto:${c.email}">${c.email}</a></div>` : '';
           const phoneHtml = c.phone ? `<div><strong>Phone:</strong> <a href="tel:${c.phone.replace(/\s+/g, '')}">${c.phone}</a></div>` : '';
-          const addrHtml = c.address ? `<div><strong>Address:</strong> ${c.address}</div>` : '';
+          const rawSite = c.website || (/^https?:\/\//i.test(c.address || '') ? c.address.trim() : '');
+          const cleanAddr = rawSite && c.address && c.address.trim() === rawSite ? '' : c.address;
+          const siteHtml = rawSite ? `<div><strong>Website:</strong> <a href="${withUtm(rawSite)}" target="_blank" rel="noopener">${rawSite.replace(/^https?:\/\//i, '')} &rarr;</a></div>` : '';
+          const addrHtml = cleanAddr ? `<div><strong>Address:</strong> ${cleanAddr}</div>` : '';
           return `<div style="padding:0.45rem 0.6rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:0.4rem; margin-bottom:0.45rem;">
             <strong style="color:#0284c7; display:block; margin-bottom:0.15rem;">${c.type || 'Office'}</strong>
-            ${emailHtml}${phoneHtml}${addrHtml}
+            ${emailHtml}${phoneHtml}${siteHtml}${addrHtml}
           </div>`;
         }).join('');
       } catch (e) {

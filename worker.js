@@ -10,12 +10,19 @@ async function fetchSingleMpBundle(memberId) {
     fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${id}&queryParameters.take=5`, { headers }).then(r => r.ok ? r.json() : []).catch(() => [])
   ]);
 
-  const contacts = (contactRes.value || []).map(c => ({
-    type: c.type || 'Office',
-    email: c.email || '',
-    phone: c.phone || '',
-    address: [c.line1, c.line2, c.line3, c.line4, c.line5, c.postcode].filter(Boolean).join(', ')
-  }));
+  const contacts = (contactRes.value || []).map(c => {
+    const rawLines = [c.line1, c.line2, c.line3, c.line4, c.line5].filter(Boolean);
+    const urlLine = rawLines.find(l => /^https?:\/\//i.test(String(l).trim()));
+    const addressLines = rawLines.filter(l => !/^https?:\/\//i.test(String(l).trim()));
+    if (c.postcode) addressLines.push(c.postcode);
+    return {
+      type: c.type || 'Office',
+      email: c.email || '',
+      phone: c.phone || '',
+      website: urlLine ? String(urlLine).trim() : '',
+      address: addressLines.join(', ')
+    };
+  });
 
   const speeches = (speechRes.Results || []).slice(0, 5).map(s => ({
     title: s.DebateSection || s.Title || 'Commons Debate',
@@ -42,7 +49,7 @@ async function fetchSingleMpBundle(memberId) {
   };
 }
 
-async function refreshMpShard(env, scheduledTime) {
+async function refreshMpShard(env, scheduledTime, explicitShard = null) {
   if (!env.MP_CACHE || !env.ASSETS) return;
   const seatsResp = await env.ASSETS.fetch(new Request('https://pollingdata.uk/data/output/seats.json'));
   if (!seatsResp.ok) return;
@@ -64,7 +71,7 @@ async function refreshMpShard(env, scheduledTime) {
   }
 
   // Split 650 MPs into 4 rotating 6-hour shards (~163 MPs per run = 100% refreshed every 24h)
-  const hourBucket = Math.floor(new Date(scheduledTime || Date.now()).getUTCHours() / 6) % 4;
+  const hourBucket = explicitShard !== null ? (Number(explicitShard) % 4) : (Math.floor(new Date(scheduledTime || Date.now()).getUTCHours() / 6) % 4);
   const shard = memberIds.filter((_, idx) => idx % 4 === hourBucket);
 
   // Process in gentle batches of 5 concurrent MPs (15 subrequests) to stay well within Parliament API & Worker limits
