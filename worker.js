@@ -120,7 +120,7 @@ async function refreshMpShard(env, scheduledTime, explicitShard = null) {
           if (rawPrev) prev = JSON.parse(rawPrev);
         } catch (_) {}
         if (hasMpChanged(prev, bundle)) {
-          await env.MP_CACHE.put(`mp:${mid}`, JSON.stringify(bundle), { expirationTtl: 172800 });
+          await env.MP_CACHE.put(`mp:${mid}`, JSON.stringify(bundle), { expirationTtl: 2592000 });
         }
       }
     }));
@@ -279,7 +279,7 @@ ${summaryLine}
       const fresh = await fetchSingleMpBundle(mid);
       const bodyStr = JSON.stringify(fresh || { memberId: mid, contacts: [], speeches: [], votes: [] });
       if (env.MP_CACHE && hasMpData(fresh) && hasMpChanged(parsedCached, fresh) && ctx && typeof ctx.waitUntil === "function") {
-        ctx.waitUntil(env.MP_CACHE.put(`mp:${mid}`, bodyStr, { expirationTtl: 172800 }));
+        ctx.waitUntil(env.MP_CACHE.put(`mp:${mid}`, bodyStr, { expirationTtl: 2592000 }));
       }
       return new Response(bodyStr, {
         headers: {
