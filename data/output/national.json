@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:17 UTC",
+  "updated_at": "2026-12-14 13:05 UTC",
   "total_constituencies": 650,
   "latest_poll": {
     "pollster": "Opinium",
@@ -66,7 +66,9 @@
       "OTH": 23
     }
   },
-  "macro_commentary": "Following the latest Opinium survey (9\u201311 Dec), our rolling polling average puts Labour on 28.2%, Conservatives on 21.8%, Reform UK on 21.7%, and Lib Dems on 9.5%. LAB is projected to win 326 of 650 seats (an overall majority of 1).",
+  "macro_body": "Following the latest Opinium survey (9\u201311 Dec), our rolling polling average and Combo Consensus model put Labour on 28.2% (326 seats), Conservatives on 21.8% (133 seats), Reform UK on 21.7% (74 seats), Lib Dems on 9.5% (65 seats), and Greens on 9.8% (6 seats).",
+  "macro_outcome": "Projected Outcome: Labour Majority (326 of 650 seats, overall majority of 1).",
+  "macro_commentary": "Following the latest Opinium survey (9\u201311 Dec), our rolling polling average and Combo Consensus model put Labour on 28.2% (326 seats), Conservatives on 21.8% (133 seats), Reform UK on 21.7% (74 seats), Lib Dems on 9.5% (65 seats), and Greens on 9.8% (6 seats). Projected Outcome: Labour Majority (326 of 650 seats, overall majority of 1).",
   "recent_polls": [
     {
       "pollster": "Opinium",
