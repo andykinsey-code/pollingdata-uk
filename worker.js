@@ -154,7 +154,7 @@ async function getSeatBySlug(env, origin, slug) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const path = url.pathname;
 
@@ -199,6 +199,49 @@ ${summaryLine}
     if (path === "/poll-archive" || path === "/poll-archive/") {
       const res = await env.ASSETS.fetch(new Request(`${url.origin}/poll-archive.html`));
       return new Response(await res.text(), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=600" } });
+    }
+
+    if (path === "/api/mp-warm") {
+      const shardParam = url.searchParams.get("shard");
+      const shardIdx = shardParam !== null ? Math.max(0, Math.min(3, parseInt(shardParam, 10) || 0)) : 0;
+      await refreshMpShard(env, Date.now(), shardIdx);
+      return new Response(JSON.stringify({ ok: true, warmedShard: shardIdx, totalShards: 4 }), {
+        headers: { "Content-Type": "application/json; charset=utf-8" }
+      });
+    }
+
+    if (path.startsWith("/api/mp/")) {
+      const mid = path.replace("/api/mp/", "").replace(/[^0-9]/g, "");
+      if (!mid) {
+        return new Response(JSON.stringify({ error: "Invalid member ID" }), {
+          status: 400,
+          headers: { "Content-Type": "application/json" }
+        });
+      }
+      if (env.MP_CACHE) {
+        const cached = await env.MP_CACHE.get(`mp:${mid}`);
+        if (cached) {
+          return new Response(cached, {
+            headers: {
+              "Content-Type": "application/json; charset=utf-8",
+              "Cache-Control": "public, max-age=3600",
+              "X-Cache": "HIT"
+            }
+          });
+        }
+      }
+      const fresh = await fetchSingleMpBundle(mid);
+      const bodyStr = JSON.stringify(fresh || { memberId: mid, contacts: [], speeches: [], votes: [] });
+      if (env.MP_CACHE && fresh && ctx && typeof ctx.waitUntil === "function") {
+        ctx.waitUntil(env.MP_CACHE.put(`mp:${mid}`, bodyStr, { expirationTtl: 172800 }));
+      }
+      return new Response(bodyStr, {
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          "Cache-Control": "public, max-age=3600",
+          "X-Cache": "MISS-POPULATED"
+        }
+      });
     }
 
     if (path.startsWith("/og/")) {
