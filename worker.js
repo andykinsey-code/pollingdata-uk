@@ -33,6 +33,23 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
 
+    // 0. Serve Favicon cleanly for both /favicon.svg and /favicon.ico
+    if (path === "/favicon.svg" || path === "/favicon.ico") {
+      return new Response(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <rect x="10" y="34" width="9" height="18" rx="2" fill="#dc2626"/>
+  <rect x="23" y="24" width="9" height="28" rx="2" fill="#1d4ed8"/>
+  <rect x="36" y="16" width="9" height="36" rx="2" fill="#06b6d4"/>
+  <rect x="49" y="28" width="9" height="24" rx="2" fill="#f59e0b"/>
+  <circle cx="52" cy="14" r="5" fill="#38bdf8"/>
+</svg>`, {
+        headers: {
+          "Content-Type": "image/svg+xml; charset=utf-8",
+          "Cache-Control": "public, max-age=86400"
+        }
+      });
+    }
+
     // 1. Dynamic OpenGraph SVG Card: /og/<slug>.svg
     if (path.startsWith("/og/")) {
       const rawSlug = decodeURIComponent(path.slice(4)).replace(/\.svg$|\.png$/i, "");

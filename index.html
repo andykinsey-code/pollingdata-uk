@@ -7,6 +7,7 @@
   <meta name="description" content="Live UK constituency polling projections across all 650 seats, multi-model confidence ranges (UNS, RPS, DEM, Combo), and UK General Election archive from 1964 to present." />
   <link rel="canonical" href="https://pollingdata.uk/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.svg" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PollingData.uk" />
   <meta property="og:title" content="PollingData.uk | UK Constituency Polling Projections &amp; History (1964–Present)" />
@@ -48,88 +49,96 @@
     </div>
   </header>
 
-  <main class="container">
-    <!-- Automated Briefing -->
-    <article class="briefing-card">
-      <div class="briefing-meta">
-        <span id="briefingBadge" class="briefing-badge">Latest Automated Briefing</span>
-        <span id="updatedAt" class="muted">Loading...</span>
-      </div>
-      <p id="macroCommentary" style="margin-bottom:0;">Loading projection data...</p>
-    </article>
-
-    <!-- Front-and-Centre Constituency Search + Top 10 Spotlight -->
-    <article>
-      <div style="text-align:center; max-width:640px; margin:0.25rem auto 1.25rem auto;">
-        <h3 style="margin-bottom:0.25rem;">Find Any UK Constituency</h3>
-        <p class="muted" style="margin-bottom:0.75rem;">Search across all 650 seats for MP profiles, boundary maps, model ranges, and 1964–2024 election history</p>
-        <div class="search-wrap" style="width:100%; max-width:540px; margin:0 auto;">
-          <input id="seatSearch" type="search" autocomplete="off" placeholder="Type a constituency or region (e.g. Worsley, Clacton, Richmond)..." style="font-size:0.95rem; padding:0.65rem 1rem;" />
-          <div id="predictiveDropdown" class="predictive-menu hidden" style="text-align:left;"></div>
+  <main>
+    <div class="container">
+      <!-- Automated Briefing -->
+      <article class="briefing-card">
+        <div class="briefing-meta">
+          <span id="briefingBadge" class="briefing-badge">Latest Automated Briefing</span>
+          <span id="updatedAt" class="muted">Loading...</span>
         </div>
-      </div>
+        <p id="macroCommentary" style="margin-bottom:0;">Loading projection data...</p>
+      </article>
 
-      <header class="header-flex" style="margin-bottom:0.65rem; border-top:1px solid var(--pico-muted-border-color); padding-top:0.85rem;">
-        <div>
-          <strong id="seatsSectionTitle">Most-Watched &amp; Key Battleground Constituencies (Top 10)</strong><br/>
-          <small id="seatsSubNote" class="muted">Showing 10 key seats • Use search above to filter or jump to all 650 seats</small>
+      <!-- National Seat & Vote Comparison -->
+      <article>
+        <header class="header-flex" style="margin-bottom:0.5rem;">
+          <h3 id="nationalTableTitle" style="margin:0;">National Seat Projection — Multi-Model Combo Table</h3>
+          <span class="muted">House of Commons Seat Breakdown</span>
+        </header>
+        <div class="overflow-auto">
+          <table class="striped">
+            <thead id="nationalTableHead"></thead>
+            <tbody id="nationalTableBody"></tbody>
+          </table>
         </div>
-        <label id="tossupWrapper" style="margin-bottom:0; font-size:0.84rem; white-space:nowrap;">
-          <input id="tossupOnly" type="checkbox" /> Split models only
-        </label>
-      </header>
+      </article>
+    </div>
 
-      <div class="overflow-auto">
-        <table>
-          <thead id="seatsTableHead"></thead>
-          <tbody id="seatsTableBody"></tbody>
-        </table>
-      </div>
-    </article>
-
-    <!-- National Seat & Vote Comparison -->
-    <article>
-      <header class="header-flex" style="margin-bottom:0.5rem;">
-        <h3 id="nationalTableTitle" style="margin:0;">National Seat Projection — Multi-Model Combo Table</h3>
-        <span class="muted">House of Commons Seat Breakdown</span>
-      </header>
-      <div class="overflow-auto">
-        <table class="striped">
-          <thead id="nationalTableHead"></thead>
-          <tbody id="nationalTableBody"></tbody>
-        </table>
-      </div>
-    </article>
-
-    <!-- Latest Public BPC Polls (5 Shown + Accordion Toggle) -->
-    <article id="pollsSection">
-      <header class="header-flex" style="margin-bottom:0.5rem;">
-        <div>
-          <h3 style="margin:0;">Latest Public BPC Polls</h3>
-          <small id="pollsCountNote" class="muted">Showing 5 most recent surveys</small>
+    <!-- Full-Width Constituency Search + Top 10 Spotlight Band -->
+    <section class="constituency-band">
+      <div class="container">
+        <div style="text-align:center; max-width:660px; margin:0 auto 1.35rem auto;">
+          <h2 style="margin-bottom:0.25rem; font-size:1.45rem;">Explore All 650 UK Constituencies</h2>
+          <p class="muted" style="margin-bottom:0.85rem; font-size:0.88rem;">Search any seat for official MP profiles, boundary maps, model confidence ranges, and 1964–2024 election history</p>
+          <div class="search-wrap" style="width:100%; max-width:560px; margin:0 auto;">
+            <input id="seatSearch" type="search" autocomplete="off" placeholder="Type a constituency or region (e.g. Worsley, Clacton, Richmond)..." style="font-size:0.98rem; padding:0.7rem 1.1rem;" />
+            <div id="predictiveDropdown" class="predictive-menu hidden" style="text-align:left;"></div>
+          </div>
         </div>
-        <button type="button" id="togglePollsBtn" class="secondary outline" style="padding:0.3rem 0.75rem; font-size:0.8rem; margin:0;">
-          Show all 25 recent polls &#9662;
-        </button>
-      </header>
-      <div class="overflow-auto">
-        <table class="striped">
-          <thead>
-            <tr>
-              <th>Pollster</th>
-              <th>Fieldwork</th>
-              <th>Sample</th>
-              <th>LAB</th>
-              <th>CON</th>
-              <th>REF</th>
-              <th>LD</th>
-              <th>GRN</th>
-            </tr>
-          </thead>
-          <tbody id="pollsTableBody"></tbody>
-        </table>
+
+        <article>
+          <header class="header-flex" style="margin-bottom:0.65rem;">
+            <div>
+              <strong id="seatsSectionTitle">Most-Watched &amp; Key Battleground Constituencies (Top 10)</strong><br/>
+              <small id="seatsSubNote" class="muted">Showing 10 key seats • Use search above to filter or jump to all 650 seats</small>
+            </div>
+            <label id="tossupWrapper" style="margin-bottom:0; font-size:0.84rem; white-space:nowrap;">
+              <input id="tossupOnly" type="checkbox" /> Split models only
+            </label>
+          </header>
+
+          <div class="overflow-auto">
+            <table>
+              <thead id="seatsTableHead"></thead>
+              <tbody id="seatsTableBody"></tbody>
+            </table>
+          </div>
+        </article>
       </div>
-    </article>
+    </section>
+
+    <div class="container">
+      <!-- Latest Public BPC Polls (5 Shown + Accordion Toggle) -->
+      <article id="pollsSection">
+        <header class="header-flex" style="margin-bottom:0.5rem;">
+          <div>
+            <h3 style="margin:0;">Latest Public BPC Polls</h3>
+            <small id="pollsCountNote" class="muted">Showing 5 most recent surveys</small>
+          </div>
+          <button type="button" id="togglePollsBtn" class="secondary outline" style="padding:0.3rem 0.75rem; font-size:0.8rem; margin:0;">
+            Show all 25 recent polls &#9662;
+          </button>
+        </header>
+        <div class="overflow-auto">
+          <table class="striped">
+            <thead>
+              <tr>
+                <th>Pollster</th>
+                <th>Fieldwork</th>
+                <th>Sample</th>
+                <th>LAB</th>
+                <th>CON</th>
+                <th>REF</th>
+                <th>LD</th>
+                <th>GRN</th>
+              </tr>
+            </thead>
+            <tbody id="pollsTableBody"></tbody>
+          </table>
+        </div>
+      </article>
+    </div>
   </main>
 
   <!-- Native Pico <dialog> Modal (Quick Preview with Intuitive Grouped Horizontal Chart) -->

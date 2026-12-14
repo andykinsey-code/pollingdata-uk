@@ -1,4 +1,4 @@
-import json, os, re, time, urllib.request, urllib.parse
+import json, os, re, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 os.makedirs("data/boundaries", exist_ok=True)
@@ -13,7 +13,7 @@ def fetch_json(url):
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
-print("1. Fetching all 650 current MPs and constituencies from UK Parliament Members API...")
+print("1. Fetching all 650 current MPs from UK Parliament Members API...")
 members_by_norm_seat = {}
 skip = 0
 take = 20
@@ -39,13 +39,48 @@ while True:
                 "mp_since": (membership.get("membershipStartDate") or "")[:10],
                 "portrait_url": f"https://members-api.parliament.uk/api/Members/{mp_id}/Portrait?cropType=ThreeFour",
                 "parliament_url": f"https://members.parliament.uk/member/{mp_id}/contact",
-                "constituency_id": const_id
+                "constituency_id": const_id,
+                "official_roles": []
             }
     skip += take
     if skip >= data.get("totalResults", 0):
         break
 
 print(f"   Fetched {len(members_by_norm_seat)} current MPs.")
+
+def fetch_mp_roles(mp_id):
+    roles = []
+    try:
+        bio = fetch_json(f"https://members-api.parliament.uk/api/Members/{mp_id}/Biography")
+        val = bio.get("value", {})
+        for category in ("governmentPosts", "oppositionPosts", "otherPosts"):
+            for post in val.get(category, []) or []:
+                if not post.get("endDate"):
+                    name = (post.get("name") or "").strip()
+                    if name and name not in roles:
+                        roles.append(name)
+    except Exception:
+        pass
+    return roles
+
+print("2. Fetching current Government, Opposition & Parliamentary roles...")
+all_mp_ids = [info["mp_id"] for info in members_by_norm_seat.values()]
+roles_by_id = {}
+
+with ThreadPoolExecutor(max_workers=14) as pool:
+    future_map = {pool.submit(fetch_mp_roles, mid): mid for mid in all_mp_ids}
+    for fut in as_completed(future_map):
+        mid = future_map[fut]
+        roles_by_id[mid] = fut.result()
+
+role_count = 0
+for info in members_by_norm_seat.values():
+    r = roles_by_id.get(info["mp_id"], [])
+    info["official_roles"] = r
+    if r:
+        role_count += 1
+
+print(f"   Found active official posts for {role_count} MPs.")
 
 with open("data/output/seats.json", "r", encoding="utf-8") as f:
     seats = json.load(f)
@@ -57,7 +92,6 @@ for s in seats:
     nkey = norm_name(s["name"])
     info = members_by_norm_seat.get(nkey)
     if not info:
-        # Fallback match if punctuation differs slightly
         for k, v in members_by_norm_seat.items():
             if k.replace(" ", "") == nkey.replace(" ", ""):
                 info = v
@@ -67,7 +101,7 @@ for s in seats:
         if info.get("constituency_id"):
             to_fetch_geom.append((s["slug"], info["constituency_id"]))
 
-print(f"2. Downloading official boundary geometries for {len(to_fetch_geom)} constituencies...")
+print(f"3. Verifying boundary geometries for {len(to_fetch_geom)} constituencies...")
 
 def download_boundary(slug, cid):
     out_path = f"data/boundaries/{slug}.json"
@@ -77,7 +111,6 @@ def download_boundary(slug, cid):
         g_data = fetch_json(f"https://members-api.parliament.uk/api/Location/Constituency/{cid}/Geometry")
         val = g_data.get("value")
         if val:
-            # Parliament Geometry returns a GeoJSON string or object
             geom_obj = json.loads(val) if isinstance(val, str) else val
             with open(out_path, "w", encoding="utf-8") as gf:
                 json.dump(geom_obj, gf, separators=(",", ":"))
@@ -96,4 +129,4 @@ with ThreadPoolExecutor(max_workers=12) as pool:
 with open("data/parliament_meta.json", "w", encoding="utf-8") as f:
     json.dump(parliament_meta, f, separators=(",", ":"))
 
-print(f"SUCCESS: Saved data/parliament_meta.json ({len(parliament_meta)} MPs) and {ok_count} boundary GeoJSON files.")
+print(f"SUCCESS: Saved data/parliament_meta.json ({len(parliament_meta)} MPs, {role_count} with active official roles) & {ok_count} boundaries.")

@@ -189,3 +189,23 @@ dialog article footer {
 .hidden {
   display: none !important;
 }
+
+/* Full-Width Constituency Explorer Band */
+.constituency-band {
+  width: 100%;
+  background: linear-gradient(180deg, #e0f2fe 0%, #f1f5f9 100%);
+  border-top: 1px solid #bae6fd;
+  border-bottom: 1px solid #cbd5e1;
+  padding: 2.25rem 0;
+  margin: 1.75rem 0;
+}
+.constituency-band article {
+  margin-bottom: 0;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+  border: 1px solid #cbd5e1;
+}
+.constituency-band input[type="search"] {
+  border: 2px solid #0284c7;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
+}
