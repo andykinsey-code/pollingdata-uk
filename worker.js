@@ -1,0 +1,159 @@
+const PARTY_META = {
+  LAB: { name: "Labour", color: "#dc2626" },
+  CON: { name: "Conservatives", color: "#1d4ed8" },
+  REF: { name: "Reform UK", color: "#06b6d4" },
+  LD:  { name: "Liberal Democrats", color: "#f59e0b" },
+  GRN: { name: "Green Party", color: "#059669" },
+  SNP: { name: "SNP", color: "#eab308" },
+  PC:  { name: "Plaid Cymru", color: "#15803d" },
+  OTH: { name: "Others", color: "#64748b" }
+};
+
+function escXml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+async function getSeatBySlug(env, origin, slug) {
+  try {
+    const res = await env.ASSETS.fetch(new Request(`${origin}/data/output/seats.json`));
+    if (res.ok) {
+      const seats = await res.json();
+      return seats.find(s => s.slug === slug || s.id === slug) || null;
+    }
+  } catch (e) {}
+  return null;
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const path = url.pathname;
+
+    // 1. Dynamic OpenGraph SVG Card: /og/<slug>.svg
+    if (path.startsWith("/og/")) {
+      const rawSlug = decodeURIComponent(path.slice(4)).replace(/\.svg$|\.png$/i, "");
+      const seat = await getSeatBySlug(env, url.origin, rawSlug);
+
+      const title = seat ? seat.name : rawSlug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+      const region = seat ? seat.region : "United Kingdom Constituency";
+      const inc = seat ? (PARTY_META[seat.winner_2024]?.name || seat.winner_2024) : "—";
+      const projCode = seat ? seat.models.COMBO.winner : "OTH";
+      const projMeta = PARTY_META[projCode] || PARTY_META.OTH;
+      const projShare = seat ? `${seat.models.COMBO.shares[projCode]}%` : "";
+      const statusLine = seat
+        ? (seat.models.COMBO.winner === seat.winner_2024
+            ? `Projected ${projMeta.name} Hold (${projShare})`
+            : `Projected ${projMeta.name} Gain from ${inc} (${projShare})`)
+        : "Live Polling Projections & 1964–2024 Electoral Archive";
+
+      let barsSvg = "";
+      if (seat && seat.models?.COMBO?.shares) {
+        const sorted = Object.entries(seat.models.COMBO.shares)
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 4);
+        sorted.forEach(([p, pct], idx) => {
+          const y = 355 + idx * 44;
+          const w = Math.max(12, Math.round(pct * 8.5));
+          const col = PARTY_META[p]?.color || "#64748b";
+          barsSvg += `
+            <text x="80" y="${y + 20}" fill="#e2e8f0" font-family="monospace" font-size="22" font-weight="700">${escXml(p)}</text>
+            <rect x="160" y="${y}" width="${w}" height="26" rx="5" fill="${col}"/>
+            <text x="${175 + w}" y="${y + 20}" fill="#cbd5e1" font-family="monospace" font-size="22">${pct}%</text>
+          `;
+        });
+      }
+
+      const fontSize = title.length > 34 ? 44 : title.length > 24 ? 54 : 64;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#0f172a"/>
+            <stop offset="100%" stop-color="#1e293b"/>
+          </linearGradient>
+        </defs>
+        <rect width="1200" height="630" fill="url(#bg)"/>
+        <rect x="0" y="0" width="1200" height="10" fill="${projMeta.color}"/>
+        <rect x="80" y="54" width="38" height="38" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+        <rect x="88" y="72" width="5" height="12" rx="1" fill="#dc2626"/>
+        <rect x="96" y="65" width="5" height="19" rx="1" fill="#06b6d4"/>
+        <rect x="104" y="69" width="5" height="15" rx="1" fill="#f59e0b"/>
+        <text x="132" y="83" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">
+          PollingData<tspan fill="#38bdf8">.uk</tspan>
+        </text>
+        <text x="1120" y="82" text-anchor="end" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="22">
+          ${escXml(region)}
+        </text>
+        <text x="80" y="185" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="${fontSize}" font-weight="800">
+          ${escXml(title)}
+        </text>
+        <rect x="80" y="220" width="16" height="44" rx="4" fill="${projMeta.color}"/>
+        <text x="112" y="251" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">
+          ${escXml(statusLine)}
+        </text>
+        <text x="112" y="288" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="22">
+          2024 General Election Winner: ${escXml(inc)}
+        </text>
+        ${barsSvg}
+        <text x="80" y="585" fill="#64748b" font-family="monospace" font-size="20">
+          pollingdata.uk/constituency/${escXml(rawSlug)} • Multi-Model Forecast &amp; 1964–2024 Archive
+        </text>
+      </svg>`;
+
+      return new Response(svg, {
+        headers: {
+          "Content-Type": "image/svg+xml",
+          "Cache-Control": "public, max-age=3600"
+        }
+      });
+    }
+
+    // 2. Clean SEO Constituency Routes: /constituency/<slug>
+    if (path === "/constituency" || path.startsWith("/constituency/")) {
+      const slug = decodeURIComponent(path.replace(/^\/constituency\/?/, "").split("/")[0] || "").trim();
+      const assetRes = await env.ASSETS.fetch(new Request(`${url.origin}/constituency.html`));
+      let html = await assetRes.text();
+
+      if (slug) {
+        const seat = await getSeatBySlug(env, url.origin, slug);
+        const displayName = seat ? seat.name : slug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+        const pageTitle = `${displayName} Polling Projection & Election History (1964–2026) | PollingData.uk`;
+        const pageDesc = seat
+          ? `${seat.commentary} View multi-model vote share ranges and 1964–2024 General Election history for ${displayName}.`
+          : `Live UK polling projections, confidence ranges, and 1964–2024 General Election results for ${displayName}.`;
+        const canonical = `${url.origin}/constituency/${encodeURIComponent(slug)}`;
+        const ogImage = `${url.origin}/og/${encodeURIComponent(slug)}.svg`;
+
+        const metaTags = `
+  <title>${escXml(pageTitle)}</title>
+  <meta name="description" content="${escXml(pageDesc)}" />
+  <link rel="canonical" href="${escXml(canonical)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PollingData.uk" />
+  <meta property="og:title" content="${escXml(pageTitle)}" />
+  <meta property="og:description" content="${escXml(pageDesc)}" />
+  <meta property="og:url" content="${escXml(canonical)}" />
+  <meta property="og:image" content="${escXml(ogImage)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${escXml(pageTitle)}" />
+  <meta name="twitter:description" content="${escXml(pageDesc)}" />
+  <meta name="twitter:image" content="${escXml(ogImage)}" />`;
+
+        html = html.replace(/<title>[\s\S]*?<\/title>/i, metaTags);
+      }
+
+      return new Response(html, {
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "public, max-age=600"
+        }
+      });
+    }
+
+    // 3. Serve all other static files (index.html, parties.css, data/output/*.json, sitemap.xml, favicon.svg)
+    return env.ASSETS.fetch(request);
+  }
+};
