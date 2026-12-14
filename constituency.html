@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Constituency Profile | PollingData.uk</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
-  <link rel="stylesheet" href="./parties.css" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/parties.css" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -151,7 +152,7 @@
       } else {
         const m = document.getElementById('pageModelSelect').value;
         jumpDropdown.innerHTML = matches.map(s => `
-          <a href="./constituency.html?seat=${encodeURIComponent(s.slug)}&model=${m}" class="predictive-item">
+          <a href="/constituency/${encodeURIComponent(s.slug)}?model=${m}" class="predictive-item">
             <div>
               <strong>${s.name}</strong><br/>
               <small class="muted">${s.region}</small>
@@ -170,7 +171,9 @@
 
     async function init() {
       const params = new URLSearchParams(window.location.search);
-      const seatParam = params.get('seat') || '';
+      const pathMatch = window.location.pathname.match(/\/constituency\/([^\/]+)/i);
+      const pathSlug = pathMatch ? decodeURIComponent(pathMatch[1]) : '';
+      const seatParam = params.get('seat') || pathSlug || '';
       const idParam = params.get('id') || '';
       const nameParam = params.get('name') || '';
       const modelParam = params.get('model') || 'COMBO';
@@ -178,8 +181,8 @@
 
       const bust = `?v=${Date.now()}`;
       const [seatsRes, histRes] = await Promise.all([
-        fetch(`./data/output/seats.json${bust}`),
-        fetch(`./data/output/history.json${bust}`).catch(() => null)
+        fetch(`/data/output/seats.json${bust}`),
+        fetch(`/data/output/history.json${bust}`).catch(() => null)
       ]);
 
       allSeats = await seatsRes.json();

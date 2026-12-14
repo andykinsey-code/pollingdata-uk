@@ -4,6 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PollingData.uk | UK Constituency Polling Projections &amp; History (1964–Present)</title>
+    <meta name="description" content="Live UK constituency polling projections across all 650 seats, multi-model confidence ranges (UNS, RPS, DEM, Combo), and UK General Election archive from 1964 to present." />
+  <link rel="canonical" href="https://pollingdata.uk/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PollingData.uk" />
+  <meta property="og:title" content="PollingData.uk | UK Constituency Polling Projections &amp; History (1964–Present)" />
+  <meta property="og:description" content="Live UK constituency polling projections across all 650 seats, multi-model ranges, and General Election archive back to 1964." />
+  <meta property="og:url" content="https://pollingdata.uk/" />
+  <meta property="og:image" content="https://pollingdata.uk/og-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://pollingdata.uk/og-default.svg" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
   <link rel="stylesheet" href="./parties.css" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
@@ -141,7 +152,7 @@
 
       <footer>
         <small class="muted">Press Esc or click outside to close</small>
-        <a id="modalFullPageLink" href="./constituency.html" role="button" style="padding:0.4rem 0.85rem; font-size:0.82rem;">
+        <a id="modalFullPageLink" href="/constituency/" role="button" style="padding:0.4rem 0.85rem; font-size:0.82rem;">
           Open Full Page &amp; 1964–2024 History &rarr;
         </a>
       </footer>
@@ -178,7 +189,7 @@
       if (activeSeatObj) {
         const m = document.getElementById('modalModelSelect').value;
         renderSeatChart(activeSeatObj, m);
-        document.getElementById('modalFullPageLink').href = `./constituency.html?seat=${encodeURIComponent(activeSeatObj.slug)}&model=${m}`;
+        document.getElementById('modalFullPageLink').href = `/constituency/${encodeURIComponent(activeSeatObj.slug)}?model=${m}`;
       }
     });
 
@@ -213,7 +224,7 @@
           predDropdown.innerHTML = '<div class="predictive-item muted">No matching constituency</div>';
         } else {
           predDropdown.innerHTML = matches.map(s => `
-            <a href="./constituency.html?seat=${encodeURIComponent(s.slug)}&model=${model}" class="predictive-item">
+            <a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}" class="predictive-item">
               <div>
                 <strong>${s.name}</strong><br/>
                 <small class="muted">${s.region}</small>
@@ -227,7 +238,7 @@
           predDropdown.innerHTML = '<div class="predictive-item muted">No matching constituency</div>';
         } else {
           predDropdown.innerHTML = matches.map(s => `
-            <a href="./constituency.html?name=${encodeURIComponent(s.name)}" class="predictive-item">
+            <a href="/constituency/${encodeURIComponent(s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))}?name=${encodeURIComponent(s.name)}" class="predictive-item">
               <div>
                 <strong>${s.name}</strong><br/>
                 <small class="muted">${s.region} (${year})</small>
@@ -377,7 +388,7 @@
           return `
             <tr onclick="openLiveSeatModal('${s.id}')" class="clickable-row">
               <td onclick="event.stopPropagation()">
-                <a href="./constituency.html?seat=${encodeURIComponent(s.slug)}&model=${model}" style="font-weight:700; text-decoration:underline;">${s.name}</a><br/>
+                <a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}" style="font-weight:700; text-decoration:underline;">${s.name}</a><br/>
                 <small class="muted">${s.region}</small>
               </td>
               <td>${badge(s.winner_2024)}</td>
@@ -389,7 +400,7 @@
                 ${rng ? `<br/><small class="mono muted">Range: ${rng[0]}–${rng[1]}%</small>` : ''}
               </td>
               <td onclick="event.stopPropagation()">
-                <a href="./constituency.html?seat=${encodeURIComponent(s.slug)}&model=${model}" style="font-size:0.82rem; font-weight:600;">
+                <a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}" style="font-size:0.82rem; font-weight:600;">
                   Full Page &rarr;
                 </a>
               </td>
@@ -427,7 +438,7 @@
             <td class="mono">${s.shares.GRN}%</td>
             <td class="mono">${(s.shares.SNP || s.shares.PC || 0)}%</td>
             <td>
-              <a href="./constituency.html?name=${encodeURIComponent(s.name)}" style="font-size:0.82rem; font-weight:600;">
+              <a href="/constituency/${encodeURIComponent(s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))}?name=${encodeURIComponent(s.name)}" style="font-size:0.82rem; font-weight:600;">
                 History &rarr;
               </a>
             </td>
