@@ -50,19 +50,20 @@ async function fetchSingleMpBundle(memberId) {
 }
 
 async function refreshMpShard(env, scheduledTime, explicitShard = null) {
-  if (!env.MP_CACHE || !env.ASSETS) return;
-  const seatsResp = await env.ASSETS.fetch(new Request('https://pollingdata.uk/data/output/seats.json'));
-  if (!seatsResp.ok) return;
-  const seats = await seatsResp.json();
+  if (!env.MP_CACHE || !env.ASSETS) return 0;
+  const parlResp = await env.ASSETS.fetch(new Request('https://pollingdata.uk/data/output/parliament.json'));
+  if (!parlResp.ok) return 0;
+  const parlData = await parlResp.json();
 
+  const records = Array.isArray(parlData) ? parlData : Object.values(parlData);
   const memberIds = [];
   const seen = new Set();
-  for (const s of seats) {
-    const mp = s.mp_info || s.mp || {};
+  for (const mp of records) {
+    if (!mp) continue;
     let mid = mp.member_id ? String(mp.member_id) : '';
     if (!mid && mp.parliament_url) {
-      const m = String(mp.parliament_url).match(/\/member\/(\d+)/i);
-      if (m) mid = m[1];
+      const match = String(mp.parliament_url).match(/\/member\/(\d+)/i);
+      if (match) mid = match[1];
     }
     if (mid && !seen.has(mid)) {
       seen.add(mid);
@@ -70,11 +71,11 @@ async function refreshMpShard(env, scheduledTime, explicitShard = null) {
     }
   }
 
-  // Split 650 MPs into 4 rotating 6-hour shards (~163 MPs per run = 100% refreshed every 24h)
-  const hourBucket = explicitShard !== null ? (Number(explicitShard) % 4) : (Math.floor(new Date(scheduledTime || Date.now()).getUTCHours() / 6) % 4);
+  const hourBucket = explicitShard !== null
+    ? (Number(explicitShard) % 4)
+    : (Math.floor(new Date(scheduledTime || Date.now()).getUTCHours() / 6) % 4);
   const shard = memberIds.filter((_, idx) => idx % 4 === hourBucket);
 
-  // Process in gentle batches of 5 concurrent MPs (15 subrequests) to stay well within Parliament API & Worker limits
   for (let i = 0; i < shard.length; i += 5) {
     const batch = shard.slice(i, i + 5);
     await Promise.all(batch.map(async (mid) => {
@@ -84,6 +85,7 @@ async function refreshMpShard(env, scheduledTime, explicitShard = null) {
       }
     }));
   }
+  return shard.length;
 }
 
 
@@ -204,8 +206,8 @@ ${summaryLine}
     if (path === "/api/mp-warm") {
       const shardParam = url.searchParams.get("shard");
       const shardIdx = shardParam !== null ? Math.max(0, Math.min(3, parseInt(shardParam, 10) || 0)) : 0;
-      await refreshMpShard(env, Date.now(), shardIdx);
-      return new Response(JSON.stringify({ ok: true, warmedShard: shardIdx, totalShards: 4 }), {
+      const warmedCount = await refreshMpShard(env, Date.now(), shardIdx);
+      return new Response(JSON.stringify({ ok: true, warmedShard: shardIdx, warmedCount, totalShards: 4 }), {
         headers: { "Content-Type": "application/json; charset=utf-8" }
       });
     }
