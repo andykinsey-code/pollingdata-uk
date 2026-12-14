@@ -834,6 +834,17 @@
       });
     }
 
+    let cachedMpBundle = null;
+
+    async function getMpBundle() {
+      if (cachedMpBundle) return cachedMpBundle;
+      if (!activeMemberId) return null;
+      const res = await fetch(`/api/mp/${encodeURIComponent(activeMemberId)}`);
+      if (!res.ok) return null;
+      cachedMpBundle = await res.json();
+      return cachedMpBundle;
+    }
+
     async function loadMpContact() {
       mpContactLoaded = true;
       const box = document.getElementById('mpTabContact');
@@ -841,27 +852,25 @@
         box.innerHTML = '<p class="muted" style="margin:0;">Official Parliament member ID unavailable for this constituency.</p>';
         return;
       }
-      box.innerHTML = '<p class="muted" style="margin:0;">Fetching official office details from UK Parliament...</p>';
+      box.innerHTML = '<p class="muted" style="margin:0;">Loading official office details...</p>';
       try {
-        const res = await fetch(`https://members-api.parliament.uk/api/Members/${encodeURIComponent(activeMemberId)}/Contact`);
-        const data = await res.json();
-        const items = data.value || [];
+        const bundle = await getMpBundle();
+        const items = (bundle && bundle.contacts) || [];
         if (!items.length) {
           box.innerHTML = `<p class="muted" style="margin:0;">No public office addresses listed. Visit the <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/contact`)}" target="_blank" rel="noopener">Parliament Contact Page</a>.</p>`;
           return;
         }
         box.innerHTML = items.map(c => {
-          const addr = [c.line1, c.line2, c.line3, c.line4, c.line5, c.postcode].filter(Boolean).join(', ');
           const emailHtml = c.email ? `<div><strong>Email:</strong> <a href="mailto:${c.email}">${c.email}</a></div>` : '';
           const phoneHtml = c.phone ? `<div><strong>Phone:</strong> <a href="tel:${c.phone.replace(/\s+/g, '')}">${c.phone}</a></div>` : '';
-          const addrHtml = addr ? `<div><strong>Address:</strong> ${addr}</div>` : '';
+          const addrHtml = c.address ? `<div><strong>Address:</strong> ${c.address}</div>` : '';
           return `<div style="padding:0.45rem 0.6rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:0.4rem; margin-bottom:0.45rem;">
             <strong style="color:#0284c7; display:block; margin-bottom:0.15rem;">${c.type || 'Office'}</strong>
             ${emailHtml}${phoneHtml}${addrHtml}
           </div>`;
         }).join('');
       } catch (e) {
-        box.innerHTML = `<p class="muted" style="margin:0;">Unable to load contact details directly. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/contact`)}" target="_blank" rel="noopener">View on Parliament.uk &rarr;</a></p>`;
+        box.innerHTML = `<p class="muted" style="margin:0;">Unable to load contact details. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/contact`)}" target="_blank" rel="noopener">View on Parliament.uk &rarr;</a></p>`;
       }
     }
 
@@ -874,43 +883,30 @@
       }
       box.innerHTML = '<p class="muted" style="margin:0;">Loading latest 5 spoken contributions &amp; 5 Commons votes...</p>';
       try {
-        const [speechRes, voteRes] = await Promise.all([
-          fetch(`https://hansard-api.parliament.uk/search/contributions/Spoken.json?memberId=${encodeURIComponent(activeMemberId)}&take=5`).then(r => r.ok ? r.json() : { Results: [] }).catch(() => ({ Results: [] })),
-          fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${encodeURIComponent(activeMemberId)}&queryParameters.take=5`).then(r => r.ok ? r.json() : []).catch(() => [])
-        ]);
-
-        const speeches = (speechRes.Results || []).slice(0, 5);
-        const votes = (Array.isArray(voteRes) ? voteRes : []).slice(0, 5);
+        const bundle = await getMpBundle();
+        const speeches = (bundle && bundle.speeches) || [];
+        const votes = (bundle && bundle.votes) || [];
 
         const speechHtml = speeches.length
           ? `<ul style="margin:0.25rem 0 0.65rem 1.1rem; padding:0;">` + speeches.map(s => {
-              const title = s.DebateSection || s.Title || 'Commons Debate';
-              const dt = s.SittingDate ? new Date(s.SittingDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-              const extId = s.ContributionExtId || '';
-              const dateIso = s.SittingDate ? String(s.SittingDate).slice(0, 10) : '';
-              const href = extId && dateIso
-                ? withUtm(`https://hansard.parliament.uk/commons/${dateIso}/debates/${extId}/debate`)
+              const dt = s.date ? new Date(s.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+              const href = s.extId && s.date
+                ? withUtm(`https://hansard.parliament.uk/commons/${s.date}/debates/${s.extId}/debate`)
                 : withUtm(`https://members.parliament.uk/member/${activeMemberId}/contributions`);
-              return `<li style="margin-bottom:0.28rem;"><a href="${href}" target="_blank" rel="noopener" style="font-weight:600;">${title}</a> <span class="muted">(${dt})</span></li>`;
+              return `<li style="margin-bottom:0.28rem;"><a href="${href}" target="_blank" rel="noopener" style="font-weight:600;">${s.title}</a> <span class="muted">(${dt})</span></li>`;
             }).join('') + `</ul>`
           : `<p class="muted" style="margin:0.2rem 0 0.6rem 0;">No recent spoken contributions found. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/contributions`)}" target="_blank" rel="noopener">View Hansard record &rarr;</a></p>`;
 
         const voteHtml = votes.length
           ? `<ul style="margin:0.25rem 0 0 1.1rem; padding:0;">` + votes.map(v => {
-              const divObj = v.PublishedDivision || {};
-              const divId = divObj.DivisionId || '';
-              const title = divObj.Title || 'Commons Division';
-              const dt = divObj.Date ? new Date(divObj.Date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-              const votedAye = Boolean(v.MemberVotedAye);
-              const badgeStyle = votedAye
-                ? 'background:#059669; color:#fff;'
-                : 'background:#dc2626; color:#fff;';
-              const href = divId
-                ? withUtm(`https://votes.parliament.uk/votes/commons/division/${divId}`)
+              const dt = v.date ? new Date(v.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+              const badgeStyle = v.aye ? 'background:#059669; color:#fff;' : 'background:#dc2626; color:#fff;';
+              const href = v.divisionId
+                ? withUtm(`https://votes.parliament.uk/votes/commons/division/${v.divisionId}`)
                 : withUtm(`https://members.parliament.uk/member/${activeMemberId}/voting`);
               return `<li style="margin-bottom:0.28rem;">
-                <span style="${badgeStyle} font-size:0.68rem; font-weight:800; padding:0.08rem 0.35rem; border-radius:0.25rem; margin-right:0.3rem;">${votedAye ? 'AYE' : 'NO'}</span>
-                <a href="${href}" target="_blank" rel="noopener" style="font-weight:600;">${title}</a> <span class="muted">(${dt})</span>
+                <span style="${badgeStyle} font-size:0.68rem; font-weight:800; padding:0.08rem 0.35rem; border-radius:0.25rem; margin-right:0.3rem;">${v.aye ? 'AYE' : 'NO'}</span>
+                <a href="${href}" target="_blank" rel="noopener" style="font-weight:600;">${v.title}</a> <span class="muted">(${dt})</span>
               </li>`;
             }).join('') + `</ul>`
           : `<p class="muted" style="margin:0.2rem 0 0 0;">No recent division votes recorded. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/voting`)}" target="_blank" rel="noopener">View voting record &rarr;</a></p>`;

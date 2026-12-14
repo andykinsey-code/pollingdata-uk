@@ -1,4 +1,85 @@
 
+async function fetchSingleMpBundle(memberId) {
+  const id = String(memberId).replace(/[^0-9]/g, '');
+  if (!id) return null;
+
+  const headers = { 'User-Agent': 'PollingData.uk/1.0 (+https://pollingdata.uk)', 'Accept': 'application/json' };
+  const [contactRes, speechRes, voteRes] = await Promise.all([
+    fetch(`https://members-api.parliament.uk/api/Members/${id}/Contact`, { headers }).then(r => r.ok ? r.json() : { value: [] }).catch(() => ({ value: [] })),
+    fetch(`https://hansard-api.parliament.uk/search/contributions/Spoken.json?memberId=${id}&take=5`, { headers }).then(r => r.ok ? r.json() : { Results: [] }).catch(() => ({ Results: [] })),
+    fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${id}&queryParameters.take=5`, { headers }).then(r => r.ok ? r.json() : []).catch(() => [])
+  ]);
+
+  const contacts = (contactRes.value || []).map(c => ({
+    type: c.type || 'Office',
+    email: c.email || '',
+    phone: c.phone || '',
+    address: [c.line1, c.line2, c.line3, c.line4, c.line5, c.postcode].filter(Boolean).join(', ')
+  }));
+
+  const speeches = (speechRes.Results || []).slice(0, 5).map(s => ({
+    title: s.DebateSection || s.Title || 'Commons Debate',
+    date: s.SittingDate ? String(s.SittingDate).slice(0, 10) : '',
+    extId: s.ContributionExtId || ''
+  }));
+
+  const votes = (Array.isArray(voteRes) ? voteRes : []).slice(0, 5).map(v => {
+    const d = v.PublishedDivision || {};
+    return {
+      divisionId: d.DivisionId || '',
+      title: d.Title || 'Commons Division',
+      date: d.Date ? String(d.Date).slice(0, 10) : '',
+      aye: Boolean(v.MemberVotedAye)
+    };
+  });
+
+  return {
+    memberId: id,
+    updatedAt: new Date().toISOString(),
+    contacts,
+    speeches,
+    votes
+  };
+}
+
+async function refreshMpShard(env, scheduledTime) {
+  if (!env.MP_CACHE || !env.ASSETS) return;
+  const seatsResp = await env.ASSETS.fetch(new Request('https://pollingdata.uk/data/output/seats.json'));
+  if (!seatsResp.ok) return;
+  const seats = await seatsResp.json();
+
+  const memberIds = [];
+  const seen = new Set();
+  for (const s of seats) {
+    const mp = s.mp_info || s.mp || {};
+    let mid = mp.member_id ? String(mp.member_id) : '';
+    if (!mid && mp.parliament_url) {
+      const m = String(mp.parliament_url).match(/\/member\/(\d+)/i);
+      if (m) mid = m[1];
+    }
+    if (mid && !seen.has(mid)) {
+      seen.add(mid);
+      memberIds.push(mid);
+    }
+  }
+
+  // Split 650 MPs into 4 rotating 6-hour shards (~163 MPs per run = 100% refreshed every 24h)
+  const hourBucket = Math.floor(new Date(scheduledTime || Date.now()).getUTCHours() / 6) % 4;
+  const shard = memberIds.filter((_, idx) => idx % 4 === hourBucket);
+
+  // Process in gentle batches of 5 concurrent MPs (15 subrequests) to stay well within Parliament API & Worker limits
+  for (let i = 0; i < shard.length; i += 5) {
+    const batch = shard.slice(i, i + 5);
+    await Promise.all(batch.map(async (mid) => {
+      const bundle = await fetchSingleMpBundle(mid);
+      if (bundle) {
+        await env.MP_CACHE.put(`mp:${mid}`, JSON.stringify(bundle), { expirationTtl: 172800 });
+      }
+    }));
+  }
+}
+
+
 function withSecurityHeaders(response, isSvg = false) {
   const headers = new Headers(response.headers);
   headers.set('X-Content-Type-Options', 'nosniff');
@@ -241,5 +322,8 @@ ${summaryLine}
     }
 
     return env.ASSETS.fetch(request);
+  },
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(refreshMpShard(env, event.scheduledTime));
   }
 };
