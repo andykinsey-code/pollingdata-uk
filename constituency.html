@@ -19,7 +19,7 @@
         <a href="/" style="text-decoration:none; color:inherit;">
           <h1>PollingData<span>.uk</span></h1>
         </a>
-        <p class="subtitle">UK Constituency Polling Projections, Multi-Model Ranges &amp; Electoral Archive (1964–Present)</p>
+        <p class="subtitle">Next UK General Election Projections (If Held Today) • All 650 Constituencies &amp; 1964–Present Archive</p>
         <nav class="site-nav" aria-label="Primary Navigation">
           <a href="/">National Overview</a>
           <a href="/voter-breakdown">Voter Breakdown</a>
@@ -54,15 +54,26 @@
       </ul>
     </nav>
 
-    <article class="briefing-card">
-      <div class="header-flex" style="margin-bottom:0.35rem;">
-        <div>
-          <h2 id="seatTitle" style="margin:0;">Loading Constituency...</h2>
-          <small id="seatSubtitle" class="muted"></small>
+    <article class="hero-split-card">
+      <div class="hero-chart-pane">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.4rem;">
+          <strong style="font-size:0.86rem; text-transform:uppercase; letter-spacing:0.04em; color:#0284c7;">
+            Vote Share Trajectory &amp; Forecast Cone
+          </strong>
+          <small class="muted">Historical Results &rarr; Next GE Range (%)</small>
         </div>
-        <span class="briefing-badge">Automated Constituency Analysis</span>
+        <div class="hero-chart-box">
+          <canvas id="constituencyFanChart"></canvas>
+        </div>
       </div>
-      <p id="seatCommentary" style="margin-bottom:0;">Loading analysis...</p>
+      <div class="hero-summary-pane">
+        <div style="margin-bottom:0.55rem;">
+          <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">Next GE Constituency Projection</span>
+          <h2 id="seatTitle" style="margin:0 0 0.2rem 0; font-size:1.45rem;">Loading Constituency...</h2>
+          <small id="seatSubtitle" class="muted" style="display:block;"></small>
+        </div>
+        <p id="seatCommentary" style="margin-bottom:0; font-size:0.96rem; line-height:1.6;">Loading analysis...</p>
+      </div>
     </article>
 
     <div id="profileMapGrid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
@@ -177,45 +188,44 @@
 
   <section class="container" aria-label="Tracked British Polling Council Pollsters">
     <div class="pollster-strip">
-      <span class="pollster-strip-title">Aggregating Public Voting Intention Surveys From British Polling Council (BPC) Members</span>
+      <span class="pollster-strip-title">Click Any Tracked British Polling Council (BPC) Member to Filter Their Surveys</span>
       <div class="pollster-logos">
-        <a href="/poll-archive" class="pollster-logo-link" title="View YouGov polls in archive"><img src="/images/pollsters/yougov.svg" alt="YouGov" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Opinium polls in archive"><img src="/images/pollsters/opinium.svg" alt="Opinium" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View More in Common polls in archive"><img src="/images/pollsters/more-in-common.svg" alt="More in Common" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Savanta polls in archive"><img src="/images/pollsters/savanta.svg" alt="Savanta" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Survation polls in archive"><img src="/images/pollsters/survation.svg" alt="Survation" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Ipsos UK polls in archive"><img src="/images/pollsters/ipsos.svg" alt="Ipsos UK" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View BMG Research polls in archive"><img src="/images/pollsters/bmg.svg" alt="BMG Research" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Focaldata polls in archive"><img src="/images/pollsters/focaldata.svg" alt="Focaldata" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Techne UK polls in archive"><img src="/images/pollsters/techne.svg" alt="Techne UK" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Find Out Now polls in archive"><img src="/images/pollsters/find-out-now.svg" alt="Find Out Now" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View Deltapoll polls in archive"><img src="/images/pollsters/deltapoll.svg" alt="Deltapoll" loading="lazy" /></a>
-        <a href="/poll-archive" class="pollster-logo-link" title="View JL Partners polls in archive"><img src="/images/pollsters/jl-partners.svg" alt="JL Partners" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=YouGov" class="pollster-logo-link" title="Filter archive by YouGov polls"><img src="/images/pollsters/yougov.svg" alt="YouGov" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Opinium" class="pollster-logo-link" title="Filter archive by Opinium polls"><img src="/images/pollsters/opinium.svg" alt="Opinium" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=More%20in%20Common" class="pollster-logo-link" title="Filter archive by More in Common polls"><img src="/images/pollsters/more-in-common.svg" alt="More in Common" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Savanta" class="pollster-logo-link" title="Filter archive by Savanta polls"><img src="/images/pollsters/savanta.svg" alt="Savanta" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Survation" class="pollster-logo-link" title="Filter archive by Survation polls"><img src="/images/pollsters/survation.svg" alt="Survation" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Ipsos" class="pollster-logo-link" title="Filter archive by Ipsos UK polls"><img src="/images/pollsters/ipsos.svg" alt="Ipsos UK" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=BMG" class="pollster-logo-link" title="Filter archive by BMG Research polls"><img src="/images/pollsters/bmg.svg" alt="BMG Research" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Focaldata" class="pollster-logo-link" title="Filter archive by Focaldata polls"><img src="/images/pollsters/focaldata.svg" alt="Focaldata" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Techne" class="pollster-logo-link" title="Filter archive by Techne UK polls"><img src="/images/pollsters/techne.svg" alt="Techne UK" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Find%20Out%20Now" class="pollster-logo-link" title="Filter archive by Find Out Now polls"><img src="/images/pollsters/find-out-now.svg" alt="Find Out Now" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=Deltapoll" class="pollster-logo-link" title="Filter archive by Deltapoll polls"><img src="/images/pollsters/deltapoll.svg" alt="Deltapoll" loading="lazy" /></a>
+        <a href="/poll-archive?pollster=JL%20Partners" class="pollster-logo-link" title="Filter archive by JL Partners polls"><img src="/images/pollsters/jl-partners.svg" alt="JL Partners" loading="lazy" /></a>
       </div>
     </div>
   </section>
 
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <strong style="color:#ffffff; font-size:1.05rem;">PollingData<span style="color:#38bdf8;">.uk</span></strong>
-          <p style="margin-top:0.4rem; line-height:1.5;">
-            Independent UK constituency polling projections across all 650 Westminster seats, demographic crosstabs, and General Election results (1964–present).
+          <strong style="color:#ffffff; font-size:1.1rem;">PollingData<span style="color:#38bdf8;">.uk</span></strong>
+          <p style="margin-top:0.5rem; color:#e2e8f0;">
+            Independent projections for the <strong>next UK General Election (assuming an election were held today)</strong> across all 650 Westminster seats, demographic crosstabs, and General Election results (1964–present).
           </p>
         </div>
         <div>
-          <strong style="color:#ffffff; display:block; margin-bottom:0.4rem;">Explore</strong>
-          <ul style="list-style:none; padding:0; margin:0; line-height:1.8;">
+          <strong style="color:#ffffff; display:block; margin-bottom:0.5rem;">Explore</strong>
+          <ul style="list-style:none; padding:0; margin:0; line-height:1.9;">
             <li><a href="/">National Overview &amp; 650 Seats</a></li>
             <li><a href="/voter-breakdown">Voter Breakdown (Gender, Age &amp; Past Vote)</a></li>
             <li><a href="/poll-archive">Full BPC Poll Archive &amp; Weights</a></li>
-            <li><a href="/llms.txt">AI &amp; Researcher Summary (/llms.txt)</a></li>
           </ul>
         </div>
         <div>
-          <strong style="color:#ffffff; display:block; margin-bottom:0.4rem;">Open License &amp; Attribution (CC BY 4.0)</strong>
-          <p style="margin:0; line-height:1.5;">
+          <strong style="color:#ffffff; display:block; margin-bottom:0.5rem;">Open License &amp; Attribution (CC BY 4.0)</strong>
+          <p style="margin:0; color:#e2e8f0;">
             Original projections, seat models, and commentary by <strong>PollingData.uk</strong> are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> — free to share and adapt with attribution to <em>PollingData.uk</em>. Underlying poll figures remain the property of their respective BPC polling organisations; historical election results derive from UK Parliament records (Open Parliament Licence).
           </p>
         </div>
@@ -538,6 +548,139 @@
       });
     }
 
+
+    let constFanChart = null;
+    let cachedSeatObj = null;
+    let cachedHistoryRecords = [];
+
+    function renderConstituencyFanChart() {
+      const canvas = document.getElementById('constituencyFanChart');
+      if (!canvas || !cachedSeatObj) return;
+      const ctx = canvas.getContext('2d');
+      if (constFanChart) constFanChart.destroy();
+
+      const modelKey = document.getElementById('pageModelSelect')?.value || 'COMBO';
+      const modelObj = cachedSeatObj.models[modelKey] || cachedSeatObj.models.COMBO;
+
+      // Top 4 parties by projected vote share in this constituency
+      const topParties = Object.keys(PARTY_NAMES)
+        .filter(p => (cachedSeatObj.baseline_2024[p] || 0) > 1 || (modelObj.shares[p] || 0) > 1)
+        .sort((a, b) => (modelObj.shares[b] || 0) - (modelObj.shares[a] || 0))
+        .slice(0, 4);
+
+      // Use last up to 5 historical elections + 2024 + Next GE
+      const recentHist = cachedHistoryRecords.slice(-5);
+      const has2024 = recentHist.some(r => String(r.year) === '2024');
+      const labels = [
+        ...recentHist.map(r => String(r.year)),
+        ...(has2024 ? [] : ['2024']),
+        'Next GE'
+      ];
+      const anchorIdx = labels.length - 2; // 2024 point index
+      const projIdx = labels.length - 1;   // Next GE point index
+
+      const hexToRgba = (hex, alpha) => {
+        const r = parseInt(hex.slice(1, 3), 16);
+        const g = parseInt(hex.slice(3, 5), 16);
+        const b = parseInt(hex.slice(5, 7), 16);
+        return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+      };
+
+      const datasets = [];
+      topParties.forEach(p => {
+        const hex = PARTY_COLORS[p] || '#64748b';
+        const fill = hexToRgba(hex, 0.15);
+        const histVals = recentHist.map(r => r.shares?.[p] ?? 0);
+        if (!has2024) histVals.push(cachedSeatObj.baseline_2024[p] ?? 0);
+
+        const base2024 = histVals[anchorIdx];
+        const projVal = modelObj.shares[p] ?? 0;
+        const rng = modelObj.ranges?.[p] || [Math.max(0, projVal - 3), Math.min(100, projVal + 3)];
+
+        const lowerBand = Array(labels.length).fill(null);
+        const upperBand = Array(labels.length).fill(null);
+        lowerBand[anchorIdx] = base2024;
+        lowerBand[projIdx] = rng[0];
+        upperBand[anchorIdx] = base2024;
+        upperBand[projIdx] = rng[1];
+
+        const series = [...histVals, projVal];
+
+        datasets.push({
+          label: `${PARTY_NAMES[p]} Low`,
+          data: lowerBand,
+          borderColor: 'transparent',
+          backgroundColor: 'transparent',
+          pointRadius: 0,
+          fill: false
+        });
+        datasets.push({
+          label: `${PARTY_NAMES[p]} Range`,
+          data: upperBand,
+          borderColor: hex,
+          borderWidth: 1,
+          borderDash: [2, 2],
+          backgroundColor: fill,
+          pointRadius: 0,
+          fill: '-1'
+        });
+        datasets.push({
+          label: PARTY_NAMES[p],
+          data: series,
+          borderColor: hex,
+          backgroundColor: hex,
+          borderWidth: 2.5,
+          pointRadius: (c) => c.dataIndex === projIdx ? 5 : 3.5,
+          tension: 0.15,
+          segment: {
+            borderDash: (c) => c.p0DataIndex >= anchorIdx ? [6, 4] : undefined
+          }
+        });
+      });
+
+      constFanChart = new Chart(ctx, {
+        type: 'line',
+        data: { labels, datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 75,
+              grid: { color: '#f1f5f9' },
+              title: { display: true, text: 'Vote Share (%)' }
+            },
+            x: { grid: { display: false } }
+          },
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                usePointStyle: true,
+                boxWidth: 8,
+                filter: (item) => !item.text.endsWith('Low') && !item.text.endsWith('Range')
+              }
+            },
+            tooltip: {
+              filter: (item) => !item.dataset.label.endsWith('Low') && !item.dataset.label.endsWith('Range'),
+              callbacks: {
+                afterLabel: (c) => {
+                  if (c.dataIndex === projIdx) {
+                    const lowDs = datasets[c.datasetIndex - 2];
+                    const highDs = datasets[c.datasetIndex - 1];
+                    return `Confidence Range: ${lowDs.data[projIdx]}% – ${highDs.data[projIdx]}%`;
+                  }
+                  return '';
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
     function renderRangeChart(seat, modelKey) {
       const ctx = document.getElementById('rangeChart').getContext('2d');
       if (rangeChart) rangeChart.destroy();
@@ -598,6 +741,8 @@
     }
 
     function renderHistory(records) {
+      cachedHistoryRecords = records || [];
+      renderConstituencyFanChart();
       const tbody = document.getElementById('historyTableBody');
       if (!records.length) {
         tbody.innerHTML = '<tr><td colspan="10" class="muted">No historical records matched this constituency.</td></tr>';
