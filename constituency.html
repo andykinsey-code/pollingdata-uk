@@ -86,7 +86,22 @@
           <h2 id="seatTitle" style="margin:0 0 0.2rem 0; font-size:1.45rem;">Loading Constituency...</h2>
           <small id="seatSubtitle" class="muted" style="display:block;"></small>
         </div>
-        <p id="seatCommentary" style="margin-bottom:0; font-size:0.96rem; line-height:1.6;">Loading analysis...</p>
+        <p id="seatCommentary" style="margin-bottom:0.5rem; font-size:0.96rem; line-height:1.6;">Loading analysis...</p>
+        <div id="tacticalMetricsBox" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.55rem; margin:0.75rem 0; padding:0.65rem 0.8rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:0.5rem; font-size:0.84rem;">
+          <div>
+            <strong style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.03em; color:#64748b;">Uniform Swing to Flip</strong>
+            <span id="swingNeededText" style="font-weight:700; color:#0f172a;">Calculating...</span>
+          </div>
+          <div>
+            <strong style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.03em; color:#64748b;">FPTP Vote-Split Indicator</strong>
+            <span id="voteSplitText" style="font-weight:700; color:#0f172a;">Calculating...</span>
+          </div>
+        </div>
+        <div>
+          <a id="constSimPill" href="/simulator?scope=CONSTITUENCY" style="display:inline-flex; align-items:center; gap:0.4rem; background:#0284c7; color:#ffffff; text-decoration:none; font-size:0.82rem; font-weight:700; padding:0.38rem 0.85rem; border-radius:999px; box-shadow:0 1px 2px rgba(2,132,199,0.25);">
+            Make Your Own Prediction for This Constituency &rarr;
+          </a>
+        </div>
       </div>
     </article>
 
@@ -812,6 +827,176 @@
     }
 
     init();
+  </script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.pdTrack = function(eventName, params) {
+      window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const path = window.location.pathname;
+      const pageType = path === '/' ? 'home'
+        : path.startsWith('/simulator') ? 'simulator'
+        : path.startsWith('/maps') ? 'maps'
+        : path.startsWith('/constituency/') ? 'constituency'
+        : path.startsWith('/voter-breakdown') ? 'voter_breakdown'
+        : path.startsWith('/poll-archive') ? 'poll_archive'
+        : 'other';
+
+      window.pdTrack('page_context', {
+        page_type: pageType,
+        constituency_slug: pageType === 'constituency' ? decodeURIComponent(path.replace('/constituency/', '')) : ''
+      });
+
+      // Model switcher tracking (Home, Maps, Constituency)
+      ['modelSelect', 'mapModelSelect', 'pageModelSelect'].forEach(function(id) {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('change', function() {
+            window.pdTrack('model_change', { model_selected: el.value, page_type: pageType });
+          });
+        }
+      });
+
+      // Homepage hero chart switcher & poll window
+      document.querySelectorAll('.chart-mode-btn[data-chart-view]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('hero_chart_view', {
+            chart_view: btn.dataset.chartView,
+            poll_window: document.getElementById('pollWindowSelect')?.value || '30'
+          });
+        });
+      });
+      const pollWin = document.getElementById('pollWindowSelect');
+      if (pollWin) {
+        pollWin.addEventListener('change', function() {
+          window.pdTrack('hero_chart_view', { chart_view: 'POLLS', poll_window: pollWin.value });
+        });
+      }
+
+      // Interactive Maps tracking (/maps)
+      document.querySelectorAll('[data-map-type]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('map_interaction', {
+            map_action: 'switch_map_type',
+            map_type: btn.dataset.mapType
+          });
+        });
+      });
+      const layerSel = document.getElementById('layerSelect');
+      if (layerSel) {
+        layerSel.addEventListener('change', function() {
+          window.pdTrack('map_interaction', {
+            map_action: 'change_layer',
+            map_layer: layerSel.value
+          });
+        });
+      }
+      ['regionFilter', 'brexitFilter', 'incumbentFilter', 'demoFilter', 'statusFilter'].forEach(function(fid) {
+        const fEl = document.getElementById(fid);
+        if (fEl) {
+          fEl.addEventListener('change', function() {
+            window.pdTrack('map_interaction', {
+              map_action: 'filter_change',
+              filter_name: fid,
+              filter_value: fEl.value,
+              filter_region: document.getElementById('regionFilter')?.value || 'ALL',
+              filter_brexit: document.getElementById('brexitFilter')?.value || 'ALL'
+            });
+          });
+        }
+      });
+      const resetMapBtn = document.getElementById('resetFiltersBtn');
+      if (resetMapBtn) {
+        resetMapBtn.addEventListener('click', function() {
+          window.pdTrack('map_interaction', { map_action: 'reset_filters' });
+        });
+      }
+
+      // Seat Simulator tracking (/simulator)
+      document.querySelectorAll('[data-scope]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'change_scope',
+            sim_scope: btn.dataset.scope
+          });
+        });
+      });
+      document.querySelectorAll('[data-preset]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'apply_preset',
+            sim_preset: btn.dataset.preset
+          });
+        });
+      });
+      const dlSvgBtn = document.getElementById('downloadSvgBtn');
+      if (dlSvgBtn) {
+        dlSvgBtn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'download_svg',
+            sim_scope: document.querySelector('[data-scope].active')?.dataset.scope || 'NATIONAL'
+          });
+        });
+      }
+      [
+        ['shareNativeBtn', 'native'],
+        ['copyLinkBtn', 'copy_link'],
+        ['shareXBtn', 'x'],
+        ['shareBlueskyBtn', 'bluesky'],
+        ['shareWhatsAppBtn', 'whatsapp']
+      ].forEach(function(pair) {
+        const el = document.getElementById(pair[0]);
+        if (el) {
+          el.addEventListener('click', function() {
+            window.pdTrack('simulator_interaction', {
+              sim_action: 'share_click',
+              share_channel: pair[1],
+              sim_scope: document.querySelector('[data-scope].active')?.dataset.scope || 'NATIONAL'
+            });
+          });
+        }
+      });
+
+      // Delegated clicks for Constituency Autocomplete, Hex/Map Seat Selection & Outbound Links
+      document.addEventListener('click', function(e) {
+        const predItem = e.target.closest('.predictive-item');
+        if (predItem) {
+          window.pdTrack('constituency_search_select', {
+            constituency_name: predItem.textContent.trim().slice(0, 80),
+            search_context: pageType
+          });
+        }
+        const hexCell = e.target.closest('.hex-cell');
+        if (hexCell) {
+          window.pdTrack('map_interaction', {
+            map_action: 'select_constituency',
+            map_type: 'HEX',
+            constituency_slug: hexCell.dataset.id || ''
+          });
+        }
+        const coalBtn = e.target.closest('[data-coal-party]');
+        if (coalBtn) {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'toggle_coalition',
+            sim_preset: coalBtn.dataset.coalParty
+          });
+        }
+        const extLink = e.target.closest('a[href^="http"]');
+        if (extLink && !extLink.href.includes('pollingdata.uk')) {
+          try {
+            const u = new URL(extLink.href);
+            window.pdTrack('outbound_methodology_click', {
+              link_domain: u.hostname,
+              link_text: extLink.textContent.trim().slice(0, 60),
+              page_type: pageType
+            });
+          } catch (err) {}
+        }
+      });
+    });
   </script>
 </body>
 </html>

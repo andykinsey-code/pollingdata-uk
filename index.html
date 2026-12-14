@@ -44,6 +44,38 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does the PollingData.uk Seat Projection Model work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PollingData.uk combines a recency-weighted rolling average of British Polling Council (BPC) Westminster voting intention polls with four constituency-level models: Uniform National Swing (UNS), Regional Proportional Swing (RPS), Demographic MRP-Lite (DEM), and the blended Combo Consensus."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many seats are needed for a majority in the UK House of Commons?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There are 650 seats in the House of Commons, requiring 326 seats for a formal majority (or approximately 320 seats for an effective working majority accounting for Sinn Féin abstentionism and the Speaker)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I cite or reuse PollingData.uk charts and datasets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. PollingData.uk's original seat projections, interactive maps, commentary, and JSON datasets are licensed under Creative Commons Attribution 4.0 (CC BY 4.0)."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -199,6 +231,33 @@
         </div>
       </article>
     </div>
+  
+    <!-- Methodology & Frequently Asked Questions (SEO & Reader Transparency) -->
+    <article style="margin-top:1.5rem;">
+      <header style="margin-bottom:0.6rem;">
+        <h3 style="margin:0;">Methodology &amp; Frequently Asked Questions</h3>
+        <small class="muted">How PollingData.uk aggregates British Polling Council surveys and models all 650 Westminster seats</small>
+      </header>
+      <details open>
+        <summary><strong>How does the PollingData.uk Seat Projection Model work?</strong></summary>
+        <p style="font-size:0.92rem; margin-top:0.4rem;">
+          PollingData.uk combines a recency-weighted rolling average of British Polling Council (BPC) Westminster voting intention polls with four constituency-level projection models: <strong>Uniform National Swing (UNS)</strong>, <strong>Regional Proportional Swing (RPS)</strong>, <strong>Demographic / MRP-Lite (DEM)</strong>, and our headline <strong>Combo Consensus (COMBO)</strong> blend.
+        </p>
+      </details>
+      <details>
+        <summary><strong>How many seats are needed for a majority in the UK House of Commons?</strong></summary>
+        <p style="font-size:0.92rem; margin-top:0.4rem;">
+          There are <strong>650 seats</strong> in the House of Commons, making <strong>326 seats</strong> the formal threshold for an overall majority. In practice, because Sinn Féin MPs do not take their seats at Westminster and the Speaker and Deputy Speakers do not vote, an effective working majority is typically around <strong>320 seats</strong>.
+        </p>
+      </details>
+      <details>
+        <summary><strong>Can I cite or reuse PollingData.uk charts and datasets?</strong></summary>
+        <p style="font-size:0.92rem; margin-top:0.4rem;">
+          Yes. Underlying poll figures are public factual releases from BPC-accredited pollsters, while PollingData.uk's original seat projections, interactive maps, commentary, and JSON datasets are licensed under <strong>Creative Commons Attribution 4.0 (CC BY 4.0)</strong> with attribution to <code>PollingData.uk</code>.
+        </p>
+      </details>
+    </article>
+
   </main>
 
   <section class="container" aria-label="Tracked British Polling Council Pollsters">
@@ -1079,6 +1138,176 @@
     }
 
     init();
+  </script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.pdTrack = function(eventName, params) {
+      window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const path = window.location.pathname;
+      const pageType = path === '/' ? 'home'
+        : path.startsWith('/simulator') ? 'simulator'
+        : path.startsWith('/maps') ? 'maps'
+        : path.startsWith('/constituency/') ? 'constituency'
+        : path.startsWith('/voter-breakdown') ? 'voter_breakdown'
+        : path.startsWith('/poll-archive') ? 'poll_archive'
+        : 'other';
+
+      window.pdTrack('page_context', {
+        page_type: pageType,
+        constituency_slug: pageType === 'constituency' ? decodeURIComponent(path.replace('/constituency/', '')) : ''
+      });
+
+      // Model switcher tracking (Home, Maps, Constituency)
+      ['modelSelect', 'mapModelSelect', 'pageModelSelect'].forEach(function(id) {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('change', function() {
+            window.pdTrack('model_change', { model_selected: el.value, page_type: pageType });
+          });
+        }
+      });
+
+      // Homepage hero chart switcher & poll window
+      document.querySelectorAll('.chart-mode-btn[data-chart-view]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('hero_chart_view', {
+            chart_view: btn.dataset.chartView,
+            poll_window: document.getElementById('pollWindowSelect')?.value || '30'
+          });
+        });
+      });
+      const pollWin = document.getElementById('pollWindowSelect');
+      if (pollWin) {
+        pollWin.addEventListener('change', function() {
+          window.pdTrack('hero_chart_view', { chart_view: 'POLLS', poll_window: pollWin.value });
+        });
+      }
+
+      // Interactive Maps tracking (/maps)
+      document.querySelectorAll('[data-map-type]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('map_interaction', {
+            map_action: 'switch_map_type',
+            map_type: btn.dataset.mapType
+          });
+        });
+      });
+      const layerSel = document.getElementById('layerSelect');
+      if (layerSel) {
+        layerSel.addEventListener('change', function() {
+          window.pdTrack('map_interaction', {
+            map_action: 'change_layer',
+            map_layer: layerSel.value
+          });
+        });
+      }
+      ['regionFilter', 'brexitFilter', 'incumbentFilter', 'demoFilter', 'statusFilter'].forEach(function(fid) {
+        const fEl = document.getElementById(fid);
+        if (fEl) {
+          fEl.addEventListener('change', function() {
+            window.pdTrack('map_interaction', {
+              map_action: 'filter_change',
+              filter_name: fid,
+              filter_value: fEl.value,
+              filter_region: document.getElementById('regionFilter')?.value || 'ALL',
+              filter_brexit: document.getElementById('brexitFilter')?.value || 'ALL'
+            });
+          });
+        }
+      });
+      const resetMapBtn = document.getElementById('resetFiltersBtn');
+      if (resetMapBtn) {
+        resetMapBtn.addEventListener('click', function() {
+          window.pdTrack('map_interaction', { map_action: 'reset_filters' });
+        });
+      }
+
+      // Seat Simulator tracking (/simulator)
+      document.querySelectorAll('[data-scope]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'change_scope',
+            sim_scope: btn.dataset.scope
+          });
+        });
+      });
+      document.querySelectorAll('[data-preset]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'apply_preset',
+            sim_preset: btn.dataset.preset
+          });
+        });
+      });
+      const dlSvgBtn = document.getElementById('downloadSvgBtn');
+      if (dlSvgBtn) {
+        dlSvgBtn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'download_svg',
+            sim_scope: document.querySelector('[data-scope].active')?.dataset.scope || 'NATIONAL'
+          });
+        });
+      }
+      [
+        ['shareNativeBtn', 'native'],
+        ['copyLinkBtn', 'copy_link'],
+        ['shareXBtn', 'x'],
+        ['shareBlueskyBtn', 'bluesky'],
+        ['shareWhatsAppBtn', 'whatsapp']
+      ].forEach(function(pair) {
+        const el = document.getElementById(pair[0]);
+        if (el) {
+          el.addEventListener('click', function() {
+            window.pdTrack('simulator_interaction', {
+              sim_action: 'share_click',
+              share_channel: pair[1],
+              sim_scope: document.querySelector('[data-scope].active')?.dataset.scope || 'NATIONAL'
+            });
+          });
+        }
+      });
+
+      // Delegated clicks for Constituency Autocomplete, Hex/Map Seat Selection & Outbound Links
+      document.addEventListener('click', function(e) {
+        const predItem = e.target.closest('.predictive-item');
+        if (predItem) {
+          window.pdTrack('constituency_search_select', {
+            constituency_name: predItem.textContent.trim().slice(0, 80),
+            search_context: pageType
+          });
+        }
+        const hexCell = e.target.closest('.hex-cell');
+        if (hexCell) {
+          window.pdTrack('map_interaction', {
+            map_action: 'select_constituency',
+            map_type: 'HEX',
+            constituency_slug: hexCell.dataset.id || ''
+          });
+        }
+        const coalBtn = e.target.closest('[data-coal-party]');
+        if (coalBtn) {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'toggle_coalition',
+            sim_preset: coalBtn.dataset.coalParty
+          });
+        }
+        const extLink = e.target.closest('a[href^="http"]');
+        if (extLink && !extLink.href.includes('pollingdata.uk')) {
+          try {
+            const u = new URL(extLink.href);
+            window.pdTrack('outbound_methodology_click', {
+              link_domain: u.hostname,
+              link_text: extLink.textContent.trim().slice(0, 60),
+              page_type: pageType
+            });
+          } catch (err) {}
+        }
+      });
+    });
   </script>
 </body>
 </html>

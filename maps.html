@@ -327,6 +327,35 @@
     </article>
   </main>
 
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#ffffff; font-size:1.1rem;">PollingData<span style="color:#38bdf8;">.uk</span></strong>
+          <p style="margin-top:0.5rem; color:#e2e8f0;">
+            Independent projections for the <strong>next UK General Election (assuming an election were held today)</strong> across all 650 Westminster seats, demographic crosstabs, and General Election results (1964–present).
+          </p>
+        </div>
+        <div>
+          <strong style="color:#ffffff; display:block; margin-bottom:0.5rem;">Explore</strong>
+          <ul style="list-style:none; padding:0; margin:0; line-height:1.9;">
+            <li><a href="/">National Overview &amp; 650 Seats</a></li>
+            <li><a href="/simulator">Seat Simulator</a>
+          <a href="/maps">Interactive Maps</a>
+          <a href="/voter-breakdown">Voter Breakdown (Gender, Age &amp; Past Vote)</a></li>
+            <li><a href="/poll-archive">Full BPC Poll Archive &amp; Weights</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:#ffffff; display:block; margin-bottom:0.5rem;">Open License &amp; Attribution (CC BY 4.0)</strong>
+          <p style="margin:0; color:#e2e8f0;">
+            Original projections, seat models, and commentary by <strong>PollingData.uk</strong> are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> — free to share and adapt with attribution to <em>PollingData.uk</em>. Underlying poll figures remain the property of their respective BPC polling organisations; historical election results derive from UK Parliament records (Open Parliament Licence).
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
   <script>
     const PARTY_NAMES = {
       LAB: 'Labour', CON: 'Conservatives', REF: 'Reform UK', LD: 'Lib Dems',
@@ -936,6 +965,176 @@
     }
 
     init();
+  </script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.pdTrack = function(eventName, params) {
+      window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const path = window.location.pathname;
+      const pageType = path === '/' ? 'home'
+        : path.startsWith('/simulator') ? 'simulator'
+        : path.startsWith('/maps') ? 'maps'
+        : path.startsWith('/constituency/') ? 'constituency'
+        : path.startsWith('/voter-breakdown') ? 'voter_breakdown'
+        : path.startsWith('/poll-archive') ? 'poll_archive'
+        : 'other';
+
+      window.pdTrack('page_context', {
+        page_type: pageType,
+        constituency_slug: pageType === 'constituency' ? decodeURIComponent(path.replace('/constituency/', '')) : ''
+      });
+
+      // Model switcher tracking (Home, Maps, Constituency)
+      ['modelSelect', 'mapModelSelect', 'pageModelSelect'].forEach(function(id) {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('change', function() {
+            window.pdTrack('model_change', { model_selected: el.value, page_type: pageType });
+          });
+        }
+      });
+
+      // Homepage hero chart switcher & poll window
+      document.querySelectorAll('.chart-mode-btn[data-chart-view]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('hero_chart_view', {
+            chart_view: btn.dataset.chartView,
+            poll_window: document.getElementById('pollWindowSelect')?.value || '30'
+          });
+        });
+      });
+      const pollWin = document.getElementById('pollWindowSelect');
+      if (pollWin) {
+        pollWin.addEventListener('change', function() {
+          window.pdTrack('hero_chart_view', { chart_view: 'POLLS', poll_window: pollWin.value });
+        });
+      }
+
+      // Interactive Maps tracking (/maps)
+      document.querySelectorAll('[data-map-type]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('map_interaction', {
+            map_action: 'switch_map_type',
+            map_type: btn.dataset.mapType
+          });
+        });
+      });
+      const layerSel = document.getElementById('layerSelect');
+      if (layerSel) {
+        layerSel.addEventListener('change', function() {
+          window.pdTrack('map_interaction', {
+            map_action: 'change_layer',
+            map_layer: layerSel.value
+          });
+        });
+      }
+      ['regionFilter', 'brexitFilter', 'incumbentFilter', 'demoFilter', 'statusFilter'].forEach(function(fid) {
+        const fEl = document.getElementById(fid);
+        if (fEl) {
+          fEl.addEventListener('change', function() {
+            window.pdTrack('map_interaction', {
+              map_action: 'filter_change',
+              filter_name: fid,
+              filter_value: fEl.value,
+              filter_region: document.getElementById('regionFilter')?.value || 'ALL',
+              filter_brexit: document.getElementById('brexitFilter')?.value || 'ALL'
+            });
+          });
+        }
+      });
+      const resetMapBtn = document.getElementById('resetFiltersBtn');
+      if (resetMapBtn) {
+        resetMapBtn.addEventListener('click', function() {
+          window.pdTrack('map_interaction', { map_action: 'reset_filters' });
+        });
+      }
+
+      // Seat Simulator tracking (/simulator)
+      document.querySelectorAll('[data-scope]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'change_scope',
+            sim_scope: btn.dataset.scope
+          });
+        });
+      });
+      document.querySelectorAll('[data-preset]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'apply_preset',
+            sim_preset: btn.dataset.preset
+          });
+        });
+      });
+      const dlSvgBtn = document.getElementById('downloadSvgBtn');
+      if (dlSvgBtn) {
+        dlSvgBtn.addEventListener('click', function() {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'download_svg',
+            sim_scope: document.querySelector('[data-scope].active')?.dataset.scope || 'NATIONAL'
+          });
+        });
+      }
+      [
+        ['shareNativeBtn', 'native'],
+        ['copyLinkBtn', 'copy_link'],
+        ['shareXBtn', 'x'],
+        ['shareBlueskyBtn', 'bluesky'],
+        ['shareWhatsAppBtn', 'whatsapp']
+      ].forEach(function(pair) {
+        const el = document.getElementById(pair[0]);
+        if (el) {
+          el.addEventListener('click', function() {
+            window.pdTrack('simulator_interaction', {
+              sim_action: 'share_click',
+              share_channel: pair[1],
+              sim_scope: document.querySelector('[data-scope].active')?.dataset.scope || 'NATIONAL'
+            });
+          });
+        }
+      });
+
+      // Delegated clicks for Constituency Autocomplete, Hex/Map Seat Selection & Outbound Links
+      document.addEventListener('click', function(e) {
+        const predItem = e.target.closest('.predictive-item');
+        if (predItem) {
+          window.pdTrack('constituency_search_select', {
+            constituency_name: predItem.textContent.trim().slice(0, 80),
+            search_context: pageType
+          });
+        }
+        const hexCell = e.target.closest('.hex-cell');
+        if (hexCell) {
+          window.pdTrack('map_interaction', {
+            map_action: 'select_constituency',
+            map_type: 'HEX',
+            constituency_slug: hexCell.dataset.id || ''
+          });
+        }
+        const coalBtn = e.target.closest('[data-coal-party]');
+        if (coalBtn) {
+          window.pdTrack('simulator_interaction', {
+            sim_action: 'toggle_coalition',
+            sim_preset: coalBtn.dataset.coalParty
+          });
+        }
+        const extLink = e.target.closest('a[href^="http"]');
+        if (extLink && !extLink.href.includes('pollingdata.uk')) {
+          try {
+            const u = new URL(extLink.href);
+            window.pdTrack('outbound_methodology_click', {
+              link_domain: u.hostname,
+              link_text: extLink.textContent.trim().slice(0, 60),
+              page_type: pageType
+            });
+          } catch (err) {}
+        }
+      });
+    });
   </script>
 </body>
 </html>

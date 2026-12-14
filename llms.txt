@@ -1,0 +1,21 @@
+# PollingData.uk
+
+> Independent UK General Election polling aggregator, 650-constituency seat projection engine, interactive hex & boundary data maps, and historical election archive (1964–present).
+
+## Primary Pages
+- [National Polling Overview & Seat Projections](https://pollingdata.uk/): Rolling weighted polling average across British Polling Council (BPC) members, 4 projection models (Combo Consensus, Uniform National Swing, Regional Proportional Swing, Demographic MRP-Lite), and 650-seat search.
+- [Interactive UK Election Seat Simulator](https://pollingdata.uk/simulator): Custom swingometer and seat calculator for National (650 seats), Country/Region (England, Scotland, Wales, London, etc.), and single-constituency predictions with shareable SVG cards.
+- [Interactive UK Data Maps (Hex & Geographic)](https://pollingdata.uk/maps): Equal-area 650-seat UK Hex Cartogram and OpenFreeMap boundary choropleth with filters for 2016 Brexit Leave %, margin, 2024 incumbent, and social grade.
+- [Demographic & Regional Voter Breakdown](https://pollingdata.uk/voter-breakdown): Voting intention crosstabs by age, social grade (ABC1/C2DE), education, 2016 EU referendum vote, and UK nation/region.
+- [British Polling Council Survey Archive](https://pollingdata.uk/poll-archive): Full historical log of Westminster voting intention surveys, sample sizes, fieldwork dates, and pollster methodology links.
+- [Constituency Profiles (650 Seats)](https://pollingdata.uk/constituency/worsley-and-eccles): Individual seat pages (`/constituency/<slug>`) featuring 2024 vs. projected vote shares, confidence ranges, current MP details, boundary maps, and historical results back to 1964.
+
+## Machine-Readable JSON Datasets (CC BY 4.0)
+- [National Summary & Projections JSON](https://pollingdata.uk/data/output/national.json)
+- [All 650 Constituencies Projections JSON](https://pollingdata.uk/data/output/seats.json)
+- [Full Polling Archive JSON](https://pollingdata.uk/data/output/archive.json)
+- [UK 650-Seat Odd-R HexJSON Cartogram](https://pollingdata.uk/data/uk_hex.hexjson)
+
+## Attribution & Licensing
+- Public opinion poll figures are factual data sourced from British Polling Council (BPC) member releases.
+- Original seat projections, commentary, visualisations, and aggregated JSON datasets are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Please credit "PollingData.uk (CC BY 4.0)".

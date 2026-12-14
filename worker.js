@@ -1,3 +1,31 @@
+
+function withSecurityHeaders(response, isSvg = false) {
+  const headers = new Headers(response.headers);
+  headers.set('X-Content-Type-Options', 'nosniff');
+  headers.set('X-Frame-Options', 'DENY');
+  headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  if (isSvg) {
+    headers.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'; sandbox");
+  } else {
+    headers.set(
+      'Content-Security-Policy',
+      "default-src 'self'; " +
+      "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; " +
+      "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; " +
+      "img-src 'self' data: blob: https://members-api.parliament.uk https://tiles.openfreemap.org https://*.basemaps.cartocdn.com; " +
+      "connect-src 'self' https://tiles.openfreemap.org https://*.openfreemap.org https://members-api.parliament.uk; " +
+      "worker-src 'self' blob:; " +
+      "frame-ancestors 'none';"
+    );
+  }
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers
+  });
+}
+
 const PARTY_META = {
   LAB: { name: "Labour", color: "#dc2626" },
   CON: { name: "Conservatives", color: "#1d4ed8" },
