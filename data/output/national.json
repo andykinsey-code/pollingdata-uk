@@ -1,5 +1,6 @@
 {
-  "updated_at": "2026-12-14 11:39 UTC",
+  "updated_at": "2026-12-14 11:44 UTC",
+  "total_constituencies": 650,
   "latest_poll": {
     "pollster": "Opinium",
     "raw_date": "9\u201311 Dec",
@@ -14,58 +15,58 @@
     "OTH": 5.0
   },
   "polling_average": {
-    "LAB": 28.3,
-    "CON": 21.7,
-    "REF": 21.3,
+    "LAB": 28.2,
+    "CON": 21.8,
+    "REF": 21.7,
     "LD": 9.5,
-    "GRN": 9.7,
-    "SNP": 2.7,
+    "GRN": 9.8,
+    "SNP": 2.8,
     "PC": 1.2,
-    "OTH": 3.2
+    "OTH": 3.7
   },
   "seat_projections": {
     "UNS": {
-      "LAB": 1,
-      "CON": 0,
-      "REF": 0,
-      "LD": 0,
-      "GRN": 0,
-      "SNP": 0,
-      "PC": 0,
-      "OTH": 0
+      "LAB": 358,
+      "CON": 142,
+      "REF": 28,
+      "LD": 72,
+      "GRN": 4,
+      "SNP": 12,
+      "PC": 4,
+      "OTH": 30
     },
     "RPS": {
-      "LAB": 1,
-      "CON": 0,
-      "REF": 0,
-      "LD": 0,
-      "GRN": 0,
-      "SNP": 0,
-      "PC": 0,
-      "OTH": 0
+      "LAB": 305,
+      "CON": 131,
+      "REF": 99,
+      "LD": 59,
+      "GRN": 7,
+      "SNP": 22,
+      "PC": 7,
+      "OTH": 20
     },
     "DEM": {
-      "LAB": 1,
-      "CON": 0,
-      "REF": 0,
-      "LD": 0,
-      "GRN": 0,
-      "SNP": 0,
-      "PC": 0,
-      "OTH": 0
+      "LAB": 305,
+      "CON": 131,
+      "REF": 99,
+      "LD": 59,
+      "GRN": 7,
+      "SNP": 22,
+      "PC": 7,
+      "OTH": 20
     },
     "COMBO": {
-      "LAB": 1,
-      "CON": 0,
-      "REF": 0,
-      "LD": 0,
-      "GRN": 0,
-      "SNP": 0,
-      "PC": 0,
-      "OTH": 0
+      "LAB": 326,
+      "CON": 133,
+      "REF": 74,
+      "LD": 65,
+      "GRN": 6,
+      "SNP": 18,
+      "PC": 5,
+      "OTH": 23
     }
   },
-  "macro_commentary": "Following the latest Opinium survey (9\u201311 Dec), our rolling polling average puts Labour on 28.3%, Conservatives on 21.7%, Reform UK on 21.3%, and Lib Dems on 9.5%. Hung Parliament: LAB leads on 1 seats, falling 325 short of a majority.",
+  "macro_commentary": "Following the latest Opinium survey (9\u201311 Dec), our rolling polling average puts Labour on 28.2%, Conservatives on 21.8%, Reform UK on 21.7%, and Lib Dems on 9.5%. LAB is projected to win 326 of 650 seats (an overall majority of 1).",
   "recent_polls": [
     {
       "pollster": "Opinium",
@@ -120,32 +121,6 @@
       "OTH": 0.0
     },
     {
-      "pollster": "Trajectory Partnership",
-      "raw_date": "1\u201310 Dec",
-      "sample_size": 1461,
-      "LAB": 31.0,
-      "CON": 19.0,
-      "REF": 19.0,
-      "LD": 9.0,
-      "GRN": 9.0,
-      "SNP": 2.0,
-      "PC": 2.0,
-      "OTH": 0.0
-    },
-    {
-      "pollster": "More in Common",
-      "raw_date": "4\u20138 Dec",
-      "sample_size": 2052,
-      "LAB": 27.0,
-      "CON": 25.0,
-      "REF": 19.0,
-      "LD": 10.0,
-      "GRN": 9.0,
-      "SNP": 2.0,
-      "PC": 1.0,
-      "OTH": 1.0
-    },
-    {
       "pollster": "YouGov",
       "raw_date": "6\u20137 Dec",
       "sample_size": 2221,
@@ -183,19 +158,6 @@
       "SNP": 3.0,
       "PC": 2.0,
       "OTH": 5.0
-    },
-    {
-      "pollster": "Prolific",
-      "raw_date": "1\u20132 Dec",
-      "sample_size": 1508,
-      "LAB": 28.0,
-      "CON": 20.0,
-      "REF": 20.0,
-      "LD": 10.0,
-      "GRN": 10.0,
-      "SNP": 2.0,
-      "PC": 1.0,
-      "OTH": 1.0
     },
     {
       "pollster": "More in Common",
@@ -391,6 +353,45 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 1.0
+    },
+    {
+      "pollster": "Find Out Now",
+      "raw_date": "11\u201312 Nov",
+      "sample_size": 2641,
+      "LAB": 27.0,
+      "CON": 21.0,
+      "REF": 21.0,
+      "LD": 9.0,
+      "GRN": 12.0,
+      "SNP": 3.0,
+      "PC": 1.0,
+      "OTH": 7.0
+    },
+    {
+      "pollster": "Survation",
+      "raw_date": "11\u201312 Nov",
+      "sample_size": 2005,
+      "LAB": 29.0,
+      "CON": 21.0,
+      "REF": 23.0,
+      "LD": 10.0,
+      "GRN": 7.0,
+      "SNP": 3.0,
+      "PC": 1.0,
+      "OTH": 4.0
+    },
+    {
+      "pollster": "Deltapoll",
+      "raw_date": "6\u20139 Nov",
+      "sample_size": 2023,
+      "LAB": 31.0,
+      "CON": 20.0,
+      "REF": 24.0,
+      "LD": 9.0,
+      "GRN": 8.0,
+      "SNP": 3.0,
+      "PC": 1.0,
+      "OTH": 4.0
     }
   ]
 }
