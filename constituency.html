@@ -481,6 +481,11 @@
       renderRangeChart(currentSeat, modelParam);
       updateTacticalMetrics(currentSeat, modelParam);
       initMpTabs(mpInfo);
+      const simPill = document.getElementById('constSimPill');
+      if (simPill && currentSeat) {
+        simPill.href = `/simulator?scope=CONSTITUENCY&seat=${encodeURIComponent(currentSeat.slug)}`;
+        simPill.innerHTML = `Make Your Own Prediction for ${currentSeat.name} &rarr;`;
+      }
           if (activeMemberId) { getMpBundle().catch(() => {}); }
       renderConstituencyFanChart();
       } else {
@@ -836,14 +841,101 @@
     }
 
     let cachedMpBundle = null;
+    let mpBundlePromise = null;
+
+    async function fetchDirectParliamentBundle(id) {
+      const [contactRes, speechRes, voteRes] = await Promise.all([
+        fetch(`https://members-api.parliament.uk/api/Members/${encodeURIComponent(id)}/Contact`, { headers: { 'Accept': 'application/json' } })
+          .then(r => r.ok ? r.json() : null).catch(() => null),
+        fetch(`https://hansard-api.parliament.uk/search/contributions/Spoken.json?memberId=${encodeURIComponent(id)}&take=5`, { headers: { 'Accept': 'application/json' } })
+          .then(r => r.ok ? r.json() : null).catch(() => null),
+        fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${encodeURIComponent(id)}&queryParameters.take=5`, { headers: { 'Accept': 'application/json' } })
+          .then(r => r.ok ? r.json() : null).catch(() => null)
+      ]);
+
+      const rawContacts = (contactRes && Array.isArray(contactRes.value)) ? contactRes.value : [];
+      const contacts = rawContacts.map(c => {
+        const rawLines = [c.line1, c.line2, c.line3, c.line4, c.line5].filter(Boolean).map(l => String(l).trim());
+        const urlLine = rawLines.find(l => /^(https?:\/\/|www\.)/i.test(l));
+        let site = c.website ? String(c.website).trim() : (c.isWebAddress && rawLines[0] ? rawLines[0] : (urlLine || ''));
+        if (site && !/^https?:\/\//i.test(site)) site = 'https://' + site;
+        const addressLines = c.isWebAddress ? [] : rawLines.filter(l => !/^(https?:\/\/|www\.)/i.test(l));
+        if (c.postcode && !c.isWebAddress) addressLines.push(String(c.postcode).trim());
+        return {
+          type: c.type || 'Office',
+          email: c.email || '',
+          phone: c.phone || '',
+          website: site,
+          address: addressLines.join(', ')
+        };
+      });
+
+      const rawSpeeches = (speechRes && Array.isArray(speechRes.Results)) ? speechRes.Results : [];
+      const speeches = rawSpeeches.slice(0, 5).map(s => ({
+        title: s.DebateSection || s.Title || (s.ContributionText ? String(s.ContributionText).slice(0, 90) + '…' : 'Commons Debate'),
+        date: s.SittingDate ? String(s.SittingDate).slice(0, 10) : '',
+        extId: s.ContributionExtId || ''
+      }));
+
+      const rawVotes = Array.isArray(voteRes) ? voteRes : [];
+      const votes = rawVotes.slice(0, 5).map(v => {
+        const d = v.PublishedDivision || {};
+        return {
+          divisionId: d.DivisionId || '',
+          title: d.Title || 'Commons Division',
+          date: d.Date ? String(d.Date).slice(0, 10) : '',
+          aye: Boolean(v.MemberVotedAye)
+        };
+      });
+
+      return { memberId: String(id), updatedAt: new Date().toISOString(), contacts, speeches, votes };
+    }
 
     async function getMpBundle() {
       if (cachedMpBundle) return cachedMpBundle;
       if (!activeMemberId) return null;
-      const res = await fetch(`/api/mp/${encodeURIComponent(activeMemberId)}`);
-      if (!res.ok) return null;
-      cachedMpBundle = await res.json();
-      return cachedMpBundle;
+      if (mpBundlePromise) return mpBundlePromise;
+
+      mpBundlePromise = (async () => {
+        const cacheKey = `pd_mp_v2_${activeMemberId}`;
+        try {
+          const saved = sessionStorage.getItem(cacheKey);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && (parsed.contacts?.length || parsed.speeches?.length || parsed.votes?.length)) {
+              cachedMpBundle = parsed;
+              return cachedMpBundle;
+            }
+          }
+        } catch (_) {}
+
+        let bundle = null;
+        try {
+          const res = await fetch(`/api/mp/${encodeURIComponent(activeMemberId)}`);
+          if (res.ok) {
+            const edgeData = await res.json();
+            if (edgeData && (edgeData.contacts?.length || edgeData.speeches?.length || edgeData.votes?.length)) {
+              bundle = edgeData;
+            }
+          }
+        } catch (_) {}
+
+        if (!bundle) {
+          bundle = await fetchDirectParliamentBundle(activeMemberId);
+        }
+
+        if (bundle && (bundle.contacts?.length || bundle.speeches?.length || bundle.votes?.length)) {
+          cachedMpBundle = bundle;
+          try { sessionStorage.setItem(cacheKey, JSON.stringify(bundle)); } catch (_) {}
+        }
+        return bundle;
+      })();
+
+      try {
+        return await mpBundlePromise;
+      } finally {
+        mpBundlePromise = null;
+      }
     }
 
     async function loadMpContact() {

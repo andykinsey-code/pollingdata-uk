@@ -1,4 +1,18 @@
 
+function hasMpData(b) {
+  return Boolean(b && ((b.contacts && b.contacts.length) || (b.speeches && b.speeches.length) || (b.votes && b.votes.length)));
+}
+
+function hasMpChanged(prev, next) {
+  if (!hasMpData(next)) return false;
+  if (!hasMpData(prev)) return true;
+  return (
+    JSON.stringify(prev.contacts || []) !== JSON.stringify(next.contacts || []) ||
+    JSON.stringify(prev.speeches || []) !== JSON.stringify(next.speeches || []) ||
+    JSON.stringify(prev.votes || []) !== JSON.stringify(next.votes || [])
+  );
+}
+
 async function fetchSingleMpBundle(memberId) {
   const id = String(memberId).replace(/[^0-9]/g, '');
   if (!id) return null;
@@ -99,8 +113,15 @@ async function refreshMpShard(env, scheduledTime, explicitShard = null) {
     const batch = shard.slice(i, i + 5);
     await Promise.all(batch.map(async (mid) => {
       const bundle = await fetchSingleMpBundle(mid);
-      if (bundle && (bundle.contacts.length || bundle.speeches.length || bundle.votes.length)) {
-        await env.MP_CACHE.put(`mp:${mid}`, JSON.stringify(bundle), { expirationTtl: 172800 });
+      if (hasMpData(bundle)) {
+        let prev = null;
+        try {
+          const rawPrev = await env.MP_CACHE.get(`mp:${mid}`);
+          if (rawPrev) prev = JSON.parse(rawPrev);
+        } catch (_) {}
+        if (hasMpChanged(prev, bundle)) {
+          await env.MP_CACHE.put(`mp:${mid}`, JSON.stringify(bundle), { expirationTtl: 172800 });
+        }
       }
     }));
   }
@@ -241,7 +262,11 @@ ${summaryLine}
       }
       if (env.MP_CACHE) {
         const cached = await env.MP_CACHE.get(`mp:${mid}`);
-        if (cached) {
+        let parsedCached = null;
+      if (cached) {
+        try { parsedCached = JSON.parse(cached); } catch (_) {}
+      }
+      if (parsedCached && (parsedCached.contacts?.length || parsedCached.speeches?.length || parsedCached.votes?.length)) {
           return new Response(cached, {
             headers: {
               "Content-Type": "application/json; charset=utf-8",
@@ -253,7 +278,7 @@ ${summaryLine}
       }
       const fresh = await fetchSingleMpBundle(mid);
       const bodyStr = JSON.stringify(fresh || { memberId: mid, contacts: [], speeches: [], votes: [] });
-      if (env.MP_CACHE && fresh && (fresh.contacts.length || fresh.speeches.length || fresh.votes.length) && ctx && typeof ctx.waitUntil === "function") {
+      if (env.MP_CACHE && hasMpData(fresh) && hasMpChanged(parsedCached, fresh) && ctx && typeof ctx.waitUntil === "function") {
         ctx.waitUntil(env.MP_CACHE.put(`mp:${mid}`, bodyStr, { expirationTtl: 172800 }));
       }
       return new Response(bodyStr, {
