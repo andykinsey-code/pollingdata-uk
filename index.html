@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PollingData.uk | UK Constituency Polling Projections & History</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+  <header class="bg-slate-900 text-white py-5 px-6 shadow">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">PollingData<span class="text-sky-400">.uk</span></h1>
+        <p class="text-xs text-slate-400">Automated UK Constituency Projections, Multi-Model Comparison & Historical Archive</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <label for="modelSelect" class="text-sm font-medium text-slate-300">Active Projection Model:</label>
+        <select id="modelSelect" class="bg-slate-800 border border-slate-600 text-white text-sm rounded-lg px-3 py-2 focus:ring-sky-500">
+          <option value="COMBO" selected>Combo Consensus (All Models)</option>
+          <option value="RPS">Regional Proportional Swing</option>
+          <option value="DEM">Demographic / MRP-Lite</option>
+          <option value="UNS">Uniform National Swing</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto p-6 space-y-8">
+    <section class="bg-white border-l-4 border-sky-500 rounded-lg shadow-sm p-5">
+      <div class="flex justify-between items-center mb-1">
+        <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Latest Automated Briefing</span>
+        <span id="updatedAt" class="text-xs text-slate-400">Loading...</span>
+      </div>
+      <p id="macroCommentary" class="text-slate-700 leading-relaxed"></p>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-sm border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 flex justify-between items-center">
+        <h2 class="text-lg font-bold">National Seat Projection — Multi-Model Combo Table</h2>
+        <span class="text-xs text-slate-500">326 seats required for a majority</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-slate-100 text-slate-600 uppercase text-xs">
+              <th class="py-3 px-4">Party</th>
+              <th class="py-3 px-4">Poll Avg</th>
+              <th class="py-3 px-4">Uniform (UNS)</th>
+              <th class="py-3 px-4">Regional (RPS)</th>
+              <th class="py-3 px-4">Demographic (DEM)</th>
+              <th class="py-3 px-4 bg-sky-50 text-sky-900 font-bold">Combo Consensus</th>
+            </tr>
+          </thead>
+          <tbody id="nationalTableBody" class="divide-y divide-slate-200"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+      <div class="flex flex-col sm:flex-row justify-between gap-4 mb-4">
+        <div>
+          <h2 class="text-lg font-bold">Constituency Projections & Historical Baseline</h2>
+          <p class="text-xs text-slate-500">Click any constituency row to inspect full 2024 vs. model breakdown</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <input id="seatSearch" type="text" placeholder="Search constituency or region..." 
+                 class="border border-slate-300 rounded-lg px-3 py-2 text-sm w-64" />
+          <label class="flex items-center gap-2 text-sm text-slate-600 px-2">
+            <input id="tossupOnly" type="checkbox" class="rounded" /> Split models only
+          </label>
+        </div>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-slate-100 text-slate-600 uppercase text-xs">
+              <th class="py-3 px-4">Constituency</th>
+              <th class="py-3 px-4">2024</th>
+              <th class="py-3 px-4">UNS</th>
+              <th class="py-3 px-4">RPS</th>
+              <th class="py-3 px-4">DEM</th>
+              <th class="py-3 px-4">Selected Projection</th>
+              <th class="py-3 px-4">Automated Analysis</th>
+            </tr>
+          </thead>
+          <tbody id="seatsTableBody" class="divide-y divide-slate-200"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bg-white rounded-lg shadow-sm border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200">
+        <h2 class="text-lg font-bold">Latest Public BPC Polls</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs">
+          <thead>
+            <tr class="bg-slate-100 text-slate-600 uppercase">
+              <th class="py-2.5 px-4">Pollster</th>
+              <th class="py-2.5 px-4">Fieldwork</th>
+              <th class="py-2.5 px-4">Sample</th>
+              <th class="py-2.5 px-4">LAB</th>
+              <th class="py-2.5 px-4">CON</th>
+              <th class="py-2.5 px-4">REF</th>
+              <th class="py-2.5 px-4">LD</th>
+              <th class="py-2.5 px-4">GRN</th>
+            </tr>
+          </thead>
+          <tbody id="pollsTableBody" class="divide-y divide-slate-200"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="seatModal" class="hidden fixed inset-0 bg-slate-900/60 flex items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-xl max-w-2xl w-full p-6 shadow-xl space-y-4">
+      <div class="flex justify-between items-start">
+        <div>
+          <h3 id="modalTitle" class="text-xl font-bold"></h3>
+          <p id="modalSubtitle" class="text-xs text-slate-500"></p>
+        </div>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-slate-700 font-bold text-lg">&times;</button>
+      </div>
+      <p id="modalCommentary" class="text-sm text-slate-700 bg-slate-50 p-3 rounded border border-slate-200"></p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead>
+            <tr class="bg-slate-100 text-slate-600 uppercase">
+              <th class="py-2 px-3">Party</th>
+              <th class="py-2 px-3">2024 Result</th>
+              <th class="py-2 px-3">UNS</th>
+              <th class="py-2 px-3">RPS</th>
+              <th class="py-2 px-3">DEM</th>
+              <th class="py-2 px-3 bg-sky-50 font-bold">Combo</th>
+            </tr>
+          </thead>
+          <tbody id="modalTableBody" class="divide-y divide-slate-200"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PARTY_NAMES = {
+      LAB: 'Labour', CON: 'Conservative', REF: 'Reform UK', LD: 'Liberal Democrats',
+      GRN: 'Green', SNP: 'SNP', PC: 'Plaid Cymru', OTH: 'Others'
+    };
+    const BADGES = {
+      LAB: 'bg-red-600 text-white', CON: 'bg-blue-700 text-white',
+      REF: 'bg-cyan-500 text-white', LD: 'bg-amber-500 text-white',
+      GRN: 'bg-emerald-600 text-white', SNP: 'bg-yellow-400 text-slate-900',
+      PC: 'bg-green-700 text-white', OTH: 'bg-slate-500 text-white'
+    };
+
+    let nationalData = null;
+    let seatsData = [];
+
+    function badge(party) {
+      return `<span class="px-2 py-0.5 rounded text-xs font-bold ${BADGES[party] || 'bg-slate-400 text-white'}">${party}</span>`;
+    }
+
+    async function init() {
+      const [natRes, seatsRes] = await Promise.all([
+        fetch('./data/output/national.json'),
+        fetch('./data/output/seats.json')
+      ]);
+      nationalData = await natRes.json();
+      seatsData = await seatsRes.json();
+
+      document.getElementById('updatedAt').textContent = `Last updated: ${nationalData.updated_at}`;
+      document.getElementById('macroCommentary').textContent = nationalData.macro_commentary;
+
+      renderNationalTable();
+      renderSeatsTable();
+      renderPollsTable();
+    }
+
+    function renderNationalTable() {
+      const tbody = document.getElementById('nationalTableBody');
+      const sp = nationalData.seat_projections;
+      const avg = nationalData.polling_average;
+
+      tbody.innerHTML = Object.keys(PARTY_NAMES).map(p => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-3 px-4 font-semibold flex items-center gap-2">${badge(p)} ${PARTY_NAMES[p]}</td>
+          <td class="py-3 px-4 font-mono">${avg[p]}%</td>
+          <td class="py-3 px-4 font-mono">${sp.UNS[p]}</td>
+          <td class="py-3 px-4 font-mono">${sp.RPS[p]}</td>
+          <td class="py-3 px-4 font-mono">${sp.DEM[p]}</td>
+          <td class="py-3 px-4 font-mono font-bold bg-sky-50 text-sky-900">${sp.COMBO[p]}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderSeatsTable() {
+      const model = document.getElementById('modelSelect').value;
+      const query = document.getElementById('seatSearch').value.toLowerCase();
+      const tossupOnly = document.getElementById('tossupOnly').checked;
+
+      const filtered = seatsData.filter(s => {
+        const matchesQuery = s.name.toLowerCase().includes(query) || s.region.toLowerCase().includes(query);
+        const matchesTossup = !tossupOnly || s.is_tossup;
+        return matchesQuery && matchesTossup;
+      }).slice(0, 150);
+
+      document.getElementById('seatsTableBody').innerHTML = filtered.map(s => {
+        const sel = s.models[model];
+        const topShare = sel.shares[sel.winner];
+        return `
+          <tr onclick="openSeatModal('${s.id}')" class="hover:bg-sky-50/50 cursor-pointer">
+            <td class="py-3 px-4">
+              <div class="font-semibold text-sky-900">${s.name}</div>
+              <div class="text-xs text-slate-400">${s.region}</div>
+            </td>
+            <td class="py-3 px-4">${badge(s.winner_2024)}</td>
+            <td class="py-3 px-4">${badge(s.models.UNS.winner)}</td>
+            <td class="py-3 px-4">${badge(s.models.RPS.winner)}</td>
+            <td class="py-3 px-4">${badge(s.models.DEM.winner)}</td>
+            <td class="py-3 px-4 font-semibold">
+              ${badge(sel.winner)} <span class="ml-1 font-mono text-xs">${topShare}%</span>
+              ${s.is_tossup ? '<span class="ml-1 text-[10px] bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-semibold">SPLIT</span>' : ''}
+            </td>
+            <td class="py-3 px-4 text-xs text-slate-600 max-w-md">${s.commentary}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderPollsTable() {
+      const polls = nationalData.recent_polls || [];
+      document.getElementById('pollsTableBody').innerHTML = polls.map(p => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 px-4 font-semibold">${p.pollster}</td>
+          <td class="py-2.5 px-4 text-slate-500">${p.raw_date}</td>
+          <td class="py-2.5 px-4 font-mono">${p.sample_size.toLocaleString()}</td>
+          <td class="py-2.5 px-4 font-mono">${p.LAB}%</td>
+          <td class="py-2.5 px-4 font-mono">${p.CON}%</td>
+          <td class="py-2.5 px-4 font-mono">${p.REF}%</td>
+          <td class="py-2.5 px-4 font-mono">${p.LD}%</td>
+          <td class="py-2.5 px-4 font-mono">${p.GRN}%</td>
+        </tr>
+      `).join('');
+    }
+
+    function openSeatModal(id) {
+      const s = seatsData.find(x => x.id === id);
+      if (!s) return;
+      document.getElementById('modalTitle').textContent = s.name;
+      document.getElementById('modalSubtitle').textContent = `${s.region} • ONS ID: ${s.id} • 2024 Winner: ${s.winner_2024}`;
+      document.getElementById('modalCommentary').textContent = s.commentary;
+
+      document.getElementById('modalTableBody').innerHTML = Object.keys(PARTY_NAMES).map(p => `
+        <tr>
+          <td class="py-2 px-3 font-semibold">${badge(p)} ${PARTY_NAMES[p]}</td>
+          <td class="py-2 px-3 font-mono">${(s.baseline_2024 && s.baseline_2024[p]) || 0}%</td>
+          <td class="py-2 px-3 font-mono">${s.models.UNS.shares[p]}%</td>
+          <td class="py-2 px-3 font-mono">${s.models.RPS.shares[p]}%</td>
+          <td class="py-2 px-3 font-mono">${s.models.DEM.shares[p]}%</td>
+          <td class="py-2 px-3 font-mono font-bold bg-sky-50">${s.models.COMBO.shares[p]}%</td>
+        </tr>
+      `).join('');
+
+      document.getElementById('seatModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('seatModal').classList.add('hidden');
+    }
+
+    document.getElementById('modelSelect').addEventListener('change', renderSeatsTable);
+    document.getElementById('seatSearch').addEventListener('input', renderSeatsTable);
+    document.getElementById('tossupOnly').addEventListener('change', renderSeatsTable);
+
+    init();
+  </script>
+</body>
+</html>

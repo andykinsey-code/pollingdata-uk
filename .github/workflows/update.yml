@@ -1,0 +1,37 @@
+name: Auto-Update PollingData.uk
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-projections:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Ensure 2024 baseline dataset exists
+        run: python scripts/bootstrap_baseline.py
+
+      - name: Fetch polls and recalculate models
+        run: python scripts/run_pipeline.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "PollingData Bot"
+          git config user.email "bot@pollingdata.uk"
+          git add data/baseline_2024.csv data/polls.json data/output/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update polling projections $(date -u +'%Y-%m-%d %H:%M')" && git push)

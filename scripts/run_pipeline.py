@@ -1,0 +1,157 @@
+import os
+import json
+import pandas as pd
+import numpy as np
+from datetime import datetime, timezone
+from fetch_polls import fetch_latest_polls
+
+PARTIES = ['LAB', 'CON', 'REF', 'LD', 'GRN', 'SNP', 'PC', 'OTH']
+
+NAT_2024 = {
+    'LAB': 33.7, 'CON': 23.7, 'REF': 14.3, 'LD': 12.2,
+    'GRN': 6.4, 'SNP': 2.5, 'PC': 0.7, 'OTH': 6.5
+}
+
+DEMO_ELASTICITY = {
+    'LAB': 0.04, 'CON': -0.02, 'REF': -0.14, 'LD': 0.08,
+    'GRN': 0.12, 'SNP': 0.01, 'PC': 0.02, 'OTH': 0.0
+}
+
+def compute_weighted_average(polls):
+    if not polls:
+        return NAT_2024.copy()
+    
+    weights = []
+    for idx, p in enumerate(polls[:40]):
+        recency = 0.92 ** idx
+        size = np.sqrt(min(p.get('sample_size', 1500), 10000) / 1500.0)
+        weights.append(recency * size)
+    
+    total_w = sum(weights) or 1.0
+    avg = {}
+    for party in PARTIES:
+        avg[party] = round(sum(polls[i].get(party, 0.0) * weights[i] for i in range(len(weights))) / total_w, 1)
+    return avg
+
+def generate_projections(baseline_df, current_avg):
+    seats_output = []
+    seat_counts = {m: {p: 0 for p in PARTIES} for m in ['UNS', 'RPS', 'DEM', 'COMBO']}
+
+    for _, row in baseline_df.iterrows():
+        models = {'UNS': {}, 'RPS': {}, 'DEM': {}}
+
+        for p in PARTIES:
+            base = float(row.get(f'{p}_2024', 0.0))
+            nat_base = NAT_2024.get(p, 1.0)
+            nat_curr = current_avg.get(p, nat_base)
+
+            # 1. Uniform National Swing (UNS)
+            models['UNS'][p] = max(0.0, base + (nat_curr - nat_base))
+
+            # 2. Regional/Proportional Swing (RPS)
+            if nat_curr >= nat_base and nat_base > 0:
+                models['RPS'][p] = base * (nat_curr / nat_base)
+            else:
+                drop_ratio = (nat_base - nat_curr) / max(nat_base, 1.0)
+                models['RPS'][p] = base * (1.0 - drop_ratio)
+
+            # 3. Demographic / MRP-Lite (DEM)
+            deg_z = float(row.get('degree_zscore', 0.0))
+            factor = 1.0 + (deg_z * DEMO_ELASTICITY.get(p, 0.0))
+            models['DEM'][p] = max(0.0, models['RPS'][p] * factor)
+
+        for m in ['UNS', 'RPS', 'DEM']:
+            s = sum(models[m].values()) or 1.0
+            models[m] = {p: round((v / s) * 100, 1) for p, v in models[m].items()}
+
+        combo = {
+            p: round((models['UNS'][p] + models['RPS'][p] + models['DEM'][p]) / 3.0, 1)
+            for p in PARTIES
+        }
+
+        winners = {m: max(models[m], key=models[m].get) for m in ['UNS', 'RPS', 'DEM']}
+        winners['COMBO'] = max(combo, key=combo.get)
+
+        for m in ['UNS', 'RPS', 'DEM', 'COMBO']:
+            seat_counts[m][winners[m]] += 1
+
+        incumbent = str(row.get('winner_2024', 'LAB'))
+        proj_w = winners['COMBO']
+        sorted_c = sorted(combo.items(), key=lambda x: x[1], reverse=True)
+        margin = round(sorted_c[0][1] - sorted_c[1][1], 1)
+        is_split = len({winners['UNS'], winners['RPS'], winners['DEM']}) > 1
+
+        if proj_w == incumbent:
+            blurb = f"{incumbent} is projected to hold {row['constituency_name']} with {sorted_c[0][1]}%, ahead of {sorted_c[1][0]} ({sorted_c[1][1]}%) by {margin} pts."
+        else:
+            blurb = f"{proj_w} is projected to gain {row['constituency_name']} from {incumbent} with {sorted_c[0][1]}% vs {sorted_c[1][0]} on {sorted_c[1][1]}% (+{margin} pts)."
+        
+        if is_split:
+            blurb += f" Battleground alert: models diverge (UNS: {winners['UNS']}, RPS: {winners['RPS']}, DEM: {winners['DEM']})."
+
+        baseline_shares = {p: round(float(row.get(f'{p}_2024', 0.0)), 1) for p in PARTIES}
+
+        seats_output.append({
+            "id": str(row['ons_id']),
+            "slug": str(row['constituency_name']).lower().replace(' ', '-').replace(',', '').replace("'", ""),
+            "name": str(row['constituency_name']),
+            "region": str(row['region']),
+            "winner_2024": incumbent,
+            "baseline_2024": baseline_shares,
+            "is_tossup": is_split,
+            "models": {
+                "UNS": {"winner": winners['UNS'], "shares": models['UNS']},
+                "RPS": {"winner": winners['RPS'], "shares": models['RPS']},
+                "DEM": {"winner": winners['DEM'], "shares": models['DEM']},
+                "COMBO": {"winner": winners['COMBO'], "shares": combo}
+            },
+            "commentary": blurb
+        })
+
+    return seats_output, seat_counts
+
+def main():
+    os.makedirs("data/output", exist_ok=True)
+    
+    print("Fetching latest polls...")
+    polls = fetch_latest_polls()
+    with open("data/polls.json", "w") as f:
+        json.dump(polls, f, indent=2)
+
+    current_avg = compute_weighted_average(polls)
+    baseline_df = pd.read_csv("data/baseline_2024.csv")
+    
+    seats_output, seat_counts = generate_projections(baseline_df, current_avg)
+
+    latest_poll = polls[0] if polls else {}
+    top_party = max(seat_counts['COMBO'], key=seat_counts['COMBO'].get)
+    top_seats = seat_counts['COMBO'][top_party]
+    majority_note = (
+        f"{top_party} is projected to win an overall majority of {top_seats - 325} seats."
+        if top_seats >= 326 else
+        f"Hung Parliament: {top_party} leads on {top_seats} seats, falling {326 - top_seats} short of a majority."
+    )
+
+    national_summary = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "latest_poll": latest_poll,
+        "polling_average": current_avg,
+        "seat_projections": seat_counts,
+        "macro_commentary": (
+            f"Following the latest {latest_poll.get('pollster', 'BPC')} survey ({latest_poll.get('raw_date', 'recent')}), "
+            f"our rolling polling average puts Labour on {current_avg['LAB']}%, Conservatives on {current_avg['CON']}%, "
+            f"Reform UK on {current_avg['REF']}%, and Lib Dems on {current_avg['LD']}%. {majority_note}"
+        ),
+        "recent_polls": polls[:25]
+    }
+
+    with open("data/output/national.json", "w") as f:
+        json.dump(national_summary, f, indent=2)
+
+    with open("data/output/seats.json", "w") as f:
+        json.dump(seats_output, f, indent=2)
+
+    print(f"Done! Processed {len(polls)} polls across {len(seats_output)} constituencies.")
+
+if __name__ == "__main__":
+    main()
