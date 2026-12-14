@@ -288,9 +288,12 @@
           </header>
           <p id="inspCommentary" style="font-size:0.9rem; line-height:1.55; margin-bottom:0.75rem;"></p>
           <div id="inspTableWrap" class="overflow-auto"></div>
-          <footer style="margin-top:0.75rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color);">
-            <a id="inspProfileLink" href="/" role="button" class="outline" style="width:100%; text-align:center; font-size:0.85rem; padding:0.45rem;">
-              Open Full Constituency Profile &rarr;
+          <footer style="margin-top:0.75rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color); display:grid; grid-template-columns:1fr 1fr; gap:0.5rem;">
+            <a id="inspProfileLink" href="/" role="button" class="outline" style="width:100%; text-align:center; font-size:0.82rem; padding:0.45rem 0.4rem;">
+              View Full Data &rarr;
+            </a>
+            <a id="inspSimLink" href="/simulator?scope=CONSTITUENCY" role="button" style="width:100%; text-align:center; font-size:0.82rem; padding:0.45rem 0.4rem; background:#0284c7; border-color:#0284c7; color:#ffffff;">
+              Simulate Seat &rarr;
             </a>
           </footer>
         </article>
@@ -815,44 +818,62 @@
       if (!geoMapInstance) {
         geoMapInstance = new maplibregl.Map({
           container: 'geoMapContainer',
-          style: {
-            version: 8,
-            sources: {
-              carto: {
-                type: 'raster',
-                tiles: ['https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png'],
-                attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
-                tileSize: 256
-              },
-              seats: { type: 'geojson', data: geoJsonData }
-            },
-            layers: [
-              { id: 'carto-bg', type: 'raster', source: 'carto' },
-              {
-                id: 'seats-fill',
-                type: 'fill',
-                source: 'seats',
-                paint: {
-                  'fill-color': ['get', '_fill'],
-                  'fill-opacity': ['get', '_opacity']
-                }
-              },
-              {
-                id: 'seats-outline',
-                type: 'line',
-                source: 'seats',
-                paint: { 'line-color': '#ffffff', 'line-width': 0.7 }
-              }
-            ]
-          },
+          style: 'https://tiles.openfreemap.org/styles/positron',
           center: [-2.4, 54.4],
           zoom: 4.8
         });
 
-        geoMapInstance.on('click', 'seats-fill', e => {
-          const sid = e.features?.[0]?.properties?._seatId;
-          const s = seatsData.find(x => x.id === sid);
-          if (s) selectSeat(s);
+        geoMapInstance.addControl(new maplibregl.NavigationControl(), 'top-right');
+
+        geoMapInstance.on('load', () => {
+          geoMapInstance.addSource('seats', {
+            type: 'geojson',
+            data: geoJsonData
+          });
+
+          geoMapInstance.addLayer({
+            id: 'seats-fill',
+            type: 'fill',
+            source: 'seats',
+            paint: {
+              'fill-color': ['get', '_fill'],
+              'fill-opacity': ['get', '_opacity']
+            }
+          });
+
+          geoMapInstance.addLayer({
+            id: 'seats-outline',
+            type: 'line',
+            source: 'seats',
+            paint: {
+              'line-color': '#ffffff',
+              'line-width': 0.75
+            }
+          });
+
+          const tooltip = document.getElementById('mapTooltip');
+          geoMapInstance.on('mousemove', 'seats-fill', e => {
+            const feat = e.features?.[0];
+            const sid = feat?.properties?._seatId;
+            const s = seatsData.find(x => x.id === sid);
+            if (!s) return;
+            geoMapInstance.getCanvas().style.cursor = 'pointer';
+            tooltip.innerHTML = `<strong>${s.name}</strong><br/>2024: ${s.winner_2024} &rarr; Proj: <strong>${s._comp.winner}</strong> (+${s._comp.lead} pts)<br/>Est. 2016 Leave: ${s.leave_pct}%`;
+            tooltip.style.left = `${Math.min(geoMapInstance.getContainer().clientWidth - 230, e.point.x + 12)}px`;
+            tooltip.style.top = `${Math.max(8, e.point.y - 10)}px`;
+            tooltip.classList.remove('hidden');
+          });
+
+          geoMapInstance.on('mouseleave', 'seats-fill', () => {
+            geoMapInstance.getCanvas().style.cursor = '';
+            tooltip.classList.add('hidden');
+          });
+
+          geoMapInstance.on('click', 'seats-fill', e => {
+            const sid = e.features?.[0]?.properties?._seatId;
+            const s = seatsData.find(x => x.id === sid);
+            if (s) selectSeat(s);
+          });
         });
       } else {
         const src = geoMapInstance.getSource('seats');
@@ -872,6 +893,7 @@
       document.getElementById('inspMeta').textContent = `${s.region} • Est. 2016 Brexit Leave: ${s.leave_pct}% • ${s.demo_label}`;
       document.getElementById('inspCommentary').textContent = s.commentary;
       document.getElementById('inspProfileLink').href = `/constituency/${encodeURIComponent(s.slug)}?model=${modelKey}`;
+      document.getElementById('inspSimLink').href = `/simulator?scope=CONSTITUENCY&seat=${encodeURIComponent(s.slug)}`;
 
       const rows = Object.entries(comp.shares)
         .filter(([p, v]) => v > 0.5 || (s.baseline_2024[p] || 0) > 0.5)

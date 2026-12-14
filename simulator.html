@@ -231,7 +231,7 @@
           <!-- Social Share & SVG Card Export -->
           <div class="share-actions">
             <button type="button" id="downloadSvgBtn" class="share-btn primary">
-              Download Social Card (SVG)
+              Download This Image
             </button>
             <button type="button" id="copyLinkBtn" class="share-btn">
               Copy Shareable Link
@@ -290,6 +290,7 @@
 
     let nationalData = null;
     let seatsData = [];
+    let hexJsonData = null;
     let currentScope = 'NATIONAL'; // NATIONAL | REGION | CONSTITUENCY
     let selectedSeat = null;
     let isRightPact = false;
@@ -297,12 +298,15 @@
     let latestSvgMarkup = '';
 
     async function init() {
-      const [natRes, seatsRes] = await Promise.all([
+      const [natRes, seatsRes, hexRes] = await Promise.all([
         fetch(`/data/output/national.json?v=${Date.now()}`),
-        fetch(`/data/output/seats.json?v=${Date.now()}`)
+        fetch(`/data/output/seats.json?v=${Date.now()}`),
+        fetch(`/data/uk_hex.hexjson?v=${Date.now()}`).catch(() => null)
       ]);
       nationalData = await natRes.json();
       seatsData = await seatsRes.json();
+      if (hexRes && hexRes.ok) hexJsonData = await hexRes.json();
+      mapHexCoordsToSeats();
 
       if (nationalData?.polling_average) {
         shares = { ...nationalData.polling_average };
@@ -313,6 +317,41 @@
       buildSliders();
       bindEvents();
       runSimulation();
+    }
+
+
+    function mapHexCoordsToSeats() {
+      if (!hexJsonData || !hexJsonData.hexes) return;
+      const hexes = hexJsonData.hexes;
+      const hexByName = {};
+      Object.entries(hexes).forEach(([code, h]) => {
+        if (h.n) hexByName[h.n.toLowerCase().replace(/[^a-z0-9]/g, '')] = h;
+      });
+      const qs = [], rs = [];
+      seatsData.forEach(s => {
+        const cleanName = (s.name || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        const h = hexes[s.id] || hexByName[cleanName];
+        if (h && typeof h.q === 'number' && typeof h.r === 'number') {
+          s._rawQ = h.q;
+          s._rawR = h.r;
+          qs.push(h.q);
+          rs.push(h.r);
+        }
+      });
+      if (qs.length >= 550) {
+        const minQ = Math.min(...qs);
+        const maxQ = Math.max(...qs);
+        const minR = Math.min(...rs);
+        const maxR = Math.max(...rs);
+        seatsData.forEach(s => {
+          const q = typeof s._rawQ === 'number' ? s._rawQ : minQ;
+          const r = typeof s._rawR === 'number' ? s._rawR : maxR;
+          s._hexCol = q - minQ;
+          s._hexRow = maxR - r;
+          s._oddShift = (Math.abs(r) % 2 === 1) ? 0.5 : 0;
+        });
+        window._simHexBounds = { cols: (maxQ - minQ) + 2, rows: (maxR - minR) + 2 };
+      }
     }
 
     function applyUrlParamsIfPresent() {
@@ -389,7 +428,8 @@
       });
       const badge = document.getElementById('totalPctBadge');
       badge.textContent = `Total: ${sum.toFixed(1)}%`;
-      badge.style.background = Math.abs(sum - 100) <= 0.3 ? '#0284c7' : '#dc2626';
+      badge.style.background = Math.abs(sum - 100) <= 0.3 ? '#059669' : '#dc2626';
+      badge.style.color = '#ffffff';
     }
 
     function handleShareChange(changedParty, newVal) {
@@ -595,6 +635,7 @@
         summaryRows = sorted.slice(0, 5).map(([p, v]) => ({ party: p, label: PARTY_NAMES[p], valueText: `${v.toFixed(1)}%`, pct: v }));
       } else {
         const regVal = document.getElementById('simRegionSelect').value;
+        seatsData.forEach(x => { x._inSubset = false; });
         const subset = currentScope === 'REGION' ? seatsData.filter(s => seatMatchesRegion(s, regVal)) : seatsData;
         scopeTitle = currentScope === 'REGION' ? `${regVal} (${subset.length} Seats)` : `UK National (${subset.length} Seats)`;
 
@@ -605,6 +646,8 @@
           baseTally[s.winner_2024] = (baseTally[s.winner_2024] || 0) + 1;
           const simShares = simulateSeatShares(s);
           const winP = PARTIES.reduce((best, p) => simShares[p] > simShares[best] ? p : best, 'LAB');
+          s._simWinner = winP;
+          s._inSubset = true;
           seatTally[winP] += 1;
         });
 
@@ -671,18 +714,85 @@
       return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
 
+    function buildMiniHexMapSvg() {
+      if (currentScope === 'CONSTITUENCY' || !window._simHexBounds) return '';
+      const activeSeats = seatsData.filter(s => s._inSubset && typeof s._hexCol === 'number');
+      if (!activeSeats.length) return '';
+
+      // Compute tight bounding box for active seats (so regional mode zooms nicely into Scotland, Wales, London, etc.)
+      const cols = activeSeats.map(s => s._hexCol + (s._oddShift || 0));
+      const rows = activeSeats.map(s => s._hexRow);
+      const minC = Math.min(...cols);
+      const maxC = Math.max(...cols);
+      const minR = Math.min(...rows);
+      const maxR = Math.max(...rows);
+
+      const boxW = 310;
+      const boxH = 335;
+      const spanC = Math.max(4, (maxC - minC) + 2);
+      const spanR = Math.max(4, (maxR - minR) + 2);
+
+      const r = Math.min(boxW / (spanC * Math.sqrt(3)), boxH / (spanR * 1.5), 14);
+      const dx = r * Math.sqrt(3);
+      const dy = r * 1.5;
+
+      const mapPixelW = spanC * dx;
+      const mapPixelH = spanR * dy;
+      const offsetX = 835 + (boxW - mapPixelW) / 2 + dx;
+      const offsetY = 232 + (boxH - mapPixelH) / 2 + dy;
+
+      const hexPts = (cx, cy) => {
+        const pts = [];
+        for (let i = 0; i < 6; i++) {
+          const ang = (Math.PI / 180) * (60 * i - 30);
+          pts.push(`${(cx + r * 0.94 * Math.cos(ang)).toFixed(1)},${(cy + r * 0.94 * Math.sin(ang)).toFixed(1)}`);
+        }
+        return pts.join(' ');
+      };
+
+      // In regional mode, show faint full-UK silhouette behind highlighted region
+      let bgPolys = '';
+      if (currentScope === 'REGION') {
+        bgPolys = seatsData.filter(s => !s._inSubset && typeof s._hexCol === 'number').map(s => {
+          const cx = offsetX + ((s._hexCol + (s._oddShift || 0)) - minC) * dx;
+          const cy = offsetY + (s._hexRow - minR) * dy;
+          if (cx < 815 || cx > 1165 || cy < 225 || cy > 575) return '';
+          return `<polygon points="${hexPts(cx, cy)}" fill="#1e293b" stroke="#0f172a" stroke-width="0.6" opacity="0.55" />`;
+        }).join('');
+      }
+
+      const fgPolys = activeSeats.map(s => {
+        const cx = offsetX + ((s._hexCol + (s._oddShift || 0)) - minC) * dx;
+        const cy = offsetY + (s._hexRow - minR) * dy;
+        const fill = PARTY_COLORS[s._simWinner] || '#64748b';
+        return `<polygon points="${hexPts(cx, cy)}" fill="${fill}" stroke="#0f172a" stroke-width="0.6" />`;
+      }).join('');
+
+      return `<g>
+        <rect x="820" y="228" width="330" height="344" rx="12" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+        ${bgPolys}
+        ${fgPolys}
+      </g>`;
+    }
+
     function renderSocialSvgCard(scopeTitle, headline, rows) {
+      const hasMiniMap = currentScope !== 'CONSTITUENCY' && Boolean(window._simHexBounds);
+      const barMaxW = hasMiniMap ? 420 : 620;
+      const valTextX = hasMiniMap ? 685 : 915;
+
       const barsSvg = rows.map((r, i) => {
-        const y = 265 + i * 54;
-        const barW = Math.max(18, Math.round((r.pct / 100) * 620));
+        const y = 258 + i * 56;
+        const barW = Math.max(16, Math.round((r.pct / 100) * barMaxW));
         const col = PARTY_COLORS[r.party] || '#38bdf8';
         return `
-          <text x="80" y="${y + 24}" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">${escapeXml(r.label)}</text>
-          <rect x="275" y="${y}" width="620" height="34" rx="6" fill="#1e293b"/>
-          <rect x="275" y="${y}" width="${barW}" height="34" rx="6" fill="${col}"/>
-          <text x="915" y="${y + 24}" fill="#ffffff" font-family="monospace" font-size="22" font-weight="800">${escapeXml(r.valueText)}</text>
+          <text x="65" y="${y + 24}" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">${escapeXml(r.label)}</text>
+          <rect x="245" y="${y}" width="${barMaxW}" height="34" rx="6" fill="#1e293b"/>
+          <rect x="245" y="${y}" width="${barW}" height="34" rx="6" fill="${col}"/>
+          <text x="${valTextX}" y="${y + 24}" fill="#ffffff" font-family="monospace" font-size="21" font-weight="800">${escapeXml(r.valueText)}</text>
         `;
       }).join('');
+
+      const miniMapSvg = buildMiniHexMapSvg();
 
       latestSvgMarkup = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
@@ -693,15 +803,16 @@
   </defs>
   <rect width="1200" height="630" fill="url(#simBg)"/>
   <rect x="0" y="0" width="1200" height="10" fill="#38bdf8"/>
-  <text x="80" y="82" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">
+  <text x="65" y="78" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="800">
     POLLINGDATA.UK • CUSTOM ELECTION SIMULATION (${escapeXml(scopeTitle.toUpperCase())})
   </text>
-  <text x="80" y="155" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800">
+  <text x="65" y="148" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="41" font-weight="800">
     ${escapeXml(headline)}
   </text>
-  <line x1="80" y1="220" x2="1120" y2="220" stroke="#334155" stroke-width="2"/>
+  <line x1="65" y1="206" x2="1150" y2="206" stroke="#334155" stroke-width="2"/>
   ${barsSvg}
-  <text x="80" y="585" fill="#94a3b8" font-family="monospace" font-size="20">
+  ${miniMapSvg}
+  <text x="65" y="592" fill="#94a3b8" font-family="monospace" font-size="19">
     Simulate your own UK General Election result at pollingdata.uk/simulator (CC BY 4.0)
   </text>
 </svg>`;
