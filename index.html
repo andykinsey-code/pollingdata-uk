@@ -76,6 +76,46 @@
     ]
   }
   </script>
+
+  <script>
+    window.withUtm = function(rawUrl, campaignOverride) {
+      if (!rawUrl || typeof rawUrl !== 'string') return rawUrl;
+      if (!/^https?:\/\//i.test(rawUrl) || rawUrl.includes('pollingdata.uk')) return rawUrl;
+      try {
+        const u = new URL(rawUrl);
+        const p = window.location.pathname;
+        const pageCamp = campaignOverride || (
+          p === '/' ? 'home'
+          : p.startsWith('/simulator') ? 'simulator'
+          : p.startsWith('/maps') ? 'maps'
+          : p.startsWith('/constituency/') ? 'constituency'
+          : p.startsWith('/voter-breakdown') ? 'voter_breakdown'
+          : p.startsWith('/poll-archive') ? 'poll_archive'
+          : 'site'
+        );
+        u.searchParams.set('utm_source', 'pollingdatauk');
+        u.searchParams.set('utm_medium', 'link');
+        u.searchParams.set('utm_campaign', pageCamp);
+        return u.toString();
+      } catch (e) {
+        return rawUrl;
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const applyUtmToDom = function() {
+        document.querySelectorAll('a[href^="http"]').forEach(function(a) {
+          if (!a.href.includes('pollingdata.uk') && !a.href.includes('utm_source=pollingdatauk')) {
+            a.href = window.withUtm(a.href);
+          }
+        });
+      };
+      applyUtmToDom();
+      const obs = new MutationObserver(applyUtmToDom);
+      obs.observe(document.body, { childList: true, subtree: true });
+    });
+  </script>
+
 </head>
 <body>
   <header class="site-header">
@@ -174,8 +214,8 @@
           <h2 style="margin-bottom:0.25rem; font-size:1.45rem;">Explore All 650 UK Constituencies</h2>
           <p class="muted" style="margin-bottom:0.85rem; font-size:0.88rem;">Search any seat for official MP profiles, boundary maps, model confidence ranges, and 1964–2024 election history</p>
           <div class="search-wrap" style="width:100%; max-width:560px; margin:0 auto;">
-            <input id="seatSearch" type="search" autocomplete="off" placeholder="Type a constituency or region (e.g. Worsley, Clacton, Richmond)..." style="font-size:0.98rem; padding-top:0.7rem; padding-bottom:0.7rem; padding-right:1.1rem;" />
-            <div id="predictiveDropdown" class="predictive-menu hidden" style="text-align:left;"></div>
+            <div class="search-anchor-wrap" style="position:relative; width:100%;"><input id="seatSearch" type="search" autocomplete="off" placeholder="Type a constituency or region (e.g. Worsley, Clacton, Richmond)..." style="font-size:0.98rem; padding-top:0.7rem; padding-bottom:0.7rem; padding-right:1.1rem;; margin-bottom:0;" />
+            <div id="predictiveDropdown" class="predictive-menu hidden" style="text-align:left;"></div></div>
           </div>
         </div>
 

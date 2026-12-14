@@ -14,7 +14,7 @@ function withSecurityHeaders(response, isSvg = false) {
       "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; " +
       "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; " +
       "img-src 'self' data: blob: https://members-api.parliament.uk https://tiles.openfreemap.org https://*.basemaps.cartocdn.com; " +
-      "connect-src 'self' https://tiles.openfreemap.org https://*.openfreemap.org https://members-api.parliament.uk; " +
+      "connect-src 'self' https://tiles.openfreemap.org https://*.openfreemap.org https://members-api.parliament.uk https://hansard-api.parliament.uk https://commonsvotes-api.parliament.uk; " +
       "worker-src 'self' blob:; " +
       "frame-ancestors 'none';"
     );

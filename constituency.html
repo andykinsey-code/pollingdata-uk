@@ -23,6 +23,46 @@
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+  <script>
+    window.withUtm = function(rawUrl, campaignOverride) {
+      if (!rawUrl || typeof rawUrl !== 'string') return rawUrl;
+      if (!/^https?:\/\//i.test(rawUrl) || rawUrl.includes('pollingdata.uk')) return rawUrl;
+      try {
+        const u = new URL(rawUrl);
+        const p = window.location.pathname;
+        const pageCamp = campaignOverride || (
+          p === '/' ? 'home'
+          : p.startsWith('/simulator') ? 'simulator'
+          : p.startsWith('/maps') ? 'maps'
+          : p.startsWith('/constituency/') ? 'constituency'
+          : p.startsWith('/voter-breakdown') ? 'voter_breakdown'
+          : p.startsWith('/poll-archive') ? 'poll_archive'
+          : 'site'
+        );
+        u.searchParams.set('utm_source', 'pollingdatauk');
+        u.searchParams.set('utm_medium', 'link');
+        u.searchParams.set('utm_campaign', pageCamp);
+        return u.toString();
+      } catch (e) {
+        return rawUrl;
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const applyUtmToDom = function() {
+        document.querySelectorAll('a[href^="http"]').forEach(function(a) {
+          if (!a.href.includes('pollingdata.uk') && !a.href.includes('utm_source=pollingdatauk')) {
+            a.href = window.withUtm(a.href);
+          }
+        });
+      };
+      applyUtmToDom();
+      const obs = new MutationObserver(applyUtmToDom);
+      obs.observe(document.body, { childList: true, subtree: true });
+    });
+  </script>
+
 </head>
 <body>
   <header class="site-header">
@@ -43,8 +83,8 @@
       <div class="header-controls">
         <div class="search-wrap">
           <label for="quickJumpInput">Jump to Constituency</label>
-          <input id="quickJumpInput" type="search" autocomplete="off" placeholder="Search all 650 seats..." />
-          <div id="quickJumpDropdown" class="predictive-menu hidden"></div>
+          <div class="search-anchor-wrap" style="position:relative; width:100%;"><input style="margin-bottom:0;" id="quickJumpInput" type="search" autocomplete="off" placeholder="Search all 650 seats..." />
+          <div id="quickJumpDropdown" class="predictive-menu hidden"></div></div>
         </div>
         <div>
           <label for="pageModelSelect">Projection Model</label>
@@ -108,25 +148,43 @@
     <div id="profileMapGrid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
       <article id="mpProfileCard" style="margin-bottom:0; display:flex; flex-direction:column; justify-content:space-between;">
         <div>
-          <header style="margin-bottom:0.65rem;">
+          <header style="margin-bottom:0.65rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem;">
             <strong style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.04em; color:#0284c7;">Current Member of Parliament</strong>
+            <div role="group" style="display:inline-flex; gap:0.25rem; margin:0; width:auto;">
+              <button type="button" class="mp-tab-btn active" data-mp-tab="profile" style="padding:0.2rem 0.55rem; font-size:0.74rem; font-weight:700; border-radius:0.35rem; margin:0; width:auto; background:#0284c7; color:#fff; border:1px solid #0284c7;">Profile</button>
+              <button type="button" class="mp-tab-btn" data-mp-tab="contact" style="padding:0.2rem 0.55rem; font-size:0.74rem; font-weight:700; border-radius:0.35rem; margin:0; width:auto; background:#f1f5f9; color:#0f172a; border:1px solid #cbd5e1;">Contact Your MP</button>
+              <button type="button" class="mp-tab-btn" data-mp-tab="activity" style="padding:0.2rem 0.55rem; font-size:0.74rem; font-weight:700; border-radius:0.35rem; margin:0; width:auto; background:#f1f5f9; color:#0f172a; border:1px solid #cbd5e1;">Latest Activity</button>
+            </div>
           </header>
-          <div style="display:flex; gap:1rem; align-items:center;">
-            <img id="mpPortrait" src="/favicon.svg" alt="Official MP Portrait"
-                 style="width:92px; height:122px; object-fit:cover; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); background:#e2e8f0; flex-shrink:0;" />
-            <div>
-              <h4 id="mpName" style="margin:0 0 0.25rem 0;">Loading MP...</h4>
-              <div id="mpPartyBadge" style="margin-bottom:0.35rem;"></div>
-              <div id="mpRoles" style="margin-bottom:0.35rem;"></div>
-              <small id="mpMeta" class="muted" style="display:block; line-height:1.4;"></small>
+
+          <!-- Tab 1: MP Profile -->
+          <div id="mpTabProfile" class="mp-tab-panel">
+            <div style="display:flex; gap:1rem; align-items:center;">
+              <img id="mpPortrait" src="/favicon.svg" alt="Official MP Portrait"
+                   style="width:92px; height:122px; object-fit:cover; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); background:#e2e8f0; flex-shrink:0;" />
+              <div>
+                <h4 id="mpName" style="margin:0 0 0.25rem 0;">Loading MP...</h4>
+                <div id="mpPartyBadge" style="margin-bottom:0.35rem;"></div>
+                <div id="mpRoles" style="margin-bottom:0.35rem;"></div>
+                <small id="mpMeta" class="muted" style="display:block; line-height:1.4;"></small>
+              </div>
             </div>
           </div>
+
+          <!-- Tab 2: Contact Your MP -->
+          <div id="mpTabContact" class="mp-tab-panel" style="display:none; font-size:0.84rem; line-height:1.45;">
+            <p class="muted" style="margin:0;">Select this tab to load official Westminster &amp; constituency contact details...</p>
+          </div>
+
+          <!-- Tab 3: Latest Parliamentary Activity (5 Speeches & 5 Votes) -->
+          <div id="mpTabActivity" class="mp-tab-panel" style="display:none; font-size:0.82rem; line-height:1.4; max-height:245px; overflow-y:auto;">
+            <p class="muted" style="margin:0;">Loading latest Commons speeches &amp; division votes...</p>
+          </div>
         </div>
-        <footer style="margin-top:0.85rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color); display:flex; justify-content:space-between; align-items:center;">
-          <small class="muted">Source: UK Parliament Members API</small>
-          <a id="mpParliamentLink" href="https://members.parliament.uk" target="_blank" rel="noopener" style="font-size:0.8rem; font-weight:600;">
-            Parliament Profile &nearr;
-          </a>
+
+        <footer style="margin-top:0.85rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color); display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+          <small class="muted">Source: UK Parliament APIs</small>
+          <a id="mpParliamentLink" href="https://members.parliament.uk" target="_blank" rel="noopener" style="font-size:0.82rem; font-weight:700;">Official Parliament Page &rarr;</a>
         </footer>
       </article>
 
@@ -421,6 +479,8 @@
         renderModelTable(currentSeat, modelParam);
         cachedSeatObj = currentSeat;
       renderRangeChart(currentSeat, modelParam);
+      updateTacticalMetrics(currentSeat, modelParam);
+      initMpTabs(mpInfo);
       renderConstituencyFanChart();
       } else {
         document.getElementById('profileMapGrid').style.display = 'none';
@@ -717,10 +777,158 @@
       });
     }
 
+    
+    function updateTacticalMetrics(seat, modelKey) {
+      if (!seat || !seat.models) return;
+      const activeMod = seat.models[modelKey] || seat.models.COMBO;
+      if (!activeMod || !activeMod.shares) return;
+      const ranked = Object.entries(activeMod.shares).sort((a, b) => b[1] - a[1]);
+      if (ranked.length < 2) return;
+      const p1 = ranked[0], p2 = ranked[1];
+      const swingReq = Math.max(0, (p1[1] - p2[1]) / 2).toFixed(1);
+      const swingEl = document.getElementById('swingNeededText');
+      if (swingEl) {
+        swingEl.textContent = `${PARTY_NAMES[p2[0]] || p2[0]} needs +${swingReq}% swing from ${PARTY_NAMES[p1[0]] || p1[0]}`;
+      }
+      const splitEl = document.getElementById('voteSplitText');
+      if (splitEl) {
+        const rightCombined = Number(((activeMod.shares.CON || 0) + (activeMod.shares.REF || 0)).toFixed(1));
+        const progCombined = Number(((activeMod.shares.LAB || 0) + (activeMod.shares.LD || 0) + (activeMod.shares.GRN || 0)).toFixed(1));
+        if (p1[1] < 36.0) {
+          splitEl.textContent = `Plurality win on ${p1[1]}% (CON+REF: ${rightCombined}%, LAB+LD+GRN: ${progCombined}%)`;
+        } else {
+          splitEl.textContent = `Clear lead on ${p1[1]}% (CON+REF: ${rightCombined}%, LAB+LD+GRN: ${progCombined}%)`;
+        }
+      }
+    }
+
+    let activeMemberId = null;
+    let mpContactLoaded = false;
+    let mpActivityLoaded = false;
+
+    function initMpTabs(mpInfo) {
+      if (mpInfo) {
+        if (mpInfo.member_id) activeMemberId = String(mpInfo.member_id);
+        else if (mpInfo.parliament_url) {
+          const m = String(mpInfo.parliament_url).match(/\/member\/(\d+)/i);
+          if (m) activeMemberId = m[1];
+        }
+      }
+
+      document.querySelectorAll('.mp-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.mpTab;
+          document.querySelectorAll('.mp-tab-btn').forEach(b => {
+            const isAct = b.dataset.mpTab === target;
+            b.style.background = isAct ? '#0284c7' : '#f1f5f9';
+            b.style.color = isAct ? '#ffffff' : '#0f172a';
+            b.style.borderColor = isAct ? '#0284c7' : '#cbd5e1';
+          });
+          document.getElementById('mpTabProfile').style.display = target === 'profile' ? 'block' : 'none';
+          document.getElementById('mpTabContact').style.display = target === 'contact' ? 'block' : 'none';
+          document.getElementById('mpTabActivity').style.display = target === 'activity' ? 'block' : 'none';
+
+          if (target === 'contact' && !mpContactLoaded) loadMpContact();
+          if (target === 'activity' && !mpActivityLoaded) loadMpActivity();
+        });
+      });
+    }
+
+    async function loadMpContact() {
+      mpContactLoaded = true;
+      const box = document.getElementById('mpTabContact');
+      if (!activeMemberId) {
+        box.innerHTML = '<p class="muted" style="margin:0;">Official Parliament member ID unavailable for this constituency.</p>';
+        return;
+      }
+      box.innerHTML = '<p class="muted" style="margin:0;">Fetching official office details from UK Parliament...</p>';
+      try {
+        const res = await fetch(`https://members-api.parliament.uk/api/Members/${encodeURIComponent(activeMemberId)}/Contact`);
+        const data = await res.json();
+        const items = data.value || [];
+        if (!items.length) {
+          box.innerHTML = `<p class="muted" style="margin:0;">No public office addresses listed. Visit the <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/contact`)}" target="_blank" rel="noopener">Parliament Contact Page</a>.</p>`;
+          return;
+        }
+        box.innerHTML = items.map(c => {
+          const addr = [c.line1, c.line2, c.line3, c.line4, c.line5, c.postcode].filter(Boolean).join(', ');
+          const emailHtml = c.email ? `<div><strong>Email:</strong> <a href="mailto:${c.email}">${c.email}</a></div>` : '';
+          const phoneHtml = c.phone ? `<div><strong>Phone:</strong> <a href="tel:${c.phone.replace(/\s+/g, '')}">${c.phone}</a></div>` : '';
+          const addrHtml = addr ? `<div><strong>Address:</strong> ${addr}</div>` : '';
+          return `<div style="padding:0.45rem 0.6rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:0.4rem; margin-bottom:0.45rem;">
+            <strong style="color:#0284c7; display:block; margin-bottom:0.15rem;">${c.type || 'Office'}</strong>
+            ${emailHtml}${phoneHtml}${addrHtml}
+          </div>`;
+        }).join('');
+      } catch (e) {
+        box.innerHTML = `<p class="muted" style="margin:0;">Unable to load contact details directly. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/contact`)}" target="_blank" rel="noopener">View on Parliament.uk &rarr;</a></p>`;
+      }
+    }
+
+    async function loadMpActivity() {
+      mpActivityLoaded = true;
+      const box = document.getElementById('mpTabActivity');
+      if (!activeMemberId) {
+        box.innerHTML = '<p class="muted" style="margin:0;">Official Parliament member ID unavailable for this constituency.</p>';
+        return;
+      }
+      box.innerHTML = '<p class="muted" style="margin:0;">Loading latest 5 spoken contributions &amp; 5 Commons votes...</p>';
+      try {
+        const [speechRes, voteRes] = await Promise.all([
+          fetch(`https://hansard-api.parliament.uk/search/contributions/Spoken.json?memberId=${encodeURIComponent(activeMemberId)}&take=5`).then(r => r.ok ? r.json() : { Results: [] }).catch(() => ({ Results: [] })),
+          fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${encodeURIComponent(activeMemberId)}&queryParameters.take=5`).then(r => r.ok ? r.json() : []).catch(() => [])
+        ]);
+
+        const speeches = (speechRes.Results || []).slice(0, 5);
+        const votes = (Array.isArray(voteRes) ? voteRes : []).slice(0, 5);
+
+        const speechHtml = speeches.length
+          ? `<ul style="margin:0.25rem 0 0.65rem 1.1rem; padding:0;">` + speeches.map(s => {
+              const title = s.DebateSection || s.Title || 'Commons Debate';
+              const dt = s.SittingDate ? new Date(s.SittingDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+              const extId = s.ContributionExtId || '';
+              const dateIso = s.SittingDate ? String(s.SittingDate).slice(0, 10) : '';
+              const href = extId && dateIso
+                ? withUtm(`https://hansard.parliament.uk/commons/${dateIso}/debates/${extId}/debate`)
+                : withUtm(`https://members.parliament.uk/member/${activeMemberId}/contributions`);
+              return `<li style="margin-bottom:0.28rem;"><a href="${href}" target="_blank" rel="noopener" style="font-weight:600;">${title}</a> <span class="muted">(${dt})</span></li>`;
+            }).join('') + `</ul>`
+          : `<p class="muted" style="margin:0.2rem 0 0.6rem 0;">No recent spoken contributions found. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/contributions`)}" target="_blank" rel="noopener">View Hansard record &rarr;</a></p>`;
+
+        const voteHtml = votes.length
+          ? `<ul style="margin:0.25rem 0 0 1.1rem; padding:0;">` + votes.map(v => {
+              const divObj = v.PublishedDivision || {};
+              const divId = divObj.DivisionId || '';
+              const title = divObj.Title || 'Commons Division';
+              const dt = divObj.Date ? new Date(divObj.Date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+              const votedAye = Boolean(v.MemberVotedAye);
+              const badgeStyle = votedAye
+                ? 'background:#059669; color:#fff;'
+                : 'background:#dc2626; color:#fff;';
+              const href = divId
+                ? withUtm(`https://votes.parliament.uk/votes/commons/division/${divId}`)
+                : withUtm(`https://members.parliament.uk/member/${activeMemberId}/voting`);
+              return `<li style="margin-bottom:0.28rem;">
+                <span style="${badgeStyle} font-size:0.68rem; font-weight:800; padding:0.08rem 0.35rem; border-radius:0.25rem; margin-right:0.3rem;">${votedAye ? 'AYE' : 'NO'}</span>
+                <a href="${href}" target="_blank" rel="noopener" style="font-weight:600;">${title}</a> <span class="muted">(${dt})</span>
+              </li>`;
+            }).join('') + `</ul>`
+          : `<p class="muted" style="margin:0.2rem 0 0 0;">No recent division votes recorded. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/voting`)}" target="_blank" rel="noopener">View voting record &rarr;</a></p>`;
+
+        box.innerHTML = `
+          <div><strong style="color:#0f172a; font-size:0.78rem; text-transform:uppercase;">Latest 5 Spoken Contributions (Hansard)</strong>${speechHtml}</div>
+          <div><strong style="color:#0f172a; font-size:0.78rem; text-transform:uppercase;">Latest 5 Commons Votes</strong>${voteHtml}</div>
+        `;
+      } catch (e) {
+        box.innerHTML = `<p class="muted" style="margin:0;">Unable to load live Hansard/Votes feed. <a href="${withUtm(`https://members.parliament.uk/member/${activeMemberId}/career`)}" target="_blank" rel="noopener">View full Parliament activity &rarr;</a></p>`;
+      }
+    }
+
     function renderRangeChart(seat, modelKey) {
       const ctx = document.getElementById('rangeChart').getContext('2d');
       if (rangeChart) rangeChart.destroy();
 
+      updateTacticalMetrics(seat, modelKey);
       const activeParties = Object.keys(PARTY_NAMES)
         .filter(p => (seat.baseline_2024[p] || 0) > 0.5 || (seat.models[modelKey].shares[p] || 0) > 0.5)
         .sort((a, b) => (seat.models[modelKey].shares[b] || 0) - (seat.models[modelKey].shares[a] || 0));

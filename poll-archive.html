@@ -18,6 +18,46 @@
   <meta name="twitter:image" content="https://pollingdata.uk/og-default.svg" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
   <link rel="stylesheet" href="/parties.css" />
+
+  <script>
+    window.withUtm = function(rawUrl, campaignOverride) {
+      if (!rawUrl || typeof rawUrl !== 'string') return rawUrl;
+      if (!/^https?:\/\//i.test(rawUrl) || rawUrl.includes('pollingdata.uk')) return rawUrl;
+      try {
+        const u = new URL(rawUrl);
+        const p = window.location.pathname;
+        const pageCamp = campaignOverride || (
+          p === '/' ? 'home'
+          : p.startsWith('/simulator') ? 'simulator'
+          : p.startsWith('/maps') ? 'maps'
+          : p.startsWith('/constituency/') ? 'constituency'
+          : p.startsWith('/voter-breakdown') ? 'voter_breakdown'
+          : p.startsWith('/poll-archive') ? 'poll_archive'
+          : 'site'
+        );
+        u.searchParams.set('utm_source', 'pollingdatauk');
+        u.searchParams.set('utm_medium', 'link');
+        u.searchParams.set('utm_campaign', pageCamp);
+        return u.toString();
+      } catch (e) {
+        return rawUrl;
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const applyUtmToDom = function() {
+        document.querySelectorAll('a[href^="http"]').forEach(function(a) {
+          if (!a.href.includes('pollingdata.uk') && !a.href.includes('utm_source=pollingdatauk')) {
+            a.href = window.withUtm(a.href);
+          }
+        });
+      };
+      applyUtmToDom();
+      const obs = new MutationObserver(applyUtmToDom);
+      obs.observe(document.body, { childList: true, subtree: true });
+    });
+  </script>
+
 </head>
 <body>
   <header class="site-header">

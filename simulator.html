@@ -119,6 +119,46 @@
       color: #ffffff !important;
     }
   </style>
+
+  <script>
+    window.withUtm = function(rawUrl, campaignOverride) {
+      if (!rawUrl || typeof rawUrl !== 'string') return rawUrl;
+      if (!/^https?:\/\//i.test(rawUrl) || rawUrl.includes('pollingdata.uk')) return rawUrl;
+      try {
+        const u = new URL(rawUrl);
+        const p = window.location.pathname;
+        const pageCamp = campaignOverride || (
+          p === '/' ? 'home'
+          : p.startsWith('/simulator') ? 'simulator'
+          : p.startsWith('/maps') ? 'maps'
+          : p.startsWith('/constituency/') ? 'constituency'
+          : p.startsWith('/voter-breakdown') ? 'voter_breakdown'
+          : p.startsWith('/poll-archive') ? 'poll_archive'
+          : 'site'
+        );
+        u.searchParams.set('utm_source', 'pollingdatauk');
+        u.searchParams.set('utm_medium', 'link');
+        u.searchParams.set('utm_campaign', pageCamp);
+        return u.toString();
+      } catch (e) {
+        return rawUrl;
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const applyUtmToDom = function() {
+        document.querySelectorAll('a[href^="http"]').forEach(function(a) {
+          if (!a.href.includes('pollingdata.uk') && !a.href.includes('utm_source=pollingdatauk')) {
+            a.href = window.withUtm(a.href);
+          }
+        });
+      };
+      applyUtmToDom();
+      const obs = new MutationObserver(applyUtmToDom);
+      obs.observe(document.body, { childList: true, subtree: true });
+    });
+  </script>
+
 </head>
 <body>
   <header class="site-header">
@@ -184,8 +224,8 @@
 
       <div id="constSubControl" class="hidden" style="margin-top:0.85rem; max-width:440px;">
         <label for="simSeatSearch" style="font-size:0.82rem; font-weight:700;">Choose Constituency to Simulate</label>
-        <input id="simSeatSearch" type="search" autocomplete="off" placeholder="Type seat name (e.g., Worsley and Eccles, Richmond Park)..." style="margin-bottom:0;" />
-        <div id="simSeatDropdown" class="predictive-menu hidden"></div>
+        <div class="search-anchor-wrap" style="position:relative; width:100%;"><input id="simSeatSearch" type="search" autocomplete="off" placeholder="Type seat name (e.g., Worsley and Eccles, Richmond Park)..." style="margin-bottom:0;" />
+        <div id="simSeatDropdown" class="predictive-menu hidden"></div></div>
       </div>
     </article>
 
