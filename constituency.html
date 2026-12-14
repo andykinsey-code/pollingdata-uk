@@ -809,7 +809,7 @@
 
     function initMpTabs(mpInfo) {
       if (mpInfo) {
-        if (mpInfo.member_id) activeMemberId = String(mpInfo.member_id);
+        if (mpInfo.mp_id || mpInfo.member_id) activeMemberId = String(mpInfo.mp_id || mpInfo.member_id);
         else if (mpInfo.parliament_url) {
           const m = String(mpInfo.parliament_url).match(/\/member\/(\d+)/i);
           if (m) activeMemberId = m[1];

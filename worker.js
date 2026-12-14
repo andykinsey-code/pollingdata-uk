@@ -3,34 +3,53 @@ async function fetchSingleMpBundle(memberId) {
   const id = String(memberId).replace(/[^0-9]/g, '');
   if (!id) return null;
 
-  const headers = { 'User-Agent': 'PollingData.uk/1.0 (+https://pollingdata.uk)', 'Accept': 'application/json' };
+  const headers = {
+    'User-Agent': 'Mozilla/5.0 (compatible; PollingDataUK/1.0)',
+    'Accept': 'application/json'
+  };
+
   const [contactRes, speechRes, voteRes] = await Promise.all([
-    fetch(`https://members-api.parliament.uk/api/Members/${id}/Contact`, { headers }).then(r => r.ok ? r.json() : { value: [] }).catch(() => ({ value: [] })),
-    fetch(`https://hansard-api.parliament.uk/search/contributions/Spoken.json?memberId=${id}&take=5`, { headers }).then(r => r.ok ? r.json() : { Results: [] }).catch(() => ({ Results: [] })),
-    fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${id}&queryParameters.take=5`, { headers }).then(r => r.ok ? r.json() : []).catch(() => [])
+    fetch(`https://members-api.parliament.uk/api/Members/${id}/Contact`, { headers })
+      .then(r => r.ok ? r.json() : null)
+      .catch(() => null),
+    fetch(`https://hansard-api.parliament.uk/search/contributions/Spoken.json?memberId=${id}&take=5`, { headers })
+      .then(r => r.ok ? r.json() : null)
+      .catch(() => null),
+    fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${id}&queryParameters.take=5`, { headers })
+      .then(r => r.ok ? r.json() : null)
+      .catch(() => null)
   ]);
 
-  const contacts = (contactRes.value || []).map(c => {
-    const rawLines = [c.line1, c.line2, c.line3, c.line4, c.line5].filter(Boolean);
-    const urlLine = rawLines.find(l => /^https?:\/\//i.test(String(l).trim()));
-    const addressLines = rawLines.filter(l => !/^https?:\/\//i.test(String(l).trim()));
-    if (c.postcode) addressLines.push(c.postcode);
+  const rawContacts = (contactRes && Array.isArray(contactRes.value)) ? contactRes.value : [];
+  const contacts = rawContacts.map(c => {
+    const rawLines = [c.line1, c.line2, c.line3, c.line4, c.line5].filter(Boolean).map(l => String(l).trim());
+    const urlLine = rawLines.find(l => /^(https?:\/\/|www\.)/i.test(l));
+    let site = c.website ? String(c.website).trim() : (c.isWebAddress && rawLines[0] ? rawLines[0] : (urlLine || ''));
+    if (site && !/^https?:\/\//i.test(site)) {
+      site = 'https://' + site;
+    }
+    const addressLines = c.isWebAddress
+      ? []
+      : rawLines.filter(l => !/^(https?:\/\/|www\.)/i.test(l));
+    if (c.postcode && !c.isWebAddress) addressLines.push(String(c.postcode).trim());
     return {
       type: c.type || 'Office',
       email: c.email || '',
       phone: c.phone || '',
-      website: urlLine ? String(urlLine).trim() : '',
+      website: site,
       address: addressLines.join(', ')
     };
   });
 
-  const speeches = (speechRes.Results || []).slice(0, 5).map(s => ({
-    title: s.DebateSection || s.Title || 'Commons Debate',
+  const rawSpeeches = (speechRes && Array.isArray(speechRes.Results)) ? speechRes.Results : [];
+  const speeches = rawSpeeches.slice(0, 5).map(s => ({
+    title: s.DebateSection || s.Title || (s.ContributionText ? String(s.ContributionText).slice(0, 90) + '…' : 'Commons Debate'),
     date: s.SittingDate ? String(s.SittingDate).slice(0, 10) : '',
     extId: s.ContributionExtId || ''
   }));
 
-  const votes = (Array.isArray(voteRes) ? voteRes : []).slice(0, 5).map(v => {
+  const rawVotes = Array.isArray(voteRes) ? voteRes : [];
+  const votes = rawVotes.slice(0, 5).map(v => {
     const d = v.PublishedDivision || {};
     return {
       divisionId: d.DivisionId || '',
@@ -60,7 +79,7 @@ async function refreshMpShard(env, scheduledTime, explicitShard = null) {
   const seen = new Set();
   for (const mp of records) {
     if (!mp) continue;
-    let mid = mp.member_id ? String(mp.member_id) : '';
+    let mid = (mp.mp_id || mp.member_id) ? String(mp.mp_id || mp.member_id) : '';
     if (!mid && mp.parliament_url) {
       const match = String(mp.parliament_url).match(/\/member\/(\d+)/i);
       if (match) mid = match[1];
@@ -80,7 +99,7 @@ async function refreshMpShard(env, scheduledTime, explicitShard = null) {
     const batch = shard.slice(i, i + 5);
     await Promise.all(batch.map(async (mid) => {
       const bundle = await fetchSingleMpBundle(mid);
-      if (bundle) {
+      if (bundle && (bundle.contacts.length || bundle.speeches.length || bundle.votes.length)) {
         await env.MP_CACHE.put(`mp:${mid}`, JSON.stringify(bundle), { expirationTtl: 172800 });
       }
     }));
@@ -234,7 +253,7 @@ ${summaryLine}
       }
       const fresh = await fetchSingleMpBundle(mid);
       const bodyStr = JSON.stringify(fresh || { memberId: mid, contacts: [], speeches: [], votes: [] });
-      if (env.MP_CACHE && fresh && ctx && typeof ctx.waitUntil === "function") {
+      if (env.MP_CACHE && fresh && (fresh.contacts.length || fresh.speeches.length || fresh.votes.length) && ctx && typeof ctx.waitUntil === "function") {
         ctx.waitUntil(env.MP_CACHE.put(`mp:${mid}`, bodyStr, { expirationTtl: 172800 }));
       }
       return new Response(bodyStr, {
