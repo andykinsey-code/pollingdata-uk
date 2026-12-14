@@ -209,3 +209,128 @@ dialog article footer {
   background-color: #ffffff;
   box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
 }
+
+
+/* Clickable Pill Navigation */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+}
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.34rem 0.78rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: all 0.15s ease;
+}
+.site-nav a:hover {
+  background: rgba(56, 189, 248, 0.22);
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+.site-nav a[aria-current="page"] {
+  background: #0284c7;
+  border-color: #38bdf8;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35);
+}
+
+/* Sub-group Quick Filter Pills */
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+.filter-pill-btn {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--pico-muted-border-color);
+  background: var(--pico-card-background-color);
+  color: var(--pico-color);
+  margin: 0;
+  width: auto;
+}
+.filter-pill-btn:hover {
+  border-color: #0284c7;
+  color: #0284c7;
+}
+.filter-pill-btn.active {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+}
+
+/* Hosted Pollster Logos Strip & CC BY 4.0 Footer */
+.pollster-strip {
+  margin-top: 2.25rem;
+  padding: 1.25rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.65rem;
+  text-align: center;
+}
+.pollster-strip-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  margin-bottom: 0.85rem;
+  display: block;
+}
+.pollster-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+.pollster-logo-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 7px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.pollster-logo-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.1);
+}
+.pollster-logo-link img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+.site-footer {
+  margin-top: 1.5rem;
+  padding: 2rem 0 2.5rem 0;
+  background: #0f172a;
+  color: #94a3b8;
+  font-size: 0.84rem;
+}
+.site-footer a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+.site-footer a:hover {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+}

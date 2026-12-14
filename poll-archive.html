@@ -7,12 +7,15 @@
   <meta name="description" content="Complete auditable archive of British Polling Council (BPC) voting intention surveys used in PollingData.uk projections, with sample sizes, model weights, and source links." />
   <link rel="canonical" href="https://pollingdata.uk/poll-archive" />
   <link rel="icon" type="image/svg+xml" sizes="any" href="https://pollingdata.uk/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='10' y='34' width='9' height='18' rx='2' fill='%23dc2626'/%3E%3Crect x='23' y='24' width='9' height='28' rx='2' fill='%231d4ed8'/%3E%3Crect x='36' y='16' width='9' height='36' rx='2' fill='%2306b6d4'/%3E%3Crect x='49' y='28' width='9' height='24' rx='2' fill='%23f59e0b'/%3E%3Ccircle cx='52' cy='14' r='5' fill='%2338bdf8'/%3E%3C/svg%3E" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PollingData.uk" />
   <meta property="og:title" content="UK Public Poll Archive &amp; Source Directory | PollingData.uk" />
   <meta property="og:description" content="Browse every British Polling Council survey used to power PollingData.uk seat projections, complete with sample sizes, weights, and source links." />
   <meta property="og:url" content="https://pollingdata.uk/poll-archive" />
   <meta property="og:image" content="https://pollingdata.uk/og-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://pollingdata.uk/og-default.svg" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
   <link rel="stylesheet" href="/parties.css" />
 </head>
@@ -24,12 +27,10 @@
           <h1>PollingData<span>.uk</span></h1>
         </a>
         <p class="subtitle">UK Constituency Polling Projections, Multi-Model Ranges &amp; Electoral Archive (1964–Present)</p>
-        <nav aria-label="Primary Navigation" style="margin-top:0.55rem;">
-          <ul style="gap:1rem; font-size:0.84rem; font-weight:600;">
-            <li><a href="/" style="color:#cbd5e1;">Overview &amp; 650 Seats</a></li>
-            <li><a href="/voter-breakdown" style="color:#cbd5e1;">Voter Breakdown</a></li>
-            <li><a href="/poll-archive" style="color:#38bdf8; text-decoration:underline;">Poll Archive</a></li>
-          </ul>
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="/">National Overview</a>
+          <a href="/voter-breakdown">Voter Breakdown</a>
+          <a href="/poll-archive" aria-current="page">Poll Archive</a>
         </nav>
       </div>
       <div class="header-controls">
@@ -85,6 +86,54 @@
       </div>
     </article>
   </main>
+
+  <section class="container" aria-label="Tracked British Polling Council Pollsters">
+    <div class="pollster-strip">
+      <span class="pollster-strip-title">Aggregating Public Voting Intention Surveys From British Polling Council (BPC) Members</span>
+      <div class="pollster-logos">
+        <a href="/poll-archive" class="pollster-logo-link" title="View YouGov polls in archive"><img src="/images/pollsters/yougov.svg" alt="YouGov" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Opinium polls in archive"><img src="/images/pollsters/opinium.svg" alt="Opinium" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View More in Common polls in archive"><img src="/images/pollsters/more-in-common.svg" alt="More in Common" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Savanta polls in archive"><img src="/images/pollsters/savanta.svg" alt="Savanta" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Survation polls in archive"><img src="/images/pollsters/survation.svg" alt="Survation" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Ipsos UK polls in archive"><img src="/images/pollsters/ipsos.svg" alt="Ipsos UK" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View BMG Research polls in archive"><img src="/images/pollsters/bmg.svg" alt="BMG Research" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Focaldata polls in archive"><img src="/images/pollsters/focaldata.svg" alt="Focaldata" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Techne UK polls in archive"><img src="/images/pollsters/techne.svg" alt="Techne UK" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Find Out Now polls in archive"><img src="/images/pollsters/find-out-now.svg" alt="Find Out Now" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View Deltapoll polls in archive"><img src="/images/pollsters/deltapoll.svg" alt="Deltapoll" loading="lazy" /></a>
+        <a href="/poll-archive" class="pollster-logo-link" title="View JL Partners polls in archive"><img src="/images/pollsters/jl-partners.svg" alt="JL Partners" loading="lazy" /></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#ffffff; font-size:1.05rem;">PollingData<span style="color:#38bdf8;">.uk</span></strong>
+          <p style="margin-top:0.4rem; line-height:1.5;">
+            Independent UK constituency polling projections across all 650 Westminster seats, demographic crosstabs, and General Election results (1964–present).
+          </p>
+        </div>
+        <div>
+          <strong style="color:#ffffff; display:block; margin-bottom:0.4rem;">Explore</strong>
+          <ul style="list-style:none; padding:0; margin:0; line-height:1.8;">
+            <li><a href="/">National Overview &amp; 650 Seats</a></li>
+            <li><a href="/voter-breakdown">Voter Breakdown (Gender, Age &amp; Past Vote)</a></li>
+            <li><a href="/poll-archive">Full BPC Poll Archive &amp; Weights</a></li>
+            <li><a href="/llms.txt">AI &amp; Researcher Summary (/llms.txt)</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:#ffffff; display:block; margin-bottom:0.4rem;">Open License &amp; Attribution (CC BY 4.0)</strong>
+          <p style="margin:0; line-height:1.5;">
+            Original projections, seat models, and commentary by <strong>PollingData.uk</strong> are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> — free to share and adapt with attribution to <em>PollingData.uk</em>. Underlying poll figures remain the property of their respective BPC polling organisations; historical election results derive from UK Parliament records (Open Parliament Licence).
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
 
   <script>
     let allPolls = [];
