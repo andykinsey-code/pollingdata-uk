@@ -18,6 +18,12 @@ DEMO_ELASTICITY = {
     'GRN': 0.12, 'SNP': 0.01, 'PC': 0.02, 'OTH': 0.0
 }
 
+MODEL_UNCERTAINTY = {
+    'UNS': 3.2,
+    'RPS': 2.6,
+    'DEM': 2.2
+}
+
 def safe_float(val, default=0.0):
     try:
         v = float(val)
@@ -81,6 +87,19 @@ def generate_projections(baseline_df, current_avg):
             for p in PARTIES
         }
 
+        ranges = {'UNS': {}, 'RPS': {}, 'DEM': {}, 'COMBO': {}}
+        for p in PARTIES:
+            vals = [models['UNS'][p], models['RPS'][p], models['DEM'][p]]
+            c_low = max(0.0, round(min(vals) - 1.5, 1))
+            c_high = min(100.0, round(max(vals) + 1.5, 1))
+            ranges['COMBO'][p] = [c_low, c_high]
+
+            for m in ['UNS', 'RPS', 'DEM']:
+                band = MODEL_UNCERTAINTY[m] if models[m][p] > 0.5 else 0.5
+                m_low = max(0.0, round(models[m][p] - band, 1))
+                m_high = min(100.0, round(models[m][p] + band, 1))
+                ranges[m][p] = [m_low, m_high]
+
         winners = {m: max(models[m], key=models[m].get) for m in ['UNS', 'RPS', 'DEM']}
         winners['COMBO'] = max(combo, key=combo.get)
 
@@ -97,9 +116,9 @@ def generate_projections(baseline_df, current_avg):
         is_split = len({winners['UNS'], winners['RPS'], winners['DEM']}) > 1
 
         if proj_w == incumbent:
-            blurb = f"{incumbent} is projected to hold {name} with {sorted_c[0][1]}%, ahead of {sorted_c[1][0]} ({sorted_c[1][1]}%) by {margin} pts."
+            blurb = f"{incumbent} is projected to hold {name} with {sorted_c[0][1]}% (range {ranges['COMBO'][proj_w][0]}–{ranges['COMBO'][proj_w][1]}%), ahead of {sorted_c[1][0]} ({sorted_c[1][1]}%) by {margin} pts."
         else:
-            blurb = f"{proj_w} is projected to gain {name} from {incumbent} with {sorted_c[0][1]}% vs {sorted_c[1][0]} on {sorted_c[1][1]}% (+{margin} pts)."
+            blurb = f"{proj_w} is projected to gain {name} from {incumbent} with {sorted_c[0][1]}% (range {ranges['COMBO'][proj_w][0]}–{ranges['COMBO'][proj_w][1]}%) vs {sorted_c[1][0]} on {sorted_c[1][1]}%."
         
         if is_split:
             blurb += f" Battleground alert: models diverge (UNS: {winners['UNS']}, RPS: {winners['RPS']}, DEM: {winners['DEM']})."
@@ -115,10 +134,10 @@ def generate_projections(baseline_df, current_avg):
             "baseline_2024": baseline_shares,
             "is_tossup": is_split,
             "models": {
-                "UNS": {"winner": winners['UNS'], "shares": models['UNS']},
-                "RPS": {"winner": winners['RPS'], "shares": models['RPS']},
-                "DEM": {"winner": winners['DEM'], "shares": models['DEM']},
-                "COMBO": {"winner": winners['COMBO'], "shares": combo}
+                "UNS": {"winner": winners['UNS'], "shares": models['UNS'], "ranges": ranges['UNS']},
+                "RPS": {"winner": winners['RPS'], "shares": models['RPS'], "ranges": ranges['RPS']},
+                "DEM": {"winner": winners['DEM'], "shares": models['DEM'], "ranges": ranges['DEM']},
+                "COMBO": {"winner": winners['COMBO'], "shares": combo, "ranges": ranges['COMBO']}
             },
             "commentary": blurb
         })
