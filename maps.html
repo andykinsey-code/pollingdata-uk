@@ -466,14 +466,17 @@
 
         if (matchedCount >= 550) {
           const minQ = Math.min(...qs);
+          const maxQ = Math.max(...qs);
+          const minR = Math.min(...rs);
           const maxR = Math.max(...rs);
           seats.forEach(s => {
             const q = typeof s._rawQ === 'number' ? s._rawQ : minQ;
             const r = typeof s._rawR === 'number' ? s._rawR : maxR;
-            // Convert axial/odd-r HexJSON coordinates (north = higher r) into SVG grid coordinates
-            s.hexCol = q - minQ + 2;
-            s.hexRow = (maxR - r) + 1;
+            s.hexCol = (q - minQ);
+            s.hexRow = (maxR - r);
+            s.oddRowShift = (Math.abs(r) % 2 === 1) ? 0.5 : 0;
           });
+          window._hexGridBounds = { cols: (maxQ - minQ) + 3, rows: (maxR - minR) + 3 };
           return;
         }
       }
@@ -563,6 +566,7 @@
             document.getElementById('mapPanelTitle').textContent = 'Geographic Westminster Boundary Map';
             document.getElementById('mapInteractionHint').textContent = 'Zoom & pan map • Click any constituency';
             renderGeoMap();
+            setTimeout(() => { if (geoMapInstance) geoMapInstance.resize(); }, 20);
           }
         });
       });
@@ -684,6 +688,7 @@
 
       if (mapType === 'HEX') renderHexMap();
       else renderGeoMap();
+            setTimeout(() => { if (geoMapInstance) geoMapInstance.resize(); }, 20);
 
       renderMatchingTable(matched);
     }
@@ -726,9 +731,18 @@
       const layer = document.getElementById('layerSelect').value;
       const tooltip = document.getElementById('mapTooltip');
 
-      const r = 9.2;
-      const dx = r * 1.76;
-      const dy = r * 1.52;
+      const r = 10.2;
+      const dx = r * Math.sqrt(3);
+      const dy = r * 1.5;
+
+      const bounds = window._hexGridBounds || { cols: 42, rows: 58 };
+      const totalW = Math.ceil((bounds.cols + 2) * dx);
+      const totalH = Math.ceil((bounds.rows + 2) * dy);
+      if (!window._hexInitializedViewBox) {
+        hexViewBox = { x: 0, y: 0, w: totalW, h: totalH };
+        svg.setAttribute('viewBox', `0 0 ${totalW} ${totalH}`);
+        window._hexInitializedViewBox = true;
+      }
 
       const hexPoints = (cx, cy) => {
         const pts = [];
@@ -740,8 +754,9 @@
       };
 
       svg.innerHTML = seatsData.map(s => {
-        const cx = 60 + s.hexCol * dx + (s.hexRow % 2 !== 0 ? dx / 2 : 0);
-        const cy = 55 + s.hexRow * dy;
+        const shift = typeof s.oddRowShift === 'number' ? s.oddRowShift : (s.hexRow % 2 !== 0 ? 0.5 : 0);
+        const cx = dx * 1.5 + (s.hexCol + shift) * dx;
+        const cy = dy * 1.5 + s.hexRow * dy;
         const fill = getSeatFillColor(s, s._comp, layer);
         const cls = `hex-cell${s._matched ? '' : ' dimmed'}${s.id === selectedSeatId ? ' selected' : ''}`;
         return `<polygon class="${cls}" data-id="${s.id}" points="${hexPoints(cx, cy)}" fill="${fill}" />`;
@@ -805,7 +820,8 @@
             sources: {
               carto: {
                 type: 'raster',
-                tiles: ['https://basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png'],
+                tiles: ['https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png'],
+                attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
                 tileSize: 256
               },
               seats: { type: 'geojson', data: geoJsonData }
