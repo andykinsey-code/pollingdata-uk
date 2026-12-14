@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:09 UTC",
+  "updated_at": "2026-12-14 14:07 UTC",
   "total_constituencies": 650,
   "latest_poll": {
     "pollster": "Opinium",
@@ -81,7 +81,10 @@
       "GRN": 10.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 5.0
+      "OTH": 5.0,
+      "model_weight_pct": 9.03,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Find Out Now",
@@ -94,7 +97,10 @@
       "GRN": 12.0,
       "SNP": 3.0,
       "PC": 2.0,
-      "OTH": 6.0
+      "OTH": 6.0,
+      "model_weight_pct": 10.94,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Survation",
@@ -107,7 +113,10 @@
       "GRN": 8.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 5.0
+      "OTH": 5.0,
+      "model_weight_pct": 8.3,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Ipsos",
@@ -120,7 +129,10 @@
       "GRN": 10.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 0.0
+      "OTH": 0.0,
+      "model_weight_pct": 6.38,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "YouGov",
@@ -133,7 +145,10 @@
       "GRN": 10.0,
       "SNP": 3.0,
       "PC": 2.0,
-      "OTH": 1.0
+      "OTH": 1.0,
+      "model_weight_pct": 7.08,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Freshwater Strategy",
@@ -146,7 +161,10 @@
       "GRN": 12.0,
       "SNP": 2.0,
       "PC": 0.0,
-      "OTH": 5.0
+      "OTH": 5.0,
+      "model_weight_pct": 5.39,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Find Out Now",
@@ -159,7 +177,10 @@
       "GRN": 11.0,
       "SNP": 3.0,
       "PC": 2.0,
-      "OTH": 5.0
+      "OTH": 5.0,
+      "model_weight_pct": 6.15,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "More in Common",
@@ -172,7 +193,10 @@
       "GRN": 8.0,
       "SNP": 2.0,
       "PC": 1.0,
-      "OTH": 1.0
+      "OTH": 1.0,
+      "model_weight_pct": 5.03,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "YouGov",
@@ -185,7 +209,10 @@
       "GRN": 10.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 2.0
+      "OTH": 2.0,
+      "model_weight_pct": 4.68,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Deltapoll",
@@ -198,7 +225,10 @@
       "GRN": 8.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 3.0
+      "OTH": 3.0,
+      "model_weight_pct": 4.04,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Survation",
@@ -211,7 +241,10 @@
       "GRN": 8.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 4.0
+      "OTH": 4.0,
+      "model_weight_pct": 3.58,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Find Out Now",
@@ -224,7 +257,10 @@
       "GRN": 12.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 7.0
+      "OTH": 7.0,
+      "model_weight_pct": 3.85,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "BMG Research",
@@ -237,7 +273,10 @@
       "GRN": 9.0,
       "SNP": 2.0,
       "PC": 1.0,
-      "OTH": 2.0
+      "OTH": 2.0,
+      "model_weight_pct": 2.51,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "YouGov",
@@ -250,7 +289,10 @@
       "GRN": 10.0,
       "SNP": 2.0,
       "PC": 1.0,
-      "OTH": 2.0
+      "OTH": 2.0,
+      "model_weight_pct": 2.76,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "More in Common",
@@ -263,7 +305,10 @@
       "GRN": 7.0,
       "SNP": 2.0,
       "PC": 1.0,
-      "OTH": 2.0
+      "OTH": 2.0,
+      "model_weight_pct": 2.64,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Deltapoll",
@@ -276,7 +321,10 @@
       "GRN": 8.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 3.0
+      "OTH": 3.0,
+      "model_weight_pct": 2.07,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Survation",
@@ -289,7 +337,10 @@
       "GRN": 7.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 4.0
+      "OTH": 4.0,
+      "model_weight_pct": 1.73,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Opinium",
@@ -302,7 +353,10 @@
       "GRN": 10.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 5.0
+      "OTH": 5.0,
+      "model_weight_pct": 1.73,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Find Out Now",
@@ -315,7 +369,10 @@
       "GRN": 11.0,
       "SNP": 3.0,
       "PC": 2.0,
-      "OTH": 7.0
+      "OTH": 7.0,
+      "model_weight_pct": 1.86,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "YouGov",
@@ -328,7 +385,10 @@
       "GRN": 9.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 2.0
+      "OTH": 2.0,
+      "model_weight_pct": 1.47,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Deltapoll",
@@ -341,7 +401,10 @@
       "GRN": 8.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 3.0
+      "OTH": 3.0,
+      "model_weight_pct": 1.25,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "More in Common",
@@ -354,7 +417,10 @@
       "GRN": 8.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 1.0
+      "OTH": 1.0,
+      "model_weight_pct": 1.16,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Find Out Now",
@@ -367,7 +433,10 @@
       "GRN": 12.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 7.0
+      "OTH": 7.0,
+      "model_weight_pct": 1.16,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Survation",
@@ -380,7 +449,10 @@
       "GRN": 7.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 4.0
+      "OTH": 4.0,
+      "model_weight_pct": 0.91,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
       "pollster": "Deltapoll",
@@ -393,7 +465,10 @@
       "GRN": 8.0,
       "SNP": 3.0,
       "PC": 1.0,
-      "OTH": 4.0
+      "OTH": 4.0,
+      "model_weight_pct": 0.82,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     }
   ]
 }
