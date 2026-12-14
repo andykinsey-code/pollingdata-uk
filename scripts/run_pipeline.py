@@ -22,8 +22,8 @@ def compute_weighted_average(polls):
         return NAT_2024.copy()
     
     weights = []
-    for idx, p in enumerate(polls[:40]):
-        recency = 0.92 ** idx
+    for idx, p in enumerate(polls[:30]):
+        recency = 0.90 ** idx
         size = np.sqrt(min(p.get('sample_size', 1500), 10000) / 1500.0)
         weights.append(recency * size)
     
@@ -48,7 +48,7 @@ def generate_projections(baseline_df, current_avg):
             # 1. Uniform National Swing (UNS)
             models['UNS'][p] = max(0.0, base + (nat_curr - nat_base))
 
-            # 2. Regional/Proportional Swing (RPS)
+            # 2. Proportional Swing (RPS)
             if nat_curr >= nat_base and nat_base > 0:
                 models['RPS'][p] = base * (nat_curr / nat_base)
             else:
@@ -126,14 +126,19 @@ def main():
     latest_poll = polls[0] if polls else {}
     top_party = max(seat_counts['COMBO'], key=seat_counts['COMBO'].get)
     top_seats = seat_counts['COMBO'][top_party]
-    majority_note = (
-        f"{top_party} is projected to win an overall majority of {top_seats - 325} seats."
-        if top_seats >= 326 else
-        f"Hung Parliament: {top_party} leads on {top_seats} seats, falling {326 - top_seats} short of a majority."
-    )
+    total_seats = sum(seat_counts['COMBO'].values())
+    majority_margin = top_seats - 325
+
+    if majority_margin > 0:
+        majority_note = f"{top_party} is projected to win {top_seats} of {total_seats} seats (an overall majority of {majority_margin})."
+    elif majority_margin == 0:
+        majority_note = f"{top_party} is projected to win {top_seats} of {total_seats} seats (exact tie at 325; 1 short of 326)."
+    else:
+        majority_note = f"Hung Parliament: {top_party} leads on {top_seats} of {total_seats} seats, falling {326 - top_seats} short of a 326 majority."
 
     national_summary = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "total_constituencies": total_seats,
         "latest_poll": latest_poll,
         "polling_average": current_avg,
         "seat_projections": seat_counts,
