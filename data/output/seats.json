@@ -1,1 +1,75 @@
-[{"id":"E14001598","slug":"worsley-and-eccles","name":"Worsley and Eccles","region":"North West","winner_2024":"LAB","baseline_2024":{"LAB":47.7,"CON":13.6,"REF":22.8,"LD":5.1,"GRN":7.5,"SNP":0.0,"PC":0.0,"OTH":3.3},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":47.7,"CON":13.6,"REF":22.8,"LD":5.1,"GRN":7.5,"SNP":0.0,"PC":0.0,"OTH":3.3}},"RPS":{"winner":"LAB","shares":{"LAB":47.7,"CON":13.6,"REF":22.8,"LD":5.1,"GRN":7.5,"SNP":0.0,"PC":0.0,"OTH":3.3}},"DEM":{"winner":"LAB","shares":{"LAB":47.7,"CON":13.6,"REF":22.8,"LD":5.1,"GRN":7.5,"SNP":0.0,"PC":0.0,"OTH":3.3}},"COMBO":{"winner":"LAB","shares":{"LAB":47.7,"CON":13.6,"REF":22.8,"LD":5.1,"GRN":7.5,"SNP":0.0,"PC":0.0,"OTH":3.3}}},"commentary":"Run the GitHub Action to load live polling projections."}]
+[
+  {
+    "id": "E14001598",
+    "slug": "worsley-and-eccles",
+    "name": "Worsley and Eccles",
+    "region": "North West",
+    "winner_2024": "LAB",
+    "baseline_2024": {
+      "LAB": 47.7,
+      "CON": 13.6,
+      "REF": 22.8,
+      "LD": 5.1,
+      "GRN": 7.5,
+      "SNP": 0.0,
+      "PC": 0.0,
+      "OTH": 3.3
+    },
+    "is_tossup": false,
+    "models": {
+      "UNS": {
+        "winner": "LAB",
+        "shares": {
+          "LAB": 43.3,
+          "CON": 11.9,
+          "REF": 30.5,
+          "LD": 2.5,
+          "GRN": 11.1,
+          "SNP": 0.2,
+          "PC": 0.5,
+          "OTH": 0.0
+        }
+      },
+      "RPS": {
+        "winner": "LAB",
+        "shares": {
+          "LAB": 38.7,
+          "CON": 12.0,
+          "REF": 32.8,
+          "LD": 3.8,
+          "GRN": 11.0,
+          "SNP": 0.0,
+          "PC": 0.0,
+          "OTH": 1.6
+        }
+      },
+      "DEM": {
+        "winner": "LAB",
+        "shares": {
+          "LAB": 38.2,
+          "CON": 12.0,
+          "REF": 33.8,
+          "LD": 3.7,
+          "GRN": 10.6,
+          "SNP": 0.0,
+          "PC": 0.0,
+          "OTH": 1.6
+        }
+      },
+      "COMBO": {
+        "winner": "LAB",
+        "shares": {
+          "LAB": 40.1,
+          "CON": 12.0,
+          "REF": 32.4,
+          "LD": 3.3,
+          "GRN": 10.9,
+          "SNP": 0.1,
+          "PC": 0.2,
+          "OTH": 1.1
+        }
+      }
+    },
+    "commentary": "LAB is projected to hold Worsley and Eccles with 40.1%, ahead of REF (32.4%) by 7.7 pts."
+  }
+]
