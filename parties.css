@@ -1,0 +1,191 @@
+/* Custom domain styles layered cleanly over Pico CSS v2 */
+:root {
+  --pico-font-size: 92%;
+  --pico-border-radius: 0.45rem;
+}
+
+/* Dark Slate Brand Header */
+.site-header {
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 1.1rem 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #1e293b;
+}
+.site-header h1 {
+  color: #ffffff;
+  margin-bottom: 0.15rem;
+  font-size: 1.55rem;
+}
+.site-header h1 span {
+  color: #38bdf8;
+}
+.site-header .subtitle {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  margin: 0;
+}
+.site-header select,
+.site-header input {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: #ffffff;
+  margin-bottom: 0;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+}
+.site-header label {
+  color: #cbd5e1;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.2rem;
+}
+
+.header-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.header-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+/* Briefing Callout */
+.briefing-card {
+  border-left: 4px solid #0284c7;
+  padding: 1rem 1.25rem;
+}
+.briefing-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+.briefing-badge {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0284c7;
+}
+
+/* UK Political Party Badges */
+.party-badge {
+  display: inline-block;
+  padding: 0.12rem 0.45rem;
+  border-radius: 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+.party-LAB { background-color: #dc2626; color: #ffffff; }
+.party-CON { background-color: #1d4ed8; color: #ffffff; }
+.party-REF { background-color: #06b6d4; color: #ffffff; }
+.party-LD  { background-color: #f59e0b; color: #ffffff; }
+.party-GRN { background-color: #059669; color: #ffffff; }
+.party-SNP { background-color: #facc15; color: #0f172a; }
+.party-PC  { background-color: #15803d; color: #ffffff; }
+.party-OTH { background-color: #64748b; color: #ffffff; }
+
+.combo-col {
+  background-color: rgba(2, 132, 199, 0.08);
+  font-weight: 700;
+}
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.muted {
+  color: var(--pico-muted-color);
+  font-size: 0.78rem;
+}
+.clickable-row {
+  cursor: pointer;
+}
+.clickable-row:hover td {
+  background-color: rgba(2, 132, 199, 0.06);
+}
+
+/* Predictive Autocomplete Dropdown */
+.search-wrap {
+  position: relative;
+  min-width: 17rem;
+}
+.search-wrap input {
+  margin-bottom: 0;
+}
+.predictive-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 0.25rem;
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.18);
+  z-index: 50;
+  max-height: 18rem;
+  overflow-y: auto;
+}
+.predictive-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  text-decoration: none;
+  color: var(--pico-color);
+  font-size: 0.82rem;
+}
+.predictive-item:last-child {
+  border-bottom: none;
+}
+.predictive-item:hover {
+  background-color: rgba(2, 132, 199, 0.08);
+}
+
+/* Chart Containers */
+.chart-box-sm {
+  position: relative;
+  height: 215px;
+  width: 100%;
+}
+.chart-box-lg {
+  position: relative;
+  height: 310px;
+  width: 100%;
+}
+
+/* Compact Modal Tuning */
+dialog article {
+  max-width: 720px;
+  width: 100%;
+  margin: 1rem;
+  padding: 1.25rem;
+}
+dialog article header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.65rem;
+}
+dialog article footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+}
+.hidden {
+  display: none !important;
+}
