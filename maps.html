@@ -13,9 +13,9 @@
   <meta property="og:title" content="UK Election Data Maps: Hex Cartogram &amp; Geographic Choropleth | PollingData.uk" />
   <meta property="og:description" content="Explore all 650 UK constituencies by projected winner, gains/flips, margin, 2016 Brexit vote, and demographic breakdown." />
   <meta property="og:url" content="https://pollingdata.uk/maps" />
-  <meta property="og:image" content="https://pollingdata.uk/og-default.svg" />
+  <meta property="og:image" content="https://pollingdata.uk/og-maps.svg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://pollingdata.uk/og-default.svg" />
+  <meta name="twitter:image" content="https://pollingdata.uk/og-maps.svg" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
   <link rel="stylesheet" href="/parties.css" />
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
@@ -129,6 +129,16 @@
       color: #ffffff;
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "UK General Election 650-Seat Interactive Hex & Boundary Maps",
+    "description": "Interactive Westminster constituency cartogram and choropleth map with filters for projected winner, margin, 2016 Brexit Leave vote, and social grade.",
+    "url": "https://pollingdata.uk/maps",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -140,6 +150,7 @@
         <p class="subtitle">Next UK General Election Projections (If Held Today) • All 650 Constituencies &amp; 1964–Present Archive</p>
         <nav class="site-nav" aria-label="Primary Navigation">
           <a href="/">National Overview</a>
+          <a href="/simulator">Seat Simulator</a>
           <a href="/maps" aria-current="page">Interactive Maps</a>
           <a href="/voter-breakdown">Voter Breakdown</a>
           <a href="/poll-archive">Poll Archive</a>
@@ -250,7 +261,7 @@
 
         <div class="map-canvas-wrap">
           <div id="mapTooltip" class="map-floating-tooltip hidden"></div>
-          <svg id="hexSvg" viewBox="0 0 760 980" preserveAspectRatio="xMidYMid meet"></svg>
+          <svg id="hexSvg" viewBox="0 0 720 960" preserveAspectRatio="xMidYMid meet"></svg>
           <div id="geoMapContainer" class="hidden" style="width:100%; height:100%;"></div>
         </div>
 
@@ -325,6 +336,7 @@
 
     let seatsData = [];
     let geoJsonData = null;
+    let hexJsonData = null;
     let mapType = 'HEX'; // 'HEX' or 'GEO'
     let geoMapInstance = null;
     let selectedSeatId = null;
@@ -338,16 +350,13 @@
       const seatsRes = await fetch(`/data/output/seats.json?v=${Date.now()}`);
       seatsData = await seatsRes.json();
 
-      // Load boundary GeoJSON (supports either boundaries.geojson or constituencies.geojson)
-      for (const path of ['/data/boundaries.geojson', '/data/constituencies.geojson', '/data/uk_constituencies.geojson']) {
-        try {
-          const r = await fetch(path);
-          if (r.ok) {
-            geoJsonData = await r.json();
-            break;
-          }
-        } catch (e) {}
-      }
+      // Load merged UK boundary GeoJSON & official 650-seat HexJSON in parallel
+      const [geoRes, hexRes] = await Promise.all([
+        fetch(`/data/uk_boundaries.geojson?v=${Date.now()}`).catch(() => null),
+        fetch(`/data/uk_hex.hexjson?v=${Date.now()}`).catch(() => null)
+      ]);
+      if (geoRes && geoRes.ok) geoJsonData = await geoRes.json();
+      if (hexRes && hexRes.ok) hexJsonData = await hexRes.json();
 
       enrichSeatMetrics();
       populateRegionFilter();
@@ -367,10 +376,12 @@
       if (geoJsonData && Array.isArray(geoJsonData.features)) {
         geoJsonData.features.forEach(feat => {
           const props = feat.properties || {};
+          const slug = String(props.slug || '').trim();
           const id = String(props.PCON24CD || props.ons_id || props.id || props.CODE || '').trim();
           const name = String(props.PCON24NM || props.constituency_name || props.name || props.NAME || '').trim().toLowerCase();
           const c = computeFeatureCentroid(feat.geometry);
           if (c) {
+            if (slug) centroidById[slug] = c;
             if (id) centroidById[id] = c;
             if (name) centroidByName[name] = c;
           }
@@ -395,7 +406,7 @@
         s.demo_label = s.demo_bucket === 'HIGH_DEG' ? 'Graduate / ABC1' : s.demo_bucket === 'C2DE_SKEW' ? 'C2DE / Working-Class' : 'Balanced';
 
         // 3. Coordinates for cartogram placement
-        const coord = centroidById[s.id] || centroidByName[(s.name || '').toLowerCase()] || fallbackCoord(s.region, idx);
+        const coord = centroidById[s.slug] || centroidById[s.id] || centroidByName[(s.name || '').toLowerCase()] || fallbackCoord(s.region, idx);
         s.lon = coord[0];
         s.lat = coord[1];
       });
@@ -431,6 +442,41 @@
     }
 
     function assignNonOverlappingHexGrid(seats) {
+      if (hexJsonData && hexJsonData.hexes) {
+        const hexes = hexJsonData.hexes;
+        const hexByName = {};
+        Object.entries(hexes).forEach(([code, h]) => {
+          if (h.n) hexByName[h.n.toLowerCase().replace(/[^a-z0-9]/g, '')] = { code, ...h };
+        });
+
+        let matchedCount = 0;
+        const qs = [];
+        const rs = [];
+        seats.forEach(s => {
+          const cleanName = (s.name || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+          const h = hexes[s.id] || hexByName[cleanName];
+          if (h && typeof h.q === 'number' && typeof h.r === 'number') {
+            s._rawQ = h.q;
+            s._rawR = h.r;
+            qs.push(h.q);
+            rs.push(h.r);
+            matchedCount++;
+          }
+        });
+
+        if (matchedCount >= 550) {
+          const minQ = Math.min(...qs);
+          const maxR = Math.max(...rs);
+          seats.forEach(s => {
+            const q = typeof s._rawQ === 'number' ? s._rawQ : minQ;
+            const r = typeof s._rawR === 'number' ? s._rawR : maxR;
+            // Convert axial/odd-r HexJSON coordinates (north = higher r) into SVG grid coordinates
+            s.hexCol = q - minQ + 2;
+            s.hexRow = (maxR - r) + 1;
+          });
+          return;
+        }
+      }
       // Project lon/lat onto an equal-area hex lattice and resolve collisions cleanly
       const occupied = new Set();
       // Sort from center outward so dense cities (London, Manchester) pack tightly around their true centre
@@ -680,9 +726,9 @@
       const layer = document.getElementById('layerSelect').value;
       const tooltip = document.getElementById('mapTooltip');
 
-      const r = 10.5;
-      const dx = r * 1.78;
-      const dy = r * 1.54;
+      const r = 9.2;
+      const dx = r * 1.76;
+      const dy = r * 1.52;
 
       const hexPoints = (cx, cy) => {
         const pts = [];
@@ -736,9 +782,11 @@
 
       geoJsonData.features.forEach(feat => {
         const props = feat.properties || {};
-        const id = String(props.PCON24CD || props.ons_id || props.id || props.CODE || '').trim();
+        const slug = String(props.slug || '').trim();
+          const id = String(props.PCON24CD || props.ons_id || props.id || props.CODE || '').trim();
         const name = String(props.PCON24NM || props.constituency_name || props.name || props.NAME || '').trim().toLowerCase();
-        const s = byId[id] || byName[name];
+        const bySlug = Object.fromEntries(seatsData.map(x => [x.slug, x]));
+        const s = bySlug[props.slug] || byId[id] || byName[name];
         if (s) {
           props._seatId = s.id;
           props._fill = getSeatFillColor(s, s._comp, layer);

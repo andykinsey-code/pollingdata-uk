@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UK Election Seat Simulator &amp; Custom Swingometer | PollingData.uk</title>
+  <meta name="description" content="Make your own UK General Election prediction across all 650 seats, by Nation/Region (England, Scotland, Wales), or for any individual constituency—and share your custom projection card." />
+  <link rel="canonical" href="https://pollingdata.uk/simulator" />
+  <link rel="icon" type="image/svg+xml" sizes="any" href="https://pollingdata.uk/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='10' y='34' width='9' height='18' rx='2' fill='%23dc2626'/%3E%3Crect x='23' y='24' width='9' height='28' rx='2' fill='%231d4ed8'/%3E%3Crect x='36' y='16' width='9' height='36' rx='2' fill='%2306b6d4'/%3E%3Crect x='49' y='28' width='9' height='24' rx='2' fill='%23f59e0b'/%3E%3Ccircle cx='52' cy='14' r='5' fill='%2338bdf8'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PollingData.uk" />
+  <meta property="og:title" content="Make Your Own UK Election Prediction | PollingData.uk Simulator" />
+  <meta property="og:description" content="Simulate UK General Election seat totals nationally, by nation/region, or for a single constituency—and export a shareable social card." />
+  <meta property="og:url" content="https://pollingdata.uk/simulator" />
+  <meta property="og:image" content="https://pollingdata.uk/og-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://pollingdata.uk/og-default.svg" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+  <link rel="stylesheet" href="/parties.css" />
+  <style>
+    .sim-grid {
+      display: grid;
+      grid-template-columns: minmax(310px, 1.05fr) minmax(0, 1.45fr);
+      gap: 1.25rem;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .sim-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .slider-row {
+      display: grid;
+      grid-template-columns: 128px 1fr 64px;
+      gap: 0.65rem;
+      align-items: center;
+      margin-bottom: 0.6rem;
+    }
+    .slider-row label {
+      margin: 0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .party-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .slider-row input[type="range"] {
+      margin: 0;
+    }
+    .slider-num {
+      padding: 0.25rem 0.4rem !important;
+      font-size: 0.85rem !important;
+      font-weight: 700;
+      text-align: right;
+      margin: 0 !important;
+      height: auto !important;
+    }
+    .majority-bar-wrap {
+      position: relative;
+      height: 30px;
+      width: 100%;
+      background: #e2e8f0;
+      border-radius: 0.45rem;
+      overflow: hidden;
+      display: flex;
+      margin: 0.65rem 0 0.35rem 0;
+    }
+    .majority-marker {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: #0f172a;
+      z-index: 5;
+    }
+    .share-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.85rem;
+    }
+    .share-btn {
+      padding: 0.42rem 0.85rem;
+      border-radius: 0.45rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc !important;
+      color: #0f172a !important;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin: 0;
+      width: auto;
+    }
+    .share-btn:hover {
+      border-color: #0284c7;
+      background: #e0f2fe !important;
+      color: #0369a1 !important;
+    }
+    .share-btn.primary {
+      background: #0284c7 !important;
+      border-color: #0284c7 !important;
+      color: #ffffff !important;
+    }
+    .share-btn.primary:hover {
+      background: #0369a1 !important;
+      color: #ffffff !important;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <div>
+        <a href="/" style="text-decoration:none; color:inherit;">
+          <h1>PollingData<span>.uk</span></h1>
+        </a>
+        <p class="subtitle">Next UK General Election Projections (If Held Today) • All 650 Constituencies &amp; 1964–Present Archive</p>
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="/">National Overview</a>
+          <a href="/simulator" aria-current="page">Seat Simulator</a>
+          <a href="/maps">Interactive Maps</a>
+          <a href="/voter-breakdown">Voter Breakdown</a>
+          <a href="/poll-archive">Poll Archive</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top Scope & Preset Selector -->
+    <article style="border-top: 4px solid #0284c7; margin-bottom: 1.25rem;">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
+        <div class="chart-mode-tabs" role="tablist" aria-label="Simulation Scope">
+          <button type="button" class="chart-mode-btn active" data-scope="NATIONAL" role="tab" aria-selected="true">
+            National (All 650 Seats)
+          </button>
+          <button type="button" class="chart-mode-btn" data-scope="REGION" role="tab" aria-selected="false">
+            Country / Region Specific
+          </button>
+          <button type="button" class="chart-mode-btn" data-scope="CONSTITUENCY" role="tab" aria-selected="false">
+            Single Constituency
+          </button>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+          <button type="button" class="filter-pill-btn active" data-preset="CURRENT">Current Polling</button>
+          <button type="button" class="filter-pill-btn" data-preset="ACTUAL_2024">2024 Result</button>
+          <button type="button" class="filter-pill-btn" data-preset="REF_SURGE">Reform +5pt Surge</button>
+          <button type="button" class="filter-pill-btn" data-preset="RIGHT_PACT">CON + REF Pact</button>
+        </div>
+      </div>
+
+      <!-- Scope-Specific Sub-Selector (Region Dropdown or Constituency Search) -->
+      <div id="regionSubControl" class="hidden" style="margin-top:0.85rem; max-width:380px;">
+        <label for="simRegionSelect" style="font-size:0.82rem; font-weight:700;">Choose Country or Macro Region</label>
+        <select id="simRegionSelect" style="margin-bottom:0;">
+          <option value="England">England (543 Seats)</option>
+          <option value="Scotland">Scotland (57 Seats)</option>
+          <option value="Wales">Wales (32 Seats)</option>
+          <option value="London">London</option>
+          <option value="North West">North West</option>
+          <option value="North East">North East</option>
+          <option value="Yorkshire and The Humber">Yorkshire and The Humber</option>
+          <option value="West Midlands">West Midlands</option>
+          <option value="East Midlands">East Midlands</option>
+          <option value="East of England">East of England</option>
+          <option value="South East">South East</option>
+          <option value="South West">South West</option>
+        </select>
+      </div>
+
+      <div id="constSubControl" class="hidden" style="margin-top:0.85rem; max-width:440px;">
+        <label for="simSeatSearch" style="font-size:0.82rem; font-weight:700;">Choose Constituency to Simulate</label>
+        <input id="simSeatSearch" type="search" autocomplete="off" placeholder="Type seat name (e.g., Worsley and Eccles, Richmond Park)..." style="margin-bottom:0;" />
+        <div id="simSeatDropdown" class="predictive-menu hidden"></div>
+      </div>
+    </article>
+
+    <!-- Main 2-Column Simulator Workspace -->
+    <div class="sim-grid">
+      <!-- Left: Interactive Party Sliders -->
+      <article style="margin-bottom:0;">
+        <header style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+          <strong id="sliderBoxTitle" style="font-size:0.92rem;">Adjust Vote Shares (%)</strong>
+          <span id="totalPctBadge" class="briefing-badge">Total: 100.0%</span>
+        </header>
+
+        <div id="slidersContainer"></div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:0.85rem; padding-top:0.65rem; border-top:1px solid var(--pico-muted-border-color);">
+          <label style="margin:0; font-size:0.82rem;">
+            <input id="autoBalanceCheck" type="checkbox" checked /> Auto-balance other parties to 100%
+          </label>
+          <button type="button" id="normalizeBtn" class="filter-pill-btn" style="font-size:0.76rem; padding:0.25rem 0.6rem;">Normalize to 100%</button>
+        </div>
+      </article>
+
+      <!-- Right: Live Projection Output, Majority Bar & Social Export -->
+      <div style="display:flex; flex-direction:column; gap:1.25rem;">
+        <article class="briefing-card" style="margin-bottom:0;">
+          <div class="briefing-meta" style="margin-bottom:0.4rem;">
+            <span id="simOutcomeBadge" class="briefing-badge">Custom Simulation Outcome</span>
+            <span id="simScopeLabel" class="muted">UK National (650 Seats)</span>
+          </div>
+          <h3 id="simHeadline" style="margin:0 0 0.35rem 0;">Calculating projection...</h3>
+          <p id="simSubtext" style="margin-bottom:0.5rem; font-size:0.92rem;"></p>
+
+          <!-- Commons Majority Bar (National Mode) -->
+          <div id="majoritySection">
+            <div class="majority-bar-wrap" id="majorityBar"></div>
+            <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:#64748b;">
+              <span>0 Seats</span>
+              <strong style="color:#0f172a;">326 for Majority</strong>
+              <span>650 Seats</span>
+            </div>
+          </div>
+
+          <!-- Social Share & SVG Card Export -->
+          <div class="share-actions">
+            <button type="button" id="downloadSvgBtn" class="share-btn primary">
+              Download Social Card (SVG)
+            </button>
+            <button type="button" id="copyLinkBtn" class="share-btn">
+              Copy Shareable Link
+            </button>
+            <a id="shareXBtn" href="#" target="_blank" rel="noopener" class="share-btn">
+              Post to X
+            </a>
+            <a id="shareBlueskyBtn" href="#" target="_blank" rel="noopener" class="share-btn">
+              Bluesky
+            </a>
+            <a id="shareWhatsAppBtn" href="#" target="_blank" rel="noopener" class="share-btn">
+              WhatsApp
+            </a>
+          </div>
+        </article>
+
+        <!-- Detailed Seat / Vote Share Results Table -->
+        <article style="margin-bottom:0;">
+          <header style="margin-bottom:0.45rem;">
+            <strong id="simTableHeading" style="font-size:0.9rem;">Simulated Seat Totals &amp; Gains/Losses vs. 2024</strong>
+          </header>
+          <div class="overflow-auto">
+            <table class="striped" style="margin-bottom:0;">
+              <thead id="simTableHead"></thead>
+              <tbody id="simTableBody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- Live SVG Social Card Preview -->
+        <article style="margin-bottom:0;">
+          <header style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <strong style="font-size:0.86rem; text-transform:uppercase; letter-spacing:0.04em; color:#0284c7;">
+              Live Social Share Card Preview (1200&times;630 SVG)
+            </strong>
+            <small class="muted">Ready for X, Bluesky, LinkedIn &amp; Articles</small>
+          </header>
+          <div id="svgPreviewContainer" style="border:1px solid #cbd5e1; border-radius:0.5rem; overflow:hidden; background:#0f172a;"></div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const PARTIES = ['LAB', 'CON', 'REF', 'LD', 'GRN', 'SNP', 'PC', 'OTH'];
+    const PARTY_NAMES = {
+      LAB: 'Labour', CON: 'Conservatives', REF: 'Reform UK', LD: 'Lib Dems',
+      GRN: 'Greens', SNP: 'SNP', PC: 'Plaid Cymru', OTH: 'Others'
+    };
+    const PARTY_COLORS = {
+      LAB: '#dc2626', CON: '#1d4ed8', REF: '#06b6d4', LD: '#f59e0b',
+      GRN: '#059669', SNP: '#eab308', PC: '#15803d', OTH: '#64748b'
+    };
+    const NAT_2024 = { LAB: 33.7, CON: 23.7, REF: 14.3, LD: 12.2, GRN: 6.4, SNP: 2.5, PC: 0.7, OTH: 6.5 };
+    const SEATS_2024 = { LAB: 411, CON: 121, REF: 5, LD: 72, GRN: 4, SNP: 9, PC: 4, OTH: 24 };
+
+    let nationalData = null;
+    let seatsData = [];
+    let currentScope = 'NATIONAL'; // NATIONAL | REGION | CONSTITUENCY
+    let selectedSeat = null;
+    let isRightPact = false;
+    let shares = { ...NAT_2024 };
+    let latestSvgMarkup = '';
+
+    async function init() {
+      const [natRes, seatsRes] = await Promise.all([
+        fetch(`/data/output/national.json?v=${Date.now()}`),
+        fetch(`/data/output/seats.json?v=${Date.now()}`)
+      ]);
+      nationalData = await natRes.json();
+      seatsData = await seatsRes.json();
+
+      if (nationalData?.polling_average) {
+        shares = { ...nationalData.polling_average };
+      }
+      selectedSeat = seatsData[0] || null;
+
+      applyUrlParamsIfPresent();
+      buildSliders();
+      bindEvents();
+      runSimulation();
+    }
+
+    function applyUrlParamsIfPresent() {
+      const params = new URLSearchParams(window.location.search);
+      const sc = params.get('scope');
+      if (sc && ['NATIONAL', 'REGION', 'CONSTITUENCY'].includes(sc)) {
+        currentScope = sc;
+        document.querySelectorAll('[data-scope]').forEach(b => {
+          b.classList.toggle('active', b.dataset.scope === sc);
+        });
+      }
+      if (params.get('region')) {
+        document.getElementById('simRegionSelect').value = params.get('region');
+      }
+      if (params.get('seat')) {
+        const found = seatsData.find(s => s.slug === params.get('seat') || s.id === params.get('seat'));
+        if (found) {
+          selectedSeat = found;
+          document.getElementById('simSeatSearch').value = found.name;
+        }
+      }
+      if (params.get('pact') === '1') isRightPact = true;
+
+      let hasCustomShares = false;
+      PARTIES.forEach(p => {
+        if (params.has(p)) {
+          shares[p] = Math.max(0, Math.min(100, parseFloat(params.get(p)) || 0));
+          hasCustomShares = true;
+        }
+      });
+      if (hasCustomShares) {
+        document.querySelectorAll('[data-preset]').forEach(b => b.classList.remove('active'));
+      }
+      updateScopeVisibility();
+    }
+
+    function updateScopeVisibility() {
+      document.getElementById('regionSubControl').classList.toggle('hidden', currentScope !== 'REGION');
+      document.getElementById('constSubControl').classList.toggle('hidden', currentScope !== 'CONSTITUENCY');
+      document.getElementById('majoritySection').classList.toggle('hidden', currentScope !== 'NATIONAL');
+    }
+
+    function buildSliders() {
+      const container = document.getElementById('slidersContainer');
+      container.innerHTML = PARTIES.map(p => `
+        <div class="slider-row" id="row_${p}">
+          <label for="range_${p}">
+            <span class="party-dot" style="background:${PARTY_COLORS[p]};"></span>
+            ${PARTY_NAMES[p]}
+          </label>
+          <input type="range" id="range_${p}" min="0" max="80" step="0.5" value="${shares[p] || 0}" />
+          <input type="number" id="num_${p}" class="slider-num" min="0" max="100" step="0.1" value="${(shares[p] || 0).toFixed(1)}" />
+        </div>
+      `).join('');
+
+      PARTIES.forEach(p => {
+        const rEl = document.getElementById(`range_${p}`);
+        const nEl = document.getElementById(`num_${p}`);
+        rEl.addEventListener('input', () => handleShareChange(p, parseFloat(rEl.value)));
+        nEl.addEventListener('change', () => handleShareChange(p, parseFloat(nEl.value) || 0));
+      });
+    }
+
+    function syncSlidersUI() {
+      let sum = 0;
+      PARTIES.forEach(p => {
+        const v = Number((shares[p] || 0).toFixed(1));
+        shares[p] = v;
+        sum += v;
+        const rEl = document.getElementById(`range_${p}`);
+        const nEl = document.getElementById(`num_${p}`);
+        if (rEl) rEl.value = Math.min(80, v);
+        if (nEl) nEl.value = v.toFixed(1);
+      });
+      const badge = document.getElementById('totalPctBadge');
+      badge.textContent = `Total: ${sum.toFixed(1)}%`;
+      badge.style.background = Math.abs(sum - 100) <= 0.3 ? '#0284c7' : '#dc2626';
+    }
+
+    function handleShareChange(changedParty, newVal) {
+      isRightPact = false;
+      document.querySelectorAll('[data-preset]').forEach(b => b.classList.remove('active'));
+      newVal = Math.max(0, Math.min(100, newVal));
+      const oldVal = shares[changedParty] || 0;
+      const diff = newVal - oldVal;
+      shares[changedParty] = newVal;
+
+      if (document.getElementById('autoBalanceCheck').checked && Math.abs(diff) > 0.01) {
+        const others = PARTIES.filter(p => p !== changedParty && (shares[p] || 0) > 0);
+        const othersSum = others.reduce((acc, p) => acc + (shares[p] || 0), 0);
+        if (othersSum > 0) {
+          others.forEach(p => {
+            const prop = (shares[p] || 0) / othersSum;
+            shares[p] = Math.max(0, (shares[p] || 0) - diff * prop);
+          });
+        }
+      }
+      syncSlidersUI();
+      runSimulation();
+    }
+
+    function bindEvents() {
+      document.querySelectorAll('[data-scope]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-scope]').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          currentScope = btn.dataset.scope;
+          updateScopeVisibility();
+
+          if (currentScope === 'CONSTITUENCY' && selectedSeat) {
+            shares = { ...selectedSeat.models.COMBO.shares };
+            syncSlidersUI();
+          } else if (nationalData?.polling_average) {
+            shares = { ...nationalData.polling_average };
+            syncSlidersUI();
+          }
+          runSimulation();
+        });
+      });
+
+      document.querySelectorAll('[data-preset]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-preset]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const pr = btn.dataset.preset;
+          isRightPact = (pr === 'RIGHT_PACT');
+
+          if (pr === 'ACTUAL_2024') {
+            shares = currentScope === 'CONSTITUENCY' && selectedSeat
+              ? { ...selectedSeat.baseline_2024 }
+              : { ...NAT_2024 };
+          } else if (pr === 'REF_SURGE') {
+            const base = { ...(nationalData?.polling_average || NAT_2024) };
+            base.REF = Number((base.REF + 5.0).toFixed(1));
+            base.CON = Math.max(0, Number((base.CON - 3.0).toFixed(1)));
+            base.LAB = Math.max(0, Number((base.LAB - 2.0).toFixed(1)));
+            shares = base;
+          } else {
+            shares = currentScope === 'CONSTITUENCY' && selectedSeat
+              ? { ...selectedSeat.models.COMBO.shares }
+              : { ...(nationalData?.polling_average || NAT_2024) };
+          }
+          syncSlidersUI();
+          runSimulation();
+        });
+      });
+
+      document.getElementById('normalizeBtn').addEventListener('click', () => {
+        const sum = PARTIES.reduce((acc, p) => acc + (shares[p] || 0), 0) || 1;
+        PARTIES.forEach(p => { shares[p] = ((shares[p] || 0) / sum) * 100; });
+        syncSlidersUI();
+        runSimulation();
+      });
+
+      document.getElementById('simRegionSelect').addEventListener('change', runSimulation);
+
+      // Constituency autocomplete search
+      const searchIn = document.getElementById('simSeatSearch');
+      const drop = document.getElementById('simSeatDropdown');
+      searchIn.addEventListener('input', () => {
+        const q = searchIn.value.trim().toLowerCase();
+        if (!q) { drop.classList.add('hidden'); return; }
+        const hits = seatsData.filter(s => s.name.toLowerCase().includes(q)).slice(0, 8);
+        if (!hits.length) { drop.classList.add('hidden'); return; }
+        drop.innerHTML = hits.map(s => `<div class="predictive-item" data-id="${s.id}"><strong>${s.name}</strong> <small class="muted">(${s.region})</small></div>`).join('');
+        drop.classList.remove('hidden');
+        drop.querySelectorAll('.predictive-item').forEach(item => {
+          item.addEventListener('click', () => {
+            const found = seatsData.find(x => x.id === item.dataset.id);
+            if (found) {
+              selectedSeat = found;
+              searchIn.value = found.name;
+              drop.classList.add('hidden');
+              shares = { ...found.models.COMBO.shares };
+              syncSlidersUI();
+              runSimulation();
+            }
+          });
+        });
+      });
+
+      document.getElementById('downloadSvgBtn').addEventListener('click', () => {
+        const blob = new Blob([latestSvgMarkup], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `pollingdata-uk-${currentScope.toLowerCase()}-prediction.svg`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
+      document.getElementById('copyLinkBtn').addEventListener('click', async () => {
+        await navigator.clipboard.writeText(window.location.href);
+        const btn = document.getElementById('copyLinkBtn');
+        btn.textContent = 'Copied Link!';
+        setTimeout(() => { btn.textContent = 'Copy Shareable Link'; }, 2000);
+      });
+    }
+
+    function seatMatchesRegion(s, regVal) {
+      if (regVal === 'England') return !['Scotland', 'Wales', 'Northern Ireland'].includes(s.region);
+      return s.region === regVal;
+    }
+
+    function simulateSeatShares(s) {
+      // Hybrid UNS + Proportional swing from 2024 baseline
+      const out = {};
+      PARTIES.forEach(p => {
+        const base = s.baseline_2024[p] || 0;
+        const natBase = NAT_2024[p] || 1;
+        const natTarget = shares[p] || 0;
+        const uns = Math.max(0, base + (natTarget - natBase));
+        const rps = natTarget >= natBase && natBase > 0
+          ? base * (natTarget / natBase)
+          : base * (1 - ((natBase - natTarget) / Math.max(natBase, 1)));
+        out[p] = (uns + rps) / 2;
+      });
+      if (isRightPact) {
+        out.REF = (out.REF || 0) + (out.CON || 0);
+        out.CON = 0;
+      }
+      const sum = PARTIES.reduce((a, p) => a + out[p], 0) || 1;
+      PARTIES.forEach(p => { out[p] = Number(((out[p] / sum) * 100).toFixed(1)); });
+      return out;
+    }
+
+    function runSimulation() {
+      syncSlidersUI();
+
+      // Update shareable URL state
+      const params = new URLSearchParams();
+      params.set('scope', currentScope);
+      if (currentScope === 'REGION') params.set('region', document.getElementById('simRegionSelect').value);
+      if (currentScope === 'CONSTITUENCY' && selectedSeat) params.set('seat', selectedSeat.slug);
+      if (isRightPact) params.set('pact', '1');
+      PARTIES.forEach(p => params.set(p, shares[p].toFixed(1)));
+      const newUrl = `${window.location.pathname}?${params.toString()}`;
+      window.history.replaceState({}, '', newUrl);
+
+      let headline = '';
+      let subtext = '';
+      let scopeTitle = '';
+      let summaryRows = [];
+
+      if (currentScope === 'CONSTITUENCY' && selectedSeat) {
+        scopeTitle = `${selectedSeat.name} (${selectedSeat.region})`;
+        const localShares = { ...shares };
+        if (isRightPact) {
+          localShares.REF = Number(((localShares.REF || 0) + (localShares.CON || 0)).toFixed(1));
+          localShares.CON = 0;
+        }
+        const sorted = PARTIES.map(p => [p, localShares[p] || 0]).sort((a, b) => b[1] - a[1]);
+        const winP = sorted[0][0];
+        const margin = (sorted[0][1] - sorted[1][1]).toFixed(1);
+        const isGain = winP !== selectedSeat.winner_2024;
+
+        headline = isGain
+          ? `${PARTY_NAMES[winP]} GAIN from ${PARTY_NAMES[selectedSeat.winner_2024]} (+${margin} pts)`
+          : `${PARTY_NAMES[winP]} HOLD (+${margin} pts)`;
+        subtext = `Simulated result in ${selectedSeat.name}: ${PARTY_NAMES[winP]} on ${sorted[0][1]}% ahead of ${PARTY_NAMES[sorted[1][0]]} (${sorted[1][1]}%).`;
+
+        document.getElementById('simTableHead').innerHTML = '<tr><th>Party</th><th>2024 Actual</th><th>Simulated %</th><th>Change</th></tr>';
+        document.getElementById('simTableBody').innerHTML = sorted.filter(x => x[1] > 0 || (selectedSeat.baseline_2024[x[0]] || 0) > 0).map(([p, v]) => {
+          const b = selectedSeat.baseline_2024[p] || 0;
+          const diff = (v - b).toFixed(1);
+          return `<tr>
+            <td><strong>${PARTY_NAMES[p]}</strong></td>
+            <td class="mono">${b.toFixed(1)}%</td>
+            <td class="mono"><strong>${v.toFixed(1)}%</strong></td>
+            <td class="mono">${diff > 0 ? '+' : ''}${diff} pts</td>
+          </tr>`;
+        }).join('');
+
+        summaryRows = sorted.slice(0, 5).map(([p, v]) => ({ party: p, label: PARTY_NAMES[p], valueText: `${v.toFixed(1)}%`, pct: v }));
+      } else {
+        const regVal = document.getElementById('simRegionSelect').value;
+        const subset = currentScope === 'REGION' ? seatsData.filter(s => seatMatchesRegion(s, regVal)) : seatsData;
+        scopeTitle = currentScope === 'REGION' ? `${regVal} (${subset.length} Seats)` : `UK National (${subset.length} Seats)`;
+
+        const seatTally = Object.fromEntries(PARTIES.map(p => [p, 0]));
+        const baseTally = Object.fromEntries(PARTIES.map(p => [p, 0]));
+
+        subset.forEach(s => {
+          baseTally[s.winner_2024] = (baseTally[s.winner_2024] || 0) + 1;
+          const simShares = simulateSeatShares(s);
+          const winP = PARTIES.reduce((best, p) => simShares[p] > simShares[best] ? p : best, 'LAB');
+          seatTally[winP] += 1;
+        });
+
+        const sorted = PARTIES.map(p => [p, seatTally[p]]).sort((a, b) => b[1] - a[1]);
+        const topP = sorted[0][0];
+        const topSeats = sorted[0][1];
+
+        if (currentScope === 'NATIONAL') {
+          const maj = topSeats - 325;
+          headline = maj > 0
+            ? `${PARTY_NAMES[topP]} Majority (${topSeats} Seats, +${maj})`
+            : `Hung Parliament — ${PARTY_NAMES[topP]} Largest (${topSeats} Seats)`;
+          subtext = maj > 0
+            ? `${PARTY_NAMES[topP]} clear the 326-seat threshold by ${maj} seats.`
+            : `${PARTY_NAMES[topP]} finish ${326 - topSeats} seats short of an overall Commons majority.`;
+
+          // Majority bar
+          const barEl = document.getElementById('majorityBar');
+          barEl.innerHTML = `<div class="majority-marker"></div>` + sorted.filter(x => x[1] > 0).map(([p, cnt]) => {
+            const wPct = (cnt / 650) * 100;
+            return `<div title="${PARTY_NAMES[p]}: ${cnt} seats" style="width:${wPct}%; background:${PARTY_COLORS[p]}; height:100%;"></div>`;
+          }).join('');
+        } else {
+          headline = `${PARTY_NAMES[topP]} Largest in ${regVal} (${topSeats} of ${subset.length} Seats)`;
+          subtext = `${PARTY_NAMES[topP]} win ${topSeats} seats in ${regVal}, ahead of ${PARTY_NAMES[sorted[1][0]]} (${sorted[1][1]} seats).`;
+        }
+
+        document.getElementById('simTableHead').innerHTML = '<tr><th>Party</th><th>Vote Share</th><th>2024 Seats</th><th>Simulated Seats</th><th>Net Change</th></tr>';
+        document.getElementById('simTableBody').innerHTML = sorted.map(([p, cnt]) => {
+          const bCnt = baseTally[p] || 0;
+          const diff = cnt - bCnt;
+          return `<tr>
+            <td><strong>${PARTY_NAMES[p]}</strong></td>
+            <td class="mono">${(isRightPact && p === 'CON' ? 0 : isRightPact && p === 'REF' ? (shares.REF + shares.CON) : shares[p]).toFixed(1)}%</td>
+            <td class="mono">${bCnt}</td>
+            <td class="mono"><strong>${cnt}</strong></td>
+            <td class="mono" style="color:${diff > 0 ? '#059669' : diff < 0 ? '#dc2626' : 'inherit'};">${diff > 0 ? '+' : ''}${diff}</td>
+          </tr>`;
+        }).join('');
+
+        summaryRows = sorted.slice(0, 5).map(([p, cnt]) => ({
+          party: p,
+          label: PARTY_NAMES[p],
+          valueText: `${cnt} seats`,
+          pct: Math.min(100, (cnt / Math.max(1, subset.length)) * 140)
+        }));
+      }
+
+      document.getElementById('simScopeLabel').textContent = scopeTitle;
+      document.getElementById('simHeadline').textContent = headline;
+      document.getElementById('simSubtext').textContent = subtext;
+
+      // Update Social Share Links
+      const shareText = encodeURIComponent(`My UK General Election projection on PollingData.uk (${scopeTitle}): ${headline} — Try your own prediction:`);
+      const encodedUrl = encodeURIComponent(window.location.href);
+      document.getElementById('shareXBtn').href = `https://twitter.com/intent/tweet?text=${shareText}&url=${encodedUrl}`;
+      document.getElementById('shareBlueskyBtn').href = `https://bsky.app/intent/compose?text=${shareText}%20${encodedUrl}`;
+      document.getElementById('shareWhatsAppBtn').href = `https://api.whatsapp.com/send?text=${shareText}%20${encodedUrl}`;
+
+      renderSocialSvgCard(scopeTitle, headline, summaryRows);
+    }
+
+    function escapeXml(str) {
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function renderSocialSvgCard(scopeTitle, headline, rows) {
+      const barsSvg = rows.map((r, i) => {
+        const y = 265 + i * 54;
+        const barW = Math.max(18, Math.round((r.pct / 100) * 620));
+        const col = PARTY_COLORS[r.party] || '#38bdf8';
+        return `
+          <text x="80" y="${y + 24}" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">${escapeXml(r.label)}</text>
+          <rect x="275" y="${y}" width="620" height="34" rx="6" fill="#1e293b"/>
+          <rect x="275" y="${y}" width="${barW}" height="34" rx="6" fill="${col}"/>
+          <text x="915" y="${y + 24}" fill="#ffffff" font-family="monospace" font-size="22" font-weight="800">${escapeXml(r.valueText)}</text>
+        `;
+      }).join('');
+
+      latestSvgMarkup = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="simBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#simBg)"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#38bdf8"/>
+  <text x="80" y="82" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">
+    POLLINGDATA.UK • CUSTOM ELECTION SIMULATION (${escapeXml(scopeTitle.toUpperCase())})
+  </text>
+  <text x="80" y="155" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800">
+    ${escapeXml(headline)}
+  </text>
+  <line x1="80" y1="220" x2="1120" y2="220" stroke="#334155" stroke-width="2"/>
+  ${barsSvg}
+  <text x="80" y="585" fill="#94a3b8" font-family="monospace" font-size="20">
+    Simulate your own UK General Election result at pollingdata.uk/simulator (CC BY 4.0)
+  </text>
+</svg>`;
+
+      document.getElementById('svgPreviewContainer').innerHTML = latestSvgMarkup.replace('width="1200" height="630"', 'style="width:100%; height:auto; display:block;"');
+    }
+
+    init();
+  </script>
+</body>
+</html>
