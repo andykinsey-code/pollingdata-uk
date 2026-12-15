@@ -1,0 +1,19 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.save
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node & Cloudflare Wrangler
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
