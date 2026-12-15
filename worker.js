@@ -195,6 +195,17 @@ async function getSeatBySlug(env, origin, slug) {
   return null;
 }
 
+async function getParliamentMetaBySlug(env, origin, slug) {
+  try {
+    const res = await env.ASSETS.fetch(new Request(`${origin}/data/parliament_meta.json`));
+    if (res.ok) {
+      const meta = await res.json();
+      return meta[slug] || null;
+    }
+  } catch (e) {}
+  return null;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -366,7 +377,11 @@ ${summaryLine}
       let html = await assetRes.text();
 
       if (slug) {
-        const seat = await getSeatBySlug(env, url.origin, slug);
+        const [seat, mpInfo] = await Promise.all([
+          getSeatBySlug(env, url.origin, slug),
+          getParliamentMetaBySlug(env, url.origin, slug)
+        ]);
+        const resolvedMp = mpInfo || (seat && seat.slug !== slug ? await getParliamentMetaBySlug(env, url.origin, seat.slug) : null);
         const displayName = seat ? seat.name : slug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
         const pageTitle = `${displayName} Polling Projection & Election History (1964–2026) | PollingData.uk`;
         const pageDesc = seat
@@ -374,6 +389,7 @@ ${summaryLine}
           : `Live UK polling projections, confidence ranges, and 1964–2024 General Election results for ${displayName}.`;
         const canonical = `${url.origin}/constituency/${encodeURIComponent(slug)}`;
         const ogImage = `${url.origin}/og/${encodeURIComponent(slug)}.svg`;
+        const ogImageAlt = `${displayName} UK General Election polling projection summary card`;
 
         const jsonLd = JSON.stringify({
           "@context": "https://schema.org",
@@ -405,13 +421,24 @@ ${summaryLine}
   <meta property="og:description" content="${escXml(pageDesc)}" />
   <meta property="og:url" content="${escXml(canonical)}" />
   <meta property="og:image" content="${escXml(ogImage)}" />
+  <meta property="og:image:alt" content="${escXml(ogImageAlt)}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escXml(pageTitle)}" />
   <meta name="twitter:description" content="${escXml(pageDesc)}" />
   <meta name="twitter:image" content="${escXml(ogImage)}" />
+  <meta name="twitter:image:alt" content="${escXml(ogImageAlt)}" />
   <script type="application/ld+json">${jsonLd}</script>`;
 
         html = html.replace(/<title>[\s\S]*?<\/title>/i, metaTags);
+
+        const mpPortraitSrc = resolvedMp?.portrait_url || "/favicon.svg";
+        const mpPortraitAlt = resolvedMp?.mp_name
+          ? `Official portrait of ${resolvedMp.mp_name}, MP for ${displayName}`
+          : `Official MP portrait for ${displayName}`;
+        html = html.replace(
+          /<img id="mpPortrait" src="[^"]*" alt="[^"]*"/i,
+          `<img id="mpPortrait" src="${escXml(mpPortraitSrc)}" alt="${escXml(mpPortraitAlt)}"`
+        );
       }
 
       return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=600" } });

@@ -14,8 +14,10 @@
   <meta property="og:description" content="Simulate UK General Election seat totals nationally, by nation/region, or for a single constituency—and export a shareable social card." />
   <meta property="og:url" content="https://pollingdata.uk/simulator" />
   <meta property="og:image" content="https://pollingdata.uk/og-default.svg" />
+  <meta property="og:image:alt" content="PollingData.uk UK Election Seat Simulator projection card" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://pollingdata.uk/og-default.svg" />
+  <meta name="twitter:image:alt" content="PollingData.uk UK Election Seat Simulator projection card" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
   <link rel="stylesheet" href="/parties.css" />
   <style>
@@ -117,6 +119,144 @@
     .share-btn.primary:hover {
       background: #0369a1 !important;
       color: #ffffff !important;
+    }
+    .const-picker-panel {
+      margin-top: 0.9rem;
+      padding: 0.95rem 1.05rem;
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+      border: 1.5px solid #38bdf8;
+      border-left: 4px solid #0284c7;
+      border-radius: 0.55rem;
+      display: grid;
+      grid-template-columns: minmax(260px, 1.2fr) minmax(220px, 1fr);
+      gap: 0.9rem;
+      align-items: end;
+    }
+    @media (max-width: 760px) {
+      .const-picker-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+    .const-picker-panel label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0369a1;
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+    .const-picker-panel input[type="search"] {
+      border: 2px solid #0284c7;
+      background-color: #ffffff;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.14);
+      margin-bottom: 0;
+    }
+    .const-active-chip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.6rem 0.85rem;
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 0.45rem;
+      border-left: 4px solid #38bdf8;
+    }
+    .const-active-chip-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+      display: block;
+    }
+    .const-active-chip-meta {
+      font-size: 0.76rem;
+      color: #94a3b8;
+      display: block;
+      margin-top: 0.1rem;
+    }
+    .const-active-chip a {
+      color: #38bdf8;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .const-active-chip a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+    .sim-constituency-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      border-radius: 0.55rem;
+      padding: 0.85rem 1.05rem;
+      margin-bottom: 0.8rem;
+      border-left: 5px solid #38bdf8;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .sim-constituency-kicker {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #38bdf8;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.2rem;
+    }
+    .sim-constituency-region-pill {
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #e0f2fe;
+      padding: 0.08rem 0.45rem;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+    }
+    .sim-constituency-name {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+    .sim-constituency-profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.32rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #e0f2fe !important;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .sim-constituency-profile-link:hover {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #ffffff !important;
+    }
+    .sim-scope-pill {
+      display: inline-block;
+      padding: 0.16rem 0.6rem;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      font-size: 0.76rem;
+      font-weight: 700;
     }
   </style>
 
@@ -222,10 +362,21 @@
         </select>
       </div>
 
-      <div id="constSubControl" class="hidden" style="margin-top:0.85rem; max-width:440px;">
-        <label for="simSeatSearch" style="font-size:0.82rem; font-weight:700;">Choose Constituency to Simulate</label>
-        <div class="search-anchor-wrap" style="position:relative; width:100%;"><input id="simSeatSearch" type="search" autocomplete="off" placeholder="Type seat name (e.g., Worsley and Eccles, Richmond Park)..." style="margin-bottom:0;" />
-        <div id="simSeatDropdown" class="predictive-menu hidden"></div></div>
+      <div id="constSubControl" class="hidden const-picker-panel">
+        <div>
+          <label for="simSeatSearch">Choose Constituency to Simulate</label>
+          <div class="search-anchor-wrap" style="position:relative; width:100%;">
+            <input id="simSeatSearch" type="search" autocomplete="off" placeholder="Search all 650 seats (e.g., Worsley and Eccles, Richmond Park)..." />
+            <div id="simSeatDropdown" class="predictive-menu hidden"></div>
+          </div>
+        </div>
+        <div id="constActiveChip" class="const-active-chip">
+          <div>
+            <span id="constActiveChipName" class="const-active-chip-name">Select a constituency</span>
+            <span id="constActiveChipMeta" class="const-active-chip-meta">UK Westminster Constituency</span>
+          </div>
+          <a id="constActiveChipLink" href="/">Profile &rarr;</a>
+        </div>
       </div>
     </article>
 
@@ -251,9 +402,19 @@
       <!-- Right: Live Projection Output, Majority Bar & Social Export -->
       <div style="display:flex; flex-direction:column; gap:1.25rem;">
         <article class="briefing-card" style="margin-bottom:0;">
+          <div id="simConstituencyHero" class="sim-constituency-hero hidden">
+            <div>
+              <div class="sim-constituency-kicker">
+                <span>Simulated Constituency</span>
+                <span id="simConstRegionPill" class="sim-constituency-region-pill">United Kingdom</span>
+              </div>
+              <h2 id="simConstHeroName" class="sim-constituency-name">Constituency</h2>
+            </div>
+            <a id="simConstProfileLink" href="/" class="sim-constituency-profile-link">Full Seat Profile &rarr;</a>
+          </div>
           <div class="briefing-meta" style="margin-bottom:0.4rem;">
             <span id="simOutcomeBadge" class="briefing-badge">Custom Simulation Outcome</span>
-            <span id="simScopeLabel" class="muted">UK National (650 Seats)</span>
+            <span id="simScopeLabel" class="sim-scope-pill">UK National (650 Seats)</span>
           </div>
           <h3 id="simHeadline" style="margin:0 0 0.35rem 0;">Calculating projection...</h3>
           <p id="simSubtext" style="margin-bottom:0.5rem; font-size:0.92rem;"></p>
@@ -441,7 +602,9 @@
       if (sc && ['NATIONAL', 'REGION', 'CONSTITUENCY'].includes(sc)) {
         currentScope = sc;
         document.querySelectorAll('[data-scope]').forEach(b => {
-          b.classList.toggle('active', b.dataset.scope === sc);
+          const isMatch = b.dataset.scope === sc;
+          b.classList.toggle('active', isMatch);
+          b.setAttribute('aria-selected', isMatch ? 'true' : 'false');
         });
       }
       if (params.get('region')) {
@@ -465,6 +628,8 @@
       });
       if (hasCustomShares) {
         document.querySelectorAll('[data-preset]').forEach(b => b.classList.remove('active'));
+      } else if (currentScope === 'CONSTITUENCY' && selectedSeat?.models?.COMBO?.shares) {
+        shares = { ...selectedSeat.models.COMBO.shares };
       }
       updateScopeVisibility();
     }
@@ -548,6 +713,7 @@
           updateScopeVisibility();
 
           if (currentScope === 'CONSTITUENCY' && selectedSeat) {
+            document.getElementById('simSeatSearch').value = selectedSeat.name;
             shares = { ...selectedSeat.models.COMBO.shares };
             syncSlidersUI();
           } else if (nationalData?.polling_average) {
@@ -597,10 +763,13 @@
       // Constituency autocomplete search
       const searchIn = document.getElementById('simSeatSearch');
       const drop = document.getElementById('simSeatDropdown');
+      searchIn.addEventListener('focus', () => {
+        if (searchIn.value) searchIn.select();
+      });
       searchIn.addEventListener('input', () => {
         const q = searchIn.value.trim().toLowerCase();
         if (!q) { drop.classList.add('hidden'); return; }
-        const hits = seatsData.filter(s => s.name.toLowerCase().includes(q)).slice(0, 8);
+        const hits = seatsData.filter(s => s.name.toLowerCase().includes(q) || s.region.toLowerCase().includes(q)).slice(0, 8);
         if (!hits.length) { drop.classList.add('hidden'); return; }
         drop.innerHTML = hits.map(s => `<div class="predictive-item" data-id="${s.id}"><strong>${s.name}</strong> <small class="muted">(${s.region})</small></div>`).join('');
         drop.classList.remove('hidden');
@@ -617,6 +786,11 @@
             }
           });
         });
+      });
+      document.addEventListener('click', (e) => {
+        if (!searchIn.contains(e.target) && !drop.contains(e.target)) {
+          drop.classList.add('hidden');
+        }
       });
 
       
@@ -767,6 +941,11 @@
       let subtext = '';
       let scopeTitle = '';
       let summaryRows = [];
+      let winPartyCode = null;
+      const constHeroEl = document.getElementById('simConstituencyHero');
+      const scopeLabelEl = document.getElementById('simScopeLabel');
+      const sliderTitleEl = document.getElementById('sliderBoxTitle');
+      const tableHeadingEl = document.getElementById('simTableHeading');
 
       if (currentScope === 'CONSTITUENCY' && selectedSeat) {
         scopeTitle = `${selectedSeat.name} (${selectedSeat.region})`;
@@ -777,8 +956,29 @@
         }
         const sorted = PARTIES.map(p => [p, localShares[p] || 0]).sort((a, b) => b[1] - a[1]);
         const winP = sorted[0][0];
+        winPartyCode = winP;
         const margin = (sorted[0][1] - sorted[1][1]).toFixed(1);
         const isGain = winP !== selectedSeat.winner_2024;
+        const seatUrl = `/constituency/${encodeURIComponent(selectedSeat.slug)}`;
+        const accentColor = PARTY_COLORS[winP] || '#38bdf8';
+
+        const searchEl = document.getElementById('simSeatSearch');
+        if (searchEl && document.activeElement !== searchEl && !searchEl.value) {
+          searchEl.value = selectedSeat.name;
+        }
+        document.getElementById('constActiveChipName').textContent = selectedSeat.name;
+        document.getElementById('constActiveChipMeta').textContent = `${selectedSeat.region} • 2024 Winner: ${PARTY_NAMES[selectedSeat.winner_2024] || selectedSeat.winner_2024}`;
+        document.getElementById('constActiveChipLink').href = seatUrl;
+        document.getElementById('constActiveChip').style.borderLeftColor = accentColor;
+
+        constHeroEl.classList.remove('hidden');
+        constHeroEl.style.borderLeftColor = accentColor;
+        document.getElementById('simConstHeroName').textContent = selectedSeat.name;
+        document.getElementById('simConstRegionPill').textContent = selectedSeat.region;
+        document.getElementById('simConstProfileLink').href = seatUrl;
+        scopeLabelEl.classList.add('hidden');
+        sliderTitleEl.textContent = `Adjust Vote Shares — ${selectedSeat.name} (%)`;
+        tableHeadingEl.textContent = `${selectedSeat.name} — Simulated Vote Shares vs. 2024`;
 
         headline = isGain
           ? `${PARTY_NAMES[winP]} GAIN from ${PARTY_NAMES[selectedSeat.winner_2024]} (+${margin} pts)`
@@ -799,10 +999,16 @@
 
         summaryRows = sorted.slice(0, 5).map(([p, v]) => ({ party: p, label: PARTY_NAMES[p], valueText: `${v.toFixed(1)}%`, pct: v }));
       } else {
+        constHeroEl.classList.add('hidden');
+        scopeLabelEl.classList.remove('hidden');
         const regVal = document.getElementById('simRegionSelect').value;
         seatsData.forEach(x => { x._inSubset = false; });
         const subset = currentScope === 'REGION' ? seatsData.filter(s => seatMatchesRegion(s, regVal)) : seatsData;
         scopeTitle = currentScope === 'REGION' ? `${regVal} (${subset.length} Seats)` : `UK National (${subset.length} Seats)`;
+        sliderTitleEl.textContent = currentScope === 'REGION' ? `Adjust Vote Shares — ${regVal} (%)` : 'Adjust Vote Shares (%)';
+        tableHeadingEl.textContent = currentScope === 'REGION'
+          ? `${regVal} — Simulated Seat Totals & Gains/Losses vs. 2024`
+          : 'Simulated Seat Totals & Gains/Losses vs. 2024';
 
         const seatTally = Object.fromEntries(PARTIES.map(p => [p, 0]));
         const baseTally = Object.fromEntries(PARTIES.map(p => [p, 0]));
@@ -818,6 +1024,7 @@
 
         const sorted = PARTIES.map(p => [p, seatTally[p]]).sort((a, b) => b[1] - a[1]);
         const topP = sorted[0][0];
+        winPartyCode = topP;
         const topSeats = sorted[0][1];
 
         if (currentScope === 'NATIONAL') {
@@ -867,6 +1074,9 @@
       document.getElementById('simScopeLabel').textContent = scopeTitle;
       document.getElementById('simHeadline').textContent = headline;
       document.getElementById('simSubtext').textContent = subtext;
+      const ogImgAlt = `${scopeTitle} custom election prediction: ${headline}`;
+      document.querySelector('meta[property="og:image:alt"]')?.setAttribute('content', ogImgAlt);
+      document.querySelector('meta[name="twitter:image:alt"]')?.setAttribute('content', ogImgAlt);
 
       // Update Social Share Links
       const shareText = encodeURIComponent(`My UK General Election projection on PollingData.uk (${scopeTitle}): ${headline} — Try your own prediction:`);
@@ -875,7 +1085,7 @@
       document.getElementById('shareBlueskyBtn').href = `https://bsky.app/intent/compose?text=${shareText}%20${encodedUrl}`;
       document.getElementById('shareWhatsAppBtn').href = `https://api.whatsapp.com/send?text=${shareText}%20${encodedUrl}`;
 
-      renderSocialSvgCard(scopeTitle, headline, summaryRows);
+      renderSocialSvgCard(scopeTitle, headline, summaryRows, winPartyCode);
     }
 
     function escapeXml(str) {
@@ -943,13 +1153,19 @@
       </g>`;
     }
 
-    function renderSocialSvgCard(scopeTitle, headline, rows) {
-      const hasMiniMap = currentScope !== 'CONSTITUENCY' && Boolean(window._simHexBounds);
+    function renderSocialSvgCard(scopeTitle, headline, rows, winPartyCode) {
+      const isConstMode = currentScope === 'CONSTITUENCY' && Boolean(selectedSeat);
+      const hasMiniMap = !isConstMode && Boolean(window._simHexBounds);
       const barMaxW = hasMiniMap ? 420 : 620;
       const valTextX = hasMiniMap ? 685 : 915;
+      const topAccent = isConstMode ? (PARTY_COLORS[winPartyCode] || '#38bdf8') : '#38bdf8';
+      const svgAriaLabel = `${scopeTitle} custom UK General Election prediction: ${headline}`;
+
+      const barStartY = isConstMode ? 248 : 258;
+      const barStepY = isConstMode ? 60 : 56;
 
       const barsSvg = rows.map((r, i) => {
-        const y = 258 + i * 56;
+        const y = barStartY + i * barStepY;
         const barW = Math.max(16, Math.round((r.pct / 100) * barMaxW));
         const col = PARTY_COLORS[r.party] || '#38bdf8';
         return `
@@ -961,8 +1177,38 @@
       }).join('');
 
       const miniMapSvg = buildMiniHexMapSvg();
+      let headerSvg = '';
+      if (isConstMode) {
+        const seatName = selectedSeat.name || '';
+        const seatFontSize = seatName.length > 36 ? 34 : seatName.length > 26 ? 42 : 50;
+        headerSvg = `
+  <text x="65" y="60" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" letter-spacing="1">
+    POLLINGDATA.UK • CONSTITUENCY PREDICTION
+  </text>
+  <text x="1135" y="60" text-anchor="end" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">
+    ${escapeXml((selectedSeat.region || 'United Kingdom').toUpperCase())}
+  </text>
+  <text x="65" y="124" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="${seatFontSize}" font-weight="800">
+    ${escapeXml(seatName)}
+  </text>
+  <rect x="65" y="148" width="12" height="38" rx="4" fill="${topAccent}"/>
+  <text x="92" y="176" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">
+    ${escapeXml(headline)}
+  </text>
+  <line x1="65" y1="214" x2="1150" y2="214" stroke="#334155" stroke-width="2"/>`;
+      } else {
+        headerSvg = `
+  <text x="65" y="78" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="800">
+    POLLINGDATA.UK • CUSTOM ELECTION SIMULATION (${escapeXml(scopeTitle.toUpperCase())})
+  </text>
+  <text x="65" y="148" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="41" font-weight="800">
+    ${escapeXml(headline)}
+  </text>
+  <line x1="65" y1="206" x2="1150" y2="206" stroke="#334155" stroke-width="2"/>`;
+      }
 
-      latestSvgMarkup = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+      latestSvgMarkup = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="${escapeXml(svgAriaLabel)}">
+  <title>${escapeXml(svgAriaLabel)}</title>
   <defs>
     <linearGradient id="simBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0f172a"/>
@@ -970,14 +1216,8 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#simBg)"/>
-  <rect x="0" y="0" width="1200" height="10" fill="#38bdf8"/>
-  <text x="65" y="78" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="800">
-    POLLINGDATA.UK • CUSTOM ELECTION SIMULATION (${escapeXml(scopeTitle.toUpperCase())})
-  </text>
-  <text x="65" y="148" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="41" font-weight="800">
-    ${escapeXml(headline)}
-  </text>
-  <line x1="65" y1="206" x2="1150" y2="206" stroke="#334155" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="10" fill="${topAccent}"/>
+  ${headerSvg}
   ${barsSvg}
   ${miniMapSvg}
   <text x="65" y="592" fill="#94a3b8" font-family="monospace" font-size="19">
