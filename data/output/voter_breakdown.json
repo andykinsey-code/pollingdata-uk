@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 14:07 UTC",
+  "updated_at": "2026-12-15 09:44 UTC",
   "headline_average": {
     "LAB": 28.2,
     "CON": 21.8,
@@ -1274,7 +1274,7 @@
               "sample_size": 2108,
               "shares": {
                 "LAB": 30.4,
-                "CON": 21.3,
+                "CON": 21.2,
                 "REF": 26.5,
                 "LD": 7.9,
                 "GRN": 7.1,
