@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-15 09:44 UTC",
+  "updated_at": "2026-12-16 05:41 UTC",
   "total_constituencies": 650,
   "latest_poll": {
-    "pollster": "Opinium",
-    "raw_date": "9\u201311 Dec",
-    "sample_size": 1552,
-    "LAB": 29.0,
-    "CON": 20.0,
-    "REF": 22.0,
-    "LD": 9.0,
+    "pollster": "YouGov",
+    "raw_date": "13\u201314 Dec",
+    "sample_size": 2262,
+    "LAB": 27.0,
+    "CON": 21.0,
+    "REF": 21.0,
+    "LD": 12.0,
     "GRN": 10.0,
     "SNP": 3.0,
     "PC": 1.0,
-    "OTH": 5.0
+    "OTH": 2.0
   },
   "polling_average": {
     "LAB": 28.2,
-    "CON": 21.8,
-    "REF": 21.7,
-    "LD": 9.5,
-    "GRN": 9.8,
+    "CON": 22.0,
+    "REF": 21.2,
+    "LD": 9.6,
+    "GRN": 9.9,
     "SNP": 2.8,
     "PC": 1.2,
-    "OTH": 3.7
+    "OTH": 3.6
   },
   "seat_projections": {
     "UNS": {
-      "LAB": 358,
-      "CON": 142,
-      "REF": 28,
+      "LAB": 359,
+      "CON": 145,
+      "REF": 26,
       "LD": 72,
       "GRN": 4,
-      "SNP": 12,
+      "SNP": 10,
       "PC": 4,
       "OTH": 30
     },
     "RPS": {
-      "LAB": 305,
-      "CON": 131,
-      "REF": 99,
+      "LAB": 315,
+      "CON": 137,
+      "REF": 83,
       "LD": 59,
       "GRN": 7,
       "SNP": 22,
@@ -46,9 +46,9 @@
       "OTH": 20
     },
     "DEM": {
-      "LAB": 305,
-      "CON": 131,
-      "REF": 99,
+      "LAB": 315,
+      "CON": 137,
+      "REF": 83,
       "LD": 59,
       "GRN": 7,
       "SNP": 22,
@@ -56,20 +56,36 @@
       "OTH": 20
     },
     "COMBO": {
-      "LAB": 326,
-      "CON": 133,
-      "REF": 74,
-      "LD": 65,
+      "LAB": 337,
+      "CON": 138,
+      "REF": 57,
+      "LD": 66,
       "GRN": 6,
       "SNP": 18,
       "PC": 5,
       "OTH": 23
     }
   },
-  "macro_body": "Following the latest Opinium survey (9\u201311 Dec), our rolling polling average and Combo Consensus model put Labour on 28.2% (326 seats), Conservatives on 21.8% (133 seats), Reform UK on 21.7% (74 seats), Lib Dems on 9.5% (65 seats), and Greens on 9.8% (6 seats).",
-  "macro_outcome": "Projected Outcome: Labour Majority (326 of 650 seats, overall majority of 1).",
-  "macro_commentary": "Following the latest Opinium survey (9\u201311 Dec), our rolling polling average and Combo Consensus model put Labour on 28.2% (326 seats), Conservatives on 21.8% (133 seats), Reform UK on 21.7% (74 seats), Lib Dems on 9.5% (65 seats), and Greens on 9.8% (6 seats). Projected Outcome: Labour Majority (326 of 650 seats, overall majority of 1).",
+  "macro_body": "Following the latest YouGov survey (13\u201314 Dec), our rolling polling average and Combo Consensus model put Labour on 28.2% (337 seats), Conservatives on 22.0% (138 seats), Reform UK on 21.2% (57 seats), Lib Dems on 9.6% (66 seats), and Greens on 9.9% (6 seats).",
+  "macro_outcome": "Projected Outcome: Labour Majority (337 of 650 seats, overall majority of 12).",
+  "macro_commentary": "Following the latest YouGov survey (13\u201314 Dec), our rolling polling average and Combo Consensus model put Labour on 28.2% (337 seats), Conservatives on 22.0% (138 seats), Reform UK on 21.2% (57 seats), Lib Dems on 9.6% (66 seats), and Greens on 9.9% (6 seats). Projected Outcome: Labour Majority (337 of 650 seats, overall majority of 12).",
   "recent_polls": [
+    {
+      "pollster": "YouGov",
+      "raw_date": "13\u201314 Dec",
+      "sample_size": 2262,
+      "LAB": 27.0,
+      "CON": 21.0,
+      "REF": 21.0,
+      "LD": 12.0,
+      "GRN": 10.0,
+      "SNP": 3.0,
+      "PC": 1.0,
+      "OTH": 2.0,
+      "model_weight_pct": 10.56,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
+    },
     {
       "pollster": "Opinium",
       "raw_date": "9\u201311 Dec",
@@ -82,7 +98,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 5.0,
-      "model_weight_pct": 9.03,
+      "model_weight_pct": 7.87,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -98,7 +114,7 @@
       "SNP": 3.0,
       "PC": 2.0,
       "OTH": 6.0,
-      "model_weight_pct": 10.94,
+      "model_weight_pct": 9.54,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -114,7 +130,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 5.0,
-      "model_weight_pct": 8.3,
+      "model_weight_pct": 7.23,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -130,7 +146,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 0.0,
-      "model_weight_pct": 6.38,
+      "model_weight_pct": 5.57,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -146,7 +162,23 @@
       "SNP": 3.0,
       "PC": 2.0,
       "OTH": 1.0,
-      "model_weight_pct": 7.08,
+      "model_weight_pct": 6.18,
+      "in_active_window": true,
+      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
+    },
+    {
+      "pollster": "Lord Ashcroft Polls",
+      "raw_date": "3\u20137 Dec",
+      "sample_size": 5039,
+      "LAB": 30.0,
+      "CON": 26.0,
+      "REF": 17.0,
+      "LD": 7.0,
+      "GRN": 11.0,
+      "SNP": 2.0,
+      "PC": 1.0,
+      "OTH": 5.0,
+      "model_weight_pct": 8.37,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -162,7 +194,7 @@
       "SNP": 2.0,
       "PC": 0.0,
       "OTH": 5.0,
-      "model_weight_pct": 5.39,
+      "model_weight_pct": 4.23,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -178,7 +210,7 @@
       "SNP": 3.0,
       "PC": 2.0,
       "OTH": 5.0,
-      "model_weight_pct": 6.15,
+      "model_weight_pct": 4.83,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -194,7 +226,7 @@
       "SNP": 2.0,
       "PC": 1.0,
       "OTH": 1.0,
-      "model_weight_pct": 5.03,
+      "model_weight_pct": 3.95,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -210,7 +242,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 2.0,
-      "model_weight_pct": 4.68,
+      "model_weight_pct": 3.68,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -226,7 +258,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 3.0,
-      "model_weight_pct": 4.04,
+      "model_weight_pct": 3.17,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -242,7 +274,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 4.0,
-      "model_weight_pct": 3.58,
+      "model_weight_pct": 2.81,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -258,7 +290,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 7.0,
-      "model_weight_pct": 3.85,
+      "model_weight_pct": 3.03,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -274,7 +306,7 @@
       "SNP": 2.0,
       "PC": 1.0,
       "OTH": 2.0,
-      "model_weight_pct": 2.51,
+      "model_weight_pct": 1.97,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -290,7 +322,7 @@
       "SNP": 2.0,
       "PC": 1.0,
       "OTH": 2.0,
-      "model_weight_pct": 2.76,
+      "model_weight_pct": 2.17,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -306,7 +338,7 @@
       "SNP": 2.0,
       "PC": 1.0,
       "OTH": 2.0,
-      "model_weight_pct": 2.64,
+      "model_weight_pct": 2.07,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -322,7 +354,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 3.0,
-      "model_weight_pct": 2.07,
+      "model_weight_pct": 1.63,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -338,7 +370,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 4.0,
-      "model_weight_pct": 1.73,
+      "model_weight_pct": 1.36,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -354,7 +386,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 5.0,
-      "model_weight_pct": 1.73,
+      "model_weight_pct": 1.36,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -370,7 +402,7 @@
       "SNP": 3.0,
       "PC": 2.0,
       "OTH": 7.0,
-      "model_weight_pct": 1.86,
+      "model_weight_pct": 1.46,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -386,7 +418,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 2.0,
-      "model_weight_pct": 1.47,
+      "model_weight_pct": 1.15,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -402,7 +434,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 3.0,
-      "model_weight_pct": 1.25,
+      "model_weight_pct": 0.98,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -418,7 +450,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 1.0,
-      "model_weight_pct": 1.16,
+      "model_weight_pct": 0.91,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     },
@@ -434,39 +466,7 @@
       "SNP": 3.0,
       "PC": 1.0,
       "OTH": 7.0,
-      "model_weight_pct": 1.16,
-      "in_active_window": true,
-      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
-    },
-    {
-      "pollster": "Survation",
-      "raw_date": "11\u201312 Nov",
-      "sample_size": 2005,
-      "LAB": 29.0,
-      "CON": 21.0,
-      "REF": 23.0,
-      "LD": 10.0,
-      "GRN": 7.0,
-      "SNP": 3.0,
-      "PC": 1.0,
-      "OTH": 4.0,
       "model_weight_pct": 0.91,
-      "in_active_window": true,
-      "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
-    },
-    {
-      "pollster": "Deltapoll",
-      "raw_date": "6\u20139 Nov",
-      "sample_size": 2023,
-      "LAB": 31.0,
-      "CON": 20.0,
-      "REF": 24.0,
-      "LD": 9.0,
-      "GRN": 8.0,
-      "SNP": 3.0,
-      "PC": 1.0,
-      "OTH": 4.0,
-      "model_weight_pct": 0.82,
       "in_active_window": true,
       "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
     }

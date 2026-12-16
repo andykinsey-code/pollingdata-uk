@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15 09:44 UTC",
+  "updated_at": "2026-12-16 05:41 UTC",
   "headline_average": {
     "LAB": 28.2,
-    "CON": 21.8,
-    "REF": 21.7,
-    "LD": 9.5,
-    "GRN": 9.8,
+    "CON": 22.0,
+    "REF": 21.2,
+    "LD": 9.6,
+    "GRN": 9.9,
     "SNP": 2.8,
     "PC": 1.2,
-    "OTH": 3.7
+    "OTH": 3.6
   },
   "top_pollsters": [
-    "Find Out Now",
     "YouGov",
-    "Deltapoll",
+    "Find Out Now",
     "Survation",
+    "Deltapoll",
     "Opinium",
     "More in Common"
   ],
@@ -24,16 +24,31 @@
       "groups": {
         "Men": {
           "average": {
-            "LAB": 26.4,
-            "CON": 22.7,
-            "REF": 26.8,
-            "LD": 8.8,
-            "GRN": 8.3,
+            "LAB": 26.5,
+            "CON": 22.9,
+            "REF": 26.4,
+            "LD": 8.9,
+            "GRN": 8.4,
             "SNP": 2.6,
             "PC": 1.2,
-            "OTH": 3.0
+            "OTH": 2.9
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 25.7,
+                "CON": 22.3,
+                "REF": 26.6,
+                "LD": 11.5,
+                "GRN": 8.7,
+                "SNP": 2.9,
+                "PC": 1.0,
+                "OTH": 1.3
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -50,18 +65,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 24.6,
-                "CON": 23.3,
-                "REF": 25.6,
-                "LD": 12.6,
-                "GRN": 8.7,
+                "LAB": 28.5,
+                "CON": 21.0,
+                "REF": 28.4,
+                "LD": 7.3,
+                "GRN": 6.5,
                 "SNP": 2.9,
-                "PC": 2.1,
-                "OTH": 0.3
+                "PC": 1.0,
+                "OTH": 4.4
               }
             },
             {
@@ -77,21 +92,6 @@
                 "SNP": 2.8,
                 "PC": 1.0,
                 "OTH": 2.3
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 28.5,
-                "CON": 21.0,
-                "REF": 28.4,
-                "LD": 7.3,
-                "GRN": 6.5,
-                "SNP": 2.9,
-                "PC": 1.0,
-                "OTH": 4.4
               }
             },
             {
@@ -128,16 +128,31 @@
         },
         "Women": {
           "average": {
-            "LAB": 30.7,
-            "CON": 21.5,
-            "REF": 17.3,
-            "LD": 10.4,
-            "GRN": 11.6,
+            "LAB": 30.8,
+            "CON": 21.7,
+            "REF": 16.9,
+            "LD": 10.6,
+            "GRN": 11.7,
             "SNP": 3.0,
             "PC": 1.2,
-            "OTH": 4.3
+            "OTH": 4.2
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 30.0,
+                "CON": 21.0,
+                "REF": 16.9,
+                "LD": 13.2,
+                "GRN": 12.0,
+                "SNP": 3.3,
+                "PC": 1.0,
+                "OTH": 2.6
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -154,18 +169,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 29.0,
-                "CON": 22.1,
-                "REF": 15.9,
-                "LD": 14.2,
-                "GRN": 12.0,
+                "LAB": 32.8,
+                "CON": 19.8,
+                "REF": 18.8,
+                "LD": 9.0,
+                "GRN": 9.8,
                 "SNP": 3.3,
-                "PC": 2.1,
-                "OTH": 1.5
+                "PC": 1.0,
+                "OTH": 5.6
               }
             },
             {
@@ -181,21 +196,6 @@
                 "SNP": 3.2,
                 "PC": 1.0,
                 "OTH": 3.5
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 32.8,
-                "CON": 19.8,
-                "REF": 18.8,
-                "LD": 9.0,
-                "GRN": 9.8,
-                "SNP": 3.3,
-                "PC": 1.0,
-                "OTH": 5.6
               }
             },
             {
@@ -237,16 +237,31 @@
       "groups": {
         "18\u201324": {
           "average": {
-            "LAB": 37.2,
-            "CON": 9.5,
-            "REF": 13.7,
-            "LD": 12.1,
-            "GRN": 19.7,
-            "SNP": 3.4,
+            "LAB": 37.3,
+            "CON": 9.7,
+            "REF": 13.2,
+            "LD": 12.2,
+            "GRN": 19.8,
+            "SNP": 3.5,
             "PC": 1.4,
-            "OTH": 3.0
+            "OTH": 2.9
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 36.6,
+                "CON": 8.9,
+                "REF": 13.2,
+                "LD": 14.8,
+                "GRN": 20.2,
+                "SNP": 3.7,
+                "PC": 1.2,
+                "OTH": 1.3
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -263,18 +278,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 35.6,
-                "CON": 9.9,
-                "REF": 12.2,
-                "LD": 15.9,
-                "GRN": 20.2,
+                "LAB": 39.3,
+                "CON": 7.8,
+                "REF": 15.1,
+                "LD": 10.6,
+                "GRN": 18.0,
                 "SNP": 3.7,
-                "PC": 2.3,
-                "OTH": 0.3
+                "PC": 1.2,
+                "OTH": 4.4
               }
             },
             {
@@ -290,21 +305,6 @@
                 "SNP": 3.6,
                 "PC": 1.2,
                 "OTH": 2.3
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 39.3,
-                "CON": 7.8,
-                "REF": 15.1,
-                "LD": 10.6,
-                "GRN": 18.0,
-                "SNP": 3.7,
-                "PC": 1.2,
-                "OTH": 4.4
               }
             },
             {
@@ -341,16 +341,31 @@
         },
         "25\u201349": {
           "average": {
-            "LAB": 32.8,
-            "CON": 15.2,
-            "REF": 19.9,
-            "LD": 10.8,
-            "GRN": 12.8,
+            "LAB": 32.9,
+            "CON": 15.4,
+            "REF": 19.4,
+            "LD": 11.0,
+            "GRN": 12.9,
             "SNP": 3.1,
             "PC": 1.3,
-            "OTH": 4.1
+            "OTH": 4.0
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 32.2,
+                "CON": 14.6,
+                "REF": 19.5,
+                "LD": 13.6,
+                "GRN": 13.2,
+                "SNP": 3.4,
+                "PC": 1.1,
+                "OTH": 2.4
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -367,18 +382,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 31.1,
-                "CON": 15.7,
-                "REF": 18.5,
-                "LD": 14.6,
-                "GRN": 13.2,
+                "LAB": 34.9,
+                "CON": 13.5,
+                "REF": 21.3,
+                "LD": 9.4,
+                "GRN": 11.0,
                 "SNP": 3.4,
-                "PC": 2.2,
-                "OTH": 1.3
+                "PC": 1.1,
+                "OTH": 5.4
               }
             },
             {
@@ -394,21 +409,6 @@
                 "SNP": 3.3,
                 "PC": 1.1,
                 "OTH": 3.3
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 34.9,
-                "CON": 13.5,
-                "REF": 21.3,
-                "LD": 9.4,
-                "GRN": 11.0,
-                "SNP": 3.4,
-                "PC": 1.1,
-                "OTH": 5.4
               }
             },
             {
@@ -445,16 +445,31 @@
         },
         "50\u201364": {
           "average": {
-            "LAB": 26.1,
-            "CON": 24.9,
-            "REF": 25.4,
-            "LD": 9.1,
-            "GRN": 7.3,
+            "LAB": 26.2,
+            "CON": 25.2,
+            "REF": 25.0,
+            "LD": 9.2,
+            "GRN": 7.4,
             "SNP": 2.6,
             "PC": 1.2,
-            "OTH": 3.2
+            "OTH": 3.1
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 25.4,
+                "CON": 24.5,
+                "REF": 25.2,
+                "LD": 11.9,
+                "GRN": 7.6,
+                "SNP": 2.9,
+                "PC": 1.0,
+                "OTH": 1.5
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -471,18 +486,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 24.3,
-                "CON": 25.6,
-                "REF": 24.1,
-                "LD": 12.9,
-                "GRN": 7.6,
+                "LAB": 28.2,
+                "CON": 23.3,
+                "REF": 26.9,
+                "LD": 7.7,
+                "GRN": 5.5,
                 "SNP": 2.9,
-                "PC": 2.1,
-                "OTH": 0.5
+                "PC": 1.0,
+                "OTH": 4.6
               }
             },
             {
@@ -498,21 +513,6 @@
                 "SNP": 2.8,
                 "PC": 1.0,
                 "OTH": 2.5
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 28.2,
-                "CON": 23.3,
-                "REF": 26.9,
-                "LD": 7.7,
-                "GRN": 5.5,
-                "SNP": 2.9,
-                "PC": 1.0,
-                "OTH": 4.6
               }
             },
             {
@@ -550,15 +550,30 @@
         "65+": {
           "average": {
             "LAB": 20.6,
-            "CON": 35.6,
-            "REF": 27.1,
-            "LD": 8.2,
-            "GRN": 5.0,
+            "CON": 35.9,
+            "REF": 26.7,
+            "LD": 8.3,
+            "GRN": 5.2,
             "SNP": 2.3,
             "PC": 1.1,
             "OTH": 0.0
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 19.4,
+                "CON": 34.8,
+                "REF": 26.4,
+                "LD": 10.7,
+                "GRN": 5.2,
+                "SNP": 2.5,
+                "PC": 0.9,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -575,18 +590,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 18.2,
-                "CON": 35.5,
-                "REF": 25.2,
-                "LD": 11.6,
-                "GRN": 5.2,
-                "SNP": 2.5,
-                "PC": 1.9,
-                "OTH": 0.0
+                "LAB": 22.7,
+                "CON": 34.2,
+                "REF": 28.8,
+                "LD": 6.7,
+                "GRN": 3.3,
+                "SNP": 2.6,
+                "PC": 0.9,
+                "OTH": 0.9
               }
             },
             {
@@ -602,21 +617,6 @@
                 "SNP": 2.5,
                 "PC": 0.9,
                 "OTH": 0.0
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 22.7,
-                "CON": 34.2,
-                "REF": 28.8,
-                "LD": 6.7,
-                "GRN": 3.3,
-                "SNP": 2.6,
-                "PC": 0.9,
-                "OTH": 0.9
               }
             },
             {
@@ -658,16 +658,31 @@
       "groups": {
         "2024 Labour": {
           "average": {
-            "LAB": 69.5,
-            "CON": 3.3,
-            "REF": 7.5,
-            "LD": 6.4,
-            "GRN": 11.6,
+            "LAB": 69.6,
+            "CON": 3.5,
+            "REF": 7.0,
+            "LD": 6.5,
+            "GRN": 11.7,
             "SNP": 1.0,
             "PC": 0.8,
             "OTH": 0.0
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 68.3,
+                "CON": 2.5,
+                "REF": 6.8,
+                "LD": 8.9,
+                "GRN": 11.8,
+                "SNP": 1.2,
+                "PC": 0.6,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -684,17 +699,17 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 66.6,
-                "CON": 3.5,
-                "REF": 5.7,
-                "LD": 9.8,
-                "GRN": 11.6,
+                "LAB": 72.7,
+                "CON": 1.5,
+                "REF": 9.0,
+                "LD": 5.0,
+                "GRN": 10.0,
                 "SNP": 1.2,
-                "PC": 1.6,
+                "PC": 0.6,
                 "OTH": 0.0
               }
             },
@@ -708,21 +723,6 @@
                 "REF": 7.6,
                 "LD": 4.8,
                 "GRN": 9.6,
-                "SNP": 1.2,
-                "PC": 0.6,
-                "OTH": 0.0
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 72.7,
-                "CON": 1.5,
-                "REF": 9.0,
-                "LD": 5.0,
-                "GRN": 10.0,
                 "SNP": 1.2,
                 "PC": 0.6,
                 "OTH": 0.0
@@ -763,15 +763,30 @@
         "2024 Conservative": {
           "average": {
             "LAB": 6.7,
-            "CON": 60.6,
-            "REF": 24.4,
-            "LD": 2.9,
-            "GRN": 4.3,
+            "CON": 60.9,
+            "REF": 24.0,
+            "LD": 3.0,
+            "GRN": 4.4,
             "SNP": 0.5,
             "PC": 0.6,
             "OTH": 0.0
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 5.6,
+                "CON": 59.9,
+                "REF": 23.8,
+                "LD": 5.2,
+                "GRN": 4.5,
+                "SNP": 0.7,
+                "PC": 0.4,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -788,17 +803,17 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 4.6,
-                "CON": 60.3,
-                "REF": 22.6,
-                "LD": 6.1,
-                "GRN": 4.4,
-                "SNP": 0.6,
-                "PC": 1.3,
+                "LAB": 8.6,
+                "CON": 60.1,
+                "REF": 26.1,
+                "LD": 1.5,
+                "GRN": 2.7,
+                "SNP": 0.7,
+                "PC": 0.4,
                 "OTH": 0.0
               }
             },
@@ -813,21 +828,6 @@
                 "LD": 1.5,
                 "GRN": 2.6,
                 "SNP": 0.6,
-                "PC": 0.4,
-                "OTH": 0.0
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 8.6,
-                "CON": 60.1,
-                "REF": 26.1,
-                "LD": 1.5,
-                "GRN": 2.7,
-                "SNP": 0.7,
                 "PC": 0.4,
                 "OTH": 0.0
               }
@@ -866,16 +866,31 @@
         },
         "2024 Reform UK": {
           "average": {
-            "LAB": 3.7,
-            "CON": 6.1,
-            "REF": 80.7,
-            "LD": 1.3,
-            "GRN": 4.5,
+            "LAB": 3.8,
+            "CON": 6.3,
+            "REF": 80.4,
+            "LD": 1.4,
+            "GRN": 4.6,
             "SNP": 0.4,
             "PC": 0.6,
-            "OTH": 2.6
+            "OTH": 2.5
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 2.6,
+                "CON": 5.4,
+                "REF": 81.4,
+                "LD": 3.9,
+                "GRN": 4.7,
+                "SNP": 0.6,
+                "PC": 0.4,
+                "OTH": 0.9
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -892,18 +907,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 1.5,
-                "CON": 6.4,
-                "REF": 80.3,
-                "LD": 4.9,
-                "GRN": 4.7,
+                "LAB": 5.6,
+                "CON": 4.3,
+                "REF": 82.5,
+                "LD": 0.0,
+                "GRN": 2.6,
                 "SNP": 0.6,
-                "PC": 1.4,
-                "OTH": 0.0
+                "PC": 0.4,
+                "OTH": 4.0
               }
             },
             {
@@ -919,21 +934,6 @@
                 "SNP": 0.6,
                 "PC": 0.4,
                 "OTH": 1.9
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 5.6,
-                "CON": 4.3,
-                "REF": 82.5,
-                "LD": 0.0,
-                "GRN": 2.6,
-                "SNP": 0.6,
-                "PC": 0.4,
-                "OTH": 4.0
               }
             },
             {
@@ -971,15 +971,30 @@
         "2024 Lib Dem": {
           "average": {
             "LAB": 14.0,
-            "CON": 7.2,
-            "REF": 6.3,
-            "LD": 61.1,
-            "GRN": 10.2,
+            "CON": 7.4,
+            "REF": 5.8,
+            "LD": 61.3,
+            "GRN": 10.3,
             "SNP": 0.6,
             "PC": 0.7,
             "OTH": 0.0
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 12.8,
+                "CON": 6.4,
+                "REF": 5.6,
+                "LD": 63.6,
+                "GRN": 10.4,
+                "SNP": 0.8,
+                "PC": 0.5,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -996,17 +1011,17 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 11.6,
-                "CON": 7.3,
-                "REF": 4.5,
-                "LD": 64.0,
-                "GRN": 10.3,
+                "LAB": 16.1,
+                "CON": 5.5,
+                "REF": 7.7,
+                "LD": 60.8,
+                "GRN": 8.5,
                 "SNP": 0.8,
-                "PC": 1.5,
+                "PC": 0.5,
                 "OTH": 0.0
               }
             },
@@ -1020,21 +1035,6 @@
                 "REF": 6.5,
                 "LD": 58.5,
                 "GRN": 8.2,
-                "SNP": 0.8,
-                "PC": 0.5,
-                "OTH": 0.0
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 16.1,
-                "CON": 5.5,
-                "REF": 7.7,
-                "LD": 60.8,
-                "GRN": 8.5,
                 "SNP": 0.8,
                 "PC": 0.5,
                 "OTH": 0.0
@@ -1079,16 +1079,31 @@
       "groups": {
         "ABC1 (Middle Class)": {
           "average": {
-            "LAB": 30.2,
-            "CON": 24.5,
-            "REF": 17.1,
-            "LD": 11.9,
-            "GRN": 11.0,
+            "LAB": 30.3,
+            "CON": 24.8,
+            "REF": 16.6,
+            "LD": 12.0,
+            "GRN": 11.2,
             "SNP": 2.8,
             "PC": 1.2,
-            "OTH": 1.2
+            "OTH": 1.1
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 29.3,
+                "CON": 24.0,
+                "REF": 16.6,
+                "LD": 14.6,
+                "GRN": 11.4,
+                "SNP": 3.1,
+                "PC": 1.0,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1105,18 +1120,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 28.0,
-                "CON": 24.8,
-                "REF": 15.4,
-                "LD": 15.4,
-                "GRN": 11.3,
-                "SNP": 3.0,
-                "PC": 2.0,
-                "OTH": 0.0
+                "LAB": 32.2,
+                "CON": 22.9,
+                "REF": 18.6,
+                "LD": 10.4,
+                "GRN": 9.3,
+                "SNP": 3.1,
+                "PC": 1.0,
+                "OTH": 2.6
               }
             },
             {
@@ -1132,21 +1147,6 @@
                 "SNP": 3.0,
                 "PC": 1.0,
                 "OTH": 0.5
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 32.2,
-                "CON": 22.9,
-                "REF": 18.6,
-                "LD": 10.4,
-                "GRN": 9.3,
-                "SNP": 3.1,
-                "PC": 1.0,
-                "OTH": 2.6
               }
             },
             {
@@ -1183,16 +1183,31 @@
         },
         "C2DE (Working Class)": {
           "average": {
-            "LAB": 26.7,
-            "CON": 19.5,
-            "REF": 27.5,
-            "LD": 7.2,
-            "GRN": 8.7,
+            "LAB": 26.8,
+            "CON": 19.7,
+            "REF": 27.0,
+            "LD": 7.3,
+            "GRN": 8.8,
             "SNP": 2.8,
             "PC": 1.2,
-            "OTH": 6.4
+            "OTH": 6.3
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 26.0,
+                "CON": 19.0,
+                "REF": 27.2,
+                "LD": 9.9,
+                "GRN": 9.1,
+                "SNP": 3.1,
+                "PC": 1.0,
+                "OTH": 4.7
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1209,18 +1224,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 24.9,
-                "CON": 20.0,
-                "REF": 26.2,
-                "LD": 10.9,
-                "GRN": 9.1,
+                "LAB": 28.8,
+                "CON": 17.8,
+                "REF": 29.0,
+                "LD": 5.7,
+                "GRN": 6.9,
                 "SNP": 3.1,
-                "PC": 2.1,
-                "OTH": 3.7
+                "PC": 1.0,
+                "OTH": 7.8
               }
             },
             {
@@ -1236,21 +1251,6 @@
                 "SNP": 3.0,
                 "PC": 1.0,
                 "OTH": 5.6
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 28.8,
-                "CON": 17.8,
-                "REF": 29.0,
-                "LD": 5.7,
-                "GRN": 6.9,
-                "SNP": 3.1,
-                "PC": 1.0,
-                "OTH": 7.8
               }
             },
             {
@@ -1292,16 +1292,31 @@
       "groups": {
         "London": {
           "average": {
-            "LAB": 38.1,
-            "CON": 17.8,
-            "REF": 13.4,
-            "LD": 11.4,
-            "GRN": 13.2,
+            "LAB": 38.2,
+            "CON": 18.1,
+            "REF": 12.9,
+            "LD": 11.6,
+            "GRN": 13.3,
             "SNP": 0.3,
             "PC": 0.5,
-            "OTH": 5.3
+            "OTH": 5.2
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 37.5,
+                "CON": 17.3,
+                "REF": 12.9,
+                "LD": 14.2,
+                "GRN": 13.6,
+                "SNP": 0.5,
+                "PC": 0.3,
+                "OTH": 3.6
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1318,18 +1333,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 36.5,
-                "CON": 18.4,
-                "REF": 11.9,
-                "LD": 15.3,
-                "GRN": 13.6,
+                "LAB": 40.2,
+                "CON": 16.1,
+                "REF": 14.8,
+                "LD": 10.0,
+                "GRN": 11.4,
                 "SNP": 0.5,
-                "PC": 1.3,
-                "OTH": 2.6
+                "PC": 0.3,
+                "OTH": 6.6
               }
             },
             {
@@ -1345,21 +1360,6 @@
                 "SNP": 0.5,
                 "PC": 0.3,
                 "OTH": 4.5
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 40.2,
-                "CON": 16.1,
-                "REF": 14.8,
-                "LD": 10.0,
-                "GRN": 11.4,
-                "SNP": 0.5,
-                "PC": 0.3,
-                "OTH": 6.6
               }
             },
             {
@@ -1396,16 +1396,31 @@
         },
         "North of England": {
           "average": {
-            "LAB": 33.4,
-            "CON": 17.4,
-            "REF": 25.6,
-            "LD": 7.2,
-            "GRN": 10.3,
+            "LAB": 33.5,
+            "CON": 17.7,
+            "REF": 25.2,
+            "LD": 7.3,
+            "GRN": 10.5,
             "SNP": 0.3,
             "PC": 0.5,
-            "OTH": 5.2
+            "OTH": 5.1
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 32.8,
+                "CON": 16.9,
+                "REF": 25.4,
+                "LD": 9.9,
+                "GRN": 10.7,
+                "SNP": 0.5,
+                "PC": 0.3,
+                "OTH": 3.5
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1422,18 +1437,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 31.8,
-                "CON": 17.9,
-                "REF": 24.3,
-                "LD": 10.9,
-                "GRN": 10.7,
+                "LAB": 35.5,
+                "CON": 15.7,
+                "REF": 27.1,
+                "LD": 5.7,
+                "GRN": 8.6,
                 "SNP": 0.5,
-                "PC": 1.3,
-                "OTH": 2.5
+                "PC": 0.3,
+                "OTH": 6.5
               }
             },
             {
@@ -1449,21 +1464,6 @@
                 "SNP": 0.5,
                 "PC": 0.3,
                 "OTH": 4.4
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 35.5,
-                "CON": 15.7,
-                "REF": 27.1,
-                "LD": 5.7,
-                "GRN": 8.6,
-                "SNP": 0.5,
-                "PC": 0.3,
-                "OTH": 6.5
               }
             },
             {
@@ -1501,15 +1501,30 @@
         "Midlands": {
           "average": {
             "LAB": 27.8,
-            "CON": 23.5,
-            "REF": 25.2,
-            "LD": 7.8,
-            "GRN": 9.7,
+            "CON": 23.8,
+            "REF": 24.8,
+            "LD": 7.9,
+            "GRN": 9.8,
             "SNP": 0.3,
             "PC": 0.5,
-            "OTH": 5.2
+            "OTH": 5.1
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 27.0,
+                "CON": 23.1,
+                "REF": 24.9,
+                "LD": 10.5,
+                "GRN": 10.1,
+                "SNP": 0.5,
+                "PC": 0.3,
+                "OTH": 3.5
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1526,18 +1541,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 26.0,
-                "CON": 24.1,
-                "REF": 23.9,
-                "LD": 11.5,
-                "GRN": 10.1,
+                "LAB": 29.8,
+                "CON": 21.8,
+                "REF": 26.7,
+                "LD": 6.3,
+                "GRN": 8.0,
                 "SNP": 0.5,
-                "PC": 1.3,
-                "OTH": 2.5
+                "PC": 0.3,
+                "OTH": 6.5
               }
             },
             {
@@ -1553,21 +1568,6 @@
                 "SNP": 0.5,
                 "PC": 0.3,
                 "OTH": 4.4
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 29.8,
-                "CON": 21.8,
-                "REF": 26.7,
-                "LD": 6.3,
-                "GRN": 8.0,
-                "SNP": 0.5,
-                "PC": 0.3,
-                "OTH": 6.5
               }
             },
             {
@@ -1604,16 +1604,31 @@
         },
         "South of England": {
           "average": {
-            "LAB": 23.3,
-            "CON": 26.7,
-            "REF": 23.4,
-            "LD": 14.5,
-            "GRN": 10.5,
+            "LAB": 23.4,
+            "CON": 27.0,
+            "REF": 22.9,
+            "LD": 14.6,
+            "GRN": 10.7,
             "SNP": 0.3,
             "PC": 0.5,
-            "OTH": 0.7
+            "OTH": 0.6
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 22.2,
+                "CON": 26.1,
+                "REF": 22.9,
+                "LD": 17.1,
+                "GRN": 10.8,
+                "SNP": 0.5,
+                "PC": 0.3,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1630,18 +1645,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 21.0,
-                "CON": 26.9,
-                "REF": 21.6,
-                "LD": 18.0,
-                "GRN": 10.7,
+                "LAB": 25.3,
+                "CON": 25.1,
+                "REF": 24.9,
+                "LD": 13.1,
+                "GRN": 8.8,
                 "SNP": 0.5,
-                "PC": 1.3,
-                "OTH": 0.0
+                "PC": 0.3,
+                "OTH": 2.0
               }
             },
             {
@@ -1657,21 +1672,6 @@
                 "SNP": 0.5,
                 "PC": 0.3,
                 "OTH": 0.0
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 25.3,
-                "CON": 25.1,
-                "REF": 24.9,
-                "LD": 13.1,
-                "GRN": 8.8,
-                "SNP": 0.5,
-                "PC": 0.3,
-                "OTH": 2.0
               }
             },
             {
@@ -1709,15 +1709,30 @@
         "Scotland": {
           "average": {
             "LAB": 25.7,
-            "CON": 12.0,
-            "REF": 15.4,
-            "LD": 7.7,
-            "GRN": 8.6,
+            "CON": 12.2,
+            "REF": 15.0,
+            "LD": 7.8,
+            "GRN": 8.7,
             "SNP": 30.2,
             "PC": 0.5,
             "OTH": 0.0
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 24.5,
+                "CON": 11.2,
+                "REF": 14.7,
+                "LD": 10.2,
+                "GRN": 8.8,
+                "SNP": 30.4,
+                "PC": 0.3,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1734,17 +1749,17 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 23.3,
-                "CON": 12.0,
-                "REF": 13.6,
-                "LD": 11.0,
-                "GRN": 8.7,
-                "SNP": 30.1,
-                "PC": 1.3,
+                "LAB": 28.0,
+                "CON": 10.4,
+                "REF": 17.1,
+                "LD": 6.3,
+                "GRN": 6.9,
+                "SNP": 31.0,
+                "PC": 0.3,
                 "OTH": 0.0
               }
             },
@@ -1759,21 +1774,6 @@
                 "LD": 6.1,
                 "GRN": 6.6,
                 "SNP": 29.8,
-                "PC": 0.3,
-                "OTH": 0.0
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 28.0,
-                "CON": 10.4,
-                "REF": 17.1,
-                "LD": 6.3,
-                "GRN": 6.9,
-                "SNP": 31.0,
                 "PC": 0.3,
                 "OTH": 0.0
               }
@@ -1812,16 +1812,31 @@
         },
         "Wales": {
           "average": {
-            "LAB": 31.5,
-            "CON": 16.5,
-            "REF": 23.9,
-            "LD": 5.3,
-            "GRN": 8.4,
+            "LAB": 31.6,
+            "CON": 16.7,
+            "REF": 23.4,
+            "LD": 5.4,
+            "GRN": 8.5,
             "SNP": 0.3,
             "PC": 14.1,
             "OTH": 0.0
           },
           "pollsters": [
+            {
+              "pollster": "YouGov",
+              "raw_date": "13\u201314 Dec",
+              "sample_size": 2262,
+              "shares": {
+                "LAB": 30.3,
+                "CON": 15.7,
+                "REF": 23.2,
+                "LD": 7.8,
+                "GRN": 8.6,
+                "SNP": 0.5,
+                "PC": 13.9,
+                "OTH": 0.0
+              }
+            },
             {
               "pollster": "Find Out Now",
               "raw_date": "9\u201310 Dec",
@@ -1838,18 +1853,18 @@
               }
             },
             {
-              "pollster": "YouGov",
-              "raw_date": "6\u20137 Dec",
-              "sample_size": 2221,
+              "pollster": "Survation",
+              "raw_date": "8\u201310 Dec",
+              "sample_size": 1998,
               "shares": {
-                "LAB": 29.0,
-                "CON": 16.5,
-                "REF": 22.0,
-                "LD": 8.7,
-                "GRN": 8.5,
+                "LAB": 33.9,
+                "CON": 14.9,
+                "REF": 25.6,
+                "LD": 3.9,
+                "GRN": 6.7,
                 "SNP": 0.5,
-                "PC": 14.7,
-                "OTH": 0.0
+                "PC": 14.1,
+                "OTH": 0.4
               }
             },
             {
@@ -1865,21 +1880,6 @@
                 "SNP": 0.5,
                 "PC": 13.6,
                 "OTH": 0.0
-              }
-            },
-            {
-              "pollster": "Survation",
-              "raw_date": "8\u201310 Dec",
-              "sample_size": 1998,
-              "shares": {
-                "LAB": 33.9,
-                "CON": 14.9,
-                "REF": 25.6,
-                "LD": 3.9,
-                "GRN": 6.7,
-                "SNP": 0.5,
-                "PC": 14.1,
-                "OTH": 0.4
               }
             },
             {
