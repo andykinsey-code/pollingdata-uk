@@ -35,5 +35,26 @@ const pageDesc = "Independent sourcing, polling standards, CC BY 4.0 licensing, 
     </article>
 
     <CiteBox site={site} title={`Editorial Standards — ${site.siteName}`} url={`${site.siteUrl}/editorial-standards/`} />
-  </main>
+  
+    <section id="verified-badges" style="margin-top:2.5rem; padding-top:1.75rem; border-top:1px solid #e2e8f0;">
+      <h2>Verification Badges &amp; Model Versions</h2>
+      <p style="line-height:1.6;">
+        Pages and data cards across <strong>pollingdata.uk</strong> display a <strong>Verified</strong> badge
+        only when the underlying records have passed our automated provenance and schema checks against
+        official public datasets.
+      </p>
+      <ul style="line-height:1.8; padding-left:1.25rem;">
+        <li><strong>Verified Constituency &amp; Boundary Data:</strong> Matched directly to the official
+          <em>ONS Ward to Westminster Parliamentary Constituency to LAD (July 2024)</em> lookup CSV with zero manual overrides.</li>
+        <li><strong>Verified MP &amp; Representation History:</strong> Synchronised from the official
+          <em>UK Parliament Members API</em> (<code>data.parliament.uk</code>) using delta-only checks so unchanged seats are never overwritten.</li>
+        <li><strong>Verified Polling Sources:</strong> Projections only ingest published polls from recognised polling organisations (such as British Polling Council members) with transparent publication dates and sample sizes.</li>
+        <li><strong>Current Projection Model Version:</strong> <code>COMBO v1.0</code> (see <a href="/methodology">Methodology</a> for weighting and swing rules, and <a href="/methodology#open-data-api">Public JSON API v1</a> for raw machine-readable outputs).</li>
+      </ul>
+      <p style="font-size:0.9rem; color:#475569;">
+        Every API response includes its <code>version</code>, <code>generated_at</code> timestamp, and <code>sources</code> array inside the <code>meta</code> object so downstream users can verify the exact snapshot they are citing.
+      </p>
+    </section>
+
+</main>
 </Layout>

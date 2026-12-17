@@ -35,5 +35,55 @@ const pageDesc = "How PollingData.uk aggregates UK Westminster polls and compute
     </article>
 
     <CiteBox site={site} title={`Methodology — ${site.siteName}`} url={`${site.siteUrl}/methodology/`} />
-  </main>
+  
+<section id="open-data-api" style="margin-top:2.5rem; padding-top:1.75rem; border-top:1px solid #e2e8f0;">
+      <h2>Open Data &amp; Public JSON API (v1)</h2>
+      <p style="line-height:1.6;">
+        All <strong>pollingdata.uk</strong> projections are published as free, read-only static JSON endpoints
+        under <strong>CC BY 4.0</strong> (CORS enabled). Every payload includes a <code>meta</code> attribution block
+        linking back to this page, our <a href="/editorial-standards#verified-badges">Verification Badges &amp; Standards</a>,
+        and the underlying official sources.
+      </p>
+      <table id="open-data-api-table" style="width:100%; border-collapse:collapse; margin:1rem 0; font-size:0.95rem;">
+        <thead>
+          <tr style="border-bottom:2px solid #cbd5e1; text-align:left;">
+            <th style="padding:0.5rem;">Endpoint</th>
+            <th style="padding:0.5rem;">Contents</th>
+            <th style="padding:0.5rem;">Direct Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td style="padding:0.5rem;"><code>manifest.json</code></td>
+            <td style="padding:0.5rem;">API directory, version, license &amp; source metadata</td>
+            <td style="padding:0.5rem;"><a href="/api/v1/manifest.json" target="_blank" rel="noopener">Open JSON</a></td>
+          </tr>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td style="padding:0.5rem;"><code>national.json</code></td>
+            <td style="padding:0.5rem;">National seat totals, majority threshold, 2024 baseline &amp; regional breakdown</td>
+            <td style="padding:0.5rem;"><a href="/api/v1/national.json" target="_blank" rel="noopener">Open JSON</a></td>
+          </tr>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td style="padding:0.5rem;"><code>seats.json</code></td>
+            <td style="padding:0.5rem;">Compact index of all 650 constituencies, MPs, overseeing councils &amp; ward counts</td>
+            <td style="padding:0.5rem;"><a href="/api/v1/seats.json" target="_blank" rel="noopener">Open JSON</a></td>
+          </tr>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td style="padding:0.5rem;"><code>seats/&#123;slug&#125;.json</code></td>
+            <td style="padding:0.5rem;">Full seat projection, MP metadata &amp; political context (example: Worsley and Eccles)</td>
+            <td style="padding:0.5rem;"><a href="/api/v1/seats/worsley-and-eccles.json" target="_blank" rel="noopener">Example JSON</a></td>
+          </tr>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td style="padding:0.5rem;"><code>seats/&#123;slug&#125;/history.json</code></td>
+            <td style="padding:0.5rem;">Standalone historic series for a single constituency</td>
+            <td style="padding:0.5rem;"><a href="/api/v1/seats/worsley-and-eccles/history.json" target="_blank" rel="noopener">Example JSON</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:0.9rem; color:#475569;">
+        <strong>Attribution:</strong> Please credit <em>pollingdata.uk</em> with a link to
+        <a href="https://pollingdata.uk/methodology">pollingdata.uk/methodology</a> when republishing or visualising this data.
+      </p>
+    </section>
+</main>
 </Layout>
