@@ -10,6 +10,41 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+
+def _timeline_with_byelection(seat):
+    tl = list(seat.get("timeline") or [])
+    mp = seat.get("mp") or {}
+    since = mp.get("mp_since") or ""
+    if since > "2024-07-04":
+        label = since[:4] + " By-election"
+        if not any(r.get("year") == label for r in tl):
+            party = (mp.get("mp_party") or "").lower()
+            if "labour" in party:
+                winner = "LAB"
+            elif "conservative" in party:
+                winner = "CON"
+            elif "liberal democrat" in party:
+                winner = "LD"
+            elif "green" in party:
+                winner = "GRN"
+            elif "reform" in party:
+                winner = "REF"
+            elif "scottish national" in party:
+                winner = "SNP"
+            elif "plaid" in party:
+                winner = "PC"
+            else:
+                winner = seat.get("winner_2024", "")
+            tl.append({
+                "year": label,
+                "seat_name": seat.get("name", seat.get("slug", "")),
+                "region": seat.get("region", ""),
+                "winner": winner,
+                "shares": {"LAB": 0.0, "CON": 0.0, "REF": 0.0, "LD": 0.0, "GRN": 0.0, "SNP": 0.0, "PC": 0.0, "OTH": 0.0},
+            })
+    return tl
+
+
 ROOT = Path(__file__).resolve().parent.parent
 SEATS_DIR = ROOT / "data" / "output" / "seats"
 OUT_DIR = ROOT / "apps" / "uk" / "public" / "api" / "v1"
@@ -96,7 +131,7 @@ def build():
             "data": {
                 "slug": slug,
                 "name": seat.get("name"),
-                "timeline": seat.get("timeline") or [],
+                "timeline": _timeline_with_byelection(seat),
             },
         }
         (hist_dir / "history.json").write_text(
