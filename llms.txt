@@ -12,7 +12,11 @@
 
 ## Machine-Readable JSON Datasets (CC BY 4.0)
 - [National Summary & Projections JSON](https://pollingdata.uk/data/output/national.json)
-- [All 650 Constituencies Projections JSON](https://pollingdata.uk/data/output/seats.json)
+- [Lightweight 650-Seat Index JSON](https://pollingdata.uk/data/output/index.json): Fast summary index across all 4 projection models.
+- [Per-Constituency Projection, MP & History JSON](https://pollingdata.uk/data/output/seats/worsley-and-eccles.json): Single-seat bundle (`/data/output/seats/<slug>.json`).
+- [Constituency MP Contacts, Votes & Speeches JSON](https://pollingdata.uk/data/output/mp/worsley-and-eccles.json): Per-seat parliamentary activity (`/data/output/mp/<slug>.json`) updated twice daily.
+- [Historical Election Results JSON (1964–2024)](https://pollingdata.uk/data/output/history/2024.json): Per-election datasets (`/data/output/history/<year>.json`).
+- [All 650 Constituencies Full Projections JSON](https://pollingdata.uk/data/output/seats.json)
 - [Full Polling Archive JSON](https://pollingdata.uk/data/output/archive.json)
 - [UK 650-Seat Odd-R HexJSON Cartogram](https://pollingdata.uk/data/uk_hex.hexjson)
 

@@ -220,7 +220,7 @@
     document.getElementById('groupSelect').addEventListener('change', renderBreakdown);
 
     async function init() {
-      const res = await fetch(`/data/output/voter_breakdown.json?v=${Date.now()}`);
+      const res = await fetch('/data/output/voter_breakdown.json');
       vbData = await res.json();
       document.getElementById('vbUpdated').textContent = `Updated: ${vbData.updated_at}`;
       populateGroups();

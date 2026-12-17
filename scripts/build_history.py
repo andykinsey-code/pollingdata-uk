@@ -1,8 +1,68 @@
-import csv, json, glob, os, re
+import csv, json, glob, os, re, sys
+
+
+def slugify_seat(name):
+    return str(name).strip().lower().replace(" ", "-").replace(",", "").replace("'", "")
+
+
+def norm_name(s):
+    s = str(s).lower().strip()
+    s = s.replace("&", "and").replace(",", "").replace("'", "").replace("-", " ")
+    return re.sub(r"\s+", " ", s)
+
+
+def save_compact(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, separators=(",", ":"), ensure_ascii=False)
+
+
+def write_split_history(years, valid_elections, seat_timeline):
+    os.makedirs("data/output/history", exist_ok=True)
+    os.makedirs("data/state", exist_ok=True)
+
+    # Map modern 2024 constituency names -> slug
+    modern_slug_by_norm = {}
+    with open("data/baseline_2024.csv", newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            name = r["constituency_name"].strip()
+            if name:
+                modern_slug_by_norm[norm_name(name)] = slugify_seat(name)
+
+    modern_timelines = {}
+    abolished_timelines = {}
+    for nkey, recs in seat_timeline.items():
+        slug = modern_slug_by_norm.get(nkey)
+        if slug:
+            modern_timelines[slug] = recs
+        else:
+            abolished_timelines[nkey] = recs
+
+    save_compact("data/output/history/years.json", {"years": years})
+    for y in years:
+        save_compact(f"data/output/history/{y}.json", valid_elections[y])
+    save_compact("data/output/history/abolished_timelines.json", abolished_timelines)
+    save_compact("data/state/seat_timelines.json", modern_timelines)
+
+    if os.path.exists("data/output/history.json"):
+        os.remove("data/output/history.json")
+
+    print(
+        f"SUCCESS: Wrote {len(years)} per-election files in data/output/history/, "
+        f"{len(modern_timelines)} modern seat timelines in data/state/seat_timelines.json, "
+        f"and {len(abolished_timelines)} abolished timelines in data/output/history/abolished_timelines.json."
+    )
+
+
+if "--split-existing" in sys.argv and os.path.exists("data/output/history.json"):
+    with open("data/output/history.json", encoding="utf-8") as f:
+        existing = json.load(f)
+    write_split_history(existing["years"], existing["elections"], existing["timelines"])
+    sys.exit(0)
 
 candidates = glob.glob(os.path.expanduser("~/Downloads/*1918*2019*.csv")) + glob.glob(os.path.expanduser("~/Downloads/*election_results*.csv"))
 if not candidates:
-    raise FileNotFoundError("Could not find the 1918-2019 CSV in ~/Downloads.")
+    raise FileNotFoundError("Could not find the 1918-2019 CSV in ~/Downloads (or pass --split-existing).")
 
 hist_src = candidates[0]
 print("Reading historical dataset:", hist_src)
@@ -34,11 +94,6 @@ def normalize_election_label(raw):
         if y in s:
             return y
     return None
-
-def norm_name(s):
-    s = str(s).lower().strip()
-    s = s.replace("&", "and").replace(",", "").replace("'", "").replace("-", " ")
-    return re.sub(r"\s+", " ", s)
 
 def significant_tokens(s):
     words = norm_name(s).split()
@@ -193,8 +248,4 @@ for y, el in elections.items():
     del el["total_valid"]
 
 valid_elections = {y: elections[y] for y in ORDERED_YEARS if len(elections[y]["seats"]) > 0}
-with open("data/output/history.json", "w", encoding="utf-8") as f:
-    json.dump({"years": list(valid_elections.keys()), "elections": valid_elections, "timelines": seat_timeline}, f, separators=(",", ":"))
-
-size_mb = os.path.getsize("data/output/history.json") / (1024 * 1024)
-print(f"SUCCESS: Built boundary-matched history.json ({size_mb:.2f} MB) for {len(seat_timeline)} seat timelines.")
+write_split_history(list(valid_elections.keys()), valid_elections, seat_timeline)

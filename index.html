@@ -409,7 +409,18 @@
 
     let nationalData = null;
     let seatsData = [];
-    let historyData = null;
+    let historyData = { elections: {} };
+    const seatDetailCache = new Map();
+
+    async function ensureHistoryYear(year) {
+      if (!year || year === 'LIVE') return null;
+      if (historyData.elections[year]) return historyData.elections[year];
+      const res = await fetch(`/data/output/history/${encodeURIComponent(year)}.json`);
+      if (!res.ok) throw new Error(`Unable to load ${year} election archive`);
+      const el = await res.json();
+      historyData.elections[year] = el;
+      return el;
+    }
     let activeSeatObj = null;
     let rangeChartInstance = null;
     let showAllPolls = false;
@@ -501,22 +512,23 @@
 
     async function init() {
       try {
-        const bust = `?v=${Date.now()}`;
-        const [natRes, seatsRes, histRes] = await Promise.all([
-          fetch(`/data/output/national.json${bust}`),
-          fetch(`/data/output/seats.json${bust}`),
-          fetch(`/data/output/history.json${bust}`).catch(() => null)
+        const [natRes, seatsRes] = await Promise.all([
+          fetch('/data/output/national.json'),
+          fetch('/data/output/index.json')
         ]);
         if (!natRes.ok || !seatsRes.ok) throw new Error(`HTTP ${natRes.status}/${seatsRes.status}`);
 
         nationalData = await natRes.json();
         seatsData = await seatsRes.json();
 
-        if (histRes && histRes.ok) {
-          historyData = await histRes.json();
+        let years = Array.isArray(nationalData.history_years) ? nationalData.history_years : [];
+        if (!years.length) {
+          const yRes = await fetch('/data/output/history/years.json').catch(() => null);
+          if (yRes && yRes.ok) years = (await yRes.json()).years || [];
+        }
+        if (years.length) {
           const yearSel = document.getElementById('yearSelect');
-          const yearsDesc = [...(historyData.years || [])].reverse();
-          yearsDesc.forEach(y => {
+          [...years].reverse().forEach(y => {
             const opt = document.createElement('option');
             opt.value = y;
             opt.textContent = `${y} General Election`;
@@ -524,16 +536,16 @@
           });
         }
 
-        handleYearChange();
+        await handleYearChange();
         renderPollsTable();
-      renderNationalFanChart();
+        renderNationalFanChart();
       } catch (err) {
         console.error(err);
         document.getElementById('macroCommentary').textContent = `Error loading data (${err.message}).`;
       }
     }
 
-    function handleYearChange() {
+    async function handleYearChange() {
       const year = document.getElementById('yearSelect').value;
       const isLive = year === 'LIVE';
 
@@ -552,7 +564,8 @@
         }
         document.getElementById('nationalTableTitle').textContent = 'National Seat Projection — Multi-Model Combo Table';
       } else {
-        const el = historyData.elections[year];
+        const el = await ensureHistoryYear(year);
+        if (document.getElementById('yearSelect').value !== year || !el) return;
         const topP = Object.keys(el.seat_totals).reduce((a, b) => el.seat_totals[a] > el.seat_totals[b] ? a : b);
         const topSeats = el.seat_totals[topP];
         const majThreshold = Math.floor(el.seats.length / 2) + 1;
@@ -664,8 +677,8 @@
 
         tbody.innerHTML = displaySeats.map(s => {
           const sel = s.models[model];
-          const topShare = sel.shares[sel.winner];
-          const rng = sel.ranges ? sel.ranges[sel.winner] : null;
+          const topShare = sel.top_share ?? sel.shares?.[sel.winner];
+          const rng = sel.top_range ?? (sel.ranges ? sel.ranges[sel.winner] : null);
           return `
             <tr onclick="openLiveSeatModal('${s.id}')" class="clickable-row">
               <td onclick="event.stopPropagation()">
@@ -760,7 +773,7 @@
     async function ensureArchivePolls() {
       if (archivePollsCache) return archivePollsCache;
       try {
-        const res = await fetch(`/data/output/archive.json?v=${Date.now()}`);
+        const res = await fetch('/data/output/archive.json');
         const data = await res.json();
         archivePollsCache = data.polls || [];
       } catch (e) {
@@ -1159,20 +1172,28 @@
       });
     }
 
-    function openLiveSeatModal(id) {
-      const s = seatsData.find(x => x.id === id);
-      if (!s) return;
-      activeSeatObj = s;
+    async function openLiveSeatModal(id) {
+      const summary = seatsData.find(x => x.id === id);
+      if (!summary) return;
 
       const currentModel = document.getElementById('modelSelect').value;
-      document.getElementById('modalTitle').textContent = s.name;
-      document.getElementById('modalSubtitle').textContent = `${s.region} • 2024 Winner: ${s.winner_2024}`;
-      document.getElementById('modalCommentary').textContent = s.commentary;
+      document.getElementById('modalTitle').textContent = summary.name;
+      document.getElementById('modalSubtitle').textContent = `${summary.region} • 2024 Winner: ${summary.winner_2024}`;
+      document.getElementById('modalCommentary').textContent = 'Loading constituency projection...';
       document.getElementById('modalModelSelect').value = currentModel;
-      document.getElementById('modalFullPageLink').href = `/constituency/${encodeURIComponent(s.slug)}?model=${currentModel}`;
-
-      renderSeatChart(s, currentModel);
+      document.getElementById('modalFullPageLink').href = `/constituency/${encodeURIComponent(summary.slug)}?model=${currentModel}`;
       document.getElementById('seatModal').setAttribute('open', 'true');
+
+      let s = seatDetailCache.get(summary.slug);
+      if (!s) {
+        const res = await fetch(`/data/output/seats/${encodeURIComponent(summary.slug)}.json`);
+        if (!res.ok) return;
+        s = await res.json();
+        seatDetailCache.set(summary.slug, s);
+      }
+      activeSeatObj = s;
+      document.getElementById('modalCommentary').textContent = s.commentary;
+      renderSeatChart(s, document.getElementById('modalModelSelect').value);
     }
 
     function closeModal() {

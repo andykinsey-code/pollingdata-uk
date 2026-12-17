@@ -15,6 +15,9 @@ wrangler.json
 wrangler.toml
 scripts
 raw_data
+data/state
+data/parliament_meta.json
+data/polls.json
 gtm-pollingdata-uk-import.json
 *.csv
 *.py

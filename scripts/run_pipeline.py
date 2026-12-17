@@ -1,4 +1,5 @@
 import os
+import sys
 import json
 import math
 import pandas as pd
@@ -210,12 +211,74 @@ def generate_projections(baseline_df, current_avg):
         })
     return seats_output, seat_counts
 
+def write_compact_json(path, obj, only_if_changed=False):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    serialized = json.dumps(obj, separators=(",", ":"), ensure_ascii=False, allow_nan=False)
+    if only_if_changed and os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as existing_f:
+                if existing_f.read() == serialized:
+                    return False
+        except OSError:
+            pass
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(serialized)
+    return True
+
+
+def load_optional_json(path, default):
+    if not os.path.exists(path):
+        return default
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def build_index_and_sim(seats_output):
+    index_rows = []
+    sim_rows = []
+    for s in seats_output:
+        index_rows.append({
+            "id": s["id"],
+            "slug": s["slug"],
+            "name": s["name"],
+            "region": s["region"],
+            "winner_2024": s["winner_2024"],
+            "is_tossup": s["is_tossup"],
+            "models": {
+                m: {
+                    "winner": md["winner"],
+                    "top_share": md["shares"][md["winner"]],
+                    "top_range": md["ranges"][md["winner"]],
+                }
+                for m, md in s["models"].items()
+            },
+        })
+        sim_rows.append({
+            "id": s["id"],
+            "slug": s["slug"],
+            "name": s["name"],
+            "region": s["region"],
+            "winner_2024": s["winner_2024"],
+            "baseline_2024": s["baseline_2024"],
+            "models": {"COMBO": {"shares": s["models"]["COMBO"]["shares"]}},
+        })
+    return index_rows, sim_rows
+
+
 def main():
-    os.makedirs("data/output", exist_ok=True)
-    print("Fetching latest polls...")
-    polls = fetch_latest_polls()
-    with open("data/polls.json", "w") as f:
-        json.dump(polls, f, indent=2, allow_nan=False)
+    os.makedirs("data/output/seats", exist_ok=True)
+    if "--offline" in sys.argv and os.path.exists("data/polls.json"):
+        print("Loading cached polls from data/polls.json...")
+        with open("data/polls.json", encoding="utf-8") as f:
+            polls = json.load(f)
+    else:
+        print("Fetching latest polls...")
+        polls = fetch_latest_polls()
+        with open("data/polls.json", "w", encoding="utf-8") as f:
+            json.dump(polls, f, indent=2, ensure_ascii=False, allow_nan=False)
 
     current_avg, norm_weights = compute_weighted_average(polls)
     baseline_df = pd.read_csv("data/baseline_2024.csv").fillna(0)
@@ -255,10 +318,15 @@ def main():
         src = p.get("source_url") or "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
         archive_polls.append({**p, "model_weight_pct": w_pct, "in_active_window": idx < 30, "source_url": src})
 
+    history_years = load_optional_json("data/output/history/years.json", {}).get("years", [])
+    parliament_meta = load_optional_json("data/parliament_meta.json", {})
+    seat_timelines = load_optional_json("data/state/seat_timelines.json", {})
+
     updated_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     national_summary = {
         "updated_at": updated_str,
         "total_constituencies": total_seats,
+        "history_years": history_years,
         "latest_poll": latest_poll,
         "polling_average": current_avg,
         "seat_projections": seat_counts,
@@ -268,16 +336,30 @@ def main():
         "recent_polls": archive_polls[:25]
     }
 
-    with open("data/output/national.json", "w") as f:
-        json.dump(national_summary, f, indent=2, allow_nan=False)
-    with open("data/output/seats.json", "w") as f:
-        json.dump(seats_output, f, indent=2, allow_nan=False)
-    with open("data/output/archive.json", "w") as f:
-        json.dump({"updated_at": updated_str, "total_polls": len(archive_polls), "polls": archive_polls}, f, indent=2, allow_nan=False)
-    with open("data/output/voter_breakdown.json", "w") as f:
-        json.dump({"updated_at": updated_str, "headline_average": current_avg, **voter_breakdown}, f, indent=2, allow_nan=False)
+    index_rows, sim_rows = build_index_and_sim(seats_output)
 
-    print(f"Done! Processed {len(polls)} polls across {len(seats_output)} constituencies.")
+    write_compact_json("data/output/national.json", national_summary)
+    write_compact_json("data/output/seats.json", seats_output)
+    write_compact_json("data/output/index.json", index_rows)
+    write_compact_json("data/output/sim.json", sim_rows)
+    write_compact_json("data/output/archive.json", {"updated_at": updated_str, "total_polls": len(archive_polls), "polls": archive_polls})
+    write_compact_json("data/output/voter_breakdown.json", {"updated_at": updated_str, "headline_average": current_avg, **voter_breakdown})
+
+    seat_written = 0
+    for s in seats_output:
+        slug = s["slug"]
+        per_seat = {
+            **s,
+            "mp": parliament_meta.get(slug),
+            "timeline": seat_timelines.get(slug, []),
+        }
+        if write_compact_json(f"data/output/seats/{slug}.json", per_seat, only_if_changed=True):
+            seat_written += 1
+
+    print(
+        f"Done! Processed {len(polls)} polls across {len(seats_output)} constituencies "
+        f"({seat_written} per-seat files written)."
+    )
 
 if __name__ == "__main__":
     main()

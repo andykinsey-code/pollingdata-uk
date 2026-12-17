@@ -1,9 +1,14 @@
-name: Update UK Polling Projections
+name: Update UK Polling & Parliament Data
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    # Twice daily (00:07 and 12:07 UTC — offset from :00 to avoid GitHub cron congestion)
+    - cron: '7 0,12 * * *'
   workflow_dispatch:
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -31,14 +36,19 @@ jobs:
           python scripts/run_pipeline.py
           python scripts/build_seo.py
 
+      - name: Update static MP votes, Hansard speeches, and contacts
+        run: |
+          python scripts/fetch_parliament_activity.py
+
       - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ sitemap.xml robots.txt
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update polling averages, voter breakdown, and sitemap"
+            git commit -m "chore: update polling averages, parliament activity, and sitemap"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           else
-            echo "No new polling changes detected."
+            echo "No new polling or parliament changes detected."
           fi

@@ -29,19 +29,7 @@
       "/llms.txt",
       "/og/*",
       "/favicon.svg",
-      "/favicon.ico",
-      "/api/*"
+      "/favicon.ico"
     ]
-  },
-  "triggers": {
-    "crons": [
-      "0 */6 * * *"
-    ]
-  },
-  "kv_namespaces": [
-    {
-      "binding": "MP_CACHE",
-      "id": "2caf341752394143b84cb2fb9ebad236"
-    }
-  ]
+  }
 }

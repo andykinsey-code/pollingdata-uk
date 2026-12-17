@@ -187,7 +187,7 @@
     document.getElementById('activeOnly').addEventListener('change', renderArchive);
 
     async function init() {
-      const res = await fetch(`/data/output/archive.json?v=${Date.now()}`);
+      const res = await fetch('/data/output/archive.json');
       const data = await res.json();
       allPolls = data.polls || [];
       document.getElementById('archiveUpdated').textContent = `Updated: ${data.updated_at} (${data.total_polls} surveys indexed)`;

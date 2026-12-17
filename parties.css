@@ -434,3 +434,136 @@ dialog article footer {
   width: auto !important;
   border-radius: 0.4rem !important;
 }
+
+/* Constituency MP Card Tabs, Contacts & Parliamentary Activity */
+.mp-tab-group {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0;
+  width: auto;
+}
+.mp-tab-btn {
+  padding: 0.2rem 0.55rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  border-radius: 0.35rem;
+  margin: 0;
+  width: auto;
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  box-shadow: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.mp-tab-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+  border-color: #94a3b8;
+}
+.mp-tab-btn.active {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+}
+.mp-role-chip {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.12rem 0.5rem;
+  border-radius: 0.3rem;
+  margin: 0.15rem 0.25rem 0.15rem 0;
+}
+.mp-contact-card {
+  padding: 0.45rem 0.6rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.4rem;
+  margin-bottom: 0.45rem;
+}
+.mp-contact-card:last-child {
+  margin-bottom: 0;
+}
+.mp-contact-type {
+  color: #0284c7;
+  display: block;
+  margin-bottom: 0.15rem;
+}
+.mp-activity-heading {
+  color: #0f172a;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin: 0.1rem 0 0.35rem 0;
+}
+.mp-activity-heading + .mp-activity-list + .mp-activity-heading,
+.mp-activity-empty + .mp-activity-heading {
+  margin-top: 0.75rem;
+}
+.mp-activity-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mp-activity-list li {
+  padding: 0.35rem 0;
+  margin: 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.mp-activity-list li:last-child {
+  border-bottom: none;
+}
+.mp-activity-list a {
+  font-weight: 600;
+}
+.mp-activity-meta {
+  font-size: 0.73rem;
+  color: #64748b;
+  margin-top: 0.1rem;
+}
+.mp-activity-snippet {
+  font-size: 0.75rem;
+  color: #475569;
+  font-style: italic;
+  margin-top: 0.15rem;
+  line-height: 1.35;
+}
+.mp-activity-empty {
+  margin: 0.2rem 0 0.5rem 0;
+}
+.mp-vote {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 0.08rem 0.36rem;
+  border-radius: 0.25rem;
+  margin-right: 0.3rem;
+  color: #ffffff;
+  vertical-align: 1px;
+}
+.mp-vote-aye {
+  background: #059669;
+}
+.mp-vote-no {
+  background: #dc2626;
+}
+.mp-flag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.05rem 0.32rem;
+  border-radius: 0.25rem;
+  margin-left: 0.3rem;
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  vertical-align: 1px;
+}
+.mp-flag-rebel {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}

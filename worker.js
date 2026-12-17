@@ -22,7 +22,7 @@ const PAGE_CSP =
   "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; " +
   "font-src 'self' data:; " +
   "img-src 'self' data: blob: https://members-api.parliament.uk https://tiles.openfreemap.org https://*.openfreemap.org https://*.basemaps.cartocdn.com https://www.google-analytics.com https://*.google-analytics.com https://*.googletagmanager.com; " +
-  "connect-src 'self' https://tiles.openfreemap.org https://*.openfreemap.org https://*.basemaps.cartocdn.com https://cdn.jsdelivr.net https://unpkg.com https://members-api.parliament.uk https://hansard-api.parliament.uk https://commonsvotes-api.parliament.uk https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com https://*.cloudflareinsights.com; " +
+  "connect-src 'self' https://tiles.openfreemap.org https://*.openfreemap.org https://*.basemaps.cartocdn.com https://cdn.jsdelivr.net https://unpkg.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com https://*.cloudflareinsights.com; " +
   "worker-src 'self' blob:; " +
   "object-src 'none'; " +
   "base-uri 'self'; " +
@@ -71,203 +71,55 @@ function withSecurityHeaders(response, isSvg = false) {
   });
 }
 
-async function resolveSecretValue(secretBinding) {
-  if (!secretBinding) return "";
-  if (typeof secretBinding === "string") return secretBinding;
-  if (typeof secretBinding.get === "function") {
-    try {
-      return (await secretBinding.get()) || "";
-    } catch (err) {
-      logError("secrets_store_get", err);
-      return "";
-    }
+function foldAscii(str) {
+  return String(str || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
+async function fetchAssetJson(env, origin, assetPath, context) {
+  try {
+    const res = await env.ASSETS.fetch(new Request(`${origin}${assetPath}`));
+    if (res.ok) return await res.json();
+  } catch (err) {
+    logError(context, err, { assetPath });
   }
-  return "";
+  return null;
 }
 
-async function verifySecretToken(provided, expectedSecret) {
-  if (!provided || !expectedSecret) return false;
-  const cleanProvided = String(provided).trim();
-  if (!cleanProvided) return false;
-  const enc = new TextEncoder();
-  const [aHash, bHash] = await Promise.all([
-    crypto.subtle.digest("SHA-256", enc.encode(cleanProvided)),
-    crypto.subtle.digest("SHA-256", enc.encode(String(expectedSecret)))
-  ]);
-  return crypto.subtle.timingSafeEqual(aHash, bHash);
-}
+async function getSeatBySlug(env, origin, rawSlug) {
+  const clean = String(rawSlug || "").trim();
+  if (!clean || /[\/\\]/.test(clean)) return null;
 
-async function verifyWarmRequest(request, url, secretBinding) {
-  const expectedSecret = await resolveSecretValue(secretBinding);
-  if (!expectedSecret) return false;
-  const queryKey = url.searchParams.get("key");
-  if (queryKey && await verifySecretToken(queryKey, expectedSecret)) {
-    return true;
-  }
-  const authHeader = request.headers.get("Authorization") || "";
-  if (authHeader.startsWith("Bearer ")) {
-    return verifySecretToken(authHeader.slice(7), expectedSecret);
-  }
-  return false;
-}
+  const directSlug = clean.toLowerCase();
+  const direct = await fetchAssetJson(
+    env,
+    origin,
+    `/data/output/seats/${encodeURIComponent(directSlug)}.json`,
+    "fetch_seat_bundle"
+  );
+  if (direct) return direct;
 
-function hasMpData(b) {
-  return Boolean(b && ((b.contacts && b.contacts.length) || (b.speeches && b.speeches.length) || (b.votes && b.votes.length)));
-}
-
-function hasMpChanged(prev, next) {
-  if (!hasMpData(next)) return false;
-  if (!hasMpData(prev)) return true;
-  return (
-    JSON.stringify(prev.contacts || []) !== JSON.stringify(next.contacts || []) ||
-    JSON.stringify(prev.speeches || []) !== JSON.stringify(next.speeches || []) ||
-    JSON.stringify(prev.votes || []) !== JSON.stringify(next.votes || [])
+  // Fallback for ONS IDs (e.g. W07000081) or ASCII-folded slugs (e.g. ynys-mon)
+  const index = await fetchAssetJson(env, origin, "/data/output/index.json", "fetch_seat_index");
+  if (!Array.isArray(index)) return null;
+  const folded = foldAscii(clean);
+  const match = index.find(
+    s => s.slug === directSlug || String(s.id).toLowerCase() === directSlug || foldAscii(s.slug) === folded
+  );
+  if (!match) return null;
+  return fetchAssetJson(
+    env,
+    origin,
+    `/data/output/seats/${encodeURIComponent(match.slug)}.json`,
+    "fetch_seat_bundle_fallback"
   );
 }
 
-async function fetchSingleMpBundle(memberId) {
-  const id = String(memberId).replace(/[^0-9]/g, "");
-  if (!id) return null;
-
-  const headers = {
-    "User-Agent": "Mozilla/5.0 (compatible; PollingDataUK/1.0)",
-    "Accept": "application/json"
-  };
-
-  const [contactRes, speechRes, voteRes] = await Promise.all([
-    fetch(`https://members-api.parliament.uk/api/Members/${id}/Contact`, { headers })
-      .then(r => (r.ok ? r.json() : null))
-      .catch(err => { logError("parliament_contact_fetch", err, { memberId: id }); return null; }),
-    fetch(`https://hansard-api.parliament.uk/search/contributions/Spoken.json?memberId=${id}&take=5`, { headers })
-      .then(r => (r.ok ? r.json() : null))
-      .catch(err => { logError("hansard_fetch", err, { memberId: id }); return null; }),
-    fetch(`https://commonsvotes-api.parliament.uk/data/divisions.json/membervoting?queryParameters.memberId=${id}&queryParameters.take=5`, { headers })
-      .then(r => (r.ok ? r.json() : null))
-      .catch(err => { logError("commonsvotes_fetch", err, { memberId: id }); return null; })
-  ]);
-
-  const rawContacts = contactRes && Array.isArray(contactRes.value) ? contactRes.value : [];
-  const contacts = rawContacts.map(c => {
-    const rawLines = [c.line1, c.line2, c.line3, c.line4, c.line5].filter(Boolean).map(l => String(l).trim());
-    const urlLine = rawLines.find(l => /^(https?:\/\/|www\.)/i.test(l));
-    let site = c.website ? String(c.website).trim() : (c.isWebAddress && rawLines[0] ? rawLines[0] : (urlLine || ""));
-    if (site && !/^https?:\/\//i.test(site)) {
-      site = "https://" + site;
-    }
-    const addressLines = c.isWebAddress
-      ? []
-      : rawLines.filter(l => !/^(https?:\/\/|www\.)/i.test(l));
-    if (c.postcode && !c.isWebAddress) addressLines.push(String(c.postcode).trim());
-    return {
-      type: c.type || "Office",
-      email: c.email || "",
-      phone: c.phone || "",
-      website: site,
-      address: addressLines.join(", ")
-    };
-  });
-
-  const rawSpeeches = speechRes && Array.isArray(speechRes.Results) ? speechRes.Results : [];
-  const speeches = rawSpeeches.slice(0, 5).map(s => ({
-    title: s.DebateSection || s.Title || (s.ContributionText ? String(s.ContributionText).slice(0, 90) + "…" : "Commons Debate"),
-    date: s.SittingDate ? String(s.SittingDate).slice(0, 10) : "",
-    extId: s.ContributionExtId || ""
-  }));
-
-  const rawVotes = Array.isArray(voteRes) ? voteRes : [];
-  const votes = rawVotes.slice(0, 5).map(v => {
-    const d = v.PublishedDivision || {};
-    return {
-      divisionId: d.DivisionId || "",
-      title: d.Title || "Commons Division",
-      date: d.Date ? String(d.Date).slice(0, 10) : "",
-      aye: Boolean(v.MemberVotedAye)
-    };
-  });
-
-  return {
-    memberId: id,
-    updatedAt: new Date().toISOString(),
-    contacts,
-    speeches,
-    votes
-  };
-}
-
-async function refreshMpShard(env, scheduledTime, explicitShard = null) {
-  if (!env.MP_CACHE || !env.ASSETS) return 0;
-  const parlResp = await env.ASSETS.fetch(new Request("https://pollingdata.uk/data/parliament_meta.json"));
-  if (!parlResp.ok) return 0;
-  const parlData = await parlResp.json();
-
-  const records = Array.isArray(parlData) ? parlData : Object.values(parlData);
-  const memberIds = [];
-  const seen = new Set();
-  for (const mp of records) {
-    if (!mp) continue;
-    let mid = mp.mp_id || mp.member_id ? String(mp.mp_id || mp.member_id) : "";
-    if (!mid && mp.parliament_url) {
-      const match = String(mp.parliament_url).match(/\/member\/(\d+)/i);
-      if (match) mid = match[1];
-    }
-    if (mid && !seen.has(mid)) {
-      seen.add(mid);
-      memberIds.push(mid);
-    }
-  }
-
-  const hourBucket = explicitShard !== null
-    ? (Number(explicitShard) % 4)
-    : (Math.floor(new Date(scheduledTime || Date.now()).getUTCHours() / 6) % 4);
-  const shard = memberIds.filter((_, idx) => idx % 4 === hourBucket);
-
-  for (let i = 0; i < shard.length; i += 5) {
-    const batch = shard.slice(i, i + 5);
-    await Promise.all(batch.map(async mid => {
-      const bundle = await fetchSingleMpBundle(mid);
-      if (hasMpData(bundle)) {
-        let prev = null;
-        try {
-          const rawPrev = await env.MP_CACHE.get(`mp:${mid}`);
-          if (rawPrev) prev = JSON.parse(rawPrev);
-        } catch (err) {
-          logError("mp_cache_parse", err, { memberId: mid });
-        }
-        if (hasMpChanged(prev, bundle)) {
-          await env.MP_CACHE.put(`mp:${mid}`, JSON.stringify(bundle), { expirationTtl: 2592000 });
-        }
-      }
-    }));
-  }
-  return shard.length;
-}
-
-async function getAllSeats(env, origin) {
-  try {
-    const res = await env.ASSETS.fetch(new Request(`${origin}/data/output/seats.json`));
-    if (res.ok) return await res.json();
-  } catch (err) {
-    logError("fetch_seats_json", err);
-  }
-  return [];
-}
-
-async function getSeatBySlug(env, origin, slug) {
-  const seats = await getAllSeats(env, origin);
-  return seats.find(s => s.slug === slug || s.id === slug) || null;
-}
-
-async function getParliamentMetaBySlug(env, origin, slug) {
-  try {
-    const res = await env.ASSETS.fetch(new Request(`${origin}/data/parliament_meta.json`));
-    if (res.ok) {
-      const meta = await res.json();
-      return meta[slug] || null;
-    }
-  } catch (err) {
-    logError("fetch_parliament_meta", err, { slug });
-  }
-  return null;
+async function getSimSeats(env, origin) {
+  return (await fetchAssetJson(env, origin, "/data/output/sim.json", "fetch_sim_json")) || [];
 }
 
 function seatMatchesRegion(s, regVal) {
@@ -315,11 +167,18 @@ async function renderDynamicSimOgSvg(env, url) {
     logError("sim_og_national_fetch", err);
   }
 
-  const seats = await getAllSeats(env, url.origin);
   const seatSlug = sp.get("seat") || "";
-  const selectedSeat = scope === "CONSTITUENCY"
-    ? (seats.find(s => s.slug === seatSlug || s.id === seatSlug) || seats[0] || null)
-    : null;
+  let seats = [];
+  let selectedSeat = null;
+  if (scope === "CONSTITUENCY") {
+    selectedSeat = seatSlug ? await getSeatBySlug(env, url.origin, seatSlug) : null;
+    if (!selectedSeat) {
+      seats = await getSimSeats(env, url.origin);
+      selectedSeat = seats[0] || null;
+    }
+  } else {
+    seats = await getSimSeats(env, url.origin);
+  }
 
   const shares = scope === "CONSTITUENCY" && selectedSeat?.models?.COMBO?.shares
     ? { ...selectedSeat.models.COMBO.shares }
@@ -498,7 +357,10 @@ ${summaryLine}
 - Full BPC Poll Archive & Source Weights: https://pollingdata.uk/poll-archive
 - Constituency Profile Template: https://pollingdata.uk/constituency/{slug}
 - National Projection JSON: https://pollingdata.uk/data/output/national.json
-- All 650 Constituencies JSON: https://pollingdata.uk/data/output/seats.json
+- Lightweight 650-Seat Index JSON: https://pollingdata.uk/data/output/index.json
+- Per-Constituency Projection, MP & History JSON: https://pollingdata.uk/data/output/seats/{slug}.json
+- Constituency MP Contacts, Votes & Speeches JSON: https://pollingdata.uk/data/output/mp/{slug}.json
+- All 650 Constituencies Full JSON: https://pollingdata.uk/data/output/seats.json
 - Sitemap: https://pollingdata.uk/sitemap.xml
 `;
       return withSecurityHeaders(new Response(llms, {
@@ -527,71 +389,6 @@ ${summaryLine}
         headers: {
           "Content-Type": "text/html; charset=utf-8",
           "Cache-Control": "public, max-age=600"
-        }
-      }));
-    }
-
-    if (path === "/api/mp-warm") {
-      const isLocalDev = url.hostname === "localhost" || url.hostname === "127.0.0.1";
-      const isAuthorized = isLocalDev || await verifyWarmRequest(request, url, env.WARM_TOKEN);
-      if (!isAuthorized) {
-        return withSecurityHeaders(new Response(JSON.stringify({ error: "Unauthorized" }), {
-          status: 401,
-          headers: {
-            "Content-Type": "application/json; charset=utf-8",
-            "Cache-Control": "no-store"
-          }
-        }));
-      }
-      const shardParam = url.searchParams.get("shard");
-      const shardIdx = shardParam !== null ? Math.max(0, Math.min(3, parseInt(shardParam, 10) || 0)) : 0;
-      const warmedCount = await refreshMpShard(env, Date.now(), shardIdx);
-      return withSecurityHeaders(new Response(JSON.stringify({ ok: true, warmedShard: shardIdx, warmedCount, totalShards: 4 }), {
-        headers: {
-          "Content-Type": "application/json; charset=utf-8",
-          "Cache-Control": "no-store"
-        }
-      }));
-    }
-
-    if (path.startsWith("/api/mp/")) {
-      const mid = path.replace("/api/mp/", "").replace(/[^0-9]/g, "");
-      if (!mid) {
-        return withSecurityHeaders(new Response(JSON.stringify({ error: "Invalid member ID" }), {
-          status: 400,
-          headers: { "Content-Type": "application/json; charset=utf-8" }
-        }));
-      }
-      let parsedCached = null;
-      if (env.MP_CACHE) {
-        const cached = await env.MP_CACHE.get(`mp:${mid}`);
-        if (cached) {
-          try {
-            parsedCached = JSON.parse(cached);
-          } catch (err) {
-            logError("mp_api_cache_parse", err, { memberId: mid });
-          }
-        }
-        if (parsedCached && (parsedCached.contacts?.length || parsedCached.speeches?.length || parsedCached.votes?.length)) {
-          return withSecurityHeaders(new Response(cached, {
-            headers: {
-              "Content-Type": "application/json; charset=utf-8",
-              "Cache-Control": "public, max-age=3600",
-              "X-Cache": "HIT"
-            }
-          }));
-        }
-      }
-      const fresh = await fetchSingleMpBundle(mid);
-      const bodyStr = JSON.stringify(fresh || { memberId: mid, contacts: [], speeches: [], votes: [] });
-      if (env.MP_CACHE && hasMpData(fresh) && hasMpChanged(parsedCached, fresh) && ctx && typeof ctx.waitUntil === "function") {
-        ctx.waitUntil(env.MP_CACHE.put(`mp:${mid}`, bodyStr, { expirationTtl: 2592000 }));
-      }
-      return withSecurityHeaders(new Response(bodyStr, {
-        headers: {
-          "Content-Type": "application/json; charset=utf-8",
-          "Cache-Control": "public, max-age=3600",
-          "X-Cache": "MISS-POPULATED"
         }
       }));
     }
@@ -696,11 +493,8 @@ ${summaryLine}
         }));
       }
 
-      const [seat, mpInfo] = await Promise.all([
-        getSeatBySlug(env, url.origin, slug),
-        getParliamentMetaBySlug(env, url.origin, slug)
-      ]);
-      const resolvedMp = mpInfo || (seat && seat.slug !== slug ? await getParliamentMetaBySlug(env, url.origin, seat.slug) : null);
+      const seat = await getSeatBySlug(env, url.origin, slug);
+      const resolvedMp = seat?.mp || null;
       const displayName = seat ? seat.name : slug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
       const canonicalSlug = seat ? seat.slug : slug;
       const pageTitle = `${displayName} Polling Projection & Election History (1964–2026) | PollingData.uk`;
@@ -776,13 +570,5 @@ ${summaryLine}
     const assetResp = await env.ASSETS.fetch(request);
     const isSvgAsset = path.toLowerCase().endsWith(".svg");
     return withSecurityHeaders(assetResp, isSvgAsset);
-  },
-
-  async scheduled(event, env, ctx) {
-    ctx.waitUntil(
-      refreshMpShard(env, event.scheduledTime).catch(err => {
-        logError("scheduled_mp_refresh", err);
-      })
-    );
   }
 };

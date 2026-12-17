@@ -421,14 +421,13 @@
     let panStart = { x: 0, y: 0 };
 
     async function init() {
-      const seatsRes = await fetch(`/data/output/seats.json?v=${Date.now()}`);
-      seatsData = await seatsRes.json();
-
-      // Load merged UK boundary GeoJSON & official 650-seat HexJSON in parallel
-      const [geoRes, hexRes] = await Promise.all([
-        fetch(`/data/uk_boundaries.geojson?v=${Date.now()}`).catch(() => null),
-        fetch(`/data/uk_hex.hexjson?v=${Date.now()}`).catch(() => null)
+      // Load compact 650-seat projections, UK boundary GeoJSON & official HexJSON in parallel
+      const [seatsRes, geoRes, hexRes] = await Promise.all([
+        fetch('/data/output/seats.json'),
+        fetch('/data/uk_boundaries.geojson').catch(() => null),
+        fetch('/data/uk_hex.hexjson').catch(() => null)
       ]);
+      seatsData = await seatsRes.json();
       if (geoRes && geoRes.ok) geoJsonData = await geoRes.json();
       if (hexRes && hexRes.ok) hexJsonData = await hexRes.json();
 
