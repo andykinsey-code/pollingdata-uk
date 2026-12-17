@@ -716,12 +716,102 @@ const initialNationalJson = JSON.stringify(national).replace(/</g, "\\u003c");
     (function () {
       const btn = document.getElementById("shareNativeBtn");
       if (!btn || !window.PDShareModal) return;
+      function partyColorNat(label) {
+        const l = String(label || "").toUpperCase();
+        if (l.includes("LAB")) return "#DC241F";
+        if (l.includes("CON")) return "#0087DC";
+        if (l.includes("REF")) return "#12B6CF";
+        if (l.includes("LIB") || l === "LD") return "#FAA61A";
+        if (l.includes("GRN") || l.includes("GREEN")) return "#02A95B";
+        if (l.includes("SNP")) return "#EAB308";
+        return "#9CA3AF";
+      }
+
+      function buildNationalSvg(headline) {
+        const ns = "http://www.w3.org/2000/svg";
+        const svg = document.createElementNS(ns, "svg");
+        svg.setAttribute("viewBox", "0 0 1200 630");
+        svg.setAttribute("width", "1200");
+        svg.setAttribute("height", "630");
+        const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+        // Parse seat counts from any rendered simulator seat rows / badges
+        const candidates = [];
+        document.querySelectorAll("[data-party-seats], .seat-bar-row, table tbody tr").forEach((el) => {
+          const txt = (el.textContent || "").trim().replace(/\s+/g, " ");
+          const m = txt.match(/^([A-Za-z][A-Za-z\s]{1,14})\s+(\d{1,3})(?:\s*\(([+-]?\d+)\))?/);
+          if (m) {
+            const seats = parseInt(m[2], 10);
+            if (seats >= 0 && seats <= 650) {
+              candidates.push({ party: m[1].trim(), seats, delta: m[3] || "" });
+            }
+          }
+        });
+        const unique = [];
+        const seen = new Set();
+        candidates.sort((a, b) => b.seats - a.seats).forEach((c) => {
+          if (!seen.has(c.party.toUpperCase())) {
+            seen.add(c.party.toUpperCase());
+            unique.push(c);
+          }
+        });
+        const bars = unique.slice(0, 5);
+        const top = bars[0] || { party: "LAB", seats: 0 };
+        const diff = top.seats - 326;
+        const calloutTop = diff >= 0 ? `${top.party.toUpperCase()} MAJORITY` : `${top.party.toUpperCase()} ${Math.abs(diff)} SEATS`;
+        const calloutBot = diff >= 0 ? `OF ${diff}` : "SHORT OF A MAJORITY";
+        const calloutCol = partyColorNat(top.party);
+
+        const chartLeft = 48;
+        const chartRight = 1152;
+        const chartW = chartRight - chartLeft;
+        const baseY = 472;
+        const majY = 186;
+        const maxSeats = Math.max(360, ...bars.map((b) => b.seats));
+        const pxPerSeat = (baseY - majY) / 326;
+
+        let barsHtml = "";
+        if (bars.length > 0) {
+          const n = bars.length;
+          const barW = Math.floor(chartW / n);
+          bars.forEach((b, i) => {
+            const h = Math.max(10, Math.round(b.seats * pxPerSeat));
+            const x = chartLeft + i * barW;
+            const y = baseY - h;
+            const col = partyColorNat(b.party);
+            const cx = x + barW / 2;
+            barsHtml += `<rect x="${x}" y="${y}" width="${barW}" height="${h}" fill="${col}"/>`;
+            barsHtml += `<text x="${cx}" y="${baseY + 46}" text-anchor="middle" fill="${col}" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="40" font-weight="800">${b.seats}</text>`;
+            barsHtml += `<text x="${cx}" y="${baseY + 90}" text-anchor="middle" fill="#1e293b" font-family="system-ui, sans-serif" font-size="25" font-weight="500">${esc(b.party)}</text>`;
+            if (b.delta) {
+              barsHtml += `<text x="${cx}" y="${baseY + 124}" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="22">(${esc(b.delta)})</text>`;
+            }
+          });
+        } else {
+          barsHtml = `<text x="600" y="340" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="30" font-weight="700">${esc(headline)}</text>`;
+        }
+
+        svg.innerHTML = `
+          <rect width="1200" height="630" fill="#ffffff"/>
+          <text x="48" y="84" fill="#0f172a" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="54" font-weight="800">HOUSE OF COMMONS PROJECTION</text>
+          <text x="1152" y="72" text-anchor="end" fill="#0f172a" font-family="system-ui, sans-serif" font-size="24" font-weight="500">Source: pollingdata.uk</text>
+          <text x="48" y="${majY - 14}" fill="#0f172a" font-family="system-ui, sans-serif" font-size="30" font-weight="500">majority (326)</text>
+          <line x1="48" y1="${majY}" x2="1152" y2="${majY}" stroke="#0f172a" stroke-width="2" stroke-dasharray="10,10"/>
+          <text x="1142" y="${majY + 62}" text-anchor="end" fill="${calloutCol}" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="48" font-weight="800">${esc(calloutTop)}</text>
+          <text x="1142" y="${majY + 114}" text-anchor="end" fill="${calloutCol}" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="48" font-weight="800">${esc(calloutBot)}</text>
+          ${barsHtml}
+          <line x1="48" y1="${baseY}" x2="1152" y2="${baseY}" stroke="#0f172a" stroke-width="2.5"/>
+          <line x1="48" y1="${baseY + 58}" x2="1152" y2="${baseY + 58}" stroke="#cbd5e1" stroke-width="2"/>
+        `;
+        return svg;
+      }
+
       btn.addEventListener("click", (e) => {
         e.preventDefault();
         e.stopImmediatePropagation();
         const headline = (document.getElementById("simHeadline")?.textContent || "UK General Election Projection").trim();
         const url = window.location.href;
-        const svgEl = document.querySelector("#shareCardPreview svg, .share-card-preview svg, svg[viewBox='0 0 1200 630']");
+        const svgEl = buildNationalSvg(headline);
         const text = `My UK General Election projection on PollingData.uk: ${headline} — Try your own prediction: ${url}`;
         window.PDShareModal.open("simShareModal", {
           svgEl,

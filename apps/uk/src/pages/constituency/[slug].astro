@@ -775,6 +775,31 @@ const regionalPeers = loadSeatIndex()
         }
       }
 
+      function partyColor(label) {
+        const l = String(label || "").toUpperCase();
+        if (l.includes("LAB")) return "#DC241F";
+        if (l.includes("CON")) return "#0087DC";
+        if (l.includes("REF")) return "#12B6CF";
+        if (l.includes("LIB") || l === "LD") return "#FAA61A";
+        if (l.includes("GRN") || l.includes("GREEN")) return "#02A95B";
+        if (l.includes("SNP")) return "#FDF38E";
+        if (l.includes("PC") || l.includes("PLAID")) return "#005B54";
+        return "#94A3B8";
+      }
+
+      function shortParty(label) {
+        const l = String(label || "").trim();
+        const u = l.toUpperCase();
+        if (u.includes("LABOUR") || u === "LAB") return "Lab";
+        if (u.includes("CONSERVATIVE") || u === "CON") return "Con";
+        if (u.includes("REFORM") || u === "REF") return "Reform";
+        if (u.includes("LIB") || u === "LD") return "Lib Dem";
+        if (u.includes("GREEN") || u === "GRN") return "Green";
+        if (u.includes("SNP")) return "SNP";
+        if (u.includes("PLAID") || u === "PC") return "Plaid";
+        return l.split(/\s+/)[0].slice(0, 10);
+      }
+
       function buildConstSvg(name, subtitle, commentary, state) {
         const ns = "http://www.w3.org/2000/svg";
         const svg = document.createElementNS(ns, "svg");
@@ -789,52 +814,85 @@ const regionalPeers = loadSeatIndex()
         const chartCanvas = document.getElementById("constituencyFanChart");
         const mapData = includeMap ? captureCanvas(mapCanvas) : null;
         const chartData = isGraph ? captureCanvas(chartCanvas) : null;
-        const contentWidth = includeMap ? 700 : 1020;
 
-        // Grab last 3 election rows from the rendered timeline table for a compact summary
-        const recentRows = Array.from(document.querySelectorAll("table tbody tr"))
-          .map((tr) => Array.from(tr.querySelectorAll("td")).map((td) => (td.textContent || "").trim()))
-          .filter((cells) => cells.length >= 2 && /^(2017|2019|2024)$/.test(cells[0]))
-          .slice(0, 3);
+        // Parse top 4 parties from #modelTableBody
+        const projRows = Array.from(document.querySelectorAll("#modelTableBody tr"))
+          .map((tr) => {
+            const cells = Array.from(tr.querySelectorAll("td")).map((td) => (td.textContent || "").trim());
+            const pctMatch = cells.join(" ").match(/(\d+(?:\.\d+)?)%/);
+            return { party: cells[0] || "", pct: pctMatch ? parseFloat(pctMatch[1]) : NaN };
+          })
+          .filter((r) => r.party && !Number.isNaN(r.pct))
+          .sort((a, b) => b.pct - a.pct);
 
-        let visualBlock = "";
+        const topBars = projRows.slice(0, 4);
+        const win2024Match = (subtitle || "").match(/2024 Winner:\s*([A-Z]+)/i);
+        const prevCode = win2024Match ? win2024Match[1].toUpperCase() : "";
+        const top1 = topBars[0] || { party: "TBD", pct: 0 };
+        const top2 = topBars[1] || null;
+        const isHold = prevCode && shortParty(top1.party).toUpperCase().startsWith(prevCode.slice(0, 3));
+        const calloutTop = prevCode
+          ? (isHold ? `${shortParty(top1.party).toUpperCase()} HOLD` : `${shortParty(top1.party).toUpperCase()} GAIN`)
+          : `${shortParty(top1.party).toUpperCase()} WIN`;
+        const calloutBot = prevCode && !isHold
+          ? `FROM ${prevCode}`
+          : (top2 ? `+${(top1.pct - top2.pct).toFixed(1)}% LEAD` : "");
+        const calloutColor = partyColor(top1.party);
+
+        const chartLeft = 48;
+        const chartRight = includeMap ? 780 : 1140;
+        const chartW = chartRight - chartLeft;
+        const baseY = 468;
+        const maxBarH = 260;
+        const maxPct = Math.max(50, ...topBars.map((b) => b.pct));
+
+        let mainBlock = "";
         if (isGraph && chartData) {
-          visualBlock += `<rect x="82" y="280" width="${contentWidth}" height="228" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>`;
-          visualBlock += `<image href="${chartData}" x="90" y="288" width="${contentWidth - 16}" height="212" preserveAspectRatio="xMidYMid meet"/>`;
+          mainBlock = `<image href="${chartData}" x="${chartLeft}" y="175" width="${chartW}" height="380" preserveAspectRatio="xMidYMid meet"/>`;
         } else {
-          visualBlock += `<text x="82" y="305" fill="#475569" font-family="system-ui,sans-serif" font-size="16" font-weight="700">LAST 3 ELECTIONS &amp; PROJECTION</text>`;
-          if (recentRows.length > 0) {
-            recentRows.forEach((r, idx) => {
-              const y = 342 + idx * 42;
-              visualBlock += `<rect x="82" y="${y - 26}" width="${contentWidth}" height="34" rx="8" fill="#f1f5f9"/>`;
-              visualBlock += `<text x="98" y="${y - 3}" fill="#0f172a" font-family="system-ui,sans-serif" font-size="18" font-weight="700">${esc(r[0])}</text>`;
-              visualBlock += `<text x="175" y="${y - 3}" fill="#334155" font-family="system-ui,sans-serif" font-size="17">${esc((r[1] + " " + (r[2] || "")).slice(0, includeMap ? 44 : 68))}</text>`;
-            });
-          } else {
-            visualBlock += `<text x="82" y="348" fill="#334155" font-family="system-ui,sans-serif" font-size="21">${esc((commentary || "").slice(0, includeMap ? 58 : 95))}${(commentary || "").length > (includeMap ? 58 : 95) ? "…" : ""}</text>`;
-          }
-          visualBlock += `<text x="82" y="492" fill="#0284c7" font-family="system-ui,sans-serif" font-size="18" font-weight="700">Next GE: ${esc((commentary || "").slice(0, includeMap ? 54 : 86))}${(commentary || "").length > (includeMap ? 54 : 86) ? "…" : ""}</text>`;
+          // Bars + labels in barchart style
+          const n = Math.max(1, topBars.length);
+          const barW = Math.floor((chartW - (n - 1) * 8) / n);
+          topBars.forEach((b, i) => {
+            const h = Math.max(12, Math.round((b.pct / maxPct) * maxBarH));
+            const x = chartLeft + i * (barW + 8);
+            const y = baseY - h;
+            const col = partyColor(b.party);
+            const cx = x + barW / 2;
+            mainBlock += `<rect x="${x}" y="${y}" width="${barW}" height="${h}" fill="${col}"/>`;
+            mainBlock += `<text x="${cx}" y="${baseY + 46}" text-anchor="middle" fill="${col === "#FDF38E" ? "#854d0e" : col}" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="38" font-weight="800">${b.pct.toFixed(1)}%</text>`;
+            mainBlock += `<text x="${cx}" y="${baseY + 92}" text-anchor="middle" fill="#1e293b" font-family="system-ui, sans-serif" font-size="25" font-weight="600">${esc(shortParty(b.party))}</text>`;
+          });
+          // Baseline & subtle divider under numbers
+          mainBlock += `<line x1="${chartLeft}" y1="${baseY}" x2="${chartRight}" y2="${baseY}" stroke="#0f172a" stroke-width="2.5"/>`;
+          mainBlock += `<line x1="${chartLeft}" y1="${baseY + 58}" x2="${chartRight}" y2="${baseY + 58}" stroke="#cbd5e1" stroke-width="2"/>`;
         }
+
+        // Right-side Hold/Gain callout above bars or beside map
+        const calloutX = includeMap ? 775 : 1140;
+        const calloutHtml = `
+          <text x="${calloutX}" y="190" text-anchor="end" fill="${calloutColor === "#FDF38E" ? "#854d0e" : calloutColor}" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="40" font-weight="800">${esc(calloutTop)}</text>
+          ${calloutBot ? `<text x="${calloutX}" y="232" text-anchor="end" fill="${calloutColor === "#FDF38E" ? "#854d0e" : calloutColor}" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="30" font-weight="800">${esc(calloutBot)}</text>` : ""}
+        `;
 
         let mapBlock = "";
         if (includeMap) {
-          mapBlock = `<rect x="810" y="160" width="318" height="350" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>`;
+          mapBlock = `<rect x="810" y="130" width="342" height="445" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>`;
           if (mapData) {
-            mapBlock += `<image href="${mapData}" x="818" y="168" width="302" height="334" preserveAspectRatio="xMidYMid slice"/>`;
+            mapBlock += `<image href="${mapData}" x="814" y="134" width="334" height="437" preserveAspectRatio="xMidYMid slice"/>`;
           } else {
-            mapBlock += `<text x="969" y="335" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="17">Map loading…</text>`;
+            mapBlock += `<text x="981" y="352" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="18">Map loading…</text>`;
           }
         }
 
         svg.innerHTML = `
-          <rect width="1200" height="630" fill="#f8fafc"/>
-          <rect x="40" y="40" width="1120" height="550" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
-          <text x="82" y="108" fill="#0284c7" font-family="system-ui,sans-serif" font-size="21" font-weight="800">POLLINGDATA.UK · CONSTITUENCY PROJECTION</text>
-          <text x="82" y="185" fill="#0f172a" font-family="system-ui,sans-serif" font-size="48" font-weight="800">${esc(name)}</text>
-          <text x="82" y="230" fill="#475569" font-family="system-ui,sans-serif" font-size="22">${esc(subtitle)}</text>
-          ${visualBlock}
+          <rect width="1200" height="630" fill="#ffffff"/>
+          <text x="48" y="84" fill="#0f172a" font-family="Impact, Haettenschweiler, Arial Narrow Bold, system-ui, sans-serif" font-size="52" font-weight="800">${esc(name.toUpperCase())}</text>
+          <text x="1152" y="72" text-anchor="end" fill="#0f172a" font-family="system-ui, sans-serif" font-size="24" font-weight="500">Source: pollingdata.uk</text>
+          <line x1="48" y1="108" x2="1152" y2="108" stroke="#e2e8f0" stroke-width="2"/>
+          ${calloutHtml}
+          ${mainBlock}
           ${mapBlock}
-          <text x="82" y="555" fill="#64748b" font-family="system-ui,sans-serif" font-size="20">Explore &amp; simulate all 650 seats at pollingdata.uk</text>
         `;
         return svg;
       }
