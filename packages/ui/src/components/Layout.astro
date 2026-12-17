@@ -1,0 +1,200 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+import SiteHeader from "./SiteHeader.astro";
+import SiteFooter from "./SiteFooter.astro";
+import PollsterStrip from "./PollsterStrip.astro";
+import "../styles/tokens.css";
+import "../styles/base.css";
+
+interface Props {
+  site: SiteConfig;
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  ogType?: string;
+  ogImage?: string;
+  ogImageAlt?: string;
+  activeNav?: string;
+  showPollsters?: boolean;
+  needsChartJs?: boolean;
+  needsMapLibre?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  site,
+  title,
+  description,
+  canonicalPath = "/",
+  ogType = "website",
+  ogImage = `${site.siteUrl}/og-default.svg`,
+  ogImageAlt = `${site.brandPrefix}${site.brandTld} projection summary card`,
+  activeNav = "",
+  showPollsters = true,
+  needsChartJs = false,
+  needsMapLibre = false,
+  jsonLd
+} = Astro.props;
+
+const canonicalUrl = `${site.siteUrl}${canonicalPath}`;
+const ldArray = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+
+const clientSitePayload = JSON.stringify({
+  domain: site.domain,
+  parties: site.parties,
+  baselineShares: site.baselineShares
+}).replace(/</g, "\\u003c");
+---
+<!DOCTYPE html>
+<html lang={site.locale} data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta property="og:type" content={ogType} />
+  <meta property="og:site_name" content={`${site.brandPrefix}${site.brandTld}`} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:alt" content={ogImageAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+  <meta name="twitter:image:alt" content={ogImageAlt} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+  {needsMapLibre && <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />}
+  {needsMapLibre && <script is:inline src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>}
+  {needsChartJs && <script is:inline src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>}
+  <slot name="head" />
+  {ldArray.map((doc) => (
+    <script type="application/ld+json" set:html={JSON.stringify(doc).replace(/</g, "\\u003c")} />
+  ))}
+  <script is:inline define:vars={{ clientSitePayload }}>
+    (function () {
+      const cfg = JSON.parse(clientSitePayload);
+      const PARTIES = cfg.parties.map(p => p.code);
+      const PARTY_META = Object.fromEntries(cfg.parties.map(p => [p.code, p]));
+      const PARTY_NAMES = Object.fromEntries(cfg.parties.map(p => [p.code, p.name]));
+      const PARTY_SHORT_NAMES = Object.fromEntries(cfg.parties.map(p => [p.code, p.shortName]));
+      const PARTY_COLORS = Object.fromEntries(cfg.parties.map(p => [p.code, p.color]));
+      const NAT_2024 = cfg.baselineShares;
+
+      function escHtml(value) {
+        return String(value ?? "").replace(/[&<>"']/g, c => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        }[c]));
+      }
+      function escXml(str) {
+        return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function foldAscii(str) {
+        return String(str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+      }
+      function normName(str) {
+        return String(str || "").toLowerCase().trim()
+          .replace(/&/g, "and").replace(/,/g, "").replace(/'/g, "").replace(/-/g, " ")
+          .replace(/\s+/g, " ");
+      }
+      function badge(party) {
+        const p = PARTY_META[party];
+        if (!p) return `<span class="party-badge party-OTH">OTH</span>`;
+        return `<span class="party-badge party-${p.code}" style="background-color:${p.color};color:${p.textColor || '#ffffff'};">${p.code}</span>`;
+      }
+      function seatMatchesRegion(seat, regVal) {
+        if (regVal === "England") return !["Scotland", "Wales", "Northern Ireland"].includes(seat.region);
+        return seat.region === regVal;
+      }
+      function simulateSeatShares(seat, targetShares, isRightPact) {
+        const out = {};
+        for (const p of PARTIES) {
+          const base = seat.baseline_2024?.[p] || 0;
+          const natBase = NAT_2024[p] || 1;
+          const natTarget = targetShares[p] ?? 0;
+          const uns = Math.max(0, base + (natTarget - natBase));
+          const rps = natTarget >= natBase && natBase > 0
+            ? base * (natTarget / natBase)
+            : base * (1 - ((natBase - natTarget) / Math.max(natBase, 1)));
+          out[p] = (uns + rps) / 2;
+        }
+        if (isRightPact && "REF" in out && "CON" in out) {
+          out.REF = (out.REF || 0) + (out.CON || 0);
+          out.CON = 0;
+        }
+        const sum = PARTIES.reduce((a, p) => a + out[p], 0) || 1;
+        for (const p of PARTIES) out[p] = Number(((out[p] / sum) * 100).toFixed(1));
+        return out;
+      }
+
+      function detectPageType(p) {
+        p = p || window.location.pathname;
+        if (p === "/") return "home";
+        if (p.startsWith("/simulator")) return "simulator";
+        if (p.startsWith("/maps")) return "maps";
+        if (p.startsWith("/constituency")) return "constituency";
+        if (p.startsWith("/voter-breakdown")) return "voter_breakdown";
+        if (p.startsWith("/poll-archive")) return "poll_archive";
+        return "other";
+      }
+
+      window.withUtm = function (rawUrl, campaignOverride) {
+        if (!rawUrl || typeof rawUrl !== "string") return rawUrl;
+        if (!/^https?:\/\//i.test(rawUrl) || rawUrl.includes(cfg.domain)) return rawUrl;
+        try {
+          const u = new URL(rawUrl);
+          const pt = detectPageType();
+          u.searchParams.set("utm_source", cfg.domain.replace(/\./g, ""));
+          u.searchParams.set("utm_medium", "link");
+          u.searchParams.set("utm_campaign", campaignOverride || (pt === "other" ? "site" : pt));
+          return u.toString();
+        } catch (_) {
+          return rawUrl;
+        }
+      };
+
+      window.dataLayer = window.dataLayer || [];
+      window.pdTrack = function (eventName, params) {
+        window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
+      };
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const applyUtm = function () {
+          document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+            if (!a.href.includes(cfg.domain) && !a.href.includes("utm_source=")) {
+              a.href = window.withUtm(a.href);
+            }
+          });
+        };
+        applyUtm();
+        if (document.body) new MutationObserver(applyUtm).observe(document.body, { childList: true, subtree: true });
+
+        const path = window.location.pathname;
+        const pageType = detectPageType(path);
+        window.pdTrack("page_context", {
+          page_type: pageType,
+          constituency_slug: path.startsWith("/constituency/") ? decodeURIComponent(path.replace("/constituency/", "")) : ""
+        });
+      });
+
+      window.PD = {
+        PARTIES, PARTY_META, PARTY_NAMES, PARTY_SHORT_NAMES, PARTY_COLORS, NAT_2024,
+        badge, escHtml, escXml, foldAscii, normName, seatMatchesRegion, simulateSeatShares
+      };
+    })();
+  </script>
+</head>
+<body>
+  <SiteHeader site={site} activeNav={activeNav}>
+    <slot name="header-controls" slot="controls" />
+  </SiteHeader>
+
+  <slot />
+
+  {showPollsters && <PollsterStrip site={site} />}
+  <SiteFooter site={site} />
+</body>
+</html>

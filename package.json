@@ -7,7 +7,10 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "dry-run": "wrangler deploy --dry-run",
-    "types": "wrangler types"
+    "types": "wrangler types",
+    "dev:uk": "pnpm --filter @pollingdata/uk dev",
+    "build:uk": "pnpm --filter @pollingdata/uk build",
+    "dry-run:uk": "pnpm --filter @pollingdata/uk dry-run"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"

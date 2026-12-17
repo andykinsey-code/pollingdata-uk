@@ -1,0 +1,135 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import { ukSiteConfig as site } from "../site.config";
+import { loadArchive } from "../lib/data";
+
+const archive = loadArchive();
+const pollsters = [...new Set(archive.polls.map((p) => p.pollster))].sort();
+const archiveJson = JSON.stringify(archive.polls).replace(/</g, "\\u003c");
+---
+<Layout
+  site={site}
+  activeNav="poll-archive"
+  title="UK Public Poll Archive & Methodology Sources | PollingData.uk"
+  description="Complete auditable archive of British Polling Council (BPC) voting intention surveys used in PollingData.uk projections, with sample sizes, model weights, and source links."
+  canonicalPath="/poll-archive"
+  ogImageAlt="PollingData.uk UK Public Poll Archive summary card"
+>
+  <div class="header-controls" slot="header-controls">
+    <div>
+      <label for="pollsterFilter">Filter by Pollster</label>
+      <select id="pollsterFilter">
+        <option value="ALL" selected>All BPC Pollsters</option>
+        {pollsters.map((name) => <option value={name}>{name}</option>)}
+      </select>
+    </div>
+  </div>
+
+  <main class="container">
+    <article class="briefing-card">
+      <div class="briefing-meta">
+        <span class="briefing-badge">Source Transparency &amp; Weighting Log</span>
+        <span id="archiveUpdated" class="muted">Updated: {archive.updated_at} ({archive.total_polls} surveys indexed)</span>
+      </div>
+      <p style="margin:0;">
+        Every projection on <strong>PollingData.uk</strong> is computed from a recency- and sample-size-weighted rolling average of the 30 most recent British Polling Council (BPC) public surveys (exponential decay <code>0.90^n</code> × <code>&radic;(sample / 1500)</code>). Below is the complete audit log of surveys and their source records.
+      </p>
+    </article>
+
+    <article>
+      <header class="header-flex" style="margin-bottom:0.65rem;">
+        <div>
+          <h3 id="archiveTitle" style="margin:0;">Archived Public Voting Intention Surveys</h3>
+          <small id="archiveSub" class="muted">Showing all {archive.polls.length} archived surveys</small>
+        </div>
+        <label style="margin:0; font-size:0.84rem;">
+          <input id="activeOnly" type="checkbox" /> Active 30-poll rolling window only
+        </label>
+      </header>
+      <div class="overflow-auto">
+        <table class="striped">
+          <thead>
+            <tr>
+              <th>Pollster</th>
+              <th>Fieldwork</th>
+              <th>Sample</th>
+              <th>LAB</th>
+              <th>CON</th>
+              <th>REF</th>
+              <th>LD</th>
+              <th>GRN</th>
+              <th>Model Weight</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="archiveTableBody">
+            {archive.polls.map((p) => (
+              <tr>
+                <td><strong>{p.pollster}</strong></td>
+                <td class="muted">{p.raw_date}</td>
+                <td class="mono">{Number(p.sample_size || 0).toLocaleString("en-GB")}</td>
+                <td class="mono">{p.LAB}%</td>
+                <td class="mono">{p.CON}%</td>
+                <td class="mono">{p.REF}%</td>
+                <td class="mono">{p.LD}%</td>
+                <td class="mono">{p.GRN}%</td>
+                <td class="mono">
+                  {p.in_active_window ? <strong>{p.model_weight_pct}%</strong> : <span class="muted">0% (Archived)</span>}
+                </td>
+                <td>
+                  <a href={p.source_url} target="_blank" rel="noopener" style="font-size:0.82rem; font-weight:600;">
+                    Source &nearr;
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <script is:inline define:vars={{ archiveJson }}>
+    (function () {
+      const allPolls = JSON.parse(archiveJson);
+      const sel = document.getElementById("pollsterFilter");
+      const activeBox = document.getElementById("activeOnly");
+
+      function renderArchive() {
+        const pFilter = sel.value;
+        const activeOnly = activeBox.checked;
+        const filtered = allPolls.filter(p => (pFilter === "ALL" || p.pollster === pFilter) && (!activeOnly || p.in_active_window));
+
+        document.getElementById("archiveSub").innerHTML = pFilter === "ALL"
+          ? `Showing all ${filtered.length} archived surveys`
+          : `Filtered by <strong>${pFilter}</strong> (${filtered.length} survey${filtered.length === 1 ? "" : "s"}) &bull; <a href="/poll-archive" style="font-weight:600;">Reset filter</a>`;
+
+        document.getElementById("archiveTableBody").innerHTML = filtered.map(p => `
+          <tr>
+            <td><strong>${p.pollster}</strong></td><td class="muted">${p.raw_date}</td>
+            <td class="mono">${Number(p.sample_size || 0).toLocaleString("en-GB")}</td>
+            <td class="mono">${p.LAB}%</td><td class="mono">${p.CON}%</td><td class="mono">${p.REF}%</td><td class="mono">${p.LD}%</td><td class="mono">${p.GRN}%</td>
+            <td class="mono">${p.in_active_window ? `<strong>${p.model_weight_pct}%</strong>` : '<span class="muted">0% (Archived)</span>'}</td>
+            <td><a href="${p.source_url}" target="_blank" rel="noopener" style="font-size:0.82rem; font-weight:600;">Source &nearr;</a></td>
+          </tr>`).join("");
+      }
+
+      sel.addEventListener("change", renderArchive);
+      activeBox.addEventListener("change", renderArchive);
+
+      const params = new URLSearchParams(window.location.search);
+      const qPollster = params.get("pollster");
+      if (qPollster) {
+        const qNorm = qPollster.toLowerCase().replace(/\s+uk$/, "").trim();
+        const matchOpt = [...sel.options].find(o => {
+          const oNorm = o.value.toLowerCase().replace(/\s+uk$/, "").trim();
+          return oNorm === qNorm || oNorm.includes(qNorm) || qNorm.includes(oNorm);
+        });
+        if (matchOpt) {
+          sel.value = matchOpt.value;
+          renderArchive();
+        }
+      }
+    })();
+  </script>
+</Layout>

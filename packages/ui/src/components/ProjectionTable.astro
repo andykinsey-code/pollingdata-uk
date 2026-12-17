@@ -1,0 +1,50 @@
+---
+import type { SiteConfig, NationalSummary } from "@pollingdata/schema";
+import PartyBadge from "./PartyBadge.astro";
+
+interface Props {
+  site: SiteConfig;
+  national: NationalSummary;
+}
+
+const { site, national } = Astro.props;
+const sp = national.seat_projections;
+const avg = national.polling_average;
+const sortedParties = [...site.parties].sort(
+  (a, b) =>
+    ((sp[site.defaultModel]?.[b.code] ?? 0) - (sp[site.defaultModel]?.[a.code] ?? 0)) ||
+    ((avg[b.code] ?? 0) - (avg[a.code] ?? 0))
+);
+---
+<article>
+  <header class="header-flex" style="margin-bottom:0.5rem;">
+    <h3 style="margin:0;">National Seat Projection — Multi-Model Table</h3>
+    <span class="muted">{site.chamberName} ({site.totalSeats} seats; {site.majorityThreshold} for majority)</span>
+  </header>
+  <div class="overflow-auto">
+    <table class="striped">
+      <thead>
+        <tr>
+          <th>Party</th>
+          <th>Poll Avg</th>
+          {site.models.map((m) => (
+            <th class={m.key === site.defaultModel ? "combo-col" : undefined}>{m.shortLabel}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {sortedParties.map((party) => (
+          <tr>
+            <td><PartyBadge site={site} code={party.code} /> <strong>{party.name}</strong></td>
+            <td class="mono">{avg[party.code] ?? 0}%</td>
+            {site.models.map((m) => (
+              <td class={`mono${m.key === site.defaultModel ? " combo-col" : ""}`}>
+                {sp[m.key]?.[party.code] ?? 0}
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</article>

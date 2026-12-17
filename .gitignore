@@ -13,6 +13,10 @@ venv/
 # Node & Cloudflare Wrangler
 node_modules/
 .wrangler/
+.astro/
+dist/
+apps/*/dist/
+apps/*/.astro/
 .dev.vars
 .dev.vars.*
 .env

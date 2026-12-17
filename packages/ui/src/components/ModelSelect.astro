@@ -1,0 +1,24 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+
+interface Props {
+  site: SiteConfig;
+  selectId: string;
+  label?: string;
+  wrapperId?: string;
+}
+
+const { site, selectId, label = "Projection Model", wrapperId } = Astro.props;
+const ordered = [
+  ...site.models.filter((m) => m.key === site.defaultModel),
+  ...site.models.filter((m) => m.key !== site.defaultModel)
+];
+---
+<div id={wrapperId}>
+  <label for={selectId}>{label}</label>
+  <select id={selectId}>
+    {ordered.map((m, idx) => (
+      <option value={m.key} selected={idx === 0}>{m.label}</option>
+    ))}
+  </select>
+</div>

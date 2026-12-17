@@ -1,0 +1,28 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+
+interface Props {
+  site: SiteConfig;
+  activeNav?: string;
+}
+
+const { site, activeNav = "" } = Astro.props;
+---
+<header class="site-header">
+  <div class="container header-flex">
+    <div>
+      <a href="/" class="site-brand-link">
+        <h1>{site.brandPrefix}<span>{site.brandTld}</span></h1>
+      </a>
+      <p class="subtitle">{site.tagline}</p>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        {site.nav.map((item) => (
+          <a href={item.href} aria-current={item.key === activeNav ? "page" : undefined}>
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </div>
+    <slot name="controls" />
+  </div>
+</header>

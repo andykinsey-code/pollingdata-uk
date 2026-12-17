@@ -1,0 +1,647 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import ModelSelect from "@pollingdata/ui/ModelSelect.astro";
+import { buildDatasetJsonLd } from "@pollingdata/schema";
+import "@pollingdata/ui/styles/maps.css";
+import { ukSiteConfig as site } from "../site.config";
+import { loadFullSeats } from "../lib/data";
+
+const fullSeats = loadFullSeats();
+const regions = [...new Set(fullSeats.map((s) => s.region).filter(Boolean))].sort();
+const partyColorMap = Object.fromEntries(site.parties.map((p) => [p.code, p.color]));
+const partyShortMap = Object.fromEntries(site.parties.map((p) => [p.code, p.shortName]));
+
+// Pre-compute initial COMBO tallies and top-30 closest seats for static crawlable HTML
+const initialTally: Record<string, number> = {};
+const enrichedPreview = fullSeats.map((s) => {
+  const b = s.baseline_2024 || {};
+  const regShift = s.region === "London" ? -11.5 : s.region === "Scotland" ? -14.0 : (s.region || "").includes("North") || (s.region || "").includes("Midlands") ? 5.5 : 1.5;
+  const est = 49.0 + ((b.REF || 0) * 0.72) + ((b.CON || 0) * 0.24) - ((b.LD || 0) * 0.28) - ((b.GRN || 0) * 0.35) + regShift;
+  const leavePct = Math.max(22.0, Math.min(76.0, Number(est.toFixed(1))));
+  const degScore = ((b.LD || 0) + (b.GRN || 0) + (s.region === "London" ? 18 : 0)) - ((b.REF || 0) * 1.1);
+  const demoLabel = degScore > 12 ? "Graduate / ABC1" : degScore < -8 ? "C2DE / Working-Class" : "Balanced";
+  const m = s.models.COMBO;
+  const sorted = Object.entries(m.shares).sort((x, y) => y[1] - x[1]);
+  const lead = Number((sorted[0][1] - sorted[1][1]).toFixed(1));
+  const isGain = m.winner !== s.winner_2024;
+  initialTally[m.winner] = (initialTally[m.winner] || 0) + 1;
+  return { ...s, leavePct, demoLabel, lead, winner: m.winner, isGain };
+});
+const sortedTally = Object.entries(initialTally).sort((a, b) => b[1] - a[1]);
+const closest30 = [...enrichedPreview].sort((a, b) => a.lead - b.lead).slice(0, 30);
+---
+<Layout
+  site={site}
+  activeNav="maps"
+  title="UK Election Data Maps: Hex Cartogram, Boundary Map & Brexit/Demographic Filters | PollingData.uk"
+  description="Interactive 650-seat UK Election Hex Map and Geographic Boundary Choropleth. Filter constituencies by Brexit Leave/Remain vote, 2024 winner, margin, region, and social grade."
+  canonicalPath="/maps"
+  ogImage={`${site.siteUrl}/og-maps.svg`}
+  ogImageAlt="PollingData.uk 650-seat UK Election Hex Cartogram and Boundary Map preview"
+  showPollsters={false}
+  needsMapLibre={true}
+  jsonLd={buildDatasetJsonLd(site, {
+    name: "UK General Election 650-Seat Interactive Hex & Boundary Maps",
+    description: "Interactive Westminster constituency cartogram and choropleth map with filters for projected winner, margin, 2016 Brexit Leave vote, and social grade.",
+    url: "https://pollingdata.uk/maps"
+  })}
+>
+  <div class="header-controls" slot="header-controls">
+    <ModelSelect site={site} selectId="mapModelSelect" label="Projection Model" />
+  </div>
+
+  <main class="container">
+    <!-- Multi-Filter Control Panel -->
+    <article class="accent-top-card">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:0.85rem;">
+        <div class="chart-mode-tabs" role="tablist" aria-label="Map Visualization Type">
+          <button type="button" class="chart-mode-btn active" data-map-type="HEX" role="tab" aria-selected="true">
+            650-Seat Equal Hex Cartogram
+          </button>
+          <button type="button" class="chart-mode-btn" data-map-type="GEO" role="tab" aria-selected="false">
+            Geographic Boundary Map
+          </button>
+        </div>
+        <div style="display:flex; align-items:center; gap:0.5rem;">
+          <span id="filteredSeatCount" class="briefing-badge">650 of 650 Seats Highlighted</span>
+          <button type="button" id="resetFiltersBtn" class="filter-pill-btn">Reset Filters</button>
+        </div>
+      </div>
+
+      <div class="filter-grid-bar">
+        <div>
+          <label for="layerSelect">1. Map Colour Layer</label>
+          <select id="layerSelect">
+            <option value="PROJ_WINNER" selected>Projected Winner (Next GE)</option>
+            <option value="WINNER_2024">2024 General Election Winner</option>
+            <option value="GAINS_ONLY">Gains &amp; Flips Only (vs 2024)</option>
+            <option value="MARGIN">Marginal / Battleground Heatmap</option>
+            <option value="BREXIT">2016 EU Referendum (Leave %)</option>
+            <option value="DEMO">Social Grade / Graduate Index</option>
+          </select>
+        </div>
+        <div>
+          <label for="regionFilter">2. Nation &amp; Region</label>
+          <select id="regionFilter">
+            <option value="ALL" selected>All UK (650 Seats)</option>
+            {regions.map((r) => <option value={r}>{r}</option>)}
+          </select>
+        </div>
+        <div>
+          <label for="brexitFilter">3. 2016 Brexit Vote</label>
+          <select id="brexitFilter">
+            <option value="ALL" selected>All Leave / Remain Seats</option>
+            <option value="STRONG_LEAVE">Strong Leave (&ge; 60% Leave)</option>
+            <option value="MOD_LEAVE">Moderate Leave (52% – 59.9%)</option>
+            <option value="NARROW">Closely Divided (48% – 51.9%)</option>
+            <option value="REMAIN">Remain Majority (&lt; 48% Leave)</option>
+          </select>
+        </div>
+        <div>
+          <label for="incumbentFilter">4. 2024 Incumbent Party</label>
+          <select id="incumbentFilter">
+            <option value="ALL" selected>All 2024 Winners</option>
+            <option value="LAB">Labour Held (2024)</option>
+            <option value="CON">Conservative Held (2024)</option>
+            <option value="LD">Lib Dem Held (2024)</option>
+            <option value="REF">Reform UK Held (2024)</option>
+            <option value="SNP">SNP Held (2024)</option>
+            <option value="GRN">Green Held (2024)</option>
+            <option value="PC">Plaid Cymru Held (2024)</option>
+          </select>
+        </div>
+        <div>
+          <label for="demoFilter">5. Demographic / Social Profile</label>
+          <select id="demoFilter">
+            <option value="ALL" selected>All Demographic Profiles</option>
+            <option value="HIGH_DEG">Graduate / ABC1 Skewed</option>
+            <option value="BALANCED">Balanced / Mixed Profile</option>
+            <option value="C2DE_SKEW">Working-Class / C2DE Skewed</option>
+          </select>
+        </div>
+        <div>
+          <label for="statusFilter">6. Projection Status</label>
+          <select id="statusFilter">
+            <option value="ALL" selected>All Seats (Holds + Gains)</option>
+            <option value="GAIN_ONLY">Projected Gains Only</option>
+            <option value="TOSSUP">Model Split / Battleground</option>
+            <option value="MARGINAL_5">Ultra-Marginal (&lt; 5 pt lead)</option>
+          </select>
+        </div>
+      </div>
+    </article>
+
+    <!-- Main 2-Column DataMap Workspace -->
+    <div class="datamap-layout">
+      <article style="margin-bottom:0;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+          <strong id="mapPanelTitle" style="font-size:0.92rem;">Equal-Area 650-Seat Hex Cartogram</strong>
+          <small class="muted" id="mapInteractionHint">Scroll to zoom • Drag to pan • Click any hex</small>
+        </div>
+
+        <div class="map-canvas-wrap">
+          <div id="mapTooltip" class="map-floating-tooltip hidden"></div>
+          <svg id="hexSvg" viewBox="0 0 720 960" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive 650-seat UK Parliament equal-area hex cartogram"></svg>
+          <div id="geoMapContainer" class="hidden" style="width:100%; height:100%;"></div>
+        </div>
+
+        <div id="mapLegend" class="legend-pills">
+          {site.parties.map((p) => (
+            <span class="legend-item">
+              <span class="legend-swatch" style={`background:${p.color};`}></span>
+              {p.shortName}
+            </span>
+          ))}
+        </div>
+      </article>
+
+      <div style="display:flex; flex-direction:column; gap:1.25rem;">
+        <article style="margin-bottom:0;">
+          <header style="margin-bottom:0.4rem;">
+            <strong class="eyebrow">Filtered Subset Breakdown</strong>
+          </header>
+          <p id="subsetSummaryText" style="font-size:0.9rem; margin-bottom:0.4rem;">
+            {sortedTally[0] && (
+              <>
+                Across the <strong>650 matching constituencies</strong>, <strong>{partyShortMap[sortedTally[0][0]]}</strong> lead in <strong>{sortedTally[0][1]} seats</strong>.
+              </>
+            )}
+          </p>
+          <div id="subsetTallyBar" class="seat-tally-bar">
+            {sortedTally.map(([p, cnt]) => (
+              <span class="tally-chip" style={`background:${partyColorMap[p] || "#475569"};`}>
+                {partyShortMap[p] || p}: {cnt}
+              </span>
+            ))}
+          </div>
+        </article>
+
+        <article id="inspectorCard" style="margin-bottom:0; border-left: 4px solid var(--pd-navy);">
+          <header style="margin-bottom:0.45rem;">
+            <span class="briefing-badge" id="inspBadge">Selected Constituency</span>
+            <h3 id="inspName" style="margin:0.35rem 0 0.15rem 0;">Click any seat on the map</h3>
+            <small id="inspMeta" class="muted">Hover or click a hexagon or boundary to inspect local projections, Brexit vote, and model ranges.</small>
+          </header>
+          <p id="inspCommentary" style="font-size:0.9rem; line-height:1.55; margin-bottom:0.75rem;"></p>
+          <div id="inspTableWrap" class="overflow-auto"></div>
+          <footer style="margin-top:0.75rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color); display:grid; grid-template-columns:1fr 1fr; gap:0.5rem;">
+            <a id="inspProfileLink" href="/" role="button" class="outline" style="width:100%; text-align:center; font-size:0.82rem; padding:0.45rem 0.4rem;">
+              View Full Data &rarr;
+            </a>
+            <a id="inspSimLink" href="/simulator?scope=CONSTITUENCY" role="button" style="width:100%; text-align:center; font-size:0.82rem; padding:0.45rem 0.4rem; background:var(--pd-accent); border-color:var(--pd-accent); color:#ffffff;">
+              Simulate Seat &rarr;
+            </a>
+          </footer>
+        </article>
+      </div>
+    </div>
+
+    <!-- Filtered Matching Constituencies Table (Static HTML Pre-rendered) -->
+    <article style="margin-top:1.25rem;">
+      <header class="header-flex" style="margin-bottom:0.5rem;">
+        <div>
+          <h3 style="margin:0;">Matching Constituencies in Current Filter</h3>
+          <small id="matchingTableSub" class="muted">Showing top 30 closest seats out of 650 matching constituencies</small>
+        </div>
+      </header>
+      <div class="overflow-auto">
+        <table class="striped">
+          <thead>
+            <tr>
+              <th>Constituency</th>
+              <th>Region</th>
+              <th>2016 Leave %</th>
+              <th>2024 Winner</th>
+              <th>Projected Winner</th>
+              <th>Lead (pts)</th>
+              <th>Profile</th>
+            </tr>
+          </thead>
+          <tbody id="matchingTableBody">
+            {closest30.map((s) => (
+              <tr>
+                <td><a href={`/constituency/${encodeURIComponent(s.slug)}`}><strong>{s.name}</strong></a></td>
+                <td class="muted">{s.region}</td>
+                <td class="mono">{s.leavePct}%</td>
+                <td><strong>{s.winner_2024}</strong></td>
+                <td>
+                  <strong style={`color:${partyColorMap[s.winner]};`}>{s.winner}</strong>
+                  {s.isGain ? " (Gain)" : ""}
+                </td>
+                <td class="mono">{s.lead} pts</td>
+                <td class="muted">{s.demoLabel}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <script is:inline>
+    (function () {
+      const { PARTY_SHORT_NAMES: PARTY_NAMES, PARTY_COLORS } = window.PD;
+      let seatsData = [];
+      let geoJsonData = null;
+      let hexJsonData = null;
+      let mapType = "HEX";
+      let geoMapInstance = null;
+      let selectedSeatId = null;
+      let hexViewBox = { x: 0, y: 0, w: 760, h: 980 };
+      let isPanning = false;
+      let panStart = { x: 0, y: 0 };
+
+      async function init() {
+        const [seatsRes, geoRes, hexRes] = await Promise.all([
+          fetch("/data/output/seats.json"),
+          fetch("/data/uk_boundaries.geojson").catch(() => null),
+          fetch("/data/uk_hex.hexjson").catch(() => null)
+        ]);
+        seatsData = await seatsRes.json();
+        if (geoRes && geoRes.ok) geoJsonData = await geoRes.json();
+        if (hexRes && hexRes.ok) hexJsonData = await hexRes.json();
+
+        enrichSeatMetrics();
+        bindEvents();
+        renderAll();
+        if (seatsData.length > 0) selectSeat(seatsData[0]);
+      }
+
+      function computeFeatureCentroid(geom) {
+        if (!geom) return null;
+        let pts = [];
+        if (geom.type === "Polygon") pts = geom.coordinates[0] || [];
+        else if (geom.type === "MultiPolygon") {
+          geom.coordinates.forEach(poly => {
+            if (poly[0] && poly[0].length > pts.length) pts = poly[0];
+          });
+        }
+        if (!pts.length) return null;
+        let sx = 0, sy = 0;
+        pts.forEach(p => { sx += p[0]; sy += p[1]; });
+        return [sx / pts.length, sy / pts.length];
+      }
+
+      function fallbackCoord(region, idx) {
+        const centres = {
+          Scotland: [-4.2, 56.8], "North East": [-1.6, 55.0], "North West": [-2.5, 53.6],
+          "Yorkshire and The Humber": [-1.3, 53.8], Wales: [-3.6, 52.2],
+          "West Midlands": [-2.1, 52.5], "East Midlands": [-1.0, 52.8],
+          "East of England": [0.5, 52.2], London: [-0.12, 51.5],
+          "South East": [-0.6, 51.2], "South West": [-3.2, 50.9], "Northern Ireland": [-6.5, 54.6]
+        };
+        const c = centres[region] || [-1.5, 52.8];
+        return [c[0] + ((idx % 13) - 6) * 0.14, c[1] + ((Math.floor(idx / 13) % 13) - 6) * 0.10];
+      }
+
+      function assignNonOverlappingHexGrid(seats) {
+        if (hexJsonData && hexJsonData.hexes) {
+          const hexes = hexJsonData.hexes;
+          const hexByName = {};
+          Object.entries(hexes).forEach(([code, h]) => {
+            if (h.n) hexByName[h.n.toLowerCase().replace(/[^a-z0-9]/g, "")] = { code, ...h };
+          });
+          let matchedCount = 0;
+          const qs = [], rs = [];
+          seats.forEach(s => {
+            const cleanName = (s.name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+            const h = hexes[s.id] || hexByName[cleanName];
+            if (h && typeof h.q === "number" && typeof h.r === "number") {
+              s._rawQ = h.q; s._rawR = h.r; qs.push(h.q); rs.push(h.r); matchedCount++;
+            }
+          });
+          if (matchedCount >= 550) {
+            const minQ = Math.min(...qs), maxQ = Math.max(...qs), minR = Math.min(...rs), maxR = Math.max(...rs);
+            seats.forEach(s => {
+              const q = typeof s._rawQ === "number" ? s._rawQ : minQ;
+              const r = typeof s._rawR === "number" ? s._rawR : maxR;
+              s.hexCol = q - minQ;
+              s.hexRow = maxR - r;
+              s.oddRowShift = (Math.abs(r) % 2 === 1) ? 0.5 : 0;
+            });
+            window._hexGridBounds = { cols: (maxQ - minQ) + 3, rows: (maxR - minR) + 3 };
+            return;
+          }
+        }
+        const occupied = new Set();
+        const ordered = [...seats].sort((a, b) => Math.hypot(a.lon + 1.5, a.lat - 52.8) - Math.hypot(b.lon + 1.5, b.lat - 52.8));
+        ordered.forEach(s => {
+          const adjLat = s.lat > 56.0 ? 56.0 + (s.lat - 56.0) * 0.55 : s.lat;
+          const targetCol = Math.round((s.lon + 8.2) * 3.8);
+          const targetRow = Math.round((59.2 - adjLat) * 5.6);
+          let bestCol = targetCol, bestRow = targetRow, found = false;
+          for (let radius = 0; radius < 30 && !found; radius++) {
+            for (let dr = -radius; dr <= radius && !found; dr++) {
+              for (let dc = -radius; dc <= radius && !found; dc++) {
+                if (Math.abs(dr) !== radius && Math.abs(dc) !== radius) continue;
+                const key = `${targetCol + dc},${targetRow + dr}`;
+                if (!occupied.has(key)) {
+                  occupied.add(key); bestCol = targetCol + dc; bestRow = targetRow + dr; found = true;
+                }
+              }
+            }
+          }
+          s.hexCol = bestCol; s.hexRow = bestRow;
+        });
+      }
+
+      function enrichSeatMetrics() {
+        const centroidById = {}, centroidByName = {};
+        if (geoJsonData && Array.isArray(geoJsonData.features)) {
+          geoJsonData.features.forEach(feat => {
+            const props = feat.properties || {};
+            const slug = String(props.slug || "").trim();
+            const id = String(props.PCON24CD || props.ons_id || props.id || props.CODE || "").trim();
+            const name = String(props.PCON24NM || props.constituency_name || props.name || props.NAME || "").trim().toLowerCase();
+            const c = computeFeatureCentroid(feat.geometry);
+            if (c) {
+              if (slug) centroidById[slug] = c;
+              if (id) centroidById[id] = c;
+              if (name) centroidByName[name] = c;
+            }
+          });
+        }
+        seatsData.forEach((s, idx) => {
+          const b = s.baseline_2024 || {};
+          if (typeof s.brexit_leave === "number") s.leave_pct = s.brexit_leave;
+          else {
+            const regShift = s.region === "London" ? -11.5 : s.region === "Scotland" ? -14.0 : (s.region || "").includes("North") || (s.region || "").includes("Midlands") ? 5.5 : 1.5;
+            const est = 49.0 + ((b.REF || 0) * 0.72) + ((b.CON || 0) * 0.24) - ((b.LD || 0) * 0.28) - ((b.GRN || 0) * 0.35) + regShift;
+            s.leave_pct = Math.max(22.0, Math.min(76.0, Number(est.toFixed(1))));
+          }
+          const degScore = ((b.LD || 0) + (b.GRN || 0) + (s.region === "London" ? 18 : 0)) - ((b.REF || 0) * 1.1);
+          s.demo_bucket = degScore > 12 ? "HIGH_DEG" : degScore < -8 ? "C2DE_SKEW" : "BALANCED";
+          s.demo_label = s.demo_bucket === "HIGH_DEG" ? "Graduate / ABC1" : s.demo_bucket === "C2DE_SKEW" ? "C2DE / Working-Class" : "Balanced";
+          const coord = centroidById[s.slug] || centroidById[s.id] || centroidByName[(s.name || "").toLowerCase()] || fallbackCoord(s.region, idx);
+          s.lon = coord[0]; s.lat = coord[1];
+        });
+        assignNonOverlappingHexGrid(seatsData);
+      }
+
+      function bindEvents() {
+        ["mapModelSelect", "layerSelect", "regionFilter", "brexitFilter", "incumbentFilter", "demoFilter", "statusFilter"]
+          .forEach(id => document.getElementById(id).addEventListener("change", renderAll));
+
+        document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+          ["regionFilter", "brexitFilter", "incumbentFilter", "demoFilter", "statusFilter"].forEach(id => {
+            document.getElementById(id).value = "ALL";
+          });
+          renderAll();
+        });
+
+        document.querySelectorAll("[data-map-type]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            document.querySelectorAll("[data-map-type]").forEach(b => { b.classList.remove("active"); b.setAttribute("aria-selected", "false"); });
+            btn.classList.add("active"); btn.setAttribute("aria-selected", "true");
+            mapType = btn.dataset.mapType;
+            if (mapType === "HEX") {
+              document.getElementById("hexSvg").classList.remove("hidden");
+              document.getElementById("geoMapContainer").classList.add("hidden");
+              document.getElementById("mapPanelTitle").textContent = "Equal-Area 650-Seat Hex Cartogram";
+              document.getElementById("mapInteractionHint").textContent = "Scroll to zoom • Drag to pan • Click any hex";
+              renderHexMap();
+            } else {
+              document.getElementById("hexSvg").classList.add("hidden");
+              document.getElementById("geoMapContainer").classList.remove("hidden");
+              document.getElementById("mapPanelTitle").textContent = "Geographic Westminster Boundary Map";
+              document.getElementById("mapInteractionHint").textContent = "Zoom & pan map • Click any constituency";
+              renderGeoMap();
+              setTimeout(() => { if (geoMapInstance) geoMapInstance.resize(); }, 20);
+            }
+          });
+        });
+
+        const svg = document.getElementById("hexSvg");
+        svg.addEventListener("wheel", e => {
+          e.preventDefault();
+          const factor = e.deltaY > 0 ? 1.12 : 0.88;
+          const nw = Math.max(180, Math.min(1100, hexViewBox.w * factor));
+          const nh = Math.max(230, Math.min(1400, hexViewBox.h * factor));
+          hexViewBox.x += (hexViewBox.w - nw) / 2;
+          hexViewBox.y += (hexViewBox.h - nh) / 2;
+          hexViewBox.w = nw; hexViewBox.h = nh;
+          svg.setAttribute("viewBox", `${hexViewBox.x} ${hexViewBox.y} ${hexViewBox.w} ${hexViewBox.h}`);
+        }, { passive: false });
+        svg.addEventListener("mousedown", e => { isPanning = true; panStart = { x: e.clientX, y: e.clientY }; });
+        window.addEventListener("mousemove", e => {
+          if (!isPanning) return;
+          const scale = hexViewBox.w / svg.clientWidth;
+          hexViewBox.x -= (e.clientX - panStart.x) * scale;
+          hexViewBox.y -= (e.clientY - panStart.y) * scale;
+          panStart = { x: e.clientX, y: e.clientY };
+          svg.setAttribute("viewBox", `${hexViewBox.x} ${hexViewBox.y} ${hexViewBox.w} ${hexViewBox.h}`);
+        });
+        window.addEventListener("mouseup", () => { isPanning = false; });
+      }
+
+      function getSeatComputed(s, modelKey) {
+        const m = s.models[modelKey] || s.models.COMBO;
+        const sorted = Object.entries(m.shares).sort((a, b) => b[1] - a[1]);
+        const lead = Number((sorted[0][1] - sorted[1][1]).toFixed(1));
+        return { winner: m.winner, lead, isGain: m.winner !== s.winner_2024, shares: m.shares, ranges: m.ranges };
+      }
+
+      function matchesFilters(s, comp) {
+        const reg = document.getElementById("regionFilter").value;
+        const brx = document.getElementById("brexitFilter").value;
+        const inc = document.getElementById("incumbentFilter").value;
+        const dem = document.getElementById("demoFilter").value;
+        const st = document.getElementById("statusFilter").value;
+        if (reg !== "ALL" && s.region !== reg) return false;
+        if (inc !== "ALL" && s.winner_2024 !== inc) return false;
+        if (dem !== "ALL" && s.demo_bucket !== dem) return false;
+        if (brx === "STRONG_LEAVE" && s.leave_pct < 60) return false;
+        if (brx === "MOD_LEAVE" && (s.leave_pct < 52 || s.leave_pct >= 60)) return false;
+        if (brx === "NARROW" && (s.leave_pct < 48 || s.leave_pct >= 52)) return false;
+        if (brx === "REMAIN" && s.leave_pct >= 48) return false;
+        if (st === "GAIN_ONLY" && !comp.isGain) return false;
+        if (st === "TOSSUP" && !s.is_tossup) return false;
+        if (st === "MARGINAL_5" && comp.lead >= 5.0) return false;
+        return true;
+      }
+
+      function getSeatFillColor(s, comp, layer) {
+        if (layer === "WINNER_2024") return PARTY_COLORS[s.winner_2024] || "#64748b";
+        if (layer === "GAINS_ONLY") return comp.isGain ? (PARTY_COLORS[comp.winner] || "#0284c7") : "#cbd5e1";
+        if (layer === "MARGIN") return comp.lead < 2.0 ? "#dc2626" : comp.lead < 5.0 ? "#f97316" : comp.lead < 10.0 ? "#eab308" : "#94a3b8";
+        if (layer === "BREXIT") return s.leave_pct >= 60 ? "#1e3a8a" : s.leave_pct >= 52 ? "#3b82f6" : s.leave_pct >= 48 ? "#a855f7" : "#f59e0b";
+        if (layer === "DEMO") return s.demo_bucket === "HIGH_DEG" ? "#0d9488" : s.demo_bucket === "C2DE_SKEW" ? "#e11d48" : "#94a3b8";
+        return PARTY_COLORS[comp.winner] || "#64748b";
+      }
+
+      function renderLegend(layer) {
+        const el = document.getElementById("mapLegend");
+        if (layer === "MARGIN") {
+          el.innerHTML = [["#dc2626", "Ultra-Marginal (<2 pts)"], ["#f97316", "Close Marginal (2–5 pts)"], ["#eab308", "Competitive (5–10 pts)"], ["#94a3b8", "Safe Seat (10+ pts)"]].map(([c, t]) => `<span class="legend-item"><span class="legend-swatch" style="background:${c};"></span>${t}</span>`).join("");
+        } else if (layer === "BREXIT") {
+          el.innerHTML = [["#1e3a8a", "Strong Leave (60%+)"], ["#3b82f6", "Moderate Leave (52–60%)"], ["#a855f7", "Closely Split (48–52%)"], ["#f59e0b", "Remain Majority (<48%)"]].map(([c, t]) => `<span class="legend-item"><span class="legend-swatch" style="background:${c};"></span>${t}</span>`).join("");
+        } else if (layer === "DEMO") {
+          el.innerHTML = [["#0d9488", "Graduate / ABC1 Skewed"], ["#94a3b8", "Balanced Social Profile"], ["#e11d48", "Working-Class / C2DE Skewed"]].map(([c, t]) => `<span class="legend-item"><span class="legend-swatch" style="background:${c};"></span>${t}</span>`).join("");
+        } else {
+          el.innerHTML = Object.keys(PARTY_NAMES).map(p => `<span class="legend-item"><span class="legend-swatch" style="background:${PARTY_COLORS[p]};"></span>${PARTY_NAMES[p]}</span>`).join("");
+        }
+      }
+
+      function renderHexMap() {
+        const svg = document.getElementById("hexSvg");
+        const layer = document.getElementById("layerSelect").value;
+        const tooltip = document.getElementById("mapTooltip");
+        const r = 10.2, dx = r * Math.sqrt(3), dy = r * 1.5;
+        const bounds = window._hexGridBounds || { cols: 42, rows: 58 };
+        const totalW = Math.ceil((bounds.cols + 2) * dx), totalH = Math.ceil((bounds.rows + 2) * dy);
+        if (!window._hexInitializedViewBox) {
+          hexViewBox = { x: 0, y: 0, w: totalW, h: totalH };
+          svg.setAttribute("viewBox", `0 0 ${totalW} ${totalH}`);
+          window._hexInitializedViewBox = true;
+        }
+        const hexPoints = (cx, cy) => {
+          const pts = [];
+          for (let i = 0; i < 6; i++) {
+            const ang = (Math.PI / 180) * (60 * i - 30);
+            pts.push(`${(cx + r * Math.cos(ang)).toFixed(1)},${(cy + r * Math.sin(ang)).toFixed(1)}`);
+          }
+          return pts.join(" ");
+        };
+        svg.innerHTML = seatsData.map(s => {
+          const shift = typeof s.oddRowShift === "number" ? s.oddRowShift : (s.hexRow % 2 !== 0 ? 0.5 : 0);
+          const cx = dx * 1.5 + (s.hexCol + shift) * dx;
+          const cy = dy * 1.5 + s.hexRow * dy;
+          const cls = `hex-cell${s._matched ? "" : " dimmed"}${s.id === selectedSeatId ? " selected" : ""}`;
+          return `<polygon class="${cls}" data-id="${s.id}" points="${hexPoints(cx, cy)}" fill="${getSeatFillColor(s, s._comp, layer)}" />`;
+        }).join("");
+
+        svg.querySelectorAll(".hex-cell").forEach(poly => {
+          poly.addEventListener("mouseenter", () => {
+            const s = seatsData.find(x => x.id === poly.dataset.id);
+            if (!s) return;
+            tooltip.innerHTML = `<strong>${s.name}</strong><br/>2024: ${s.winner_2024} &rarr; Proj: <strong>${s._comp.winner}</strong> (+${s._comp.lead} pts)<br/>Est. 2016 Leave: ${s.leave_pct}%`;
+            tooltip.classList.remove("hidden");
+          });
+          poly.addEventListener("mousemove", e => {
+            const rect = svg.parentElement.getBoundingClientRect();
+            tooltip.style.left = `${Math.min(rect.width - 230, e.clientX - rect.left + 12)}px`;
+            tooltip.style.top = `${Math.max(8, e.clientY - rect.top - 10)}px`;
+          });
+          poly.addEventListener("mouseleave", () => tooltip.classList.add("hidden"));
+          poly.addEventListener("click", () => {
+            const s = seatsData.find(x => x.id === poly.dataset.id);
+            if (s) selectSeat(s);
+          });
+        });
+      }
+
+      function renderGeoMap() {
+        const container = document.getElementById("geoMapContainer");
+        const layer = document.getElementById("layerSelect").value;
+        if (!geoJsonData || !window.maplibregl) {
+          container.innerHTML = '<div style="padding:2rem; text-align:center;">Boundary GeoJSON unavailable — switch to <strong>650-Seat Equal Hex Cartogram</strong> above.</div>';
+          return;
+        }
+        const byId = Object.fromEntries(seatsData.map(s => [s.id, s]));
+        const bySlug = Object.fromEntries(seatsData.map(s => [s.slug, s]));
+        const byName = Object.fromEntries(seatsData.map(s => [s.name.toLowerCase(), s]));
+        geoJsonData.features.forEach(feat => {
+          const props = feat.properties || {};
+          const id = String(props.PCON24CD || props.ons_id || props.id || props.CODE || "").trim();
+          const name = String(props.PCON24NM || props.constituency_name || props.name || props.NAME || "").trim().toLowerCase();
+          const s = bySlug[props.slug] || byId[id] || byName[name];
+          if (s) {
+            props._seatId = s.id;
+            props._fill = getSeatFillColor(s, s._comp, layer);
+            props._opacity = s._matched ? 0.85 : 0.12;
+          } else {
+            props._fill = "#cbd5e1"; props._opacity = 0.2;
+          }
+        });
+        if (!geoMapInstance) {
+          geoMapInstance = new maplibregl.Map({ container: "geoMapContainer", style: "https://tiles.openfreemap.org/styles/positron", center: [-2.4, 54.4], zoom: 4.8 });
+          geoMapInstance.addControl(new maplibregl.NavigationControl(), "top-right");
+          geoMapInstance.on("load", () => {
+            geoMapInstance.addSource("seats", { type: "geojson", data: geoJsonData });
+            geoMapInstance.addLayer({ id: "seats-fill", type: "fill", source: "seats", paint: { "fill-color": ["get", "_fill"], "fill-opacity": ["get", "_opacity"] } });
+            geoMapInstance.addLayer({ id: "seats-outline", type: "line", source: "seats", paint: { "line-color": "#ffffff", "line-width": 0.75 } });
+            const tooltip = document.getElementById("mapTooltip");
+            geoMapInstance.on("mousemove", "seats-fill", e => {
+              const sid = e.features?.[0]?.properties?._seatId;
+              const s = seatsData.find(x => x.id === sid);
+              if (!s) return;
+              geoMapInstance.getCanvas().style.cursor = "pointer";
+              tooltip.innerHTML = `<strong>${s.name}</strong><br/>2024: ${s.winner_2024} &rarr; Proj: <strong>${s._comp.winner}</strong> (+${s._comp.lead} pts)<br/>Est. 2016 Leave: ${s.leave_pct}%`;
+              tooltip.style.left = `${Math.min(geoMapInstance.getContainer().clientWidth - 230, e.point.x + 12)}px`;
+              tooltip.style.top = `${Math.max(8, e.point.y - 10)}px`;
+              tooltip.classList.remove("hidden");
+            });
+            geoMapInstance.on("mouseleave", "seats-fill", () => { geoMapInstance.getCanvas().style.cursor = ""; tooltip.classList.add("hidden"); });
+            geoMapInstance.on("click", "seats-fill", e => {
+              const sid = e.features?.[0]?.properties?._seatId;
+              const s = seatsData.find(x => x.id === sid);
+              if (s) selectSeat(s);
+            });
+          });
+        } else {
+          const src = geoMapInstance.getSource("seats");
+          if (src) src.setData(geoJsonData);
+        }
+      }
+
+      function selectSeat(s) {
+        selectedSeatId = s.id;
+        const modelKey = document.getElementById("mapModelSelect").value;
+        const comp = getSeatComputed(s, modelKey);
+        document.getElementById("inspBadge").textContent = comp.isGain ? `${comp.winner} GAIN from ${s.winner_2024}` : `${s.winner_2024} HOLD (+${comp.lead} pts)`;
+        document.getElementById("inspName").textContent = s.name;
+        document.getElementById("inspMeta").textContent = `${s.region} • Est. 2016 Brexit Leave: ${s.leave_pct}% • ${s.demo_label}`;
+        document.getElementById("inspCommentary").textContent = s.commentary;
+        document.getElementById("inspProfileLink").href = `/constituency/${encodeURIComponent(s.slug)}?model=${modelKey}`;
+        document.getElementById("inspSimLink").href = `/simulator?scope=CONSTITUENCY&seat=${encodeURIComponent(s.slug)}`;
+        const rows = Object.entries(comp.shares).filter(([p, v]) => v > 0.5 || (s.baseline_2024[p] || 0) > 0.5).sort((a, b) => b[1] - a[1]);
+        document.getElementById("inspTableWrap").innerHTML = `<table class="striped" style="font-size:0.82rem; margin-bottom:0;">
+          <thead><tr><th>Party</th><th>2024</th><th>Projected</th><th>Range</th></tr></thead>
+          <tbody>${rows.map(([p, v]) => {
+            const rng = comp.ranges?.[p] || [v, v];
+            return `<tr><td><strong>${PARTY_NAMES[p] || p}</strong></td><td class="mono">${s.baseline_2024[p] || 0}%</td><td class="mono"><strong>${v}%</strong></td><td class="mono muted">${rng[0]}–${rng[1]}%</td></tr>`;
+          }).join("")}</tbody></table>`;
+        if (mapType === "HEX") renderHexMap();
+      }
+
+      function renderMatchingTable(matched) {
+        const sorted = [...matched].sort((a, b) => a._comp.lead - b._comp.lead).slice(0, 30);
+        document.getElementById("matchingTableSub").textContent = `Showing top ${sorted.length} closest seats out of ${matched.length} matching constituencies`;
+        document.getElementById("matchingTableBody").innerHTML = sorted.map(s => `
+          <tr>
+            <td><a href="/constituency/${encodeURIComponent(s.slug)}"><strong>${s.name}</strong></a></td>
+            <td class="muted">${s.region}</td><td class="mono">${s.leave_pct}%</td>
+            <td><strong>${s.winner_2024}</strong></td>
+            <td><strong style="color:${PARTY_COLORS[s._comp.winner]};">${s._comp.winner}</strong>${s._comp.isGain ? " (Gain)" : ""}</td>
+            <td class="mono">${s._comp.lead} pts</td><td class="muted">${s.demo_label}</td>
+          </tr>`).join("");
+      }
+
+      function renderAll() {
+        const modelKey = document.getElementById("mapModelSelect").value;
+        const layer = document.getElementById("layerSelect").value;
+        const matched = [], tally = {};
+        seatsData.forEach(s => {
+          const comp = getSeatComputed(s, modelKey);
+          const ok = matchesFilters(s, comp);
+          s._comp = comp; s._matched = ok;
+          if (ok) { matched.push(s); tally[comp.winner] = (tally[comp.winner] || 0) + 1; }
+        });
+        document.getElementById("filteredSeatCount").textContent = `${matched.length} of ${seatsData.length} Seats Highlighted`;
+        const sortedTally = Object.entries(tally).sort((a, b) => b[1] - a[1]);
+        document.getElementById("subsetSummaryText").innerHTML = matched.length
+          ? `Across the <strong>${matched.length} matching constituencies</strong>, <strong>${PARTY_NAMES[sortedTally[0][0]]}</strong> lead in <strong>${sortedTally[0][1]} seats</strong>.`
+          : 'No constituencies match this exact filter combination. Click "Reset Filters" to restore all 650 seats.';
+        document.getElementById("subsetTallyBar").innerHTML = sortedTally.map(([p, cnt]) =>
+          `<span class="tally-chip" style="background:${PARTY_COLORS[p] || "#475569"};">${PARTY_NAMES[p] || p}: ${cnt}</span>`
+        ).join("");
+        renderLegend(layer);
+        if (mapType === "HEX") renderHexMap();
+        else { renderGeoMap(); setTimeout(() => { if (geoMapInstance) geoMapInstance.resize(); }, 20); }
+        renderMatchingTable(matched);
+      }
+
+      init();
+    })();
+  </script>
+</Layout>

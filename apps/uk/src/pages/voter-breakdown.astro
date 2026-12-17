@@ -1,0 +1,208 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import { ukSiteConfig as site } from "../site.config";
+import { loadVoterBreakdown } from "../lib/data";
+
+const vb = loadVoterBreakdown();
+const partyNameMap = Object.fromEntries(site.parties.map((p) => [p.code, p.name]));
+
+// Pre-compute initial Gender -> Men view for static HTML pre-rendering (zero "Loading...")
+const initCat = vb.categories.gender;
+const initGroups = Object.keys(initCat.groups);
+const initGrpName = initGroups[0];
+const initGrp = initCat.groups[initGrpName];
+const sortedInitParties = site.parties.map((p) => p.code).sort((a, b) => (initGrp.average[b] || 0) - (initGrp.average[a] || 0));
+const topP = sortedInitParties[0];
+const secondP = sortedInitParties[1];
+const thirdP = sortedInitParties[2];
+const initLead = ((initGrp.average[topP] || 0) - (initGrp.average[secondP] || 0)).toFixed(1);
+
+const vbJson = JSON.stringify(vb).replace(/</g, "\\u003c");
+---
+<Layout
+  site={site}
+  activeNav="voter-breakdown"
+  title="UK Voter Breakdown by Gender, Age, 2024 Vote & Region | PollingData.uk"
+  description="Explore UK voting intention crosstabs by Gender (Men vs Women), Age Group, 2024 Past Vote, Social Grade (ABC1/C2DE), and Nation/Region across the top BPC pollsters."
+  canonicalPath="/voter-breakdown"
+  ogImageAlt="PollingData.uk UK Voter Breakdown summary card"
+  needsChartJs={true}
+>
+  <main class="container">
+    <!-- Prominent Demographic Filter Bar -->
+    <article class="accent-top-card">
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; align-items: end;">
+        <div>
+          <label for="catSelect" style="font-weight:700; font-size:0.85rem; margin-bottom:0.3rem;">1. Choose Demographic Dimension</label>
+          <select id="catSelect" style="margin-bottom:0;">
+            <option value="gender" selected>Gender (Men / Women)</option>
+            <option value="age">Age Group (18–24 to 65+)</option>
+            <option value="past_vote">2024 General Election Vote</option>
+            <option value="social_grade">Social Grade (ABC1 / C2DE)</option>
+            <option value="nation_region">Nation &amp; Macro Region</option>
+          </select>
+        </div>
+        <div>
+          <label style="font-weight:700; font-size:0.85rem; margin-bottom:0.3rem;">2. Select Voter Sub-Group</label>
+          <div id="groupPills" class="filter-pills">
+            {initGroups.map((g, idx) => (
+              <button type="button" class={`filter-pill-btn${idx === 0 ? " active" : ""}`} data-grp={g}>{g}</button>
+            ))}
+          </div>
+          <select id="groupSelect" class="hidden">
+            {initGroups.map((g, idx) => <option value={g} selected={idx === 0}>{g}</option>)}
+          </select>
+        </div>
+      </div>
+    </article>
+
+    <!-- Automated Demographic Summary (Static HTML Pre-rendered) -->
+    <article class="briefing-card">
+      <div class="briefing-meta">
+        <span class="briefing-badge">Demographic Crosstab Summary</span>
+        <span id="vbUpdated" class="muted">Updated: {vb.updated_at}</span>
+      </div>
+      <p id="vbSummary" style="margin-bottom:0;">
+        Among <strong>{initGrpName}</strong> voters ({initCat.label}), <strong>{partyNameMap[topP]} lead on {initGrp.average[topP]}%</strong>, ahead of {partyNameMap[secondP]} on {initGrp.average[secondP]}% (+{initLead} pts), with {partyNameMap[thirdP]} on {initGrp.average[thirdP]}%.
+      </p>
+    </article>
+
+    <!-- Chart Comparing Selected Voter Group vs Headline National Average -->
+    <article>
+      <header class="header-flex" style="margin-bottom:0.5rem;">
+        <div>
+          <h3 id="vbChartTitle" style="margin:0;">{initGrpName} Voting Intention (%) vs. National Headline Average</h3>
+          <small class="muted">Sorted from highest to lowest party vote share within the selected demographic group</small>
+        </div>
+      </header>
+      <div class="chart-box-lg">
+        <canvas id="vbChart"></canvas>
+      </div>
+    </article>
+
+    <!-- Top 6 BPC Pollsters Sub-Sample Table (Static HTML Pre-rendered) -->
+    <article>
+      <header class="header-flex" style="margin-bottom:0.5rem;">
+        <div>
+          <h3 id="vbTableTitle" style="margin:0;">{initGrpName} — Latest Breakdown Across Top {vb.top_pollsters.length} BPC Pollsters</h3>
+          <small class="muted">Comparing how the 6 most active BPC pollsters read this voter cohort</small>
+        </div>
+      </header>
+      <div class="overflow-auto">
+        <table class="striped">
+          <thead>
+            <tr>
+              <th>Pollster</th>
+              <th>Fieldwork</th>
+              <th>Sample</th>
+              <th>LAB</th>
+              <th>CON</th>
+              <th>REF</th>
+              <th>LD</th>
+              <th>GRN</th>
+              <th>SNP / PC</th>
+            </tr>
+          </thead>
+          <tbody id="vbTableBody">
+            {(initGrp.pollsters || []).map((row) => (
+              <tr>
+                <td><strong>{row.pollster}</strong></td>
+                <td class="muted">{row.raw_date}</td>
+                <td class="mono">{Number(row.sample_size || 0).toLocaleString("en-GB")}</td>
+                <td class="mono">{row.shares.LAB}%</td>
+                <td class="mono">{row.shares.CON}%</td>
+                <td class="mono">{row.shares.REF}%</td>
+                <td class="mono">{row.shares.LD}%</td>
+                <td class="mono">{row.shares.GRN}%</td>
+                <td class="mono">{((row.shares.SNP || 0) + (row.shares.PC || 0)).toFixed(1)}%</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <script is:inline define:vars={{ vbJson }}>
+    (function () {
+      const { PARTY_NAMES, PARTY_COLORS } = window.PD;
+      const vbData = JSON.parse(vbJson);
+      let vbChartInstance = null;
+
+      function populateGroups() {
+        const catKey = document.getElementById("catSelect").value;
+        const cat = vbData.categories[catKey];
+        const groups = Object.keys(cat.groups);
+        const groupSel = document.getElementById("groupSelect");
+        const pillsWrap = document.getElementById("groupPills");
+
+        groupSel.innerHTML = groups.map(g => `<option value="${g}">${g}</option>`).join("");
+        pillsWrap.innerHTML = groups.map((g, idx) =>
+          `<button type="button" class="filter-pill-btn ${idx === 0 ? "active" : ""}" data-grp="${g}">${g}</button>`
+        ).join("");
+
+        pillsWrap.querySelectorAll(".filter-pill-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            pillsWrap.querySelectorAll(".filter-pill-btn").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            groupSel.value = btn.dataset.grp;
+            renderBreakdown();
+          });
+        });
+        renderBreakdown();
+      }
+
+      function renderBreakdown() {
+        const catKey = document.getElementById("catSelect").value;
+        const grpName = document.getElementById("groupSelect").value;
+        const grp = vbData.categories[catKey].groups[grpName];
+        const head = vbData.headline_average;
+
+        const sortedParties = Object.keys(PARTY_NAMES).sort((a, b) => (grp.average[b] || 0) - (grp.average[a] || 0));
+        const topP = sortedParties[0], secondP = sortedParties[1];
+        const lead = (grp.average[topP] - grp.average[secondP]).toFixed(1);
+
+        document.getElementById("vbSummary").innerHTML =
+          `Among <strong>${grpName}</strong> voters (${vbData.categories[catKey].label}), <strong>${PARTY_NAMES[topP]} lead on ${grp.average[topP]}%</strong>, ahead of ${PARTY_NAMES[secondP]} on ${grp.average[secondP]}% (+${lead} pts), with ${PARTY_NAMES[sortedParties[2]]} on ${grp.average[sortedParties[2]]}%.`;
+        document.getElementById("vbChartTitle").textContent = `${grpName} Voting Intention (%) vs. National Headline Average`;
+        document.getElementById("vbTableTitle").textContent = `${grpName} — Latest Breakdown Across Top ${vbData.top_pollsters.length} BPC Pollsters`;
+
+        if (window.Chart) {
+          const ctx = document.getElementById("vbChart").getContext("2d");
+          if (vbChartInstance) vbChartInstance.destroy();
+          vbChartInstance = new Chart(ctx, {
+            type: "bar",
+            data: {
+              labels: sortedParties.map(p => PARTY_NAMES[p]),
+              datasets: [
+                { label: "National Headline Avg (%)", data: sortedParties.map(p => head[p] || 0), backgroundColor: "#cbd5e1", borderRadius: 5 },
+                { label: `${grpName} Voters (%)`, data: sortedParties.map(p => grp.average[p] || 0), backgroundColor: sortedParties.map(p => PARTY_COLORS[p]), borderRadius: 5 }
+              ]
+            },
+            options: {
+              indexAxis: "y", responsive: true, maintainAspectRatio: false,
+              scales: {
+                x: { beginAtZero: true, max: 80, title: { display: true, text: "Vote Share (%)" } },
+                y: { grid: { display: false } }
+              }
+            }
+          });
+        }
+
+        document.getElementById("vbTableBody").innerHTML = (grp.pollsters || []).map(row => `
+          <tr>
+            <td><strong>${row.pollster}</strong></td><td class="muted">${row.raw_date}</td>
+            <td class="mono">${Number(row.sample_size || 0).toLocaleString("en-GB")}</td>
+            <td class="mono">${row.shares.LAB}%</td><td class="mono">${row.shares.CON}%</td>
+            <td class="mono">${row.shares.REF}%</td><td class="mono">${row.shares.LD}%</td>
+            <td class="mono">${row.shares.GRN}%</td>
+            <td class="mono">${((row.shares.SNP || 0) + (row.shares.PC || 0)).toFixed(1)}%</td>
+          </tr>`).join("");
+      }
+
+      document.getElementById("catSelect").addEventListener("change", populateGroups);
+      document.getElementById("groupSelect").addEventListener("change", renderBreakdown);
+      populateGroups();
+    })();
+  </script>
+</Layout>

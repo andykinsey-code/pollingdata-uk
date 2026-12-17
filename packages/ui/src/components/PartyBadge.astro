@@ -1,0 +1,19 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+
+interface Props {
+  site: SiteConfig;
+  code: string;
+}
+
+const { site, code } = Astro.props;
+const party = site.parties.find((p) => p.code === code) ?? {
+  code: code || "OTH",
+  color: "#64748b",
+  textColor: "#ffffff"
+};
+---
+<span
+  class="party-badge"
+  style={`background-color:${party.color};color:${party.textColor ?? "#ffffff"};`}
+>{party.code}</span>

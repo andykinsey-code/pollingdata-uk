@@ -1,0 +1,61 @@
+/* PollingData.uk Design Tokens & Political Party Palette */
+:root {
+  /* Pico CSS v2 base tuning */
+  --pico-font-size: 92%;
+  --pico-border-radius: 0.45rem;
+
+  /* Brand & Slate Surface Scale */
+  --pd-navy: #0f172a;
+  --pd-navy-mid: #1e293b;
+  --pd-navy-border: #334155;
+  --pd-slate-control: #475569;
+  --pd-text: #0f172a;
+  --pd-text-secondary: #475569;
+  --pd-text-muted: #64748b;
+  --pd-text-subtle: #94a3b8;
+  --pd-text-on-dark: #f8fafc;
+  --pd-text-on-dark-muted: #e2e8f0;
+  --pd-text-on-dark-label: #cbd5e1;
+
+  --pd-surface: #ffffff;
+  --pd-surface-muted: #f8fafc;
+  --pd-surface-subtle: #f1f5f9;
+  --pd-border: #e2e8f0;
+  --pd-border-strong: #cbd5e1;
+
+  /* Sky / Cyan Editorial Accents */
+  --pd-accent: #0284c7;
+  --pd-accent-dark: #0369a1;
+  --pd-accent-bright: #38bdf8;
+  --pd-accent-link-dark: #7dd3fc;
+  --pd-accent-soft: #e0f2fe;
+  --pd-accent-tint: #f0f9ff;
+  --pd-accent-border: #bae6fd;
+
+  /* Status */
+  --pd-positive: #059669;
+  --pd-negative: #dc2626;
+  --pd-warn-bg: #fef3c7;
+  --pd-warn-text: #92400e;
+  --pd-warn-border: #fde68a;
+
+  /* UK Political Party Colours */
+  --party-lab: #dc2626;
+  --party-con: #1d4ed8;
+  --party-ref: #06b6d4;
+  --party-ld: #f59e0b;
+  --party-grn: #059669;
+  --party-snp: #eab308;
+  --party-snp-badge: #facc15;
+  --party-pc: #15803d;
+  --party-oth: #64748b;
+
+  /* Radii & Shadows */
+  --pd-radius-xs: 0.25rem;
+  --pd-radius-sm: 0.35rem;
+  --pd-radius-md: 0.45rem;
+  --pd-radius-lg: 0.6rem;
+  --pd-radius-pill: 999px;
+  --pd-shadow-card: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+  --pd-shadow-menu: 0 10px 25px -5px rgba(15, 23, 42, 0.15);
+}
