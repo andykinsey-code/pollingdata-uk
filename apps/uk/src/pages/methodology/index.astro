@@ -1,0 +1,39 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
+import { ukSiteConfig as site } from "../../site.config";
+
+const pageTitle = `Methodology & Projection Models | ${site.siteName}`;
+const pageDesc = "How PollingData.uk aggregates UK Westminster polls and computes UNS, RPS, Demographic (MRP-Lite), and Consensus seat projections.";
+---
+<Layout site={site} title={pageTitle} description={pageDesc} canonical={`${site.siteUrl}/methodology/`}>
+  <main class="container" style="padding-top:1.5rem; padding-bottom:2.5rem;">
+    <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span> <span>Methodology</span>
+    </nav>
+
+    <header style="margin-bottom:1.5rem;">
+      <h1>Methodology &amp; Models</h1>
+      <p class="muted">{pageDesc}</p>
+      <ProvenanceBadge status="Verified" updatedAt="2026-12-17" modelVersion="v1.3" />
+    </header>
+
+    <article>
+      <h2>1. Polling Aggregation</h2>
+      <p>We aggregate published UK Westminster voting intention polls with recency decay and sample-size weighting. All raw poll entries are archived in our open JSON/CSV datasets for full reproducibility.</p>
+    </article>
+
+    <article>
+      <h2>2. Seat Projection Models</h2>
+      <ul>
+        <li><strong>Uniform National Swing (UNS):</strong> Applies the national percentage-point change since the 2024 General Election equally to every constituency.</li>
+        <li><strong>Regional Proportional Swing (RPS):</strong> Applies region-specific swings proportionally to each party's 2024 vote share.</li>
+        <li><strong>Demographic / MRP-Lite (DEM):</strong> Adjusts baseline swings using constituency-level demographic priors and historical voting patterns.</li>
+        <li><strong>Consensus (COMBO):</strong> Our headline projection blending UNS, RPS, and DEM with uncertainty ranges shown on every constituency page.</li>
+      </ul>
+    </article>
+
+    <CiteBox site={site} title={`Methodology — ${site.siteName}`} url={`${site.siteUrl}/methodology/`} />
+  </main>
+</Layout>

@@ -1,0 +1,96 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
+import { ukSiteConfig as site } from "../../site.config";
+import fs from "node:fs";
+import path from "node:path";
+
+export function getStaticPaths() {
+  const archPath = path.resolve("apps/uk/public/data/output/archive.json");
+  const raw = fs.existsSync(archPath) ? JSON.parse(fs.readFileSync(archPath, "utf8")) : [];
+  const polls = Array.isArray(raw) ? raw : (raw.polls || []);
+  const bySlug = new Map<string, { name: string; polls: any[] }>();
+
+  for (const p of polls) {
+    const name = String(p?.pollster || "").trim();
+    if (!name) continue;
+    const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    if (!bySlug.has(slug)) bySlug.set(slug, { name, polls: [] });
+    bySlug.get(slug)!.polls.push(p);
+  }
+
+  return Array.from(bySlug.entries()).map(([slug, data]) => ({
+    params: { slug },
+    props: { pollster: data },
+  }));
+}
+
+const { slug } = Astro.params;
+const { pollster } = Astro.props;
+const recent = pollster.polls.slice(0, 25);
+const pageTitle = `${pollster.name} UK Polls & Tracker | ${site.siteName}`;
+const pageDesc = `Recent UK Westminster voting intention polls, sample sizes, and methodology notes for ${pollster.name}.`;
+---
+<Layout site={site} title={pageTitle} description={pageDesc} canonical={`${site.siteUrl}/pollsters/${slug}/`}>
+  <main class="container" style="padding-top:1.5rem; padding-bottom:2.5rem;">
+    <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span> <a href="/poll-archive">Polls</a> <span>/</span> <span>{pollster.name}</span>
+    </nav>
+
+    <header style="margin-bottom:1.5rem;">
+      <h1>{pollster.name}</h1>
+      <p class="muted">{pageDesc}</p>
+      <ProvenanceBadge status="Verified" updatedAt={recent[0]?.date || recent[0]?.end_date || "2026-12-17"} modelVersion="v1.3" />
+    </header>
+
+    <article style="margin-bottom:1.5rem;">
+      <strong class="eyebrow">Pollster Snapshot</strong>
+      <div style="display:flex; gap:2rem; flex-wrap:wrap; margin-top:0.5rem;">
+        <div><strong>Tracked Polls:</strong> <span class="mono">{pollster.polls.length}</span></div>
+        <div><strong>Latest Fieldwork:</strong> <span class="mono">{recent[0]?.date || recent[0]?.end_date || "—"}</span></div>
+        <div><strong>Latest Sample:</strong> <span class="mono">{recent[0]?.sample_size || recent[0]?.sample || "—"}</span></div>
+      </div>
+    </article>
+
+    <article>
+      <h2 style="font-size:1.25rem; margin-top:0;">Recent {pollster.name} Releases</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Sample</th>
+              <th>LAB</th>
+              <th>CON</th>
+              <th>REF</th>
+              <th>LD</th>
+              <th>GRN</th>
+            </tr>
+          </thead>
+          <tbody>
+            {recent.map((p: any) => {
+              const g = (k: string) => {
+                const v = p?.shares?.[k] ?? p?.[k] ?? p?.[k.toLowerCase()];
+                return typeof v === "number" ? `${v.toFixed(1)}%` : (v ?? "—");
+              };
+              return (
+                <tr>
+                  <td class="mono">{p?.date || p?.end_date || "—"}</td>
+                  <td class="mono">{p?.sample_size || p?.sample || "—"}</td>
+                  <td class="mono">{g("LAB")}</td>
+                  <td class="mono">{g("CON")}</td>
+                  <td class="mono">{g("REF")}</td>
+                  <td class="mono">{g("LD")}</td>
+                  <td class="mono">{g("GRN")}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <CiteBox site={site} title={`${pollster.name} Tracker — ${site.siteName}`} url={`${site.siteUrl}/pollsters/${slug}/`} />
+  </main>
+</Layout>

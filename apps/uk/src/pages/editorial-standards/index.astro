@@ -1,0 +1,39 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
+import { ukSiteConfig as site } from "../../site.config";
+
+const pageTitle = `Editorial Standards & Open Data Policy | ${site.siteName}`;
+const pageDesc = "Independent sourcing, polling standards, CC BY 4.0 licensing, and correction policy for PollingData.uk.";
+---
+<Layout site={site} title={pageTitle} description={pageDesc} canonical={`${site.siteUrl}/editorial-standards/`}>
+  <main class="container" style="padding-top:1.5rem; padding-bottom:2.5rem;">
+    <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span> <span>Editorial Standards</span>
+    </nav>
+
+    <header style="margin-bottom:1.5rem;">
+      <h1>Editorial Standards</h1>
+      <p class="muted">{pageDesc}</p>
+      <ProvenanceBadge status="Verified" updatedAt="2026-12-17" modelVersion="v1.3" />
+    </header>
+
+    <article>
+      <h2>Independence &amp; Sourcing</h2>
+      <p>PollingData.uk is an independent data project with no party affiliation. Historical election results draw on UK Parliament / House of Commons Library records, and polling data prioritizes British Polling Council (BPC) members with published methodologies and fieldwork dates.</p>
+    </article>
+
+    <article>
+      <h2>Open Data &amp; Licensing</h2>
+      <p>Derived datasets, projections, and charts are published under <strong>CC BY 4.0</strong> with attribution to <code>pollingdata.uk</code>. Every page carries a provenance badge distinguishing verified historical records from model-estimated projections.</p>
+    </article>
+
+    <article>
+      <h2>Corrections</h2>
+      <p>If you spot a factual discrepancy in a constituency record, MP profile, or poll entry, please open an issue or submit a correction with a primary source link so we can audit and update the underlying dataset.</p>
+    </article>
+
+    <CiteBox site={site} title={`Editorial Standards — ${site.siteName}`} url={`${site.siteUrl}/editorial-standards/`} />
+  </main>
+</Layout>
