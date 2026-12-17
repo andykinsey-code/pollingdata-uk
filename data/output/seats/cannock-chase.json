@@ -1,1 +1,511 @@
-{"id":"E14001150","slug":"cannock-chase","name":"Cannock Chase","region":"West Midlands","winner_2024":"LAB","baseline_2024":{"LAB":36.5,"CON":29.2,"REF":26.9,"LD":2.4,"GRN":5.0,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":false,"models":{"UNS":{"winner":"REF","shares":{"LAB":30.5,"CON":27.1,"REF":33.3,"LD":0.0,"GRN":8.3,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[27.3,33.7],"CON":[23.9,30.3],"REF":[30.1,36.5],"LD":[0.0,0.5],"GRN":[5.1,11.5],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"REF","shares":{"LAB":28.5,"CON":25.3,"REF":37.3,"LD":1.8,"GRN":7.2,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[25.9,31.1],"CON":[22.7,27.9],"REF":[34.7,39.9],"LD":[0.0,4.4],"GRN":[4.6,9.8],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"REF","shares":{"LAB":28.5,"CON":25.3,"REF":37.3,"LD":1.8,"GRN":7.2,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[26.3,30.7],"CON":[23.1,27.5],"REF":[35.1,39.5],"LD":[0.0,4.0],"GRN":[5.0,9.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"REF","shares":{"LAB":29.2,"CON":25.9,"REF":36.0,"LD":1.2,"GRN":7.6,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[27.0,32.0],"CON":[23.8,28.6],"REF":[31.8,38.8],"LD":[0.0,3.3],"GRN":[5.7,9.8],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"REF GAIN from LAB: Projected to win Cannock Chase with 36.0% (range 31.8–38.8%) vs LAB on 29.2%.","mp":{"mp_id":5034,"mp_name":"Josh Newbury","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5034/Thumbnail","portrait_url":"/images/mps/5034.jpg","parliament_url":"https://members.parliament.uk/member/5034/contact","constituency_id":3965,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Cannock","region":"West Midlands","winner":"LAB","shares":{"LAB":57.5,"CON":42.5,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Cannock","region":"West Midlands","winner":"LAB","shares":{"LAB":59.8,"CON":40.2,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Cannock","region":"West Midlands","winner":"CON","shares":{"LAB":48.8,"CON":51.2,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Cannock","region":"West Midlands","winner":"LAB","shares":{"LAB":51.5,"CON":27.6,"REF":0.0,"LD":20.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Cannock","region":"West Midlands","winner":"LAB","shares":{"LAB":55.5,"CON":27.1,"REF":0.0,"LD":17.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Cannock","region":"West Midlands","winner":"LAB","shares":{"LAB":52.8,"CON":37.3,"REF":0.0,"LD":10.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1983","seat_name":"Cannock & Burntwood","region":"West Midlands","winner":"CON","shares":{"LAB":36.9,"CON":40.9,"REF":0.0,"LD":22.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Cannock & Burntwood","region":"West Midlands","winner":"CON","shares":{"LAB":39.5,"CON":44.5,"REF":0.0,"LD":16.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Cannock & Burntwood","region":"West Midlands","winner":"LAB","shares":{"LAB":46.0,"CON":43.6,"REF":0.0,"LD":9.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.8}},{"year":"1997","seat_name":"Cannock Chase","region":"West Midlands","winner":"LAB","shares":{"LAB":54.8,"CON":27.2,"REF":0.0,"LD":8.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.4}},{"year":"2001","seat_name":"Cannock Chase","region":"West Midlands","winner":"LAB","shares":{"LAB":56.1,"CON":30.1,"REF":0.0,"LD":13.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2005","seat_name":"Cannock Chase","region":"West Midlands","winner":"LAB","shares":{"LAB":51.3,"CON":29.9,"REF":0.0,"LD":13.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.0}},{"year":"2010","seat_name":"Cannock Chase","region":"West Midlands","winner":"CON","shares":{"LAB":33.1,"CON":40.1,"REF":0.0,"LD":17.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.8}},{"year":"2015","seat_name":"Cannock Chase","region":"West Midlands","winner":"CON","shares":{"LAB":33.7,"CON":44.2,"REF":0.0,"LD":2.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":19.4}},{"year":"2017","seat_name":"Cannock Chase","region":"West Midlands","winner":"CON","shares":{"LAB":37.4,"CON":55.0,"REF":0.0,"LD":1.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.9}},{"year":"2019","seat_name":"Cannock Chase","region":"West Midlands","winner":"CON","shares":{"LAB":25.4,"CON":68.3,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.3}},{"year":"2024","seat_name":"Cannock Chase","region":"West Midlands","winner":"LAB","shares":{"LAB":36.5,"CON":29.2,"REF":26.9,"LD":2.4,"GRN":5.0,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001150",
+  "slug": "cannock-chase",
+  "name": "Cannock Chase",
+  "region": "West Midlands",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 36.5,
+    "CON": 29.2,
+    "REF": 26.9,
+    "LD": 2.4,
+    "GRN": 5.0,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 30.5,
+        "CON": 27.1,
+        "REF": 33.3,
+        "LD": 0.0,
+        "GRN": 8.3,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          27.3,
+          33.7
+        ],
+        "CON": [
+          23.9,
+          30.3
+        ],
+        "REF": [
+          30.1,
+          36.5
+        ],
+        "LD": [
+          0.0,
+          0.5
+        ],
+        "GRN": [
+          5.1,
+          11.5
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 28.5,
+        "CON": 25.3,
+        "REF": 37.3,
+        "LD": 1.8,
+        "GRN": 7.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          25.9,
+          31.1
+        ],
+        "CON": [
+          22.7,
+          27.9
+        ],
+        "REF": [
+          34.7,
+          39.9
+        ],
+        "LD": [
+          0.0,
+          4.4
+        ],
+        "GRN": [
+          4.6,
+          9.8
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 28.5,
+        "CON": 25.3,
+        "REF": 37.3,
+        "LD": 1.8,
+        "GRN": 7.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          26.3,
+          30.7
+        ],
+        "CON": [
+          23.1,
+          27.5
+        ],
+        "REF": [
+          35.1,
+          39.5
+        ],
+        "LD": [
+          0.0,
+          4.0
+        ],
+        "GRN": [
+          5.0,
+          9.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 29.2,
+        "CON": 25.9,
+        "REF": 36.0,
+        "LD": 1.2,
+        "GRN": 7.6,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          27.0,
+          32.0
+        ],
+        "CON": [
+          23.8,
+          28.6
+        ],
+        "REF": [
+          31.8,
+          38.8
+        ],
+        "LD": [
+          0.0,
+          3.3
+        ],
+        "GRN": [
+          5.7,
+          9.8
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "REF GAIN from LAB: Projected to win Cannock Chase with 36.0% (range 31.8\u201338.8%) vs LAB on 29.2%.",
+  "mp": {
+    "mp_id": 5034,
+    "mp_name": "Josh Newbury",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5034/Thumbnail",
+    "portrait_url": "/images/mps/5034.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5034/contact",
+    "constituency_id": 3965,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Cannock",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 57.5,
+        "CON": 42.5,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Cannock",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 59.8,
+        "CON": 40.2,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Cannock",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 48.8,
+        "CON": 51.2,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Cannock",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.5,
+        "CON": 27.6,
+        "REF": 0.0,
+        "LD": 20.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Cannock",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 55.5,
+        "CON": 27.1,
+        "REF": 0.0,
+        "LD": 17.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Cannock",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.8,
+        "CON": 37.3,
+        "REF": 0.0,
+        "LD": 10.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Cannock & Burntwood",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 36.9,
+        "CON": 40.9,
+        "REF": 0.0,
+        "LD": 22.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Cannock & Burntwood",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.5,
+        "CON": 44.5,
+        "REF": 0.0,
+        "LD": 16.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Cannock & Burntwood",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.0,
+        "CON": 43.6,
+        "REF": 0.0,
+        "LD": 9.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.8,
+        "CON": 27.2,
+        "REF": 0.0,
+        "LD": 8.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.4
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 56.1,
+        "CON": 30.1,
+        "REF": 0.0,
+        "LD": 13.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.3,
+        "CON": 29.9,
+        "REF": 0.0,
+        "LD": 13.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.0
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.1,
+        "CON": 40.1,
+        "REF": 0.0,
+        "LD": 17.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.8
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.7,
+        "CON": 44.2,
+        "REF": 0.0,
+        "LD": 2.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 19.4
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 37.4,
+        "CON": 55.0,
+        "REF": 0.0,
+        "LD": 1.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.9
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 25.4,
+        "CON": 68.3,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.3
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Cannock Chase",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.5,
+        "CON": 29.2,
+        "REF": 26.9,
+        "LD": 2.4,
+        "GRN": 5.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "cannock-chase",
+    "ons_code": "E14001150",
+    "ward_count": 12,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Cannock Chase",
+        "ons_code": "E07000192"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

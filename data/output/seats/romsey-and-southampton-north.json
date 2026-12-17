@@ -1,1 +1,517 @@
-{"id":"E14001449","slug":"romsey-and-southampton-north","name":"Romsey and Southampton North","region":"South East","winner_2024":"CON","baseline_2024":{"LAB":9.3,"CON":39.8,"REF":11.4,"LD":35.4,"GRN":3.8,"SNP":0.0,"PC":0.0,"OTH":0.4},"is_tossup":false,"models":{"UNS":{"winner":"CON","shares":{"LAB":3.7,"CON":37.7,"REF":18.1,"LD":32.4,"GRN":7.2,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[0.5,6.9],"CON":[34.5,40.9],"REF":[14.9,21.3],"LD":[29.2,35.6],"GRN":[4.0,10.4],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"CON","shares":{"LAB":8.1,"CON":38.6,"REF":17.7,"LD":29.1,"GRN":6.1,"SNP":0.0,"PC":0.0,"OTH":0.2},"ranges":{"LAB":[5.5,10.7],"CON":[36.0,41.2],"REF":[15.1,20.3],"LD":[26.5,31.7],"GRN":[3.5,8.7],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.7]}},"DEM":{"winner":"CON","shares":{"LAB":8.1,"CON":38.6,"REF":17.7,"LD":29.1,"GRN":6.1,"SNP":0.0,"PC":0.0,"OTH":0.2},"ranges":{"LAB":[5.9,10.3],"CON":[36.4,40.8],"REF":[15.5,19.9],"LD":[26.9,31.3],"GRN":[3.9,8.3],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.7]}},"COMBO":{"winner":"CON","shares":{"LAB":6.6,"CON":38.3,"REF":17.8,"LD":30.2,"GRN":6.5,"SNP":0.1,"PC":0.2,"OTH":0.1},"ranges":{"LAB":[2.2,9.6],"CON":[36.2,40.1],"REF":[16.2,19.6],"LD":[27.6,33.9],"GRN":[4.6,8.7],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.7]}}},"commentary":"CON HOLD: Projected to retain Romsey and Southampton North with 38.3% (range 36.2–40.1%), ahead of LD (30.2%) by 8.1 pts.","mp":{"mp_id":4048,"mp_name":"Caroline Nokes","mp_party":"Conservative","mp_party_abbr":"Con","mp_since":"2010-05-06","remote_portrait_url":"https://members-api.parliament.uk/api/Members/4048/Thumbnail","portrait_url":"/images/mps/4048.jpg","parliament_url":"https://members.parliament.uk/member/4048/contact","constituency_id":4264,"official_roles":["Deputy Speaker (Second Deputy Chairman of Ways and Means)"]},"timeline":[{"year":"1964","seat_name":"Southampton Test","region":"South East","winner":"CON","shares":{"LAB":49.7,"CON":50.3,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Southampton Test","region":"South East","winner":"LAB","shares":{"LAB":48.4,"CON":43.6,"REF":0.0,"LD":8.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Southampton Test","region":"South East","winner":"CON","shares":{"LAB":44.1,"CON":47.5,"REF":0.0,"LD":8.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Southampton Itchen","region":"South East","winner":"LAB","shares":{"LAB":44.0,"CON":35.0,"REF":0.0,"LD":21.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Southampton Test","region":"South East","winner":"LAB","shares":{"LAB":42.2,"CON":41.2,"REF":0.0,"LD":16.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Southampton Test","region":"South East","winner":"CON","shares":{"LAB":42.7,"CON":46.4,"REF":0.0,"LD":10.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1983","seat_name":"Romsey & Waterside","region":"South East","winner":"CON","shares":{"LAB":12.3,"CON":56.6,"REF":0.0,"LD":31.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Romsey & Waterside","region":"South East","winner":"CON","shares":{"LAB":11.5,"CON":56.4,"REF":0.0,"LD":32.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Romsey & Waterside","region":"South East","winner":"CON","shares":{"LAB":12.6,"CON":54.4,"REF":0.0,"LD":32.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.8}},{"year":"1997","seat_name":"Romsey","region":"South East","winner":"CON","shares":{"LAB":18.6,"CON":46.0,"REF":0.0,"LD":29.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.0}},{"year":"2001","seat_name":"Romsey","region":"South East","winner":"LD","shares":{"LAB":8.2,"CON":42.1,"REF":0.0,"LD":47.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.7}},{"year":"2005","seat_name":"Romsey","region":"South East","winner":"LD","shares":{"LAB":8.8,"CON":44.4,"REF":0.0,"LD":44.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.1}},{"year":"2010","seat_name":"Romsey And Southampton North","region":"South East","winner":"CON","shares":{"LAB":6.4,"CON":49.7,"REF":0.0,"LD":41.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.6}},{"year":"2015","seat_name":"Romsey And Southampton North","region":"South East","winner":"CON","shares":{"LAB":11.9,"CON":54.3,"REF":0.0,"LD":17.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":16.1}},{"year":"2017","seat_name":"Romsey And Southampton North","region":"South East","winner":"CON","shares":{"LAB":19.2,"CON":57.2,"REF":0.0,"LD":21.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.4}},{"year":"2019","seat_name":"Romsey And Southampton North","region":"South East","winner":"CON","shares":{"LAB":11.5,"CON":54.2,"REF":0.0,"LD":33.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.2}},{"year":"2024","seat_name":"Romsey and Southampton North","region":"South East","winner":"CON","shares":{"LAB":9.3,"CON":39.8,"REF":11.4,"LD":35.4,"GRN":3.8,"SNP":0.0,"PC":0.0,"OTH":0.4}}]}
+{
+  "id": "E14001449",
+  "slug": "romsey-and-southampton-north",
+  "name": "Romsey and Southampton North",
+  "region": "South East",
+  "winner_2024": "CON",
+  "baseline_2024": {
+    "LAB": 9.3,
+    "CON": 39.8,
+    "REF": 11.4,
+    "LD": 35.4,
+    "GRN": 3.8,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.4
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 3.7,
+        "CON": 37.7,
+        "REF": 18.1,
+        "LD": 32.4,
+        "GRN": 7.2,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          0.5,
+          6.9
+        ],
+        "CON": [
+          34.5,
+          40.9
+        ],
+        "REF": [
+          14.9,
+          21.3
+        ],
+        "LD": [
+          29.2,
+          35.6
+        ],
+        "GRN": [
+          4.0,
+          10.4
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 8.1,
+        "CON": 38.6,
+        "REF": 17.7,
+        "LD": 29.1,
+        "GRN": 6.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.2
+      },
+      "ranges": {
+        "LAB": [
+          5.5,
+          10.7
+        ],
+        "CON": [
+          36.0,
+          41.2
+        ],
+        "REF": [
+          15.1,
+          20.3
+        ],
+        "LD": [
+          26.5,
+          31.7
+        ],
+        "GRN": [
+          3.5,
+          8.7
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.7
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 8.1,
+        "CON": 38.6,
+        "REF": 17.7,
+        "LD": 29.1,
+        "GRN": 6.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.2
+      },
+      "ranges": {
+        "LAB": [
+          5.9,
+          10.3
+        ],
+        "CON": [
+          36.4,
+          40.8
+        ],
+        "REF": [
+          15.5,
+          19.9
+        ],
+        "LD": [
+          26.9,
+          31.3
+        ],
+        "GRN": [
+          3.9,
+          8.3
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.7
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 6.6,
+        "CON": 38.3,
+        "REF": 17.8,
+        "LD": 30.2,
+        "GRN": 6.5,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.1
+      },
+      "ranges": {
+        "LAB": [
+          2.2,
+          9.6
+        ],
+        "CON": [
+          36.2,
+          40.1
+        ],
+        "REF": [
+          16.2,
+          19.6
+        ],
+        "LD": [
+          27.6,
+          33.9
+        ],
+        "GRN": [
+          4.6,
+          8.7
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.7
+        ]
+      }
+    }
+  },
+  "commentary": "CON HOLD: Projected to retain Romsey and Southampton North with 38.3% (range 36.2\u201340.1%), ahead of LD (30.2%) by 8.1 pts.",
+  "mp": {
+    "mp_id": 4048,
+    "mp_name": "Caroline Nokes",
+    "mp_party": "Conservative",
+    "mp_party_abbr": "Con",
+    "mp_since": "2010-05-06",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/4048/Thumbnail",
+    "portrait_url": "/images/mps/4048.jpg",
+    "parliament_url": "https://members.parliament.uk/member/4048/contact",
+    "constituency_id": 4264,
+    "official_roles": [
+      "Deputy Speaker (Second Deputy Chairman of Ways and Means)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Southampton Test",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 49.7,
+        "CON": 50.3,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Southampton Test",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.4,
+        "CON": 43.6,
+        "REF": 0.0,
+        "LD": 8.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Southampton Test",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 44.1,
+        "CON": 47.5,
+        "REF": 0.0,
+        "LD": 8.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Southampton Itchen",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 44.0,
+        "CON": 35.0,
+        "REF": 0.0,
+        "LD": 21.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Southampton Test",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.2,
+        "CON": 41.2,
+        "REF": 0.0,
+        "LD": 16.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Southampton Test",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 42.7,
+        "CON": 46.4,
+        "REF": 0.0,
+        "LD": 10.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Romsey & Waterside",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.3,
+        "CON": 56.6,
+        "REF": 0.0,
+        "LD": 31.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Romsey & Waterside",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 11.5,
+        "CON": 56.4,
+        "REF": 0.0,
+        "LD": 32.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Romsey & Waterside",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.6,
+        "CON": 54.4,
+        "REF": 0.0,
+        "LD": 32.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Romsey",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 18.6,
+        "CON": 46.0,
+        "REF": 0.0,
+        "LD": 29.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.0
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Romsey",
+      "region": "South East",
+      "winner": "LD",
+      "shares": {
+        "LAB": 8.2,
+        "CON": 42.1,
+        "REF": 0.0,
+        "LD": 47.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.7
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Romsey",
+      "region": "South East",
+      "winner": "LD",
+      "shares": {
+        "LAB": 8.8,
+        "CON": 44.4,
+        "REF": 0.0,
+        "LD": 44.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.1
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Romsey And Southampton North",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 6.4,
+        "CON": 49.7,
+        "REF": 0.0,
+        "LD": 41.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.6
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Romsey And Southampton North",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 11.9,
+        "CON": 54.3,
+        "REF": 0.0,
+        "LD": 17.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 16.1
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Romsey And Southampton North",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 19.2,
+        "CON": 57.2,
+        "REF": 0.0,
+        "LD": 21.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.4
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Romsey And Southampton North",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 11.5,
+        "CON": 54.2,
+        "REF": 0.0,
+        "LD": 33.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.2
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Romsey and Southampton North",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 9.3,
+        "CON": 39.8,
+        "REF": 11.4,
+        "LD": 35.4,
+        "GRN": 3.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.4
+      }
+    }
+  ],
+  "context": {
+    "slug": "romsey-and-southampton-north",
+    "ons_code": "E14001449",
+    "ward_count": 16,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Southampton",
+        "ons_code": "E06000045"
+      },
+      {
+        "name": "Test Valley",
+        "ons_code": "E07000093"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "CON",
+  "is_byelection": false
+}

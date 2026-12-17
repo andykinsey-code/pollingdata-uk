@@ -1,1 +1,469 @@
-{"id":"E14001277","slug":"hazel-grove","name":"Hazel Grove","region":"North West","winner_2024":"LD","baseline_2024":{"LAB":23.5,"CON":19.6,"REF":15.1,"LD":37.7,"GRN":3.8,"SNP":0.0,"PC":0.0,"OTH":0.2},"is_tossup":false,"models":{"UNS":{"winner":"LD","shares":{"LAB":17.8,"CON":17.7,"REF":21.8,"LD":34.7,"GRN":7.2,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[14.6,21.0],"CON":[14.5,20.9],"REF":[18.6,25.0],"LD":[31.5,37.9],"GRN":[4.0,10.4],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"LD","shares":{"LAB":20.5,"CON":18.9,"REF":23.3,"LD":30.9,"GRN":6.2,"SNP":0.0,"PC":0.0,"OTH":0.1},"ranges":{"LAB":[17.9,23.1],"CON":[16.3,21.5],"REF":[20.7,25.9],"LD":[28.3,33.5],"GRN":[3.6,8.8],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.6]}},"DEM":{"winner":"LD","shares":{"LAB":20.5,"CON":18.9,"REF":23.3,"LD":30.9,"GRN":6.2,"SNP":0.0,"PC":0.0,"OTH":0.1},"ranges":{"LAB":[18.3,22.7],"CON":[16.7,21.1],"REF":[21.1,25.5],"LD":[28.7,33.1],"GRN":[4.0,8.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.6]}},"COMBO":{"winner":"LD","shares":{"LAB":19.6,"CON":18.5,"REF":22.8,"LD":32.2,"GRN":6.5,"SNP":0.1,"PC":0.2,"OTH":0.1},"ranges":{"LAB":[16.3,22.0],"CON":[16.2,20.4],"REF":[20.3,24.8],"LD":[29.4,36.2],"GRN":[4.7,8.7],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.6]}}},"commentary":"LD HOLD: Projected to retain Hazel Grove with 32.2% (range 29.4–36.2%), ahead of REF (22.8%) by 9.4 pts.","mp":{"mp_id":5070,"mp_name":"Lisa Smart","mp_party":"Liberal Democrat","mp_party_abbr":"LD","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5070/Thumbnail","portrait_url":"/images/mps/5070.jpg","parliament_url":"https://members.parliament.uk/member/5070/contact","constituency_id":4092,"official_roles":["Liberal Democrat Spokesperson (Cabinet Office)"]},"timeline":[{"year":"1974-Feb","seat_name":"Hazel Grove","region":"North West","winner":"LD","shares":{"LAB":10.8,"CON":42.9,"REF":0.0,"LD":46.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":15.3,"CON":44.9,"REF":0.0,"LD":39.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":15.1,"CON":55.5,"REF":0.0,"LD":29.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1983","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":12.0,"CON":46.1,"REF":0.0,"LD":41.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":11.8,"CON":45.5,"REF":0.0,"LD":42.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.6}},{"year":"1992","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":11.7,"CON":44.8,"REF":0.0,"LD":43.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.4}},{"year":"1997","seat_name":"Hazel Grove","region":"North West","winner":"LD","shares":{"LAB":11.9,"CON":30.5,"REF":0.0,"LD":54.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.1}},{"year":"2001","seat_name":"Hazel Grove","region":"North West","winner":"LD","shares":{"LAB":16.2,"CON":30.1,"REF":0.0,"LD":52.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.7}},{"year":"2005","seat_name":"Hazel Grove","region":"North West","winner":"LD","shares":{"LAB":17.5,"CON":29.7,"REF":0.0,"LD":49.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.4}},{"year":"2010","seat_name":"Hazel Grove","region":"North West","winner":"LD","shares":{"LAB":12.5,"CON":33.6,"REF":0.0,"LD":48.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.1}},{"year":"2015","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":17.5,"CON":41.4,"REF":0.0,"LD":26.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":14.9}},{"year":"2017","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":20.5,"CON":45.4,"REF":0.0,"LD":32.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.2}},{"year":"2019","seat_name":"Hazel Grove","region":"North West","winner":"CON","shares":{"LAB":12.4,"CON":48.8,"REF":0.0,"LD":38.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2024","seat_name":"Hazel Grove","region":"North West","winner":"LD","shares":{"LAB":23.5,"CON":19.6,"REF":15.1,"LD":37.7,"GRN":3.8,"SNP":0.0,"PC":0.0,"OTH":0.2}}]}
+{
+  "id": "E14001277",
+  "slug": "hazel-grove",
+  "name": "Hazel Grove",
+  "region": "North West",
+  "winner_2024": "LD",
+  "baseline_2024": {
+    "LAB": 23.5,
+    "CON": 19.6,
+    "REF": 15.1,
+    "LD": 37.7,
+    "GRN": 3.8,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.2
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 17.8,
+        "CON": 17.7,
+        "REF": 21.8,
+        "LD": 34.7,
+        "GRN": 7.2,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          14.6,
+          21.0
+        ],
+        "CON": [
+          14.5,
+          20.9
+        ],
+        "REF": [
+          18.6,
+          25.0
+        ],
+        "LD": [
+          31.5,
+          37.9
+        ],
+        "GRN": [
+          4.0,
+          10.4
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 20.5,
+        "CON": 18.9,
+        "REF": 23.3,
+        "LD": 30.9,
+        "GRN": 6.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.1
+      },
+      "ranges": {
+        "LAB": [
+          17.9,
+          23.1
+        ],
+        "CON": [
+          16.3,
+          21.5
+        ],
+        "REF": [
+          20.7,
+          25.9
+        ],
+        "LD": [
+          28.3,
+          33.5
+        ],
+        "GRN": [
+          3.6,
+          8.8
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.6
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 20.5,
+        "CON": 18.9,
+        "REF": 23.3,
+        "LD": 30.9,
+        "GRN": 6.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.1
+      },
+      "ranges": {
+        "LAB": [
+          18.3,
+          22.7
+        ],
+        "CON": [
+          16.7,
+          21.1
+        ],
+        "REF": [
+          21.1,
+          25.5
+        ],
+        "LD": [
+          28.7,
+          33.1
+        ],
+        "GRN": [
+          4.0,
+          8.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.6
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 19.6,
+        "CON": 18.5,
+        "REF": 22.8,
+        "LD": 32.2,
+        "GRN": 6.5,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.1
+      },
+      "ranges": {
+        "LAB": [
+          16.3,
+          22.0
+        ],
+        "CON": [
+          16.2,
+          20.4
+        ],
+        "REF": [
+          20.3,
+          24.8
+        ],
+        "LD": [
+          29.4,
+          36.2
+        ],
+        "GRN": [
+          4.7,
+          8.7
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.6
+        ]
+      }
+    }
+  },
+  "commentary": "LD HOLD: Projected to retain Hazel Grove with 32.2% (range 29.4\u201336.2%), ahead of REF (22.8%) by 9.4 pts.",
+  "mp": {
+    "mp_id": 5070,
+    "mp_name": "Lisa Smart",
+    "mp_party": "Liberal Democrat",
+    "mp_party_abbr": "LD",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5070/Thumbnail",
+    "portrait_url": "/images/mps/5070.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5070/contact",
+    "constituency_id": 4092,
+    "official_roles": [
+      "Liberal Democrat Spokesperson (Cabinet Office)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1974-Feb",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 10.8,
+        "CON": 42.9,
+        "REF": 0.0,
+        "LD": 46.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 15.3,
+        "CON": 44.9,
+        "REF": 0.0,
+        "LD": 39.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 15.1,
+        "CON": 55.5,
+        "REF": 0.0,
+        "LD": 29.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.0,
+        "CON": 46.1,
+        "REF": 0.0,
+        "LD": 41.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 11.8,
+        "CON": 45.5,
+        "REF": 0.0,
+        "LD": 42.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.6
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 11.7,
+        "CON": 44.8,
+        "REF": 0.0,
+        "LD": 43.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.4
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 11.9,
+        "CON": 30.5,
+        "REF": 0.0,
+        "LD": 54.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.1
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 16.2,
+        "CON": 30.1,
+        "REF": 0.0,
+        "LD": 52.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.7
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 17.5,
+        "CON": 29.7,
+        "REF": 0.0,
+        "LD": 49.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 12.5,
+        "CON": 33.6,
+        "REF": 0.0,
+        "LD": 48.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.1
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 17.5,
+        "CON": 41.4,
+        "REF": 0.0,
+        "LD": 26.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 14.9
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 20.5,
+        "CON": 45.4,
+        "REF": 0.0,
+        "LD": 32.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.2
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.4,
+        "CON": 48.8,
+        "REF": 0.0,
+        "LD": 38.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Hazel Grove",
+      "region": "North West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 23.5,
+        "CON": 19.6,
+        "REF": 15.1,
+        "LD": 37.7,
+        "GRN": 3.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.2
+      }
+    }
+  ],
+  "context": {
+    "slug": "hazel-grove",
+    "ons_code": "E14001277",
+    "ward_count": 8,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Stockport",
+        "ons_code": "E08000007"
+      }
+    ],
+    "mayor": {
+      "title": "Mayor of Greater Manchester",
+      "name": "Bev Craig",
+      "party": "Labour"
+    },
+    "london_assembly": null
+  },
+  "current_party": "LDM",
+  "is_byelection": false
+}

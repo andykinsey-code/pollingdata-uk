@@ -1,1 +1,419 @@
-{"id":"E14001491","slug":"south-ribble","name":"South Ribble","region":"North West","winner_2024":"LAB","baseline_2024":{"LAB":42.5,"CON":28.6,"REF":19.2,"LD":6.4,"GRN":3.4,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":36.5,"CON":26.5,"REF":25.8,"LD":3.7,"GRN":6.8,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[33.3,39.7],"CON":[23.3,29.7],"REF":[22.6,29.0],"LD":[0.5,6.9],"GRN":[3.6,10.0],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"LAB","shares":{"LAB":35.3,"CON":26.3,"REF":28.3,"LD":5.0,"GRN":5.2,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[32.7,37.9],"CON":[23.7,28.9],"REF":[25.7,30.9],"LD":[2.4,7.6],"GRN":[2.6,7.8],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"LAB","shares":{"LAB":35.3,"CON":26.3,"REF":28.3,"LD":5.0,"GRN":5.2,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[33.1,37.5],"CON":[24.1,28.5],"REF":[26.1,30.5],"LD":[2.8,7.2],"GRN":[3.0,7.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"LAB","shares":{"LAB":35.7,"CON":26.4,"REF":27.5,"LD":4.6,"GRN":5.7,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[33.8,38.0],"CON":[24.8,28.0],"REF":[24.3,29.8],"LD":[2.2,6.5],"GRN":[3.7,8.3],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"LAB HOLD: Projected to retain South Ribble with 35.7% (range 33.8–38.0%), ahead of REF (27.5%) by 8.2 pts.","mp":{"mp_id":5074,"mp_name":"Mr Paul Foster","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5074/Thumbnail","portrait_url":"/images/mps/5074.jpg","parliament_url":"https://members.parliament.uk/member/5074/contact","constituency_id":4306,"official_roles":[]},"timeline":[{"year":"1983","seat_name":"South Ribble","region":"North West","winner":"CON","shares":{"LAB":26.6,"CON":49.1,"REF":0.0,"LD":24.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"South Ribble","region":"North West","winner":"CON","shares":{"LAB":33.1,"CON":47.2,"REF":0.0,"LD":19.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"South Ribble","region":"North West","winner":"CON","shares":{"LAB":38.3,"CON":47.5,"REF":0.0,"LD":13.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.4}},{"year":"1997","seat_name":"South Ribble","region":"North West","winner":"LAB","shares":{"LAB":46.8,"CON":37.6,"REF":0.0,"LD":10.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.9}},{"year":"2001","seat_name":"South Ribble","region":"North West","winner":"LAB","shares":{"LAB":46.4,"CON":38.1,"REF":0.0,"LD":15.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2005","seat_name":"South Ribble","region":"North West","winner":"LAB","shares":{"LAB":43.0,"CON":38.4,"REF":0.0,"LD":16.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.5}},{"year":"2010","seat_name":"South Ribble","region":"North West","winner":"CON","shares":{"LAB":34.7,"CON":45.5,"REF":0.0,"LD":14.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.7}},{"year":"2015","seat_name":"South Ribble","region":"North West","winner":"CON","shares":{"LAB":35.1,"CON":46.4,"REF":0.0,"LD":4.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":14.1}},{"year":"2017","seat_name":"South Ribble","region":"North West","winner":"CON","shares":{"LAB":39.3,"CON":52.9,"REF":0.0,"LD":3.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.1}},{"year":"2019","seat_name":"South Ribble","region":"North West","winner":"CON","shares":{"LAB":35.0,"CON":55.8,"REF":0.0,"LD":6.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.2}},{"year":"2024","seat_name":"South Ribble","region":"North West","winner":"LAB","shares":{"LAB":42.5,"CON":28.6,"REF":19.2,"LD":6.4,"GRN":3.4,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001491",
+  "slug": "south-ribble",
+  "name": "South Ribble",
+  "region": "North West",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 42.5,
+    "CON": 28.6,
+    "REF": 19.2,
+    "LD": 6.4,
+    "GRN": 3.4,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.5,
+        "CON": 26.5,
+        "REF": 25.8,
+        "LD": 3.7,
+        "GRN": 6.8,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          33.3,
+          39.7
+        ],
+        "CON": [
+          23.3,
+          29.7
+        ],
+        "REF": [
+          22.6,
+          29.0
+        ],
+        "LD": [
+          0.5,
+          6.9
+        ],
+        "GRN": [
+          3.6,
+          10.0
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.3,
+        "CON": 26.3,
+        "REF": 28.3,
+        "LD": 5.0,
+        "GRN": 5.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          32.7,
+          37.9
+        ],
+        "CON": [
+          23.7,
+          28.9
+        ],
+        "REF": [
+          25.7,
+          30.9
+        ],
+        "LD": [
+          2.4,
+          7.6
+        ],
+        "GRN": [
+          2.6,
+          7.8
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.3,
+        "CON": 26.3,
+        "REF": 28.3,
+        "LD": 5.0,
+        "GRN": 5.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          33.1,
+          37.5
+        ],
+        "CON": [
+          24.1,
+          28.5
+        ],
+        "REF": [
+          26.1,
+          30.5
+        ],
+        "LD": [
+          2.8,
+          7.2
+        ],
+        "GRN": [
+          3.0,
+          7.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.7,
+        "CON": 26.4,
+        "REF": 27.5,
+        "LD": 4.6,
+        "GRN": 5.7,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          33.8,
+          38.0
+        ],
+        "CON": [
+          24.8,
+          28.0
+        ],
+        "REF": [
+          24.3,
+          29.8
+        ],
+        "LD": [
+          2.2,
+          6.5
+        ],
+        "GRN": [
+          3.7,
+          8.3
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain South Ribble with 35.7% (range 33.8\u201338.0%), ahead of REF (27.5%) by 8.2 pts.",
+  "mp": {
+    "mp_id": 5074,
+    "mp_name": "Mr Paul Foster",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5074/Thumbnail",
+    "portrait_url": "/images/mps/5074.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5074/contact",
+    "constituency_id": 4306,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1983",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 26.6,
+        "CON": 49.1,
+        "REF": 0.0,
+        "LD": 24.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.1,
+        "CON": 47.2,
+        "REF": 0.0,
+        "LD": 19.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 38.3,
+        "CON": 47.5,
+        "REF": 0.0,
+        "LD": 13.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.4
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.8,
+        "CON": 37.6,
+        "REF": 0.0,
+        "LD": 10.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.9
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.4,
+        "CON": 38.1,
+        "REF": 0.0,
+        "LD": 15.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 43.0,
+        "CON": 38.4,
+        "REF": 0.0,
+        "LD": 16.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.5
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 34.7,
+        "CON": 45.5,
+        "REF": 0.0,
+        "LD": 14.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.7
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.1,
+        "CON": 46.4,
+        "REF": 0.0,
+        "LD": 4.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 14.1
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.3,
+        "CON": 52.9,
+        "REF": 0.0,
+        "LD": 3.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.1
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.0,
+        "CON": 55.8,
+        "REF": 0.0,
+        "LD": 6.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.2
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "South Ribble",
+      "region": "North West",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.5,
+        "CON": 28.6,
+        "REF": 19.2,
+        "LD": 6.4,
+        "GRN": 3.4,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "south-ribble",
+    "ons_code": "E14001491",
+    "ward_count": 18,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Chorley",
+        "ons_code": "E07000118"
+      },
+      {
+        "name": "South Ribble",
+        "ons_code": "E07000126"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

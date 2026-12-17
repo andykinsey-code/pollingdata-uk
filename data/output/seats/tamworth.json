@@ -1,1 +1,467 @@
-{"id":"E14001538","slug":"tamworth","name":"Tamworth","region":"West Midlands","winner_2024":"LAB","baseline_2024":{"LAB":35.0,"CON":31.9,"REF":25.1,"LD":3.3,"GRN":3.6,"SNP":0.0,"PC":0.0,"OTH":1.1},"is_tossup":false,"models":{"UNS":{"winner":"REF","shares":{"LAB":29.4,"CON":30.1,"REF":31.9,"LD":0.7,"GRN":7.1,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[26.2,32.6],"CON":[26.9,33.3],"REF":[28.7,35.1],"LD":[0.0,3.9],"GRN":[3.9,10.3],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"REF","shares":{"LAB":27.9,"CON":28.2,"REF":35.5,"LD":2.5,"GRN":5.3,"SNP":0.0,"PC":0.0,"OTH":0.6},"ranges":{"LAB":[25.3,30.5],"CON":[25.6,30.8],"REF":[32.9,38.1],"LD":[0.0,5.1],"GRN":[2.7,7.9],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,3.2]}},"DEM":{"winner":"REF","shares":{"LAB":27.9,"CON":28.2,"REF":35.5,"LD":2.5,"GRN":5.3,"SNP":0.0,"PC":0.0,"OTH":0.6},"ranges":{"LAB":[25.7,30.1],"CON":[26.0,30.4],"REF":[33.3,37.7],"LD":[0.3,4.7],"GRN":[3.1,7.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,2.8]}},"COMBO":{"winner":"REF","shares":{"LAB":28.4,"CON":28.8,"REF":34.3,"LD":1.9,"GRN":5.9,"SNP":0.1,"PC":0.2,"OTH":0.4},"ranges":{"LAB":[26.4,30.9],"CON":[26.7,31.6],"REF":[30.4,37.0],"LD":[0.0,4.0],"GRN":[3.8,8.6],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,2.1]}}},"commentary":"REF GAIN from LAB: Projected to win Tamworth with 34.3% (range 30.4–37.0%) vs CON on 28.8%.","mp":{"mp_id":5001,"mp_name":"Sarah Edwards","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2023-10-19","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5001/Thumbnail","portrait_url":"/images/mps/5001.jpg","parliament_url":"https://members.parliament.uk/member/5001/contact","constituency_id":4353,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Lichfield And Tamworth","region":"West Midlands","winner":"LAB","shares":{"LAB":48.5,"CON":40.3,"REF":0.0,"LD":11.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Lichfield And Tamworth","region":"West Midlands","winner":"LAB","shares":{"LAB":54.0,"CON":46.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Lichfield And Tamworth","region":"West Midlands","winner":"CON","shares":{"LAB":48.4,"CON":51.6,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Lichfield And Tamworth","region":"West Midlands","winner":"CON","shares":{"LAB":39.2,"CON":41.6,"REF":0.0,"LD":19.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Lichfield And Tamworth","region":"West Midlands","winner":"LAB","shares":{"LAB":42.6,"CON":42.1,"REF":0.0,"LD":15.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Lichfield And Tamworth","region":"West Midlands","winner":"CON","shares":{"LAB":40.1,"CON":50.3,"REF":0.0,"LD":9.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.6}},{"year":"1997","seat_name":"Tamworth","region":"West Midlands","winner":"LAB","shares":{"LAB":51.8,"CON":36.7,"REF":0.0,"LD":8.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.4}},{"year":"2001","seat_name":"Tamworth","region":"West Midlands","winner":"LAB","shares":{"LAB":49.0,"CON":37.6,"REF":0.0,"LD":11.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.7}},{"year":"2005","seat_name":"Tamworth","region":"West Midlands","winner":"LAB","shares":{"LAB":43.0,"CON":37.1,"REF":0.0,"LD":14.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.8}},{"year":"2010","seat_name":"Tamworth","region":"West Midlands","winner":"CON","shares":{"LAB":32.7,"CON":45.8,"REF":0.0,"LD":16.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.4}},{"year":"2015","seat_name":"Tamworth","region":"West Midlands","winner":"CON","shares":{"LAB":26.1,"CON":50.0,"REF":0.0,"LD":3.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":20.9}},{"year":"2017","seat_name":"Tamworth","region":"West Midlands","winner":"CON","shares":{"LAB":34.8,"CON":61.0,"REF":0.0,"LD":4.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2019","seat_name":"Tamworth","region":"West Midlands","winner":"CON","shares":{"LAB":23.7,"CON":66.3,"REF":0.0,"LD":5.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.7}},{"year":"2024","seat_name":"Tamworth","region":"West Midlands","winner":"LAB","shares":{"LAB":35.0,"CON":31.9,"REF":25.1,"LD":3.3,"GRN":3.6,"SNP":0.0,"PC":0.0,"OTH":1.1}}]}
+{
+  "id": "E14001538",
+  "slug": "tamworth",
+  "name": "Tamworth",
+  "region": "West Midlands",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 35.0,
+    "CON": 31.9,
+    "REF": 25.1,
+    "LD": 3.3,
+    "GRN": 3.6,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 1.1
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 29.4,
+        "CON": 30.1,
+        "REF": 31.9,
+        "LD": 0.7,
+        "GRN": 7.1,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          26.2,
+          32.6
+        ],
+        "CON": [
+          26.9,
+          33.3
+        ],
+        "REF": [
+          28.7,
+          35.1
+        ],
+        "LD": [
+          0.0,
+          3.9
+        ],
+        "GRN": [
+          3.9,
+          10.3
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 27.9,
+        "CON": 28.2,
+        "REF": 35.5,
+        "LD": 2.5,
+        "GRN": 5.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.6
+      },
+      "ranges": {
+        "LAB": [
+          25.3,
+          30.5
+        ],
+        "CON": [
+          25.6,
+          30.8
+        ],
+        "REF": [
+          32.9,
+          38.1
+        ],
+        "LD": [
+          0.0,
+          5.1
+        ],
+        "GRN": [
+          2.7,
+          7.9
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          3.2
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 27.9,
+        "CON": 28.2,
+        "REF": 35.5,
+        "LD": 2.5,
+        "GRN": 5.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.6
+      },
+      "ranges": {
+        "LAB": [
+          25.7,
+          30.1
+        ],
+        "CON": [
+          26.0,
+          30.4
+        ],
+        "REF": [
+          33.3,
+          37.7
+        ],
+        "LD": [
+          0.3,
+          4.7
+        ],
+        "GRN": [
+          3.1,
+          7.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          2.8
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 28.4,
+        "CON": 28.8,
+        "REF": 34.3,
+        "LD": 1.9,
+        "GRN": 5.9,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.4
+      },
+      "ranges": {
+        "LAB": [
+          26.4,
+          30.9
+        ],
+        "CON": [
+          26.7,
+          31.6
+        ],
+        "REF": [
+          30.4,
+          37.0
+        ],
+        "LD": [
+          0.0,
+          4.0
+        ],
+        "GRN": [
+          3.8,
+          8.6
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          2.1
+        ]
+      }
+    }
+  },
+  "commentary": "REF GAIN from LAB: Projected to win Tamworth with 34.3% (range 30.4\u201337.0%) vs CON on 28.8%.",
+  "mp": {
+    "mp_id": 5001,
+    "mp_name": "Sarah Edwards",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2023-10-19",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5001/Thumbnail",
+    "portrait_url": "/images/mps/5001.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5001/contact",
+    "constituency_id": 4353,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Lichfield And Tamworth",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.5,
+        "CON": 40.3,
+        "REF": 0.0,
+        "LD": 11.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Lichfield And Tamworth",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.0,
+        "CON": 46.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Lichfield And Tamworth",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 48.4,
+        "CON": 51.6,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Lichfield And Tamworth",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.2,
+        "CON": 41.6,
+        "REF": 0.0,
+        "LD": 19.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Lichfield And Tamworth",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.6,
+        "CON": 42.1,
+        "REF": 0.0,
+        "LD": 15.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Lichfield And Tamworth",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 40.1,
+        "CON": 50.3,
+        "REF": 0.0,
+        "LD": 9.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.6
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.8,
+        "CON": 36.7,
+        "REF": 0.0,
+        "LD": 8.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.0,
+        "CON": 37.6,
+        "REF": 0.0,
+        "LD": 11.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.7
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 43.0,
+        "CON": 37.1,
+        "REF": 0.0,
+        "LD": 14.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.8
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 32.7,
+        "CON": 45.8,
+        "REF": 0.0,
+        "LD": 16.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.4
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 26.1,
+        "CON": 50.0,
+        "REF": 0.0,
+        "LD": 3.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 20.9
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 34.8,
+        "CON": 61.0,
+        "REF": 0.0,
+        "LD": 4.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.7,
+        "CON": 66.3,
+        "REF": 0.0,
+        "LD": 5.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.7
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Tamworth",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.0,
+        "CON": 31.9,
+        "REF": 25.1,
+        "LD": 3.3,
+        "GRN": 3.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.1
+      }
+    }
+  ],
+  "context": {
+    "slug": "tamworth",
+    "ons_code": "E14001538",
+    "ward_count": 16,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Lichfield",
+        "ons_code": "E07000194"
+      },
+      {
+        "name": "Tamworth",
+        "ons_code": "E07000199"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

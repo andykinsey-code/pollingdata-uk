@@ -1,1 +1,433 @@
-{"id":"S14000097","slug":"mid-dunbartonshire","name":"Mid Dunbartonshire","region":"Scotland","winner_2024":"LD","baseline_2024":{"LAB":20.8,"CON":4.7,"REF":4.0,"LD":42.4,"GRN":3.3,"SNP":24.0,"PC":0.0,"OTH":0.8},"is_tossup":false,"models":{"UNS":{"winner":"LD","shares":{"LAB":15.3,"CON":2.9,"REF":10.8,"LD":39.6,"GRN":6.7,"SNP":24.2,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[12.1,18.5],"CON":[0.0,6.1],"REF":[7.6,14.0],"LD":[36.4,42.8],"GRN":[3.5,9.9],"SNP":[21.0,27.4],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"LD","shares":{"LAB":18.7,"CON":4.6,"REF":6.3,"LD":35.7,"GRN":5.4,"SNP":28.8,"PC":0.0,"OTH":0.5},"ranges":{"LAB":[16.1,21.3],"CON":[2.0,7.2],"REF":[3.7,8.9],"LD":[33.1,38.3],"GRN":[2.8,8.0],"SNP":[26.2,31.4],"PC":[0.0,0.5],"OTH":[0.0,1.0]}},"DEM":{"winner":"LD","shares":{"LAB":18.7,"CON":4.6,"REF":6.3,"LD":35.7,"GRN":5.4,"SNP":28.8,"PC":0.0,"OTH":0.5},"ranges":{"LAB":[16.5,20.9],"CON":[2.4,6.8],"REF":[4.1,8.5],"LD":[33.5,37.9],"GRN":[3.2,7.6],"SNP":[26.6,31.0],"PC":[0.0,0.5],"OTH":[0.0,1.0]}},"COMBO":{"winner":"LD","shares":{"LAB":17.6,"CON":4.0,"REF":7.8,"LD":37.0,"GRN":5.8,"SNP":27.3,"PC":0.2,"OTH":0.3},"ranges":{"LAB":[13.8,20.2],"CON":[1.4,6.1],"REF":[4.8,12.3],"LD":[34.2,41.1],"GRN":[3.9,8.2],"SNP":[22.7,30.3],"PC":[0.0,2.0],"OTH":[0.0,2.0]}}},"commentary":"LD HOLD: Projected to retain Mid Dunbartonshire with 37.0% (range 34.2–41.1%), ahead of SNP (27.3%) by 9.7 pts.","mp":{"mp_id":5157,"mp_name":"Susan Murray","mp_party":"Liberal Democrat","mp_party_abbr":"LD","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5157/Thumbnail","portrait_url":"/images/mps/5157.jpg","parliament_url":"https://members.parliament.uk/member/5157/contact","constituency_id":4486,"official_roles":["Liberal Democrat Spokesperson (Scotland)"]},"timeline":[{"year":"1964","seat_name":"East Dunbartonshire","region":"Scotland","winner":"LAB","shares":{"LAB":55.0,"CON":42.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.0}},{"year":"1966","seat_name":"East Dunbartonshire","region":"Scotland","winner":"LAB","shares":{"LAB":52.2,"CON":36.4,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":9.0,"PC":0.0,"OTH":2.4}},{"year":"1970","seat_name":"East Dunbartonshire","region":"Scotland","winner":"LAB","shares":{"LAB":44.6,"CON":37.0,"REF":0.0,"LD":4.7,"GRN":0.0,"SNP":11.3,"PC":0.0,"OTH":2.3}},{"year":"1974-Feb","seat_name":"Dunbartonshire Central","region":"Scotland","winner":"LAB","shares":{"LAB":40.4,"CON":24.0,"REF":0.0,"LD":6.3,"GRN":0.0,"SNP":14.5,"PC":0.0,"OTH":14.7}},{"year":"1974-Oct","seat_name":"Dunbartonshire Central","region":"Scotland","winner":"LAB","shares":{"LAB":40.2,"CON":17.2,"REF":0.0,"LD":4.8,"GRN":0.0,"SNP":29.1,"PC":0.0,"OTH":8.7}},{"year":"1979","seat_name":"Dunbartonshire Central","region":"Scotland","winner":"LAB","shares":{"LAB":51.9,"CON":21.5,"REF":0.0,"LD":7.8,"GRN":0.0,"SNP":15.3,"PC":0.0,"OTH":3.4}},{"year":"2005","seat_name":"East Dunbartonshire","region":"Scotland","winner":"LD","shares":{"LAB":33.1,"CON":16.5,"REF":0.0,"LD":41.8,"GRN":0.0,"SNP":5.8,"PC":0.0,"OTH":2.8}},{"year":"2010","seat_name":"East Dunbartonshire","region":"Scotland","winner":"LD","shares":{"LAB":34.1,"CON":15.5,"REF":0.0,"LD":38.7,"GRN":0.0,"SNP":10.5,"PC":0.0,"OTH":1.1}},{"year":"2015","seat_name":"Dunbartonshire East","region":"Scotland","winner":"SNP","shares":{"LAB":12.3,"CON":8.6,"REF":0.0,"LD":36.3,"GRN":0.0,"SNP":40.3,"PC":0.0,"OTH":2.5}},{"year":"2017","seat_name":"East Dunbartonshire","region":"Scotland","winner":"LD","shares":{"LAB":14.5,"CON":14.6,"REF":0.0,"LD":40.6,"GRN":0.0,"SNP":30.3,"PC":0.0,"OTH":0.0}},{"year":"2019","seat_name":"East Dunbartonshire","region":"Scotland","winner":"SNP","shares":{"LAB":9.1,"CON":14.1,"REF":0.0,"LD":36.8,"GRN":0.0,"SNP":37.1,"PC":0.0,"OTH":2.9}},{"year":"2024","seat_name":"Mid Dunbartonshire","region":"Scotland","winner":"LD","shares":{"LAB":20.8,"CON":4.7,"REF":4.0,"LD":42.4,"GRN":3.3,"SNP":24.0,"PC":0.0,"OTH":0.8}}]}
+{
+  "id": "S14000097",
+  "slug": "mid-dunbartonshire",
+  "name": "Mid Dunbartonshire",
+  "region": "Scotland",
+  "winner_2024": "LD",
+  "baseline_2024": {
+    "LAB": 20.8,
+    "CON": 4.7,
+    "REF": 4.0,
+    "LD": 42.4,
+    "GRN": 3.3,
+    "SNP": 24.0,
+    "PC": 0.0,
+    "OTH": 0.8
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 15.3,
+        "CON": 2.9,
+        "REF": 10.8,
+        "LD": 39.6,
+        "GRN": 6.7,
+        "SNP": 24.2,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          12.1,
+          18.5
+        ],
+        "CON": [
+          0.0,
+          6.1
+        ],
+        "REF": [
+          7.6,
+          14.0
+        ],
+        "LD": [
+          36.4,
+          42.8
+        ],
+        "GRN": [
+          3.5,
+          9.9
+        ],
+        "SNP": [
+          21.0,
+          27.4
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 18.7,
+        "CON": 4.6,
+        "REF": 6.3,
+        "LD": 35.7,
+        "GRN": 5.4,
+        "SNP": 28.8,
+        "PC": 0.0,
+        "OTH": 0.5
+      },
+      "ranges": {
+        "LAB": [
+          16.1,
+          21.3
+        ],
+        "CON": [
+          2.0,
+          7.2
+        ],
+        "REF": [
+          3.7,
+          8.9
+        ],
+        "LD": [
+          33.1,
+          38.3
+        ],
+        "GRN": [
+          2.8,
+          8.0
+        ],
+        "SNP": [
+          26.2,
+          31.4
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 18.7,
+        "CON": 4.6,
+        "REF": 6.3,
+        "LD": 35.7,
+        "GRN": 5.4,
+        "SNP": 28.8,
+        "PC": 0.0,
+        "OTH": 0.5
+      },
+      "ranges": {
+        "LAB": [
+          16.5,
+          20.9
+        ],
+        "CON": [
+          2.4,
+          6.8
+        ],
+        "REF": [
+          4.1,
+          8.5
+        ],
+        "LD": [
+          33.5,
+          37.9
+        ],
+        "GRN": [
+          3.2,
+          7.6
+        ],
+        "SNP": [
+          26.6,
+          31.0
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 17.6,
+        "CON": 4.0,
+        "REF": 7.8,
+        "LD": 37.0,
+        "GRN": 5.8,
+        "SNP": 27.3,
+        "PC": 0.2,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          13.8,
+          20.2
+        ],
+        "CON": [
+          1.4,
+          6.1
+        ],
+        "REF": [
+          4.8,
+          12.3
+        ],
+        "LD": [
+          34.2,
+          41.1
+        ],
+        "GRN": [
+          3.9,
+          8.2
+        ],
+        "SNP": [
+          22.7,
+          30.3
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          2.0
+        ]
+      }
+    }
+  },
+  "commentary": "LD HOLD: Projected to retain Mid Dunbartonshire with 37.0% (range 34.2\u201341.1%), ahead of SNP (27.3%) by 9.7 pts.",
+  "mp": {
+    "mp_id": 5157,
+    "mp_name": "Susan Murray",
+    "mp_party": "Liberal Democrat",
+    "mp_party_abbr": "LD",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5157/Thumbnail",
+    "portrait_url": "/images/mps/5157.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5157/contact",
+    "constituency_id": 4486,
+    "official_roles": [
+      "Liberal Democrat Spokesperson (Scotland)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "East Dunbartonshire",
+      "region": "Scotland",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 55.0,
+        "CON": 42.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "East Dunbartonshire",
+      "region": "Scotland",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.2,
+        "CON": 36.4,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 9.0,
+        "PC": 0.0,
+        "OTH": 2.4
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "East Dunbartonshire",
+      "region": "Scotland",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 44.6,
+        "CON": 37.0,
+        "REF": 0.0,
+        "LD": 4.7,
+        "GRN": 0.0,
+        "SNP": 11.3,
+        "PC": 0.0,
+        "OTH": 2.3
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Dunbartonshire Central",
+      "region": "Scotland",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.4,
+        "CON": 24.0,
+        "REF": 0.0,
+        "LD": 6.3,
+        "GRN": 0.0,
+        "SNP": 14.5,
+        "PC": 0.0,
+        "OTH": 14.7
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Dunbartonshire Central",
+      "region": "Scotland",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.2,
+        "CON": 17.2,
+        "REF": 0.0,
+        "LD": 4.8,
+        "GRN": 0.0,
+        "SNP": 29.1,
+        "PC": 0.0,
+        "OTH": 8.7
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Dunbartonshire Central",
+      "region": "Scotland",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.9,
+        "CON": 21.5,
+        "REF": 0.0,
+        "LD": 7.8,
+        "GRN": 0.0,
+        "SNP": 15.3,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "East Dunbartonshire",
+      "region": "Scotland",
+      "winner": "LD",
+      "shares": {
+        "LAB": 33.1,
+        "CON": 16.5,
+        "REF": 0.0,
+        "LD": 41.8,
+        "GRN": 0.0,
+        "SNP": 5.8,
+        "PC": 0.0,
+        "OTH": 2.8
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "East Dunbartonshire",
+      "region": "Scotland",
+      "winner": "LD",
+      "shares": {
+        "LAB": 34.1,
+        "CON": 15.5,
+        "REF": 0.0,
+        "LD": 38.7,
+        "GRN": 0.0,
+        "SNP": 10.5,
+        "PC": 0.0,
+        "OTH": 1.1
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Dunbartonshire East",
+      "region": "Scotland",
+      "winner": "SNP",
+      "shares": {
+        "LAB": 12.3,
+        "CON": 8.6,
+        "REF": 0.0,
+        "LD": 36.3,
+        "GRN": 0.0,
+        "SNP": 40.3,
+        "PC": 0.0,
+        "OTH": 2.5
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "East Dunbartonshire",
+      "region": "Scotland",
+      "winner": "LD",
+      "shares": {
+        "LAB": 14.5,
+        "CON": 14.6,
+        "REF": 0.0,
+        "LD": 40.6,
+        "GRN": 0.0,
+        "SNP": 30.3,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "East Dunbartonshire",
+      "region": "Scotland",
+      "winner": "SNP",
+      "shares": {
+        "LAB": 9.1,
+        "CON": 14.1,
+        "REF": 0.0,
+        "LD": 36.8,
+        "GRN": 0.0,
+        "SNP": 37.1,
+        "PC": 0.0,
+        "OTH": 2.9
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Mid Dunbartonshire",
+      "region": "Scotland",
+      "winner": "LD",
+      "shares": {
+        "LAB": 20.8,
+        "CON": 4.7,
+        "REF": 4.0,
+        "LD": 42.4,
+        "GRN": 3.3,
+        "SNP": 24.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    }
+  ],
+  "context": {
+    "slug": "mid-dunbartonshire",
+    "ons_code": "S14000097",
+    "ward_count": 7,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "East Dunbartonshire",
+        "ons_code": "S12000045"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LDM",
+  "is_byelection": false
+}

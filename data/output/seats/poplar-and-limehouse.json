@@ -1,1 +1,511 @@
-{"id":"E14001430","slug":"poplar-and-limehouse","name":"Poplar and Limehouse","region":"London","winner_2024":"LAB","baseline_2024":{"LAB":43.0,"CON":11.0,"REF":7.9,"LD":9.7,"GRN":13.9,"SNP":0.0,"PC":0.0,"OTH":14.4},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":38.1,"CON":9.5,"REF":15.0,"LD":7.2,"GRN":17.6,"SNP":0.3,"PC":0.5,"OTH":11.7},"ranges":{"LAB":[34.9,41.3],"CON":[6.3,12.7],"REF":[11.8,18.2],"LD":[4.0,10.4],"GRN":[14.4,20.8],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[8.5,14.9]}},"RPS":{"winner":"LAB","shares":{"LAB":37.9,"CON":10.7,"REF":12.3,"LD":8.1,"GRN":22.6,"SNP":0.0,"PC":0.0,"OTH":8.4},"ranges":{"LAB":[35.3,40.5],"CON":[8.1,13.3],"REF":[9.7,14.9],"LD":[5.5,10.7],"GRN":[20.0,25.2],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[5.8,11.0]}},"DEM":{"winner":"LAB","shares":{"LAB":37.9,"CON":10.7,"REF":12.3,"LD":8.1,"GRN":22.6,"SNP":0.0,"PC":0.0,"OTH":8.4},"ranges":{"LAB":[35.7,40.1],"CON":[8.5,12.9],"REF":[10.1,14.5],"LD":[5.9,10.3],"GRN":[20.4,24.8],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[6.2,10.6]}},"COMBO":{"winner":"LAB","shares":{"LAB":38.0,"CON":10.3,"REF":13.2,"LD":7.8,"GRN":20.9,"SNP":0.1,"PC":0.2,"OTH":9.5},"ranges":{"LAB":[36.4,39.6],"CON":[8.0,12.2],"REF":[10.8,16.5],"LD":[5.7,9.6],"GRN":[16.1,24.1],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[6.9,13.2]}}},"commentary":"LAB HOLD: Projected to retain Poplar and Limehouse with 38.0% (range 36.4–39.6%), ahead of GRN (20.9%) by 17.1 pts.","mp":{"mp_id":4790,"mp_name":"Apsana Begum","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2019-12-12","remote_portrait_url":"https://members-api.parliament.uk/api/Members/4790/Thumbnail","portrait_url":"/images/mps/4790.jpg","parliament_url":"https://members.parliament.uk/member/4790/contact","constituency_id":4245,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Poplar","region":"London","winner":"LAB","shares":{"LAB":77.7,"CON":22.3,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Poplar","region":"London","winner":"LAB","shares":{"LAB":84.5,"CON":15.5,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Poplar","region":"London","winner":"LAB","shares":{"LAB":80.4,"CON":19.6,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Stepney And Poplar","region":"London","winner":"LAB","shares":{"LAB":80.9,"CON":15.5,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.6}},{"year":"1974-Oct","seat_name":"Stepney And Poplar","region":"London","winner":"LAB","shares":{"LAB":77.6,"CON":10.2,"REF":0.0,"LD":10.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.0}},{"year":"1979","seat_name":"Stepney And Poplar","region":"London","winner":"LAB","shares":{"LAB":62.6,"CON":21.0,"REF":0.0,"LD":7.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.2}},{"year":"1983","seat_name":"Bow & Poplar","region":"London","winner":"LAB","shares":{"LAB":49.6,"CON":16.0,"REF":0.0,"LD":31.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.1}},{"year":"1987","seat_name":"Bow & Poplar","region":"London","winner":"LAB","shares":{"LAB":46.4,"CON":20.1,"REF":0.0,"LD":32.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.8}},{"year":"1992","seat_name":"Bow & Poplar","region":"London","winner":"LAB","shares":{"LAB":49.5,"CON":18.4,"REF":0.0,"LD":27.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.0}},{"year":"1997","seat_name":"Poplar & Canning Town","region":"London","winner":"LAB","shares":{"LAB":63.2,"CON":15.0,"REF":0.0,"LD":10.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":11.5}},{"year":"2001","seat_name":"Poplar & Canning Town","region":"London","winner":"LAB","shares":{"LAB":61.2,"CON":19.8,"REF":0.0,"LD":11.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":7.9}},{"year":"2005","seat_name":"Poplar & Canning Town","region":"London","winner":"LAB","shares":{"LAB":40.1,"CON":21.8,"REF":0.0,"LD":13.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":24.3}},{"year":"2010","seat_name":"Poplar & Limehouse","region":"London","winner":"LAB","shares":{"LAB":40.0,"CON":27.1,"REF":0.0,"LD":11.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":21.8}},{"year":"2015","seat_name":"Poplar & Limehouse","region":"London","winner":"LAB","shares":{"LAB":58.5,"CON":25.4,"REF":0.0,"LD":4.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":11.8}},{"year":"2017","seat_name":"Poplar & Limehouse","region":"London","winner":"LAB","shares":{"LAB":67.3,"CON":20.1,"REF":0.0,"LD":6.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.9}},{"year":"2019","seat_name":"Poplar & Limehouse","region":"London","winner":"LAB","shares":{"LAB":63.1,"CON":15.9,"REF":0.0,"LD":14.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.6}},{"year":"2024","seat_name":"Poplar and Limehouse","region":"London","winner":"LAB","shares":{"LAB":43.0,"CON":11.0,"REF":7.9,"LD":9.7,"GRN":13.9,"SNP":0.0,"PC":0.0,"OTH":14.4}}]}
+{
+  "id": "E14001430",
+  "slug": "poplar-and-limehouse",
+  "name": "Poplar and Limehouse",
+  "region": "London",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 43.0,
+    "CON": 11.0,
+    "REF": 7.9,
+    "LD": 9.7,
+    "GRN": 13.9,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 14.4
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 38.1,
+        "CON": 9.5,
+        "REF": 15.0,
+        "LD": 7.2,
+        "GRN": 17.6,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 11.7
+      },
+      "ranges": {
+        "LAB": [
+          34.9,
+          41.3
+        ],
+        "CON": [
+          6.3,
+          12.7
+        ],
+        "REF": [
+          11.8,
+          18.2
+        ],
+        "LD": [
+          4.0,
+          10.4
+        ],
+        "GRN": [
+          14.4,
+          20.8
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          8.5,
+          14.9
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 37.9,
+        "CON": 10.7,
+        "REF": 12.3,
+        "LD": 8.1,
+        "GRN": 22.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 8.4
+      },
+      "ranges": {
+        "LAB": [
+          35.3,
+          40.5
+        ],
+        "CON": [
+          8.1,
+          13.3
+        ],
+        "REF": [
+          9.7,
+          14.9
+        ],
+        "LD": [
+          5.5,
+          10.7
+        ],
+        "GRN": [
+          20.0,
+          25.2
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          5.8,
+          11.0
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 37.9,
+        "CON": 10.7,
+        "REF": 12.3,
+        "LD": 8.1,
+        "GRN": 22.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 8.4
+      },
+      "ranges": {
+        "LAB": [
+          35.7,
+          40.1
+        ],
+        "CON": [
+          8.5,
+          12.9
+        ],
+        "REF": [
+          10.1,
+          14.5
+        ],
+        "LD": [
+          5.9,
+          10.3
+        ],
+        "GRN": [
+          20.4,
+          24.8
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          6.2,
+          10.6
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 38.0,
+        "CON": 10.3,
+        "REF": 13.2,
+        "LD": 7.8,
+        "GRN": 20.9,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 9.5
+      },
+      "ranges": {
+        "LAB": [
+          36.4,
+          39.6
+        ],
+        "CON": [
+          8.0,
+          12.2
+        ],
+        "REF": [
+          10.8,
+          16.5
+        ],
+        "LD": [
+          5.7,
+          9.6
+        ],
+        "GRN": [
+          16.1,
+          24.1
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          6.9,
+          13.2
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Poplar and Limehouse with 38.0% (range 36.4\u201339.6%), ahead of GRN (20.9%) by 17.1 pts.",
+  "mp": {
+    "mp_id": 4790,
+    "mp_name": "Apsana Begum",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2019-12-12",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/4790/Thumbnail",
+    "portrait_url": "/images/mps/4790.jpg",
+    "parliament_url": "https://members.parliament.uk/member/4790/contact",
+    "constituency_id": 4245,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 77.7,
+        "CON": 22.3,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 84.5,
+        "CON": 15.5,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 80.4,
+        "CON": 19.6,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Stepney And Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 80.9,
+        "CON": 15.5,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.6
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Stepney And Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 77.6,
+        "CON": 10.2,
+        "REF": 0.0,
+        "LD": 10.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Stepney And Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 62.6,
+        "CON": 21.0,
+        "REF": 0.0,
+        "LD": 7.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.2
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Bow & Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.6,
+        "CON": 16.0,
+        "REF": 0.0,
+        "LD": 31.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.1
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Bow & Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.4,
+        "CON": 20.1,
+        "REF": 0.0,
+        "LD": 32.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Bow & Poplar",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.5,
+        "CON": 18.4,
+        "REF": 0.0,
+        "LD": 27.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.0
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Poplar & Canning Town",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 63.2,
+        "CON": 15.0,
+        "REF": 0.0,
+        "LD": 10.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 11.5
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Poplar & Canning Town",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 61.2,
+        "CON": 19.8,
+        "REF": 0.0,
+        "LD": 11.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.9
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Poplar & Canning Town",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.1,
+        "CON": 21.8,
+        "REF": 0.0,
+        "LD": 13.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 24.3
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Poplar & Limehouse",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.0,
+        "CON": 27.1,
+        "REF": 0.0,
+        "LD": 11.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 21.8
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Poplar & Limehouse",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 58.5,
+        "CON": 25.4,
+        "REF": 0.0,
+        "LD": 4.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 11.8
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Poplar & Limehouse",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 67.3,
+        "CON": 20.1,
+        "REF": 0.0,
+        "LD": 6.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.9
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Poplar & Limehouse",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 63.1,
+        "CON": 15.9,
+        "REF": 0.0,
+        "LD": 14.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.6
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Poplar and Limehouse",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 43.0,
+        "CON": 11.0,
+        "REF": 7.9,
+        "LD": 9.7,
+        "GRN": 13.9,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 14.4
+      }
+    }
+  ],
+  "context": {
+    "slug": "poplar-and-limehouse",
+    "ons_code": "E14001430",
+    "ward_count": 9,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Tower Hamlets",
+        "ons_code": "E09000030"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

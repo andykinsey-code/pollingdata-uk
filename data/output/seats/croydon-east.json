@@ -1,1 +1,511 @@
-{"id":"E14001186","slug":"croydon-east","name":"Croydon East","region":"London","winner_2024":"LAB","baseline_2024":{"LAB":42.4,"CON":26.8,"REF":13.4,"LD":8.1,"GRN":9.4,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":36.3,"CON":24.7,"REF":20.0,"LD":5.5,"GRN":12.7,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[33.1,39.5],"CON":[21.5,27.9],"REF":[16.8,23.2],"LD":[2.3,8.7],"GRN":[9.5,15.9],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"LAB","shares":{"LAB":35.1,"CON":24.6,"REF":19.7,"LD":6.3,"GRN":14.3,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[32.5,37.7],"CON":[22.0,27.2],"REF":[17.1,22.3],"LD":[3.7,8.9],"GRN":[11.7,16.9],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"LAB","shares":{"LAB":35.1,"CON":24.6,"REF":19.7,"LD":6.3,"GRN":14.3,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[32.9,37.3],"CON":[22.4,26.8],"REF":[17.5,21.9],"LD":[4.1,8.5],"GRN":[12.1,16.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"LAB","shares":{"LAB":35.5,"CON":24.6,"REF":19.8,"LD":6.0,"GRN":13.8,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[33.6,37.8],"CON":[23.1,26.2],"REF":[18.2,21.5],"LD":[4.0,7.8],"GRN":[11.2,15.8],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"LAB HOLD: Projected to retain Croydon East with 35.5% (range 33.6–37.8%), ahead of CON (24.6%) by 10.9 pts.","mp":{"mp_id":5119,"mp_name":"Natasha Irons","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5119/Thumbnail","portrait_url":"/images/mps/5119.jpg","parliament_url":"https://members.parliament.uk/member/5119/contact","constituency_id":4001,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Croydon North East","region":"London","winner":"CON","shares":{"LAB":37.8,"CON":46.8,"REF":0.0,"LD":15.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Croydon North East","region":"London","winner":"CON","shares":{"LAB":42.2,"CON":43.6,"REF":0.0,"LD":14.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Croydon North East","region":"London","winner":"CON","shares":{"LAB":40.0,"CON":49.7,"REF":0.0,"LD":10.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":38.0,"CON":40.5,"REF":0.0,"LD":21.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":41.7,"CON":42.1,"REF":0.0,"LD":16.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":36.7,"CON":52.5,"REF":0.0,"LD":10.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.7}},{"year":"1983","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":23.3,"CON":53.8,"REF":0.0,"LD":22.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":24.3,"CON":56.6,"REF":0.0,"LD":19.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":31.3,"CON":55.4,"REF":0.0,"LD":13.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1997","seat_name":"Croydon Central","region":"London","winner":"LAB","shares":{"LAB":45.6,"CON":38.6,"REF":0.0,"LD":10.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.0}},{"year":"2001","seat_name":"Croydon Central","region":"London","winner":"LAB","shares":{"LAB":47.2,"CON":38.5,"REF":0.0,"LD":11.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.1}},{"year":"2005","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":40.6,"CON":40.8,"REF":0.0,"LD":13.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.5}},{"year":"2010","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":33.6,"CON":39.4,"REF":0.0,"LD":13.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":13.8}},{"year":"2015","seat_name":"Croydon Central","region":"London","winner":"CON","shares":{"LAB":42.7,"CON":43.0,"REF":0.0,"LD":2.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":12.2}},{"year":"2017","seat_name":"Croydon Central","region":"London","winner":"LAB","shares":{"LAB":52.3,"CON":42.4,"REF":0.0,"LD":1.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.4}},{"year":"2019","seat_name":"Croydon Central","region":"London","winner":"LAB","shares":{"LAB":50.2,"CON":39.2,"REF":0.0,"LD":6.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.1}},{"year":"2024","seat_name":"Croydon East","region":"London","winner":"LAB","shares":{"LAB":42.4,"CON":26.8,"REF":13.4,"LD":8.1,"GRN":9.4,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001186",
+  "slug": "croydon-east",
+  "name": "Croydon East",
+  "region": "London",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 42.4,
+    "CON": 26.8,
+    "REF": 13.4,
+    "LD": 8.1,
+    "GRN": 9.4,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.3,
+        "CON": 24.7,
+        "REF": 20.0,
+        "LD": 5.5,
+        "GRN": 12.7,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          33.1,
+          39.5
+        ],
+        "CON": [
+          21.5,
+          27.9
+        ],
+        "REF": [
+          16.8,
+          23.2
+        ],
+        "LD": [
+          2.3,
+          8.7
+        ],
+        "GRN": [
+          9.5,
+          15.9
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.1,
+        "CON": 24.6,
+        "REF": 19.7,
+        "LD": 6.3,
+        "GRN": 14.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          32.5,
+          37.7
+        ],
+        "CON": [
+          22.0,
+          27.2
+        ],
+        "REF": [
+          17.1,
+          22.3
+        ],
+        "LD": [
+          3.7,
+          8.9
+        ],
+        "GRN": [
+          11.7,
+          16.9
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.1,
+        "CON": 24.6,
+        "REF": 19.7,
+        "LD": 6.3,
+        "GRN": 14.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          32.9,
+          37.3
+        ],
+        "CON": [
+          22.4,
+          26.8
+        ],
+        "REF": [
+          17.5,
+          21.9
+        ],
+        "LD": [
+          4.1,
+          8.5
+        ],
+        "GRN": [
+          12.1,
+          16.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.5,
+        "CON": 24.6,
+        "REF": 19.8,
+        "LD": 6.0,
+        "GRN": 13.8,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          33.6,
+          37.8
+        ],
+        "CON": [
+          23.1,
+          26.2
+        ],
+        "REF": [
+          18.2,
+          21.5
+        ],
+        "LD": [
+          4.0,
+          7.8
+        ],
+        "GRN": [
+          11.2,
+          15.8
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Croydon East with 35.5% (range 33.6\u201337.8%), ahead of CON (24.6%) by 10.9 pts.",
+  "mp": {
+    "mp_id": 5119,
+    "mp_name": "Natasha Irons",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5119/Thumbnail",
+    "portrait_url": "/images/mps/5119.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5119/contact",
+    "constituency_id": 4001,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Croydon North East",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 37.8,
+        "CON": 46.8,
+        "REF": 0.0,
+        "LD": 15.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Croydon North East",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 42.2,
+        "CON": 43.6,
+        "REF": 0.0,
+        "LD": 14.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Croydon North East",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 40.0,
+        "CON": 49.7,
+        "REF": 0.0,
+        "LD": 10.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 38.0,
+        "CON": 40.5,
+        "REF": 0.0,
+        "LD": 21.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 41.7,
+        "CON": 42.1,
+        "REF": 0.0,
+        "LD": 16.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 36.7,
+        "CON": 52.5,
+        "REF": 0.0,
+        "LD": 10.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.7
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.3,
+        "CON": 53.8,
+        "REF": 0.0,
+        "LD": 22.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.3,
+        "CON": 56.6,
+        "REF": 0.0,
+        "LD": 19.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 31.3,
+        "CON": 55.4,
+        "REF": 0.0,
+        "LD": 13.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 45.6,
+        "CON": 38.6,
+        "REF": 0.0,
+        "LD": 10.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.0
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 47.2,
+        "CON": 38.5,
+        "REF": 0.0,
+        "LD": 11.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.1
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 40.6,
+        "CON": 40.8,
+        "REF": 0.0,
+        "LD": 13.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.5
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.6,
+        "CON": 39.4,
+        "REF": 0.0,
+        "LD": 13.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 13.8
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 42.7,
+        "CON": 43.0,
+        "REF": 0.0,
+        "LD": 2.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 12.2
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.3,
+        "CON": 42.4,
+        "REF": 0.0,
+        "LD": 1.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Croydon Central",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.2,
+        "CON": 39.2,
+        "REF": 0.0,
+        "LD": 6.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.1
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Croydon East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.4,
+        "CON": 26.8,
+        "REF": 13.4,
+        "LD": 8.1,
+        "GRN": 9.4,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "croydon-east",
+    "ons_code": "E14001186",
+    "ward_count": 9,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Croydon",
+        "ons_code": "E09000008"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

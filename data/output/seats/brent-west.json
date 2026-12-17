@@ -1,1 +1,463 @@
-{"id":"E14001123","slug":"brent-west","name":"Brent West","region":"London","winner_2024":"LAB","baseline_2024":{"LAB":41.7,"CON":32.5,"REF":5.0,"LD":7.3,"GRN":6.8,"SNP":0.0,"PC":0.0,"OTH":6.7},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":36.8,"CON":31.3,"REF":12.1,"LD":4.8,"GRN":10.4,"SNP":0.3,"PC":0.5,"OTH":3.9},"ranges":{"LAB":[33.6,40.0],"CON":[28.1,34.5],"REF":[8.9,15.3],"LD":[1.6,8.0],"GRN":[7.2,13.6],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.7,7.1]}},"RPS":{"winner":"LAB","shares":{"LAB":37.8,"CON":32.7,"REF":8.0,"LD":6.2,"GRN":11.3,"SNP":0.0,"PC":0.0,"OTH":4.0},"ranges":{"LAB":[35.2,40.4],"CON":[30.1,35.3],"REF":[5.4,10.6],"LD":[3.6,8.8],"GRN":[8.7,13.9],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[1.4,6.6]}},"DEM":{"winner":"LAB","shares":{"LAB":37.8,"CON":32.7,"REF":8.0,"LD":6.2,"GRN":11.3,"SNP":0.0,"PC":0.0,"OTH":4.0},"ranges":{"LAB":[35.6,40.0],"CON":[30.5,34.9],"REF":[5.8,10.2],"LD":[4.0,8.4],"GRN":[9.1,13.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[1.8,6.2]}},"COMBO":{"winner":"LAB","shares":{"LAB":37.5,"CON":32.2,"REF":9.4,"LD":5.7,"GRN":11.0,"SNP":0.1,"PC":0.2,"OTH":4.0},"ranges":{"LAB":[35.3,39.3],"CON":[29.8,34.2],"REF":[6.5,13.6],"LD":[3.3,7.7],"GRN":[8.9,12.8],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[2.4,5.5]}}},"commentary":"LAB HOLD: Projected to retain Brent West with 37.5% (range 35.3–39.3%), ahead of CON (32.2%) by 5.3 pts.","mp":{"mp_id":146,"mp_name":"Barry Gardiner","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"1997-05-01","remote_portrait_url":"https://members-api.parliament.uk/api/Members/146/Thumbnail","portrait_url":"/images/mps/146.jpg","parliament_url":"https://members.parliament.uk/member/146/contact","constituency_id":3938,"official_roles":[]},"timeline":[{"year":"1974-Feb","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":49.3,"CON":31.5,"REF":0.0,"LD":19.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":54.0,"CON":30.5,"REF":0.0,"LD":11.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.9}},{"year":"1979","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":53.3,"CON":36.7,"REF":0.0,"LD":7.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.6}},{"year":"1983","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":47.0,"CON":34.6,"REF":0.0,"LD":16.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.5}},{"year":"1987","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":42.6,"CON":38.4,"REF":0.0,"LD":14.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.4}},{"year":"1992","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":52.8,"CON":36.6,"REF":0.0,"LD":8.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.8}},{"year":"1997","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":67.3,"CON":22.3,"REF":0.0,"LD":7.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.6}},{"year":"2001","seat_name":"Brent East","region":"London","winner":"LAB","shares":{"LAB":63.2,"CON":18.2,"REF":0.0,"LD":10.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":8.0}},{"year":"2005","seat_name":"Brent East","region":"London","winner":"LD","shares":{"LAB":38.8,"CON":10.3,"REF":0.0,"LD":47.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.4}},{"year":"2010","seat_name":"Brent Central","region":"London","winner":"LD","shares":{"LAB":41.2,"CON":11.2,"REF":0.0,"LD":44.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.4}},{"year":"2015","seat_name":"Brent Central","region":"London","winner":"LAB","shares":{"LAB":62.1,"CON":20.3,"REF":0.0,"LD":8.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.2}},{"year":"2017","seat_name":"Brent Central","region":"London","winner":"LAB","shares":{"LAB":73.1,"CON":19.5,"REF":0.0,"LD":4.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.6}},{"year":"2019","seat_name":"Brent Central","region":"London","winner":"LAB","shares":{"LAB":64.7,"CON":22.2,"REF":0.0,"LD":9.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.3}},{"year":"2024","seat_name":"Brent West","region":"London","winner":"LAB","shares":{"LAB":41.7,"CON":32.5,"REF":5.0,"LD":7.3,"GRN":6.8,"SNP":0.0,"PC":0.0,"OTH":6.7}}]}
+{
+  "id": "E14001123",
+  "slug": "brent-west",
+  "name": "Brent West",
+  "region": "London",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 41.7,
+    "CON": 32.5,
+    "REF": 5.0,
+    "LD": 7.3,
+    "GRN": 6.8,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 6.7
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.8,
+        "CON": 31.3,
+        "REF": 12.1,
+        "LD": 4.8,
+        "GRN": 10.4,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 3.9
+      },
+      "ranges": {
+        "LAB": [
+          33.6,
+          40.0
+        ],
+        "CON": [
+          28.1,
+          34.5
+        ],
+        "REF": [
+          8.9,
+          15.3
+        ],
+        "LD": [
+          1.6,
+          8.0
+        ],
+        "GRN": [
+          7.2,
+          13.6
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.7,
+          7.1
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 37.8,
+        "CON": 32.7,
+        "REF": 8.0,
+        "LD": 6.2,
+        "GRN": 11.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.0
+      },
+      "ranges": {
+        "LAB": [
+          35.2,
+          40.4
+        ],
+        "CON": [
+          30.1,
+          35.3
+        ],
+        "REF": [
+          5.4,
+          10.6
+        ],
+        "LD": [
+          3.6,
+          8.8
+        ],
+        "GRN": [
+          8.7,
+          13.9
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          1.4,
+          6.6
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 37.8,
+        "CON": 32.7,
+        "REF": 8.0,
+        "LD": 6.2,
+        "GRN": 11.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.0
+      },
+      "ranges": {
+        "LAB": [
+          35.6,
+          40.0
+        ],
+        "CON": [
+          30.5,
+          34.9
+        ],
+        "REF": [
+          5.8,
+          10.2
+        ],
+        "LD": [
+          4.0,
+          8.4
+        ],
+        "GRN": [
+          9.1,
+          13.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          1.8,
+          6.2
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 37.5,
+        "CON": 32.2,
+        "REF": 9.4,
+        "LD": 5.7,
+        "GRN": 11.0,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 4.0
+      },
+      "ranges": {
+        "LAB": [
+          35.3,
+          39.3
+        ],
+        "CON": [
+          29.8,
+          34.2
+        ],
+        "REF": [
+          6.5,
+          13.6
+        ],
+        "LD": [
+          3.3,
+          7.7
+        ],
+        "GRN": [
+          8.9,
+          12.8
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          2.4,
+          5.5
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Brent West with 37.5% (range 35.3\u201339.3%), ahead of CON (32.2%) by 5.3 pts.",
+  "mp": {
+    "mp_id": 146,
+    "mp_name": "Barry Gardiner",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "1997-05-01",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/146/Thumbnail",
+    "portrait_url": "/images/mps/146.jpg",
+    "parliament_url": "https://members.parliament.uk/member/146/contact",
+    "constituency_id": 3938,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1974-Feb",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.3,
+        "CON": 31.5,
+        "REF": 0.0,
+        "LD": 19.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.0,
+        "CON": 30.5,
+        "REF": 0.0,
+        "LD": 11.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.9
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 53.3,
+        "CON": 36.7,
+        "REF": 0.0,
+        "LD": 7.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.6
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 47.0,
+        "CON": 34.6,
+        "REF": 0.0,
+        "LD": 16.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.5
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.6,
+        "CON": 38.4,
+        "REF": 0.0,
+        "LD": 14.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.4
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.8,
+        "CON": 36.6,
+        "REF": 0.0,
+        "LD": 8.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.8
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 67.3,
+        "CON": 22.3,
+        "REF": 0.0,
+        "LD": 7.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.6
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 63.2,
+        "CON": 18.2,
+        "REF": 0.0,
+        "LD": 10.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 8.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Brent East",
+      "region": "London",
+      "winner": "LD",
+      "shares": {
+        "LAB": 38.8,
+        "CON": 10.3,
+        "REF": 0.0,
+        "LD": 47.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Brent Central",
+      "region": "London",
+      "winner": "LD",
+      "shares": {
+        "LAB": 41.2,
+        "CON": 11.2,
+        "REF": 0.0,
+        "LD": 44.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Brent Central",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 62.1,
+        "CON": 20.3,
+        "REF": 0.0,
+        "LD": 8.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.2
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Brent Central",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 73.1,
+        "CON": 19.5,
+        "REF": 0.0,
+        "LD": 4.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.6
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Brent Central",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 64.7,
+        "CON": 22.2,
+        "REF": 0.0,
+        "LD": 9.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.3
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Brent West",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 41.7,
+        "CON": 32.5,
+        "REF": 5.0,
+        "LD": 7.3,
+        "GRN": 6.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.7
+      }
+    }
+  ],
+  "context": {
+    "slug": "brent-west",
+    "ons_code": "E14001123",
+    "ward_count": 10,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Brent",
+        "ons_code": "E09000005"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

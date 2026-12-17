@@ -1,1 +1,513 @@
-{"id":"E14001075","slug":"barnsley-south","name":"Barnsley South","region":"Yorkshire and The Humber","winner_2024":"LAB","baseline_2024":{"LAB":46.7,"CON":9.3,"REF":33.2,"LD":3.3,"GRN":4.3,"SNP":0.0,"PC":0.0,"OTH":3.1},"is_tossup":true,"models":{"UNS":{"winner":"LAB","shares":{"LAB":41.9,"CON":7.7,"REF":40.7,"LD":0.8,"GRN":8.0,"SNP":0.3,"PC":0.5,"OTH":0.2},"ranges":{"LAB":[38.7,45.1],"CON":[4.5,10.9],"REF":[37.5,43.9],"LD":[0.0,4.0],"GRN":[4.8,11.2],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.7]}},"RPS":{"winner":"REF","shares":{"LAB":36.2,"CON":8.0,"REF":45.6,"LD":2.4,"GRN":6.2,"SNP":0.0,"PC":0.0,"OTH":1.6},"ranges":{"LAB":[33.6,38.8],"CON":[5.4,10.6],"REF":[43.0,48.2],"LD":[0.0,5.0],"GRN":[3.6,8.8],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,4.2]}},"DEM":{"winner":"REF","shares":{"LAB":36.2,"CON":8.0,"REF":45.6,"LD":2.4,"GRN":6.2,"SNP":0.0,"PC":0.0,"OTH":1.6},"ranges":{"LAB":[34.0,38.4],"CON":[5.8,10.2],"REF":[43.4,47.8],"LD":[0.2,4.6],"GRN":[4.0,8.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,3.8]}},"COMBO":{"winner":"REF","shares":{"LAB":38.1,"CON":7.9,"REF":44.0,"LD":1.9,"GRN":6.8,"SNP":0.1,"PC":0.2,"OTH":1.1},"ranges":{"LAB":[34.7,43.4],"CON":[6.2,9.5],"REF":[39.2,47.1],"LD":[0.0,3.9],"GRN":[4.7,9.5],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,3.1]}}},"commentary":"REF GAIN from LAB: Projected to win Barnsley South with 44.0% (range 39.2–47.1%) vs LAB on 38.1%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).","mp":{"mp_id":4607,"mp_name":"Stephanie Peacock","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2017-06-08","remote_portrait_url":"https://members-api.parliament.uk/api/Members/4607/Thumbnail","portrait_url":"/images/mps/4607.jpg","parliament_url":"https://members.parliament.uk/member/4607/contact","constituency_id":3890,"official_roles":["Parliamentary Under-Secretary of State (Department for Digital, Culture, Media and Sport)"]},"timeline":[{"year":"1964","seat_name":"Barnsley","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":66.8,"CON":16.9,"REF":0.0,"LD":16.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Barnsley","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":75.7,"CON":24.3,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Barnsley","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":64.8,"CON":20.0,"REF":0.0,"LD":15.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Barnsley","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":71.8,"CON":28.2,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Barnsley","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":65.3,"CON":18.0,"REF":0.0,"LD":16.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Barnsley","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":64.0,"CON":24.1,"REF":0.0,"LD":10.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.7}},{"year":"1983","seat_name":"Barnsley Central","region":"Yorkshire & The Humber","winner":"LAB","shares":{"LAB":59.8,"CON":21.0,"REF":0.0,"LD":19.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Barnsley Central","region":"Yorkshire & The Humber","winner":"LAB","shares":{"LAB":66.8,"CON":18.1,"REF":0.0,"LD":15.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Barnsley Central","region":"Yorkshire & The Humber","winner":"LAB","shares":{"LAB":69.3,"CON":19.7,"REF":0.0,"LD":11.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1997","seat_name":"Barnsley Central","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":77.0,"CON":9.8,"REF":0.0,"LD":9.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.6}},{"year":"2001","seat_name":"Barnsley Central","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":69.6,"CON":13.1,"REF":0.0,"LD":14.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.6}},{"year":"2005","seat_name":"Barnsley Central","region":"Yorkshire and the Humber","winner":"LAB","shares":{"LAB":61.1,"CON":13.3,"REF":0.0,"LD":16.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.0}},{"year":"2010","seat_name":"Barnsley Central","region":"Yorkshire and The Humber","winner":"LAB","shares":{"LAB":47.3,"CON":17.3,"REF":0.0,"LD":17.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":18.2}},{"year":"2015","seat_name":"Barnsley Central","region":"Yorkshire and The Humber","winner":"LAB","shares":{"LAB":55.7,"CON":15.0,"REF":0.0,"LD":2.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":27.2}},{"year":"2017","seat_name":"Barnsley Central","region":"Yorkshire and The Humber","winner":"LAB","shares":{"LAB":63.9,"CON":24.1,"REF":0.0,"LD":1.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":10.5}},{"year":"2019","seat_name":"Barnsley Central","region":"Yorkshire and The Humber","winner":"LAB","shares":{"LAB":40.1,"CON":21.4,"REF":0.0,"LD":3.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":35.3}},{"year":"2024","seat_name":"Barnsley South","region":"Yorkshire and The Humber","winner":"LAB","shares":{"LAB":46.7,"CON":9.3,"REF":33.2,"LD":3.3,"GRN":4.3,"SNP":0.0,"PC":0.0,"OTH":3.1}}]}
+{
+  "id": "E14001075",
+  "slug": "barnsley-south",
+  "name": "Barnsley South",
+  "region": "Yorkshire and The Humber",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 46.7,
+    "CON": 9.3,
+    "REF": 33.2,
+    "LD": 3.3,
+    "GRN": 4.3,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 3.1
+  },
+  "is_tossup": true,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 41.9,
+        "CON": 7.7,
+        "REF": 40.7,
+        "LD": 0.8,
+        "GRN": 8.0,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.2
+      },
+      "ranges": {
+        "LAB": [
+          38.7,
+          45.1
+        ],
+        "CON": [
+          4.5,
+          10.9
+        ],
+        "REF": [
+          37.5,
+          43.9
+        ],
+        "LD": [
+          0.0,
+          4.0
+        ],
+        "GRN": [
+          4.8,
+          11.2
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.7
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 36.2,
+        "CON": 8.0,
+        "REF": 45.6,
+        "LD": 2.4,
+        "GRN": 6.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.6
+      },
+      "ranges": {
+        "LAB": [
+          33.6,
+          38.8
+        ],
+        "CON": [
+          5.4,
+          10.6
+        ],
+        "REF": [
+          43.0,
+          48.2
+        ],
+        "LD": [
+          0.0,
+          5.0
+        ],
+        "GRN": [
+          3.6,
+          8.8
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          4.2
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 36.2,
+        "CON": 8.0,
+        "REF": 45.6,
+        "LD": 2.4,
+        "GRN": 6.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.6
+      },
+      "ranges": {
+        "LAB": [
+          34.0,
+          38.4
+        ],
+        "CON": [
+          5.8,
+          10.2
+        ],
+        "REF": [
+          43.4,
+          47.8
+        ],
+        "LD": [
+          0.2,
+          4.6
+        ],
+        "GRN": [
+          4.0,
+          8.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          3.8
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 38.1,
+        "CON": 7.9,
+        "REF": 44.0,
+        "LD": 1.9,
+        "GRN": 6.8,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 1.1
+      },
+      "ranges": {
+        "LAB": [
+          34.7,
+          43.4
+        ],
+        "CON": [
+          6.2,
+          9.5
+        ],
+        "REF": [
+          39.2,
+          47.1
+        ],
+        "LD": [
+          0.0,
+          3.9
+        ],
+        "GRN": [
+          4.7,
+          9.5
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          3.1
+        ]
+      }
+    }
+  },
+  "commentary": "REF GAIN from LAB: Projected to win Barnsley South with 44.0% (range 39.2\u201347.1%) vs LAB on 38.1%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).",
+  "mp": {
+    "mp_id": 4607,
+    "mp_name": "Stephanie Peacock",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2017-06-08",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/4607/Thumbnail",
+    "portrait_url": "/images/mps/4607.jpg",
+    "parliament_url": "https://members.parliament.uk/member/4607/contact",
+    "constituency_id": 3890,
+    "official_roles": [
+      "Parliamentary Under-Secretary of State (Department for Digital, Culture, Media and Sport)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Barnsley",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 66.8,
+        "CON": 16.9,
+        "REF": 0.0,
+        "LD": 16.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Barnsley",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 75.7,
+        "CON": 24.3,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Barnsley",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 64.8,
+        "CON": 20.0,
+        "REF": 0.0,
+        "LD": 15.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Barnsley",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 71.8,
+        "CON": 28.2,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Barnsley",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 65.3,
+        "CON": 18.0,
+        "REF": 0.0,
+        "LD": 16.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Barnsley",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 64.0,
+        "CON": 24.1,
+        "REF": 0.0,
+        "LD": 10.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.7
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire & The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 59.8,
+        "CON": 21.0,
+        "REF": 0.0,
+        "LD": 19.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire & The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 66.8,
+        "CON": 18.1,
+        "REF": 0.0,
+        "LD": 15.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire & The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 69.3,
+        "CON": 19.7,
+        "REF": 0.0,
+        "LD": 11.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 77.0,
+        "CON": 9.8,
+        "REF": 0.0,
+        "LD": 9.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.6
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 69.6,
+        "CON": 13.1,
+        "REF": 0.0,
+        "LD": 14.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.6
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire and the Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 61.1,
+        "CON": 13.3,
+        "REF": 0.0,
+        "LD": 16.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.0
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire and The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 47.3,
+        "CON": 17.3,
+        "REF": 0.0,
+        "LD": 17.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 18.2
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire and The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 55.7,
+        "CON": 15.0,
+        "REF": 0.0,
+        "LD": 2.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 27.2
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire and The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 63.9,
+        "CON": 24.1,
+        "REF": 0.0,
+        "LD": 1.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 10.5
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Barnsley Central",
+      "region": "Yorkshire and The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.1,
+        "CON": 21.4,
+        "REF": 0.0,
+        "LD": 3.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 35.3
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Barnsley South",
+      "region": "Yorkshire and The Humber",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.7,
+        "CON": 9.3,
+        "REF": 33.2,
+        "LD": 3.3,
+        "GRN": 4.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.1
+      }
+    }
+  ],
+  "context": {
+    "slug": "barnsley-south",
+    "ons_code": "E14001075",
+    "ward_count": 9,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Barnsley",
+        "ons_code": "E08000016"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

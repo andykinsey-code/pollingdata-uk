@@ -1,1 +1,415 @@
-{"id":"W07000112","slug":"ynys-môn","name":"Ynys Môn","region":"Wales","winner_2024":"PC","baseline_2024":{"LAB":23.4,"CON":30.5,"REF":9.9,"LD":1.4,"GRN":1.9,"SNP":0.0,"PC":32.5,"OTH":0.6},"is_tossup":false,"models":{"UNS":{"winner":"PC","shares":{"LAB":17.5,"CON":28.2,"REF":16.4,"LD":0.0,"GRN":5.2,"SNP":0.3,"PC":32.3,"OTH":0.0},"ranges":{"LAB":[14.3,20.7],"CON":[25.0,31.4],"REF":[13.2,19.6],"LD":[0.0,0.5],"GRN":[2.0,8.4],"SNP":[0.0,0.8],"PC":[29.1,35.5],"OTH":[0.0,0.5]}},"RPS":{"winner":"PC","shares":{"LAB":16.0,"CON":23.1,"REF":12.0,"LD":0.9,"GRN":2.3,"SNP":0.0,"PC":45.5,"OTH":0.3},"ranges":{"LAB":[13.4,18.6],"CON":[20.5,25.7],"REF":[9.4,14.6],"LD":[0.0,3.5],"GRN":[0.0,4.9],"SNP":[0.0,0.5],"PC":[42.9,48.1],"OTH":[0.0,0.8]}},"DEM":{"winner":"PC","shares":{"LAB":16.0,"CON":23.1,"REF":12.0,"LD":0.9,"GRN":2.3,"SNP":0.0,"PC":45.5,"OTH":0.3},"ranges":{"LAB":[13.8,18.2],"CON":[20.9,25.3],"REF":[9.8,14.2],"LD":[0.0,3.1],"GRN":[0.1,4.5],"SNP":[0.0,0.5],"PC":[43.3,47.7],"OTH":[0.0,0.8]}},"COMBO":{"winner":"PC","shares":{"LAB":16.5,"CON":24.8,"REF":13.5,"LD":0.6,"GRN":3.3,"SNP":0.1,"PC":41.1,"OTH":0.2},"ranges":{"LAB":[14.5,19.0],"CON":[21.6,29.7],"REF":[10.5,17.9],"LD":[0.0,2.4],"GRN":[0.8,6.7],"SNP":[0.0,1.8],"PC":[30.8,47.0],"OTH":[0.0,1.8]}}},"commentary":"PC HOLD: Projected to retain Ynys Môn with 41.1% (range 30.8–47.0%), ahead of CON (24.8%) by 16.3 pts.","mp":{"mp_id":5085,"mp_name":"Llinos Medi","mp_party":"Plaid Cymru","mp_party_abbr":"PC","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5085/Thumbnail","portrait_url":"/images/mps/5085.jpg","parliament_url":"https://members.parliament.uk/member/5085/contact","constituency_id":4527,"official_roles":[]},"timeline":[{"year":"1983","seat_name":"Ynys Mon","region":"Wales","winner":"CON","shares":{"LAB":16.9,"CON":37.5,"REF":0.0,"LD":12.3,"GRN":0.0,"SNP":0.0,"PC":33.3,"OTH":0.0}},{"year":"1987","seat_name":"Ynys Mon","region":"Wales","winner":"PC","shares":{"LAB":16.9,"CON":33.2,"REF":0.0,"LD":6.7,"GRN":0.0,"SNP":0.0,"PC":43.2,"OTH":0.0}},{"year":"1992","seat_name":"Ynys Mon","region":"Wales","winner":"PC","shares":{"LAB":23.5,"CON":34.6,"REF":0.0,"LD":4.4,"GRN":0.0,"SNP":0.0,"PC":37.1,"OTH":0.4}},{"year":"1997","seat_name":"Ynys-Mon","region":"Wales","winner":"PC","shares":{"LAB":33.2,"CON":21.5,"REF":0.0,"LD":3.8,"GRN":0.0,"SNP":0.0,"PC":39.5,"OTH":2.0}},{"year":"2001","seat_name":"Ynys-Mon","region":"Wales","winner":"LAB","shares":{"LAB":35.0,"CON":22.5,"REF":0.0,"LD":8.1,"GRN":0.0,"SNP":0.0,"PC":32.6,"OTH":1.7}},{"year":"2005","seat_name":"Ynys Môn","region":"Wales","winner":"LAB","shares":{"LAB":34.6,"CON":11.0,"REF":0.0,"LD":6.8,"GRN":0.0,"SNP":0.0,"PC":31.1,"OTH":16.4}},{"year":"2010","seat_name":"Ynys Mon","region":"Wales","winner":"LAB","shares":{"LAB":33.4,"CON":22.5,"REF":0.0,"LD":7.5,"GRN":0.0,"SNP":0.0,"PC":26.2,"OTH":10.4}},{"year":"2015","seat_name":"Ynys Mon","region":"Wales","winner":"LAB","shares":{"LAB":31.1,"CON":21.2,"REF":0.0,"LD":2.2,"GRN":0.0,"SNP":0.0,"PC":30.5,"OTH":15.1}},{"year":"2017","seat_name":"Ynys Mon","region":"Wales","winner":"LAB","shares":{"LAB":41.9,"CON":27.8,"REF":0.0,"LD":1.3,"GRN":0.0,"SNP":0.0,"PC":27.4,"OTH":1.7}},{"year":"2019","seat_name":"Ynys Mon","region":"Wales","winner":"CON","shares":{"LAB":30.1,"CON":35.5,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":28.5,"OTH":6.0}},{"year":"2024","seat_name":"Ynys Môn","region":"Wales","winner":"PC","shares":{"LAB":23.4,"CON":30.5,"REF":9.9,"LD":1.4,"GRN":1.9,"SNP":0.0,"PC":32.5,"OTH":0.6}}]}
+{
+  "id": "W07000112",
+  "slug": "ynys-m\u00f4n",
+  "name": "Ynys M\u00f4n",
+  "region": "Wales",
+  "winner_2024": "PC",
+  "baseline_2024": {
+    "LAB": 23.4,
+    "CON": 30.5,
+    "REF": 9.9,
+    "LD": 1.4,
+    "GRN": 1.9,
+    "SNP": 0.0,
+    "PC": 32.5,
+    "OTH": 0.6
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "PC",
+      "shares": {
+        "LAB": 17.5,
+        "CON": 28.2,
+        "REF": 16.4,
+        "LD": 0.0,
+        "GRN": 5.2,
+        "SNP": 0.3,
+        "PC": 32.3,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          14.3,
+          20.7
+        ],
+        "CON": [
+          25.0,
+          31.4
+        ],
+        "REF": [
+          13.2,
+          19.6
+        ],
+        "LD": [
+          0.0,
+          0.5
+        ],
+        "GRN": [
+          2.0,
+          8.4
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          29.1,
+          35.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "PC",
+      "shares": {
+        "LAB": 16.0,
+        "CON": 23.1,
+        "REF": 12.0,
+        "LD": 0.9,
+        "GRN": 2.3,
+        "SNP": 0.0,
+        "PC": 45.5,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          13.4,
+          18.6
+        ],
+        "CON": [
+          20.5,
+          25.7
+        ],
+        "REF": [
+          9.4,
+          14.6
+        ],
+        "LD": [
+          0.0,
+          3.5
+        ],
+        "GRN": [
+          0.0,
+          4.9
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          42.9,
+          48.1
+        ],
+        "OTH": [
+          0.0,
+          0.8
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "PC",
+      "shares": {
+        "LAB": 16.0,
+        "CON": 23.1,
+        "REF": 12.0,
+        "LD": 0.9,
+        "GRN": 2.3,
+        "SNP": 0.0,
+        "PC": 45.5,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          13.8,
+          18.2
+        ],
+        "CON": [
+          20.9,
+          25.3
+        ],
+        "REF": [
+          9.8,
+          14.2
+        ],
+        "LD": [
+          0.0,
+          3.1
+        ],
+        "GRN": [
+          0.1,
+          4.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          43.3,
+          47.7
+        ],
+        "OTH": [
+          0.0,
+          0.8
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "PC",
+      "shares": {
+        "LAB": 16.5,
+        "CON": 24.8,
+        "REF": 13.5,
+        "LD": 0.6,
+        "GRN": 3.3,
+        "SNP": 0.1,
+        "PC": 41.1,
+        "OTH": 0.2
+      },
+      "ranges": {
+        "LAB": [
+          14.5,
+          19.0
+        ],
+        "CON": [
+          21.6,
+          29.7
+        ],
+        "REF": [
+          10.5,
+          17.9
+        ],
+        "LD": [
+          0.0,
+          2.4
+        ],
+        "GRN": [
+          0.8,
+          6.7
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          30.8,
+          47.0
+        ],
+        "OTH": [
+          0.0,
+          1.8
+        ]
+      }
+    }
+  },
+  "commentary": "PC HOLD: Projected to retain Ynys M\u00f4n with 41.1% (range 30.8\u201347.0%), ahead of CON (24.8%) by 16.3 pts.",
+  "mp": {
+    "mp_id": 5085,
+    "mp_name": "Llinos Medi",
+    "mp_party": "Plaid Cymru",
+    "mp_party_abbr": "PC",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5085/Thumbnail",
+    "portrait_url": "/images/mps/5085.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5085/contact",
+    "constituency_id": 4527,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1983",
+      "seat_name": "Ynys Mon",
+      "region": "Wales",
+      "winner": "CON",
+      "shares": {
+        "LAB": 16.9,
+        "CON": 37.5,
+        "REF": 0.0,
+        "LD": 12.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 33.3,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Ynys Mon",
+      "region": "Wales",
+      "winner": "PC",
+      "shares": {
+        "LAB": 16.9,
+        "CON": 33.2,
+        "REF": 0.0,
+        "LD": 6.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 43.2,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Ynys Mon",
+      "region": "Wales",
+      "winner": "PC",
+      "shares": {
+        "LAB": 23.5,
+        "CON": 34.6,
+        "REF": 0.0,
+        "LD": 4.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 37.1,
+        "OTH": 0.4
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Ynys-Mon",
+      "region": "Wales",
+      "winner": "PC",
+      "shares": {
+        "LAB": 33.2,
+        "CON": 21.5,
+        "REF": 0.0,
+        "LD": 3.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 39.5,
+        "OTH": 2.0
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Ynys-Mon",
+      "region": "Wales",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.0,
+        "CON": 22.5,
+        "REF": 0.0,
+        "LD": 8.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 32.6,
+        "OTH": 1.7
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Ynys M\u00f4n",
+      "region": "Wales",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 34.6,
+        "CON": 11.0,
+        "REF": 0.0,
+        "LD": 6.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 31.1,
+        "OTH": 16.4
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Ynys Mon",
+      "region": "Wales",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 33.4,
+        "CON": 22.5,
+        "REF": 0.0,
+        "LD": 7.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 26.2,
+        "OTH": 10.4
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Ynys Mon",
+      "region": "Wales",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 31.1,
+        "CON": 21.2,
+        "REF": 0.0,
+        "LD": 2.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 30.5,
+        "OTH": 15.1
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Ynys Mon",
+      "region": "Wales",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 41.9,
+        "CON": 27.8,
+        "REF": 0.0,
+        "LD": 1.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 27.4,
+        "OTH": 1.7
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Ynys Mon",
+      "region": "Wales",
+      "winner": "CON",
+      "shares": {
+        "LAB": 30.1,
+        "CON": 35.5,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 28.5,
+        "OTH": 6.0
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Ynys M\u00f4n",
+      "region": "Wales",
+      "winner": "PC",
+      "shares": {
+        "LAB": 23.4,
+        "CON": 30.5,
+        "REF": 9.9,
+        "LD": 1.4,
+        "GRN": 1.9,
+        "SNP": 0.0,
+        "PC": 32.5,
+        "OTH": 0.6
+      }
+    }
+  ],
+  "context": {
+    "slug": "ynys-m\u00f4n",
+    "ons_code": "W07000112",
+    "ward_count": 14,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Isle of Anglesey",
+        "ons_code": "W06000001"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "PC",
+  "is_byelection": false
+}

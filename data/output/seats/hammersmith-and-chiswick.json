@@ -1,1 +1,517 @@
-{"id":"E14001264","slug":"hammersmith-and-chiswick","name":"Hammersmith and Chiswick","region":"London","winner_2024":"LAB","baseline_2024":{"LAB":52.3,"CON":19.1,"REF":6.4,"LD":9.3,"GRN":9.7,"SNP":0.0,"PC":0.0,"OTH":3.2},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":47.5,"CON":17.6,"REF":13.5,"LD":6.8,"GRN":13.4,"SNP":0.3,"PC":0.5,"OTH":0.3},"ranges":{"LAB":[44.3,50.7],"CON":[14.4,20.8],"REF":[10.3,16.7],"LD":[3.6,10.0],"GRN":[10.2,16.6],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.8]}},"RPS":{"winner":"LAB","shares":{"LAB":46.1,"CON":18.6,"REF":9.9,"LD":7.7,"GRN":15.8,"SNP":0.0,"PC":0.0,"OTH":1.9},"ranges":{"LAB":[43.5,48.7],"CON":[16.0,21.2],"REF":[7.3,12.5],"LD":[5.1,10.3],"GRN":[13.2,18.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,4.5]}},"DEM":{"winner":"LAB","shares":{"LAB":46.1,"CON":18.6,"REF":9.9,"LD":7.7,"GRN":15.8,"SNP":0.0,"PC":0.0,"OTH":1.9},"ranges":{"LAB":[43.9,48.3],"CON":[16.4,20.8],"REF":[7.7,12.1],"LD":[5.5,9.9],"GRN":[13.6,18.0],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,4.1]}},"COMBO":{"winner":"LAB","shares":{"LAB":46.6,"CON":18.3,"REF":11.1,"LD":7.4,"GRN":15.0,"SNP":0.1,"PC":0.2,"OTH":1.4},"ranges":{"LAB":[44.6,49.0],"CON":[16.1,20.1],"REF":[8.4,15.0],"LD":[5.3,9.2],"GRN":[11.9,17.3],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,3.4]}}},"commentary":"LAB HOLD: Projected to retain Hammersmith and Chiswick with 46.6% (range 44.6–49.0%), ahead of CON (18.3%) by 28.3 pts.","mp":{"mp_id":1516,"mp_name":"Andy Slaughter","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2005-05-05","remote_portrait_url":"https://members-api.parliament.uk/api/Members/1516/Thumbnail","portrait_url":"/images/mps/1516.jpg","parliament_url":"https://members.parliament.uk/member/1516/contact","constituency_id":4079,"official_roles":["Solicitor General (Attorney General's Office)"]},"timeline":[{"year":"1964","seat_name":"Hammersmith North","region":"London","winner":"LAB","shares":{"LAB":62.9,"CON":37.1,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Hammersmith North","region":"London","winner":"LAB","shares":{"LAB":68.8,"CON":31.2,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Hammersmith North","region":"London","winner":"LAB","shares":{"LAB":62.7,"CON":37.3,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Hammersmith North","region":"London","winner":"LAB","shares":{"LAB":49.5,"CON":31.1,"REF":0.0,"LD":19.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Hammersmith North","region":"London","winner":"LAB","shares":{"LAB":53.4,"CON":29.4,"REF":0.0,"LD":15.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.9}},{"year":"1979","seat_name":"Hammersmith North","region":"London","winner":"LAB","shares":{"LAB":48.2,"CON":38.4,"REF":0.0,"LD":11.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.8}},{"year":"1983","seat_name":"Hammersmith","region":"London","winner":"LAB","shares":{"LAB":41.5,"CON":35.5,"REF":0.0,"LD":15.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":8.0}},{"year":"1987","seat_name":"Hammersmith","region":"London","winner":"LAB","shares":{"LAB":45.0,"CON":38.1,"REF":0.0,"LD":14.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.9}},{"year":"1992","seat_name":"Hammersmith","region":"London","winner":"LAB","shares":{"LAB":51.0,"CON":37.0,"REF":0.0,"LD":10.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.0}},{"year":"1997","seat_name":"Hammersmith & Fulham","region":"London","winner":"LAB","shares":{"LAB":46.8,"CON":39.6,"REF":0.0,"LD":8.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.8}},{"year":"2001","seat_name":"Hammersmith & Fulham","region":"London","winner":"LAB","shares":{"LAB":44.3,"CON":39.8,"REF":0.0,"LD":11.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.1}},{"year":"2005","seat_name":"Hammersmith & Fulham","region":"London","winner":"CON","shares":{"LAB":35.2,"CON":45.4,"REF":0.0,"LD":14.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.9}},{"year":"2010","seat_name":"Hammersmith","region":"London","winner":"LAB","shares":{"LAB":43.9,"CON":36.4,"REF":0.0,"LD":15.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.8}},{"year":"2015","seat_name":"Hammersmith","region":"London","winner":"LAB","shares":{"LAB":50.0,"CON":36.4,"REF":0.0,"LD":4.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":8.9}},{"year":"2017","seat_name":"Hammersmith","region":"London","winner":"LAB","shares":{"LAB":63.9,"CON":28.2,"REF":0.0,"LD":5.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.6}},{"year":"2019","seat_name":"Hammersmith","region":"London","winner":"LAB","shares":{"LAB":57.9,"CON":23.5,"REF":0.0,"LD":13.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.2}},{"year":"2024","seat_name":"Hammersmith and Chiswick","region":"London","winner":"LAB","shares":{"LAB":52.3,"CON":19.1,"REF":6.4,"LD":9.3,"GRN":9.7,"SNP":0.0,"PC":0.0,"OTH":3.2}}]}
+{
+  "id": "E14001264",
+  "slug": "hammersmith-and-chiswick",
+  "name": "Hammersmith and Chiswick",
+  "region": "London",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 52.3,
+    "CON": 19.1,
+    "REF": 6.4,
+    "LD": 9.3,
+    "GRN": 9.7,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 3.2
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 47.5,
+        "CON": 17.6,
+        "REF": 13.5,
+        "LD": 6.8,
+        "GRN": 13.4,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          44.3,
+          50.7
+        ],
+        "CON": [
+          14.4,
+          20.8
+        ],
+        "REF": [
+          10.3,
+          16.7
+        ],
+        "LD": [
+          3.6,
+          10.0
+        ],
+        "GRN": [
+          10.2,
+          16.6
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.8
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.1,
+        "CON": 18.6,
+        "REF": 9.9,
+        "LD": 7.7,
+        "GRN": 15.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.9
+      },
+      "ranges": {
+        "LAB": [
+          43.5,
+          48.7
+        ],
+        "CON": [
+          16.0,
+          21.2
+        ],
+        "REF": [
+          7.3,
+          12.5
+        ],
+        "LD": [
+          5.1,
+          10.3
+        ],
+        "GRN": [
+          13.2,
+          18.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          4.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.1,
+        "CON": 18.6,
+        "REF": 9.9,
+        "LD": 7.7,
+        "GRN": 15.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.9
+      },
+      "ranges": {
+        "LAB": [
+          43.9,
+          48.3
+        ],
+        "CON": [
+          16.4,
+          20.8
+        ],
+        "REF": [
+          7.7,
+          12.1
+        ],
+        "LD": [
+          5.5,
+          9.9
+        ],
+        "GRN": [
+          13.6,
+          18.0
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          4.1
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.6,
+        "CON": 18.3,
+        "REF": 11.1,
+        "LD": 7.4,
+        "GRN": 15.0,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 1.4
+      },
+      "ranges": {
+        "LAB": [
+          44.6,
+          49.0
+        ],
+        "CON": [
+          16.1,
+          20.1
+        ],
+        "REF": [
+          8.4,
+          15.0
+        ],
+        "LD": [
+          5.3,
+          9.2
+        ],
+        "GRN": [
+          11.9,
+          17.3
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          3.4
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Hammersmith and Chiswick with 46.6% (range 44.6\u201349.0%), ahead of CON (18.3%) by 28.3 pts.",
+  "mp": {
+    "mp_id": 1516,
+    "mp_name": "Andy Slaughter",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2005-05-05",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/1516/Thumbnail",
+    "portrait_url": "/images/mps/1516.jpg",
+    "parliament_url": "https://members.parliament.uk/member/1516/contact",
+    "constituency_id": 4079,
+    "official_roles": [
+      "Solicitor General (Attorney General's Office)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Hammersmith North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 62.9,
+        "CON": 37.1,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Hammersmith North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 68.8,
+        "CON": 31.2,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Hammersmith North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 62.7,
+        "CON": 37.3,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Hammersmith North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.5,
+        "CON": 31.1,
+        "REF": 0.0,
+        "LD": 19.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Hammersmith North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 53.4,
+        "CON": 29.4,
+        "REF": 0.0,
+        "LD": 15.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.9
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Hammersmith North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.2,
+        "CON": 38.4,
+        "REF": 0.0,
+        "LD": 11.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.8
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Hammersmith",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 41.5,
+        "CON": 35.5,
+        "REF": 0.0,
+        "LD": 15.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 8.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Hammersmith",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 45.0,
+        "CON": 38.1,
+        "REF": 0.0,
+        "LD": 14.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.9
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Hammersmith",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.0,
+        "CON": 37.0,
+        "REF": 0.0,
+        "LD": 10.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.0
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Hammersmith & Fulham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.8,
+        "CON": 39.6,
+        "REF": 0.0,
+        "LD": 8.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.8
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Hammersmith & Fulham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 44.3,
+        "CON": 39.8,
+        "REF": 0.0,
+        "LD": 11.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.1
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Hammersmith & Fulham",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.2,
+        "CON": 45.4,
+        "REF": 0.0,
+        "LD": 14.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.9
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Hammersmith",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 43.9,
+        "CON": 36.4,
+        "REF": 0.0,
+        "LD": 15.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.8
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Hammersmith",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.0,
+        "CON": 36.4,
+        "REF": 0.0,
+        "LD": 4.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 8.9
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Hammersmith",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 63.9,
+        "CON": 28.2,
+        "REF": 0.0,
+        "LD": 5.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.6
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Hammersmith",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 57.9,
+        "CON": 23.5,
+        "REF": 0.0,
+        "LD": 13.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.2
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Hammersmith and Chiswick",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.3,
+        "CON": 19.1,
+        "REF": 6.4,
+        "LD": 9.3,
+        "GRN": 9.7,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.2
+      }
+    }
+  ],
+  "context": {
+    "slug": "hammersmith-and-chiswick",
+    "ons_code": "E14001264",
+    "ward_count": 13,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Hounslow",
+        "ons_code": "E09000018"
+      },
+      {
+        "name": "Hammersmith and Fulham",
+        "ons_code": "E09000013"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

@@ -1,1 +1,319 @@
-{"id":"E14001545","slug":"thornbury-and-yate","name":"Thornbury and Yate","region":"South West","winner_2024":"LD","baseline_2024":{"LAB":9.5,"CON":33.4,"REF":14.1,"LD":39.0,"GRN":4.1,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":true,"models":{"UNS":{"winner":"LD","shares":{"LAB":3.9,"CON":31.2,"REF":20.7,"LD":35.9,"GRN":7.5,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[0.7,7.1],"CON":[28.0,34.4],"REF":[17.5,23.9],"LD":[32.7,39.1],"GRN":[4.3,10.7],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"CON","shares":{"LAB":8.2,"CON":32.0,"REF":21.6,"LD":31.7,"GRN":6.5,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[5.6,10.8],"CON":[29.4,34.6],"REF":[19.0,24.2],"LD":[29.1,34.3],"GRN":[3.9,9.1],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"CON","shares":{"LAB":8.2,"CON":32.0,"REF":21.6,"LD":31.7,"GRN":6.5,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[6.0,10.4],"CON":[29.8,34.2],"REF":[19.4,23.8],"LD":[29.5,33.9],"GRN":[4.3,8.7],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"LD","shares":{"LAB":6.8,"CON":31.7,"REF":21.3,"LD":33.1,"GRN":6.8,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[2.4,9.7],"CON":[29.7,33.5],"REF":[19.2,23.1],"LD":[30.2,37.4],"GRN":[5.0,9.0],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"LD HOLD: Projected to retain Thornbury and Yate with 33.1% (range 30.2–37.4%), ahead of CON (31.7%) by 1.4 pts. Battleground alert: models diverge (UNS: LD, RPS: CON, DEM: CON).","mp":{"mp_id":5140,"mp_name":"Claire Young","mp_party":"Liberal Democrat","mp_party_abbr":"LD","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5140/Thumbnail","portrait_url":"/images/mps/5140.jpg","parliament_url":"https://members.parliament.uk/member/5140/contact","constituency_id":4360,"official_roles":[]},"timeline":[{"year":"2010","seat_name":"Thornbury And Yate","region":"South West","winner":"LD","shares":{"LAB":7.0,"CON":37.2,"REF":0.0,"LD":51.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.9}},{"year":"2015","seat_name":"Thornbury And Yate","region":"South West","winner":"CON","shares":{"LAB":7.8,"CON":41.0,"REF":0.0,"LD":37.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":13.3}},{"year":"2017","seat_name":"Thornbury And Yate","region":"South West","winner":"CON","shares":{"LAB":12.1,"CON":55.3,"REF":0.0,"LD":31.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.2}},{"year":"2019","seat_name":"Thornbury And Yate","region":"South West","winner":"CON","shares":{"LAB":8.1,"CON":57.8,"REF":0.0,"LD":34.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2024","seat_name":"Thornbury and Yate","region":"South West","winner":"LD","shares":{"LAB":9.5,"CON":33.4,"REF":14.1,"LD":39.0,"GRN":4.1,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001545",
+  "slug": "thornbury-and-yate",
+  "name": "Thornbury and Yate",
+  "region": "South West",
+  "winner_2024": "LD",
+  "baseline_2024": {
+    "LAB": 9.5,
+    "CON": 33.4,
+    "REF": 14.1,
+    "LD": 39.0,
+    "GRN": 4.1,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": true,
+  "models": {
+    "UNS": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 3.9,
+        "CON": 31.2,
+        "REF": 20.7,
+        "LD": 35.9,
+        "GRN": 7.5,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          0.7,
+          7.1
+        ],
+        "CON": [
+          28.0,
+          34.4
+        ],
+        "REF": [
+          17.5,
+          23.9
+        ],
+        "LD": [
+          32.7,
+          39.1
+        ],
+        "GRN": [
+          4.3,
+          10.7
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 8.2,
+        "CON": 32.0,
+        "REF": 21.6,
+        "LD": 31.7,
+        "GRN": 6.5,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          5.6,
+          10.8
+        ],
+        "CON": [
+          29.4,
+          34.6
+        ],
+        "REF": [
+          19.0,
+          24.2
+        ],
+        "LD": [
+          29.1,
+          34.3
+        ],
+        "GRN": [
+          3.9,
+          9.1
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 8.2,
+        "CON": 32.0,
+        "REF": 21.6,
+        "LD": 31.7,
+        "GRN": 6.5,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          6.0,
+          10.4
+        ],
+        "CON": [
+          29.8,
+          34.2
+        ],
+        "REF": [
+          19.4,
+          23.8
+        ],
+        "LD": [
+          29.5,
+          33.9
+        ],
+        "GRN": [
+          4.3,
+          8.7
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LD",
+      "shares": {
+        "LAB": 6.8,
+        "CON": 31.7,
+        "REF": 21.3,
+        "LD": 33.1,
+        "GRN": 6.8,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          2.4,
+          9.7
+        ],
+        "CON": [
+          29.7,
+          33.5
+        ],
+        "REF": [
+          19.2,
+          23.1
+        ],
+        "LD": [
+          30.2,
+          37.4
+        ],
+        "GRN": [
+          5.0,
+          9.0
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "LD HOLD: Projected to retain Thornbury and Yate with 33.1% (range 30.2\u201337.4%), ahead of CON (31.7%) by 1.4 pts. Battleground alert: models diverge (UNS: LD, RPS: CON, DEM: CON).",
+  "mp": {
+    "mp_id": 5140,
+    "mp_name": "Claire Young",
+    "mp_party": "Liberal Democrat",
+    "mp_party_abbr": "LD",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5140/Thumbnail",
+    "portrait_url": "/images/mps/5140.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5140/contact",
+    "constituency_id": 4360,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "2010",
+      "seat_name": "Thornbury And Yate",
+      "region": "South West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 7.0,
+        "CON": 37.2,
+        "REF": 0.0,
+        "LD": 51.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.9
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Thornbury And Yate",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 7.8,
+        "CON": 41.0,
+        "REF": 0.0,
+        "LD": 37.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 13.3
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Thornbury And Yate",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.1,
+        "CON": 55.3,
+        "REF": 0.0,
+        "LD": 31.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.2
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Thornbury And Yate",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 8.1,
+        "CON": 57.8,
+        "REF": 0.0,
+        "LD": 34.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Thornbury and Yate",
+      "region": "South West",
+      "winner": "LD",
+      "shares": {
+        "LAB": 9.5,
+        "CON": 33.4,
+        "REF": 14.1,
+        "LD": 39.0,
+        "GRN": 4.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "thornbury-and-yate",
+    "ons_code": "E14001545",
+    "ward_count": 10,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "South Gloucestershire",
+        "ons_code": "E06000025"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LDM",
+  "is_byelection": false
+}

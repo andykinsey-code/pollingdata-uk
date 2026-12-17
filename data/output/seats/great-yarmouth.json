@@ -1,1 +1,511 @@
-{"id":"E14001256","slug":"great-yarmouth","name":"Great Yarmouth","region":"East of England","winner_2024":"REF","baseline_2024":{"LAB":31.8,"CON":24.6,"REF":35.3,"LD":2.7,"GRN":4.3,"SNP":0.0,"PC":0.0,"OTH":1.3},"is_tossup":false,"models":{"UNS":{"winner":"REF","shares":{"LAB":26.3,"CON":22.9,"REF":42.2,"LD":0.1,"GRN":7.8,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[23.1,29.5],"CON":[19.7,26.1],"REF":[39.0,45.4],"LD":[0.0,0.6],"GRN":[4.6,11.0],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"REF","shares":{"LAB":23.9,"CON":20.5,"REF":47.0,"LD":1.9,"GRN":5.9,"SNP":0.0,"PC":0.0,"OTH":0.7},"ranges":{"LAB":[21.3,26.5],"CON":[17.9,23.1],"REF":[44.4,49.6],"LD":[0.0,4.5],"GRN":[3.3,8.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,3.3]}},"DEM":{"winner":"REF","shares":{"LAB":23.9,"CON":20.5,"REF":47.0,"LD":1.9,"GRN":5.9,"SNP":0.0,"PC":0.0,"OTH":0.7},"ranges":{"LAB":[21.7,26.1],"CON":[18.3,22.7],"REF":[44.8,49.2],"LD":[0.0,4.1],"GRN":[3.7,8.1],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,2.9]}},"COMBO":{"winner":"REF","shares":{"LAB":24.7,"CON":21.3,"REF":45.4,"LD":1.3,"GRN":6.5,"SNP":0.1,"PC":0.2,"OTH":0.5},"ranges":{"LAB":[22.4,27.8],"CON":[19.0,24.4],"REF":[40.7,48.5],"LD":[0.0,3.4],"GRN":[4.4,9.3],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,2.2]}}},"commentary":"REF HOLD: Projected to retain Great Yarmouth with 45.4% (range 40.7–48.5%), ahead of LAB (24.7%) by 20.7 pts.","mp":{"mp_id":5158,"mp_name":"Rupert Lowe","mp_party":"Restore Britain","mp_party_abbr":"RB","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5158/Thumbnail","portrait_url":"/images/mps/5158.jpg","parliament_url":"https://members.parliament.uk/member/5158/contact","constituency_id":4071,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":42.4,"CON":46.8,"REF":0.0,"LD":10.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Yarmouth","region":"Eastern","winner":"LAB","shares":{"LAB":50.9,"CON":49.1,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":42.8,"CON":49.6,"REF":0.0,"LD":7.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":34.7,"CON":43.3,"REF":0.0,"LD":22.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":39.0,"CON":43.3,"REF":0.0,"LD":17.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":37.4,"CON":50.4,"REF":0.0,"LD":11.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.1}},{"year":"1983","seat_name":"Great Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":25.2,"CON":50.4,"REF":0.0,"LD":24.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Great Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":31.1,"CON":51.7,"REF":0.0,"LD":17.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Great Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":38.0,"CON":47.9,"REF":0.0,"LD":13.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.5}},{"year":"1997","seat_name":"Great Yarmouth","region":"Eastern","winner":"LAB","shares":{"LAB":53.4,"CON":35.6,"REF":0.0,"LD":11.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2001","seat_name":"Great Yarmouth","region":"Eastern","winner":"LAB","shares":{"LAB":50.4,"CON":39.1,"REF":0.0,"LD":8.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.1}},{"year":"2005","seat_name":"Great Yarmouth","region":"Eastern","winner":"LAB","shares":{"LAB":45.6,"CON":38.2,"REF":0.0,"LD":11.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.2}},{"year":"2010","seat_name":"Great Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":33.2,"CON":43.1,"REF":0.0,"LD":14.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.3}},{"year":"2015","seat_name":"Great Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":29.1,"CON":42.9,"REF":0.0,"LD":2.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":25.7}},{"year":"2017","seat_name":"Great Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":36.1,"CON":54.1,"REF":0.0,"LD":2.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":7.5}},{"year":"2019","seat_name":"Great Yarmouth","region":"Eastern","winner":"CON","shares":{"LAB":25.1,"CON":65.8,"REF":0.0,"LD":3.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.2}},{"year":"2024","seat_name":"Great Yarmouth","region":"East of England","winner":"REF","shares":{"LAB":31.8,"CON":24.6,"REF":35.3,"LD":2.7,"GRN":4.3,"SNP":0.0,"PC":0.0,"OTH":1.3}}]}
+{
+  "id": "E14001256",
+  "slug": "great-yarmouth",
+  "name": "Great Yarmouth",
+  "region": "East of England",
+  "winner_2024": "REF",
+  "baseline_2024": {
+    "LAB": 31.8,
+    "CON": 24.6,
+    "REF": 35.3,
+    "LD": 2.7,
+    "GRN": 4.3,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 1.3
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 26.3,
+        "CON": 22.9,
+        "REF": 42.2,
+        "LD": 0.1,
+        "GRN": 7.8,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          23.1,
+          29.5
+        ],
+        "CON": [
+          19.7,
+          26.1
+        ],
+        "REF": [
+          39.0,
+          45.4
+        ],
+        "LD": [
+          0.0,
+          0.6
+        ],
+        "GRN": [
+          4.6,
+          11.0
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 23.9,
+        "CON": 20.5,
+        "REF": 47.0,
+        "LD": 1.9,
+        "GRN": 5.9,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.7
+      },
+      "ranges": {
+        "LAB": [
+          21.3,
+          26.5
+        ],
+        "CON": [
+          17.9,
+          23.1
+        ],
+        "REF": [
+          44.4,
+          49.6
+        ],
+        "LD": [
+          0.0,
+          4.5
+        ],
+        "GRN": [
+          3.3,
+          8.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          3.3
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 23.9,
+        "CON": 20.5,
+        "REF": 47.0,
+        "LD": 1.9,
+        "GRN": 5.9,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.7
+      },
+      "ranges": {
+        "LAB": [
+          21.7,
+          26.1
+        ],
+        "CON": [
+          18.3,
+          22.7
+        ],
+        "REF": [
+          44.8,
+          49.2
+        ],
+        "LD": [
+          0.0,
+          4.1
+        ],
+        "GRN": [
+          3.7,
+          8.1
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          2.9
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 24.7,
+        "CON": 21.3,
+        "REF": 45.4,
+        "LD": 1.3,
+        "GRN": 6.5,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.5
+      },
+      "ranges": {
+        "LAB": [
+          22.4,
+          27.8
+        ],
+        "CON": [
+          19.0,
+          24.4
+        ],
+        "REF": [
+          40.7,
+          48.5
+        ],
+        "LD": [
+          0.0,
+          3.4
+        ],
+        "GRN": [
+          4.4,
+          9.3
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          2.2
+        ]
+      }
+    }
+  },
+  "commentary": "REF HOLD: Projected to retain Great Yarmouth with 45.4% (range 40.7\u201348.5%), ahead of LAB (24.7%) by 20.7 pts.",
+  "mp": {
+    "mp_id": 5158,
+    "mp_name": "Rupert Lowe",
+    "mp_party": "Restore Britain",
+    "mp_party_abbr": "RB",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5158/Thumbnail",
+    "portrait_url": "/images/mps/5158.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5158/contact",
+    "constituency_id": 4071,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 42.4,
+        "CON": 46.8,
+        "REF": 0.0,
+        "LD": 10.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Yarmouth",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.9,
+        "CON": 49.1,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 42.8,
+        "CON": 49.6,
+        "REF": 0.0,
+        "LD": 7.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 34.7,
+        "CON": 43.3,
+        "REF": 0.0,
+        "LD": 22.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.0,
+        "CON": 43.3,
+        "REF": 0.0,
+        "LD": 17.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 37.4,
+        "CON": 50.4,
+        "REF": 0.0,
+        "LD": 11.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.1
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 25.2,
+        "CON": 50.4,
+        "REF": 0.0,
+        "LD": 24.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 31.1,
+        "CON": 51.7,
+        "REF": 0.0,
+        "LD": 17.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 38.0,
+        "CON": 47.9,
+        "REF": 0.0,
+        "LD": 13.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 53.4,
+        "CON": 35.6,
+        "REF": 0.0,
+        "LD": 11.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.4,
+        "CON": 39.1,
+        "REF": 0.0,
+        "LD": 8.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.1
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 45.6,
+        "CON": 38.2,
+        "REF": 0.0,
+        "LD": 11.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.2
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.2,
+        "CON": 43.1,
+        "REF": 0.0,
+        "LD": 14.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.3
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 29.1,
+        "CON": 42.9,
+        "REF": 0.0,
+        "LD": 2.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 25.7
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 36.1,
+        "CON": 54.1,
+        "REF": 0.0,
+        "LD": 2.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.5
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Great Yarmouth",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 25.1,
+        "CON": 65.8,
+        "REF": 0.0,
+        "LD": 3.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.2
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Great Yarmouth",
+      "region": "East of England",
+      "winner": "REF",
+      "shares": {
+        "LAB": 31.8,
+        "CON": 24.6,
+        "REF": 35.3,
+        "LD": 2.7,
+        "GRN": 4.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.3
+      }
+    }
+  ],
+  "context": {
+    "slug": "great-yarmouth",
+    "ons_code": "E14001256",
+    "ward_count": 17,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Great Yarmouth",
+        "ons_code": "E07000145"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "REF",
+  "is_byelection": false
+}

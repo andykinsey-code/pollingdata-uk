@@ -1,1 +1,373 @@
-{"id":"E14001437","slug":"rayleigh-and-wickford","name":"Rayleigh and Wickford","region":"East of England","winner_2024":"CON","baseline_2024":{"LAB":24.6,"CON":37.0,"REF":25.3,"LD":8.5,"GRN":4.6,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":true,"models":{"UNS":{"winner":"CON","shares":{"LAB":18.9,"CON":34.8,"REF":31.7,"LD":5.8,"GRN":8.0,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[15.7,22.1],"CON":[31.6,38.0],"REF":[28.5,34.9],"LD":[2.6,9.0],"GRN":[4.8,11.2],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"REF","shares":{"LAB":19.4,"CON":32.3,"REF":35.3,"LD":6.3,"GRN":6.7,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[16.8,22.0],"CON":[29.7,34.9],"REF":[32.7,37.9],"LD":[3.7,8.9],"GRN":[4.1,9.3],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"REF","shares":{"LAB":19.4,"CON":32.3,"REF":35.3,"LD":6.3,"GRN":6.7,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[17.2,21.6],"CON":[30.1,34.5],"REF":[33.1,37.5],"LD":[4.1,8.5],"GRN":[4.5,8.9],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"REF","shares":{"LAB":19.2,"CON":33.1,"REF":34.1,"LD":6.1,"GRN":7.1,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[17.4,20.9],"CON":[30.8,36.3],"REF":[30.2,36.8],"LD":[4.3,7.8],"GRN":[5.2,9.5],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"REF GAIN from CON: Projected to win Rayleigh and Wickford with 34.1% (range 30.2–36.8%) vs CON on 33.1%. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).","mp":{"mp_id":1444,"mp_name":"Mr Mark Francois","mp_party":"Conservative","mp_party_abbr":"Con","mp_since":"2001-06-07","remote_portrait_url":"https://members-api.parliament.uk/api/Members/1444/Thumbnail","portrait_url":"/images/mps/1444.jpg","parliament_url":"https://members.parliament.uk/member/1444/contact","constituency_id":4252,"official_roles":["Shadow Minister (Defence)"]},"timeline":[{"year":"1997","seat_name":"Rayleigh","region":"Eastern","winner":"CON","shares":{"LAB":28.9,"CON":49.7,"REF":0.0,"LD":19.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.6}},{"year":"2001","seat_name":"Rayleigh","region":"Eastern","winner":"CON","shares":{"LAB":30.7,"CON":50.1,"REF":0.0,"LD":15.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.7}},{"year":"2005","seat_name":"Rayleigh","region":"Eastern","winner":"CON","shares":{"LAB":23.6,"CON":55.4,"REF":0.0,"LD":16.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.0}},{"year":"2010","seat_name":"Rayleigh And Wickford","region":"Eastern","winner":"CON","shares":{"LAB":14.5,"CON":57.8,"REF":0.0,"LD":15.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":12.6}},{"year":"2015","seat_name":"Rayleigh And Wickford","region":"Eastern","winner":"CON","shares":{"LAB":12.6,"CON":54.7,"REF":0.0,"LD":3.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":29.7}},{"year":"2017","seat_name":"Rayleigh And Wickford","region":"Eastern","winner":"CON","shares":{"LAB":24.3,"CON":66.7,"REF":0.0,"LD":2.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.1}},{"year":"2019","seat_name":"Rayleigh And Wickford","region":"Eastern","winner":"CON","shares":{"LAB":16.1,"CON":72.6,"REF":0.0,"LD":7.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.6}},{"year":"2024","seat_name":"Rayleigh and Wickford","region":"East of England","winner":"CON","shares":{"LAB":24.6,"CON":37.0,"REF":25.3,"LD":8.5,"GRN":4.6,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001437",
+  "slug": "rayleigh-and-wickford",
+  "name": "Rayleigh and Wickford",
+  "region": "East of England",
+  "winner_2024": "CON",
+  "baseline_2024": {
+    "LAB": 24.6,
+    "CON": 37.0,
+    "REF": 25.3,
+    "LD": 8.5,
+    "GRN": 4.6,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": true,
+  "models": {
+    "UNS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 18.9,
+        "CON": 34.8,
+        "REF": 31.7,
+        "LD": 5.8,
+        "GRN": 8.0,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          15.7,
+          22.1
+        ],
+        "CON": [
+          31.6,
+          38.0
+        ],
+        "REF": [
+          28.5,
+          34.9
+        ],
+        "LD": [
+          2.6,
+          9.0
+        ],
+        "GRN": [
+          4.8,
+          11.2
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 19.4,
+        "CON": 32.3,
+        "REF": 35.3,
+        "LD": 6.3,
+        "GRN": 6.7,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          16.8,
+          22.0
+        ],
+        "CON": [
+          29.7,
+          34.9
+        ],
+        "REF": [
+          32.7,
+          37.9
+        ],
+        "LD": [
+          3.7,
+          8.9
+        ],
+        "GRN": [
+          4.1,
+          9.3
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 19.4,
+        "CON": 32.3,
+        "REF": 35.3,
+        "LD": 6.3,
+        "GRN": 6.7,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          17.2,
+          21.6
+        ],
+        "CON": [
+          30.1,
+          34.5
+        ],
+        "REF": [
+          33.1,
+          37.5
+        ],
+        "LD": [
+          4.1,
+          8.5
+        ],
+        "GRN": [
+          4.5,
+          8.9
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 19.2,
+        "CON": 33.1,
+        "REF": 34.1,
+        "LD": 6.1,
+        "GRN": 7.1,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          17.4,
+          20.9
+        ],
+        "CON": [
+          30.8,
+          36.3
+        ],
+        "REF": [
+          30.2,
+          36.8
+        ],
+        "LD": [
+          4.3,
+          7.8
+        ],
+        "GRN": [
+          5.2,
+          9.5
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "REF GAIN from CON: Projected to win Rayleigh and Wickford with 34.1% (range 30.2\u201336.8%) vs CON on 33.1%. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).",
+  "mp": {
+    "mp_id": 1444,
+    "mp_name": "Mr Mark Francois",
+    "mp_party": "Conservative",
+    "mp_party_abbr": "Con",
+    "mp_since": "2001-06-07",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/1444/Thumbnail",
+    "portrait_url": "/images/mps/1444.jpg",
+    "parliament_url": "https://members.parliament.uk/member/1444/contact",
+    "constituency_id": 4252,
+    "official_roles": [
+      "Shadow Minister (Defence)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1997",
+      "seat_name": "Rayleigh",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.9,
+        "CON": 49.7,
+        "REF": 0.0,
+        "LD": 19.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.6
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Rayleigh",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 30.7,
+        "CON": 50.1,
+        "REF": 0.0,
+        "LD": 15.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.7
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Rayleigh",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.6,
+        "CON": 55.4,
+        "REF": 0.0,
+        "LD": 16.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.0
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Rayleigh And Wickford",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 14.5,
+        "CON": 57.8,
+        "REF": 0.0,
+        "LD": 15.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 12.6
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Rayleigh And Wickford",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.6,
+        "CON": 54.7,
+        "REF": 0.0,
+        "LD": 3.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 29.7
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Rayleigh And Wickford",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.3,
+        "CON": 66.7,
+        "REF": 0.0,
+        "LD": 2.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.1
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Rayleigh And Wickford",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 16.1,
+        "CON": 72.6,
+        "REF": 0.0,
+        "LD": 7.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.6
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Rayleigh and Wickford",
+      "region": "East of England",
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.6,
+        "CON": 37.0,
+        "REF": 25.3,
+        "LD": 8.5,
+        "GRN": 4.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "rayleigh-and-wickford",
+    "ons_code": "E14001437",
+    "ward_count": 13,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Basildon",
+        "ons_code": "E07000066"
+      },
+      {
+        "name": "Rochford",
+        "ons_code": "E07000075"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "CON",
+  "is_byelection": false
+}

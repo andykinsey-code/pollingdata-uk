@@ -1,1 +1,511 @@
-{"id":"E14001191","slug":"dartford","name":"Dartford","region":"South East","winner_2024":"LAB","baseline_2024":{"LAB":34.6,"CON":31.9,"REF":21.4,"LD":4.9,"GRN":7.2,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":true,"models":{"UNS":{"winner":"CON","shares":{"LAB":28.7,"CON":29.8,"REF":27.9,"LD":2.3,"GRN":10.5,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[25.5,31.9],"CON":[26.6,33.0],"REF":[24.7,31.1],"LD":[0.0,5.5],"GRN":[7.3,13.7],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"REF","shares":{"LAB":27.5,"CON":28.1,"REF":30.1,"LD":3.7,"GRN":10.5,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[24.9,30.1],"CON":[25.5,30.7],"REF":[27.5,32.7],"LD":[1.1,6.3],"GRN":[7.9,13.1],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"REF","shares":{"LAB":27.5,"CON":28.1,"REF":30.1,"LD":3.7,"GRN":10.5,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[25.3,29.7],"CON":[25.9,30.3],"REF":[27.9,32.3],"LD":[1.5,5.9],"GRN":[8.3,12.7],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"REF","shares":{"LAB":27.9,"CON":28.7,"REF":29.4,"LD":3.2,"GRN":10.5,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[26.0,30.2],"CON":[26.6,31.3],"REF":[26.4,31.6],"LD":[0.8,5.2],"GRN":[9.0,12.0],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"REF GAIN from LAB: Projected to win Dartford with 29.4% (range 26.4–31.6%) vs CON on 28.7%. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).","mp":{"mp_id":5223,"mp_name":"Jim Dickson","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5223/Thumbnail","portrait_url":"/images/mps/5223.jpg","parliament_url":"https://members.parliament.uk/member/5223/contact","constituency_id":4006,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":46.5,"CON":38.2,"REF":0.0,"LD":15.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":49.8,"CON":38.2,"REF":0.0,"LD":12.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":45.0,"CON":46.0,"REF":0.0,"LD":9.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":42.0,"CON":34.2,"REF":0.0,"LD":21.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.0}},{"year":"1974-Oct","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":47.6,"CON":35.1,"REF":0.0,"LD":15.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.1}},{"year":"1979","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":42.9,"CON":45.9,"REF":0.0,"LD":9.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.7}},{"year":"1983","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":26.8,"CON":51.6,"REF":0.0,"LD":20.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.2}},{"year":"1987","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":27.5,"CON":53.5,"REF":0.0,"LD":18.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.9}},{"year":"1992","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":34.6,"CON":51.9,"REF":0.0,"LD":12.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.8}},{"year":"1997","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":48.6,"CON":40.3,"REF":0.0,"LD":9.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.8}},{"year":"2001","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":48.0,"CON":40.6,"REF":0.0,"LD":8.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.0}},{"year":"2005","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":42.6,"CON":41.1,"REF":0.0,"LD":10.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.6}},{"year":"2010","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":27.6,"CON":48.8,"REF":0.0,"LD":14.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.0}},{"year":"2015","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":25.4,"CON":49.0,"REF":0.0,"LD":2.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":22.8}},{"year":"2017","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":33.2,"CON":57.6,"REF":0.0,"LD":2.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.6}},{"year":"2019","seat_name":"Dartford","region":"South East","winner":"CON","shares":{"LAB":27.5,"CON":62.9,"REF":0.0,"LD":6.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.7}},{"year":"2024","seat_name":"Dartford","region":"South East","winner":"LAB","shares":{"LAB":34.6,"CON":31.9,"REF":21.4,"LD":4.9,"GRN":7.2,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001191",
+  "slug": "dartford",
+  "name": "Dartford",
+  "region": "South East",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 34.6,
+    "CON": 31.9,
+    "REF": 21.4,
+    "LD": 4.9,
+    "GRN": 7.2,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": true,
+  "models": {
+    "UNS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.7,
+        "CON": 29.8,
+        "REF": 27.9,
+        "LD": 2.3,
+        "GRN": 10.5,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          25.5,
+          31.9
+        ],
+        "CON": [
+          26.6,
+          33.0
+        ],
+        "REF": [
+          24.7,
+          31.1
+        ],
+        "LD": [
+          0.0,
+          5.5
+        ],
+        "GRN": [
+          7.3,
+          13.7
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 27.5,
+        "CON": 28.1,
+        "REF": 30.1,
+        "LD": 3.7,
+        "GRN": 10.5,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          24.9,
+          30.1
+        ],
+        "CON": [
+          25.5,
+          30.7
+        ],
+        "REF": [
+          27.5,
+          32.7
+        ],
+        "LD": [
+          1.1,
+          6.3
+        ],
+        "GRN": [
+          7.9,
+          13.1
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 27.5,
+        "CON": 28.1,
+        "REF": 30.1,
+        "LD": 3.7,
+        "GRN": 10.5,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          25.3,
+          29.7
+        ],
+        "CON": [
+          25.9,
+          30.3
+        ],
+        "REF": [
+          27.9,
+          32.3
+        ],
+        "LD": [
+          1.5,
+          5.9
+        ],
+        "GRN": [
+          8.3,
+          12.7
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "REF",
+      "shares": {
+        "LAB": 27.9,
+        "CON": 28.7,
+        "REF": 29.4,
+        "LD": 3.2,
+        "GRN": 10.5,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          26.0,
+          30.2
+        ],
+        "CON": [
+          26.6,
+          31.3
+        ],
+        "REF": [
+          26.4,
+          31.6
+        ],
+        "LD": [
+          0.8,
+          5.2
+        ],
+        "GRN": [
+          9.0,
+          12.0
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "REF GAIN from LAB: Projected to win Dartford with 29.4% (range 26.4\u201331.6%) vs CON on 28.7%. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).",
+  "mp": {
+    "mp_id": 5223,
+    "mp_name": "Jim Dickson",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5223/Thumbnail",
+    "portrait_url": "/images/mps/5223.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5223/contact",
+    "constituency_id": 4006,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.5,
+        "CON": 38.2,
+        "REF": 0.0,
+        "LD": 15.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.8,
+        "CON": 38.2,
+        "REF": 0.0,
+        "LD": 12.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 45.0,
+        "CON": 46.0,
+        "REF": 0.0,
+        "LD": 9.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.0,
+        "CON": 34.2,
+        "REF": 0.0,
+        "LD": 21.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 47.6,
+        "CON": 35.1,
+        "REF": 0.0,
+        "LD": 15.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.1
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 42.9,
+        "CON": 45.9,
+        "REF": 0.0,
+        "LD": 9.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.7
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 26.8,
+        "CON": 51.6,
+        "REF": 0.0,
+        "LD": 20.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.2
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 27.5,
+        "CON": 53.5,
+        "REF": 0.0,
+        "LD": 18.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.9
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 34.6,
+        "CON": 51.9,
+        "REF": 0.0,
+        "LD": 12.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.6,
+        "CON": 40.3,
+        "REF": 0.0,
+        "LD": 9.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.8
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.0,
+        "CON": 40.6,
+        "REF": 0.0,
+        "LD": 8.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.6,
+        "CON": 41.1,
+        "REF": 0.0,
+        "LD": 10.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.6
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 27.6,
+        "CON": 48.8,
+        "REF": 0.0,
+        "LD": 14.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.0
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 25.4,
+        "CON": 49.0,
+        "REF": 0.0,
+        "LD": 2.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 22.8
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.2,
+        "CON": 57.6,
+        "REF": 0.0,
+        "LD": 2.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.6
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 27.5,
+        "CON": 62.9,
+        "REF": 0.0,
+        "LD": 6.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.7
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Dartford",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 34.6,
+        "CON": 31.9,
+        "REF": 21.4,
+        "LD": 4.9,
+        "GRN": 7.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "dartford",
+    "ons_code": "E14001191",
+    "ward_count": 19,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Dartford",
+        "ons_code": "E07000107"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

@@ -1,1 +1,513 @@
-{"id":"E14001421","slug":"peckham","name":"Peckham","region":"London","winner_2024":"LAB","baseline_2024":{"LAB":58.8,"CON":5.9,"REF":4.6,"LD":7.0,"GRN":19.6,"SNP":0.0,"PC":0.0,"OTH":4.2},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":54.1,"CON":4.2,"REF":11.7,"LD":4.5,"GRN":23.4,"SNP":0.3,"PC":0.5,"OTH":1.3},"ranges":{"LAB":[50.9,57.3],"CON":[1.0,7.4],"REF":[8.5,14.9],"LD":[1.3,7.7],"GRN":[20.2,26.6],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,4.5]}},"RPS":{"winner":"LAB","shares":{"LAB":49.4,"CON":5.5,"REF":6.9,"LD":5.5,"GRN":30.4,"SNP":0.0,"PC":0.0,"OTH":2.3},"ranges":{"LAB":[46.8,52.0],"CON":[2.9,8.1],"REF":[4.3,9.5],"LD":[2.9,8.1],"GRN":[27.8,33.0],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,4.9]}},"DEM":{"winner":"LAB","shares":{"LAB":49.4,"CON":5.5,"REF":6.9,"LD":5.5,"GRN":30.4,"SNP":0.0,"PC":0.0,"OTH":2.3},"ranges":{"LAB":[47.2,51.6],"CON":[3.3,7.7],"REF":[4.7,9.1],"LD":[3.3,7.7],"GRN":[28.2,32.6],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.1,4.5]}},"COMBO":{"winner":"LAB","shares":{"LAB":51.0,"CON":5.1,"REF":8.5,"LD":5.2,"GRN":28.1,"SNP":0.1,"PC":0.2,"OTH":2.0},"ranges":{"LAB":[47.9,55.6],"CON":[2.7,7.0],"REF":[5.4,13.2],"LD":[3.0,7.0],"GRN":[21.9,31.9],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,3.8]}}},"commentary":"LAB HOLD: Projected to retain Peckham with 51.0% (range 47.9–55.6%), ahead of GRN (28.1%) by 22.9 pts.","mp":{"mp_id":5099,"mp_name":"Miatta Fahnbulleh","mp_party":"Labour (Co-op)","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5099/Thumbnail","portrait_url":"/images/mps/5099.jpg","parliament_url":"https://members.parliament.uk/member/5099/contact","constituency_id":4236,"official_roles":["Secretary of State for Energy Security and Net Zero"]},"timeline":[{"year":"1964","seat_name":"Camberwell Peckham","region":"London","winner":"LAB","shares":{"LAB":64.2,"CON":35.8,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Camberwell Peckham","region":"London","winner":"LAB","shares":{"LAB":72.0,"CON":28.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Camberwell Peckham","region":"London","winner":"LAB","shares":{"LAB":67.5,"CON":32.5,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Peckham","region":"London","winner":"LAB","shares":{"LAB":64.3,"CON":19.8,"REF":0.0,"LD":15.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Camberwell Peckham","region":"London","winner":"LAB","shares":{"LAB":71.6,"CON":16.8,"REF":0.0,"LD":11.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Camberwell Peckham","region":"London","winner":"LAB","shares":{"LAB":59.8,"CON":28.1,"REF":0.0,"LD":7.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.4}},{"year":"1983","seat_name":"Peckham","region":"London","winner":"LAB","shares":{"LAB":51.6,"CON":24.2,"REF":0.0,"LD":21.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.5}},{"year":"1987","seat_name":"Peckham","region":"London","winner":"LAB","shares":{"LAB":54.5,"CON":25.7,"REF":0.0,"LD":17.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.9}},{"year":"1992","seat_name":"Peckham","region":"London","winner":"LAB","shares":{"LAB":61.8,"CON":23.5,"REF":0.0,"LD":13.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.9}},{"year":"1997","seat_name":"Camberwell & Peckham","region":"London","winner":"LAB","shares":{"LAB":69.5,"CON":11.6,"REF":0.0,"LD":11.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":7.6}},{"year":"2001","seat_name":"Camberwell & Peckham","region":"London","winner":"LAB","shares":{"LAB":69.6,"CON":10.9,"REF":0.0,"LD":13.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.1}},{"year":"2005","seat_name":"Camberwell & Peckham","region":"London","winner":"LAB","shares":{"LAB":65.3,"CON":9.8,"REF":0.0,"LD":18.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.1}},{"year":"2010","seat_name":"Camberwell & Peckham","region":"London","winner":"LAB","shares":{"LAB":59.2,"CON":13.0,"REF":0.0,"LD":22.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.4}},{"year":"2015","seat_name":"Camberwell & Peckham","region":"London","winner":"LAB","shares":{"LAB":63.3,"CON":13.2,"REF":0.0,"LD":5.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":18.6}},{"year":"2017","seat_name":"Camberwell & Peckham","region":"London","winner":"LAB","shares":{"LAB":77.8,"CON":12.8,"REF":0.0,"LD":5.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.5}},{"year":"2019","seat_name":"Camberwell & Peckham","region":"London","winner":"LAB","shares":{"LAB":71.3,"CON":11.5,"REF":0.0,"LD":9.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":8.3}},{"year":"2024","seat_name":"Peckham","region":"London","winner":"LAB","shares":{"LAB":58.8,"CON":5.9,"REF":4.6,"LD":7.0,"GRN":19.6,"SNP":0.0,"PC":0.0,"OTH":4.2}}]}
+{
+  "id": "E14001421",
+  "slug": "peckham",
+  "name": "Peckham",
+  "region": "London",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 58.8,
+    "CON": 5.9,
+    "REF": 4.6,
+    "LD": 7.0,
+    "GRN": 19.6,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 4.2
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.1,
+        "CON": 4.2,
+        "REF": 11.7,
+        "LD": 4.5,
+        "GRN": 23.4,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 1.3
+      },
+      "ranges": {
+        "LAB": [
+          50.9,
+          57.3
+        ],
+        "CON": [
+          1.0,
+          7.4
+        ],
+        "REF": [
+          8.5,
+          14.9
+        ],
+        "LD": [
+          1.3,
+          7.7
+        ],
+        "GRN": [
+          20.2,
+          26.6
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          4.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.4,
+        "CON": 5.5,
+        "REF": 6.9,
+        "LD": 5.5,
+        "GRN": 30.4,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.3
+      },
+      "ranges": {
+        "LAB": [
+          46.8,
+          52.0
+        ],
+        "CON": [
+          2.9,
+          8.1
+        ],
+        "REF": [
+          4.3,
+          9.5
+        ],
+        "LD": [
+          2.9,
+          8.1
+        ],
+        "GRN": [
+          27.8,
+          33.0
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          4.9
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.4,
+        "CON": 5.5,
+        "REF": 6.9,
+        "LD": 5.5,
+        "GRN": 30.4,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.3
+      },
+      "ranges": {
+        "LAB": [
+          47.2,
+          51.6
+        ],
+        "CON": [
+          3.3,
+          7.7
+        ],
+        "REF": [
+          4.7,
+          9.1
+        ],
+        "LD": [
+          3.3,
+          7.7
+        ],
+        "GRN": [
+          28.2,
+          32.6
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.1,
+          4.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.0,
+        "CON": 5.1,
+        "REF": 8.5,
+        "LD": 5.2,
+        "GRN": 28.1,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 2.0
+      },
+      "ranges": {
+        "LAB": [
+          47.9,
+          55.6
+        ],
+        "CON": [
+          2.7,
+          7.0
+        ],
+        "REF": [
+          5.4,
+          13.2
+        ],
+        "LD": [
+          3.0,
+          7.0
+        ],
+        "GRN": [
+          21.9,
+          31.9
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          3.8
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Peckham with 51.0% (range 47.9\u201355.6%), ahead of GRN (28.1%) by 22.9 pts.",
+  "mp": {
+    "mp_id": 5099,
+    "mp_name": "Miatta Fahnbulleh",
+    "mp_party": "Labour (Co-op)",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5099/Thumbnail",
+    "portrait_url": "/images/mps/5099.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5099/contact",
+    "constituency_id": 4236,
+    "official_roles": [
+      "Secretary of State for Energy Security and Net Zero"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Camberwell Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 64.2,
+        "CON": 35.8,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Camberwell Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 72.0,
+        "CON": 28.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Camberwell Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 67.5,
+        "CON": 32.5,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 64.3,
+        "CON": 19.8,
+        "REF": 0.0,
+        "LD": 15.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Camberwell Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 71.6,
+        "CON": 16.8,
+        "REF": 0.0,
+        "LD": 11.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Camberwell Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 59.8,
+        "CON": 28.1,
+        "REF": 0.0,
+        "LD": 7.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.4
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.6,
+        "CON": 24.2,
+        "REF": 0.0,
+        "LD": 21.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.5
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.5,
+        "CON": 25.7,
+        "REF": 0.0,
+        "LD": 17.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.9
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 61.8,
+        "CON": 23.5,
+        "REF": 0.0,
+        "LD": 13.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.9
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Camberwell & Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 69.5,
+        "CON": 11.6,
+        "REF": 0.0,
+        "LD": 11.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.6
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Camberwell & Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 69.6,
+        "CON": 10.9,
+        "REF": 0.0,
+        "LD": 13.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.1
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Camberwell & Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 65.3,
+        "CON": 9.8,
+        "REF": 0.0,
+        "LD": 18.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.1
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Camberwell & Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 59.2,
+        "CON": 13.0,
+        "REF": 0.0,
+        "LD": 22.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.4
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Camberwell & Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 63.3,
+        "CON": 13.2,
+        "REF": 0.0,
+        "LD": 5.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 18.6
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Camberwell & Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 77.8,
+        "CON": 12.8,
+        "REF": 0.0,
+        "LD": 5.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.5
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Camberwell & Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 71.3,
+        "CON": 11.5,
+        "REF": 0.0,
+        "LD": 9.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 8.3
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Peckham",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 58.8,
+        "CON": 5.9,
+        "REF": 4.6,
+        "LD": 7.0,
+        "GRN": 19.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.2
+      }
+    }
+  ],
+  "context": {
+    "slug": "peckham",
+    "ons_code": "E14001421",
+    "ward_count": 7,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Southwark",
+        "ons_code": "E09000028"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

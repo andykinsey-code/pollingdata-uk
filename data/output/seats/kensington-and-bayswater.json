@@ -1,1 +1,515 @@
-{"id":"E14001310","slug":"kensington-and-bayswater","name":"Kensington and Bayswater","region":"London","winner_2024":"LAB","baseline_2024":{"LAB":40.6,"CON":33.7,"REF":6.0,"LD":6.9,"GRN":6.5,"SNP":0.0,"PC":0.0,"OTH":6.2},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":35.7,"CON":32.5,"REF":13.1,"LD":4.4,"GRN":10.2,"SNP":0.3,"PC":0.5,"OTH":3.4},"ranges":{"LAB":[32.5,38.9],"CON":[29.3,35.7],"REF":[9.9,16.3],"LD":[1.2,7.6],"GRN":[7.0,13.4],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.2,6.6]}},"RPS":{"winner":"LAB","shares":{"LAB":36.5,"CON":33.6,"REF":9.5,"LD":5.9,"GRN":10.8,"SNP":0.0,"PC":0.0,"OTH":3.7},"ranges":{"LAB":[33.9,39.1],"CON":[31.0,36.2],"REF":[6.9,12.1],"LD":[3.3,8.5],"GRN":[8.2,13.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[1.1,6.3]}},"DEM":{"winner":"LAB","shares":{"LAB":36.5,"CON":33.6,"REF":9.5,"LD":5.9,"GRN":10.8,"SNP":0.0,"PC":0.0,"OTH":3.7},"ranges":{"LAB":[34.3,38.7],"CON":[31.4,35.8],"REF":[7.3,11.7],"LD":[3.7,8.1],"GRN":[8.6,13.0],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[1.5,5.9]}},"COMBO":{"winner":"LAB","shares":{"LAB":36.2,"CON":33.2,"REF":10.7,"LD":5.4,"GRN":10.6,"SNP":0.1,"PC":0.2,"OTH":3.6},"ranges":{"LAB":[34.2,38.0],"CON":[31.0,35.1],"REF":[8.0,14.6],"LD":[2.9,7.4],"GRN":[8.7,12.3],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[1.9,5.2]}}},"commentary":"LAB HOLD: Projected to retain Kensington and Bayswater with 36.2% (range 34.2–38.0%), ahead of CON (33.2%) by 3.0 pts.","mp":{"mp_id":5229,"mp_name":"Joe Powell","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5229/Thumbnail","portrait_url":"/images/mps/5229.jpg","parliament_url":"https://members.parliament.uk/member/5229/contact","constituency_id":4125,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Kensington North","region":"London","winner":"LAB","shares":{"LAB":49.5,"CON":41.4,"REF":0.0,"LD":9.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Kensington North","region":"London","winner":"LAB","shares":{"LAB":54.8,"CON":36.8,"REF":0.0,"LD":8.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Kensington North","region":"London","winner":"LAB","shares":{"LAB":52.8,"CON":39.2,"REF":0.0,"LD":8.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":33.2,"CON":46.1,"REF":0.0,"LD":20.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":39.6,"CON":45.2,"REF":0.0,"LD":15.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":35.1,"CON":51.3,"REF":0.0,"LD":10.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.1}},{"year":"1983","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":29.5,"CON":46.0,"REF":0.0,"LD":22.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.4}},{"year":"1987","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":33.2,"CON":47.5,"REF":0.0,"LD":17.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.0}},{"year":"1992","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":38.8,"CON":50.3,"REF":0.0,"LD":9.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.9}},{"year":"1997","seat_name":"Kensington & Chelsea","region":"London","winner":"CON","shares":{"LAB":28.0,"CON":53.6,"REF":0.0,"LD":15.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.1}},{"year":"2001","seat_name":"Kensington & Chelsea","region":"London","winner":"CON","shares":{"LAB":23.2,"CON":54.5,"REF":0.0,"LD":15.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.6}},{"year":"2005","seat_name":"Kensington & Chelsea","region":"London","winner":"CON","shares":{"LAB":17.6,"CON":57.9,"REF":0.0,"LD":18.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.2}},{"year":"2010","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":25.5,"CON":50.1,"REF":0.0,"LD":19.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.8}},{"year":"2015","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":31.1,"CON":52.3,"REF":0.0,"LD":5.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":11.0}},{"year":"2017","seat_name":"Kensington","region":"London","winner":"LAB","shares":{"LAB":42.2,"CON":42.2,"REF":0.0,"LD":12.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.4}},{"year":"2019","seat_name":"Kensington","region":"London","winner":"CON","shares":{"LAB":38.0,"CON":38.3,"REF":0.0,"LD":21.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.4}},{"year":"2024","seat_name":"Kensington and Bayswater","region":"London","winner":"LAB","shares":{"LAB":40.6,"CON":33.7,"REF":6.0,"LD":6.9,"GRN":6.5,"SNP":0.0,"PC":0.0,"OTH":6.2}}]}
+{
+  "id": "E14001310",
+  "slug": "kensington-and-bayswater",
+  "name": "Kensington and Bayswater",
+  "region": "London",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 40.6,
+    "CON": 33.7,
+    "REF": 6.0,
+    "LD": 6.9,
+    "GRN": 6.5,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 6.2
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 35.7,
+        "CON": 32.5,
+        "REF": 13.1,
+        "LD": 4.4,
+        "GRN": 10.2,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 3.4
+      },
+      "ranges": {
+        "LAB": [
+          32.5,
+          38.9
+        ],
+        "CON": [
+          29.3,
+          35.7
+        ],
+        "REF": [
+          9.9,
+          16.3
+        ],
+        "LD": [
+          1.2,
+          7.6
+        ],
+        "GRN": [
+          7.0,
+          13.4
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.2,
+          6.6
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.5,
+        "CON": 33.6,
+        "REF": 9.5,
+        "LD": 5.9,
+        "GRN": 10.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.7
+      },
+      "ranges": {
+        "LAB": [
+          33.9,
+          39.1
+        ],
+        "CON": [
+          31.0,
+          36.2
+        ],
+        "REF": [
+          6.9,
+          12.1
+        ],
+        "LD": [
+          3.3,
+          8.5
+        ],
+        "GRN": [
+          8.2,
+          13.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          1.1,
+          6.3
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.5,
+        "CON": 33.6,
+        "REF": 9.5,
+        "LD": 5.9,
+        "GRN": 10.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.7
+      },
+      "ranges": {
+        "LAB": [
+          34.3,
+          38.7
+        ],
+        "CON": [
+          31.4,
+          35.8
+        ],
+        "REF": [
+          7.3,
+          11.7
+        ],
+        "LD": [
+          3.7,
+          8.1
+        ],
+        "GRN": [
+          8.6,
+          13.0
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          1.5,
+          5.9
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.2,
+        "CON": 33.2,
+        "REF": 10.7,
+        "LD": 5.4,
+        "GRN": 10.6,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 3.6
+      },
+      "ranges": {
+        "LAB": [
+          34.2,
+          38.0
+        ],
+        "CON": [
+          31.0,
+          35.1
+        ],
+        "REF": [
+          8.0,
+          14.6
+        ],
+        "LD": [
+          2.9,
+          7.4
+        ],
+        "GRN": [
+          8.7,
+          12.3
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          1.9,
+          5.2
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Kensington and Bayswater with 36.2% (range 34.2\u201338.0%), ahead of CON (33.2%) by 3.0 pts.",
+  "mp": {
+    "mp_id": 5229,
+    "mp_name": "Joe Powell",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5229/Thumbnail",
+    "portrait_url": "/images/mps/5229.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5229/contact",
+    "constituency_id": 4125,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Kensington North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 49.5,
+        "CON": 41.4,
+        "REF": 0.0,
+        "LD": 9.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Kensington North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.8,
+        "CON": 36.8,
+        "REF": 0.0,
+        "LD": 8.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Kensington North",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.8,
+        "CON": 39.2,
+        "REF": 0.0,
+        "LD": 8.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.2,
+        "CON": 46.1,
+        "REF": 0.0,
+        "LD": 20.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.6,
+        "CON": 45.2,
+        "REF": 0.0,
+        "LD": 15.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.1,
+        "CON": 51.3,
+        "REF": 0.0,
+        "LD": 10.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.1
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 29.5,
+        "CON": 46.0,
+        "REF": 0.0,
+        "LD": 22.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.4
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.2,
+        "CON": 47.5,
+        "REF": 0.0,
+        "LD": 17.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 38.8,
+        "CON": 50.3,
+        "REF": 0.0,
+        "LD": 9.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.9
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Kensington & Chelsea",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.0,
+        "CON": 53.6,
+        "REF": 0.0,
+        "LD": 15.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.1
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Kensington & Chelsea",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.2,
+        "CON": 54.5,
+        "REF": 0.0,
+        "LD": 15.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.6
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Kensington & Chelsea",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 17.6,
+        "CON": 57.9,
+        "REF": 0.0,
+        "LD": 18.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.2
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 25.5,
+        "CON": 50.1,
+        "REF": 0.0,
+        "LD": 19.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.8
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 31.1,
+        "CON": 52.3,
+        "REF": 0.0,
+        "LD": 5.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 11.0
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 42.2,
+        "CON": 42.2,
+        "REF": 0.0,
+        "LD": 12.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Kensington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 38.0,
+        "CON": 38.3,
+        "REF": 0.0,
+        "LD": 21.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.4
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Kensington and Bayswater",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.6,
+        "CON": 33.7,
+        "REF": 6.0,
+        "LD": 6.9,
+        "GRN": 6.5,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.2
+      }
+    }
+  ],
+  "context": {
+    "slug": "kensington-and-bayswater",
+    "ons_code": "E14001310",
+    "ward_count": 16,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Kensington and Chelsea",
+        "ons_code": "E09000020"
+      },
+      {
+        "name": "Westminster",
+        "ons_code": "E09000033"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

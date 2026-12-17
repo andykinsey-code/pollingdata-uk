@@ -1,1 +1,419 @@
-{"id":"E14001403","slug":"north-west-hampshire","name":"North West Hampshire","region":"South East","winner_2024":"CON","baseline_2024":{"LAB":28.5,"CON":35.0,"REF":15.2,"LD":15.0,"GRN":5.4,"SNP":0.0,"PC":0.0,"OTH":0.9},"is_tossup":false,"models":{"UNS":{"winner":"CON","shares":{"LAB":22.9,"CON":33.1,"REF":22.0,"LD":12.4,"GRN":8.9,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[19.7,26.1],"CON":[29.9,36.3],"REF":[18.8,25.2],"LD":[9.2,15.6],"GRN":[5.7,12.1],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"CON","shares":{"LAB":24.0,"CON":32.6,"REF":22.7,"LD":11.9,"GRN":8.4,"SNP":0.0,"PC":0.0,"OTH":0.5},"ranges":{"LAB":[21.4,26.6],"CON":[30.0,35.2],"REF":[20.1,25.3],"LD":[9.3,14.5],"GRN":[5.8,11.0],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,1.0]}},"DEM":{"winner":"CON","shares":{"LAB":24.0,"CON":32.6,"REF":22.7,"LD":11.9,"GRN":8.4,"SNP":0.0,"PC":0.0,"OTH":0.5},"ranges":{"LAB":[21.8,26.2],"CON":[30.4,34.8],"REF":[20.5,24.9],"LD":[9.7,14.1],"GRN":[6.2,10.6],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,1.0]}},"COMBO":{"winner":"CON","shares":{"LAB":23.6,"CON":32.8,"REF":22.5,"LD":12.1,"GRN":8.6,"SNP":0.1,"PC":0.2,"OTH":0.3},"ranges":{"LAB":[21.4,25.5],"CON":[31.1,34.6],"REF":[20.5,24.2],"LD":[10.4,13.9],"GRN":[6.9,10.4],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,2.0]}}},"commentary":"CON HOLD: Projected to retain North West Hampshire with 32.8% (range 31.1–34.6%), ahead of LAB (23.6%) by 9.2 pts.","mp":{"mp_id":4495,"mp_name":"Kit Malthouse","mp_party":"Conservative","mp_party_abbr":"Con","mp_since":"2015-05-07","remote_portrait_url":"https://members-api.parliament.uk/api/Members/4495/Thumbnail","portrait_url":"/images/mps/4495.jpg","parliament_url":"https://members.parliament.uk/member/4495/contact","constituency_id":4218,"official_roles":[]},"timeline":[{"year":"1983","seat_name":"Hampshire East","region":"South East","winner":"CON","shares":{"LAB":5.5,"CON":62.8,"REF":0.0,"LD":31.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Hampshire East","region":"South East","winner":"CON","shares":{"LAB":6.6,"CON":64.5,"REF":0.0,"LD":28.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Hampshire East","region":"South East","winner":"CON","shares":{"LAB":9.2,"CON":64.2,"REF":0.0,"LD":24.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.7}},{"year":"1997","seat_name":"North West Hampshire","region":"South East","winner":"CON","shares":{"LAB":23.6,"CON":45.2,"REF":0.0,"LD":24.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":7.1}},{"year":"2001","seat_name":"North West Hampshire","region":"South East","winner":"CON","shares":{"LAB":25.4,"CON":50.1,"REF":0.0,"LD":21.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.2}},{"year":"2005","seat_name":"North West Hampshire","region":"South East","winner":"CON","shares":{"LAB":20.7,"CON":50.7,"REF":0.0,"LD":24.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.8}},{"year":"2010","seat_name":"North West Hampshire","region":"South East","winner":"CON","shares":{"LAB":13.1,"CON":58.3,"REF":0.0,"LD":23.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.2}},{"year":"2015","seat_name":"Hampshire East","region":"South East","winner":"CON","shares":{"LAB":10.1,"CON":60.7,"REF":0.0,"LD":11.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":18.1}},{"year":"2017","seat_name":"North West Hampshire","region":"South East","winner":"CON","shares":{"LAB":23.5,"CON":62.1,"REF":0.0,"LD":9.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.8}},{"year":"2019","seat_name":"North West Hampshire","region":"South East","winner":"CON","shares":{"LAB":15.8,"CON":62.1,"REF":0.0,"LD":17.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.6}},{"year":"2024","seat_name":"North West Hampshire","region":"South East","winner":"CON","shares":{"LAB":28.5,"CON":35.0,"REF":15.2,"LD":15.0,"GRN":5.4,"SNP":0.0,"PC":0.0,"OTH":0.9}}]}
+{
+  "id": "E14001403",
+  "slug": "north-west-hampshire",
+  "name": "North West Hampshire",
+  "region": "South East",
+  "winner_2024": "CON",
+  "baseline_2024": {
+    "LAB": 28.5,
+    "CON": 35.0,
+    "REF": 15.2,
+    "LD": 15.0,
+    "GRN": 5.4,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.9
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 22.9,
+        "CON": 33.1,
+        "REF": 22.0,
+        "LD": 12.4,
+        "GRN": 8.9,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          19.7,
+          26.1
+        ],
+        "CON": [
+          29.9,
+          36.3
+        ],
+        "REF": [
+          18.8,
+          25.2
+        ],
+        "LD": [
+          9.2,
+          15.6
+        ],
+        "GRN": [
+          5.7,
+          12.1
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.0,
+        "CON": 32.6,
+        "REF": 22.7,
+        "LD": 11.9,
+        "GRN": 8.4,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      },
+      "ranges": {
+        "LAB": [
+          21.4,
+          26.6
+        ],
+        "CON": [
+          30.0,
+          35.2
+        ],
+        "REF": [
+          20.1,
+          25.3
+        ],
+        "LD": [
+          9.3,
+          14.5
+        ],
+        "GRN": [
+          5.8,
+          11.0
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.0,
+        "CON": 32.6,
+        "REF": 22.7,
+        "LD": 11.9,
+        "GRN": 8.4,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      },
+      "ranges": {
+        "LAB": [
+          21.8,
+          26.2
+        ],
+        "CON": [
+          30.4,
+          34.8
+        ],
+        "REF": [
+          20.5,
+          24.9
+        ],
+        "LD": [
+          9.7,
+          14.1
+        ],
+        "GRN": [
+          6.2,
+          10.6
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.6,
+        "CON": 32.8,
+        "REF": 22.5,
+        "LD": 12.1,
+        "GRN": 8.6,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          21.4,
+          25.5
+        ],
+        "CON": [
+          31.1,
+          34.6
+        ],
+        "REF": [
+          20.5,
+          24.2
+        ],
+        "LD": [
+          10.4,
+          13.9
+        ],
+        "GRN": [
+          6.9,
+          10.4
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          2.0
+        ]
+      }
+    }
+  },
+  "commentary": "CON HOLD: Projected to retain North West Hampshire with 32.8% (range 31.1\u201334.6%), ahead of LAB (23.6%) by 9.2 pts.",
+  "mp": {
+    "mp_id": 4495,
+    "mp_name": "Kit Malthouse",
+    "mp_party": "Conservative",
+    "mp_party_abbr": "Con",
+    "mp_since": "2015-05-07",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/4495/Thumbnail",
+    "portrait_url": "/images/mps/4495.jpg",
+    "parliament_url": "https://members.parliament.uk/member/4495/contact",
+    "constituency_id": 4218,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1983",
+      "seat_name": "Hampshire East",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 5.5,
+        "CON": 62.8,
+        "REF": 0.0,
+        "LD": 31.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Hampshire East",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 6.6,
+        "CON": 64.5,
+        "REF": 0.0,
+        "LD": 28.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Hampshire East",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 9.2,
+        "CON": 64.2,
+        "REF": 0.0,
+        "LD": 24.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.7
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "North West Hampshire",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.6,
+        "CON": 45.2,
+        "REF": 0.0,
+        "LD": 24.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.1
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "North West Hampshire",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 25.4,
+        "CON": 50.1,
+        "REF": 0.0,
+        "LD": 21.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.2
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "North West Hampshire",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 20.7,
+        "CON": 50.7,
+        "REF": 0.0,
+        "LD": 24.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.8
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "North West Hampshire",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 13.1,
+        "CON": 58.3,
+        "REF": 0.0,
+        "LD": 23.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.2
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Hampshire East",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 10.1,
+        "CON": 60.7,
+        "REF": 0.0,
+        "LD": 11.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 18.1
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "North West Hampshire",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.5,
+        "CON": 62.1,
+        "REF": 0.0,
+        "LD": 9.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.8
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "North West Hampshire",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 15.8,
+        "CON": 62.1,
+        "REF": 0.0,
+        "LD": 17.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.6
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "North West Hampshire",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.5,
+        "CON": 35.0,
+        "REF": 15.2,
+        "LD": 15.0,
+        "GRN": 5.4,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.9
+      }
+    }
+  ],
+  "context": {
+    "slug": "north-west-hampshire",
+    "ons_code": "E14001403",
+    "ward_count": 12,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Basingstoke and Deane",
+        "ons_code": "E07000084"
+      },
+      {
+        "name": "Test Valley",
+        "ons_code": "E07000093"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "CON",
+  "is_byelection": false
+}

@@ -1,1 +1,511 @@
-{"id":"E14001327","slug":"leicester-south","name":"Leicester South","region":"East Midlands","winner_2024":"OTH","baseline_2024":{"LAB":32.9,"CON":11.5,"REF":5.9,"LD":3.4,"GRN":9.2,"SNP":0.0,"PC":0.0,"OTH":37.1},"is_tossup":true,"models":{"UNS":{"winner":"OTH","shares":{"LAB":27.8,"CON":10.0,"REF":13.0,"LD":0.8,"GRN":12.8,"SNP":0.3,"PC":0.5,"OTH":34.8},"ranges":{"LAB":[24.6,31.0],"CON":[6.8,13.2],"REF":[9.8,16.2],"LD":[0.0,4.0],"GRN":[9.6,16.0],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[31.6,38.0]}},"RPS":{"winner":"LAB","shares":{"LAB":32.6,"CON":12.7,"REF":10.4,"LD":3.2,"GRN":16.8,"SNP":0.0,"PC":0.0,"OTH":24.4},"ranges":{"LAB":[30.0,35.2],"CON":[10.1,15.3],"REF":[7.8,13.0],"LD":[0.6,5.8],"GRN":[14.2,19.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[21.8,27.0]}},"DEM":{"winner":"LAB","shares":{"LAB":32.6,"CON":12.7,"REF":10.4,"LD":3.2,"GRN":16.8,"SNP":0.0,"PC":0.0,"OTH":24.4},"ranges":{"LAB":[30.4,34.8],"CON":[10.5,14.9],"REF":[8.2,12.6],"LD":[1.0,5.4],"GRN":[14.6,19.0],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[22.2,26.6]}},"COMBO":{"winner":"LAB","shares":{"LAB":31.0,"CON":11.8,"REF":11.3,"LD":2.4,"GRN":15.5,"SNP":0.1,"PC":0.2,"OTH":27.9},"ranges":{"LAB":[26.3,34.1],"CON":[8.5,14.2],"REF":[8.9,14.5],"LD":[0.0,4.7],"GRN":[11.3,18.3],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[22.9,36.3]}}},"commentary":"LAB GAIN from OTH: Projected to win Leicester South with 31.0% (range 26.3–34.1%) vs OTH on 27.9%. Battleground alert: models diverge (UNS: OTH, RPS: LAB, DEM: LAB).","mp":{"mp_id":5120,"mp_name":"Shockat Adam","mp_party":"Independent","mp_party_abbr":"Ind","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5120/Thumbnail","portrait_url":"/images/mps/5120.jpg","parliament_url":"https://members.parliament.uk/member/5120/contact","constituency_id":4142,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Leicester North East","region":"East Midlands","winner":"LAB","shares":{"LAB":46.4,"CON":36.5,"REF":0.0,"LD":17.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Leicester North East","region":"East Midlands","winner":"LAB","shares":{"LAB":54.0,"CON":34.2,"REF":0.0,"LD":11.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Leicester North East","region":"East Midlands","winner":"LAB","shares":{"LAB":48.8,"CON":45.9,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.3}},{"year":"1974-Feb","seat_name":"Leicester South","region":"East Midlands","winner":"CON","shares":{"LAB":38.6,"CON":41.8,"REF":0.0,"LD":16.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.0}},{"year":"1974-Oct","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":43.2,"CON":40.9,"REF":0.0,"LD":11.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.4}},{"year":"1979","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":46.4,"CON":42.6,"REF":0.0,"LD":9.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.8}},{"year":"1983","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":40.3,"CON":40.3,"REF":0.0,"LD":17.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.8}},{"year":"1987","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":44.2,"CON":40.8,"REF":0.0,"LD":13.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.2}},{"year":"1992","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":52.3,"CON":34.6,"REF":0.0,"LD":11.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.3}},{"year":"1997","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":58.0,"CON":23.7,"REF":0.0,"LD":13.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.4}},{"year":"2001","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":54.5,"CON":23.1,"REF":0.0,"LD":17.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.3}},{"year":"2005","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":39.3,"CON":17.8,"REF":0.0,"LD":30.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":12.3}},{"year":"2010","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":45.6,"CON":21.4,"REF":0.0,"LD":26.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.2}},{"year":"2015","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":59.8,"CON":21.0,"REF":0.0,"LD":4.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":14.6}},{"year":"2017","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":73.6,"CON":21.6,"REF":0.0,"LD":2.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.3}},{"year":"2019","seat_name":"Leicester South","region":"East Midlands","winner":"LAB","shares":{"LAB":67.0,"CON":21.8,"REF":0.0,"LD":5.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.7}},{"year":"2024","seat_name":"Leicester South","region":"East Midlands","winner":"OTH","shares":{"LAB":32.9,"CON":11.5,"REF":5.9,"LD":3.4,"GRN":9.2,"SNP":0.0,"PC":0.0,"OTH":37.1}}]}
+{
+  "id": "E14001327",
+  "slug": "leicester-south",
+  "name": "Leicester South",
+  "region": "East Midlands",
+  "winner_2024": "OTH",
+  "baseline_2024": {
+    "LAB": 32.9,
+    "CON": 11.5,
+    "REF": 5.9,
+    "LD": 3.4,
+    "GRN": 9.2,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 37.1
+  },
+  "is_tossup": true,
+  "models": {
+    "UNS": {
+      "winner": "OTH",
+      "shares": {
+        "LAB": 27.8,
+        "CON": 10.0,
+        "REF": 13.0,
+        "LD": 0.8,
+        "GRN": 12.8,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 34.8
+      },
+      "ranges": {
+        "LAB": [
+          24.6,
+          31.0
+        ],
+        "CON": [
+          6.8,
+          13.2
+        ],
+        "REF": [
+          9.8,
+          16.2
+        ],
+        "LD": [
+          0.0,
+          4.0
+        ],
+        "GRN": [
+          9.6,
+          16.0
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          31.6,
+          38.0
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 32.6,
+        "CON": 12.7,
+        "REF": 10.4,
+        "LD": 3.2,
+        "GRN": 16.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 24.4
+      },
+      "ranges": {
+        "LAB": [
+          30.0,
+          35.2
+        ],
+        "CON": [
+          10.1,
+          15.3
+        ],
+        "REF": [
+          7.8,
+          13.0
+        ],
+        "LD": [
+          0.6,
+          5.8
+        ],
+        "GRN": [
+          14.2,
+          19.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          21.8,
+          27.0
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 32.6,
+        "CON": 12.7,
+        "REF": 10.4,
+        "LD": 3.2,
+        "GRN": 16.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 24.4
+      },
+      "ranges": {
+        "LAB": [
+          30.4,
+          34.8
+        ],
+        "CON": [
+          10.5,
+          14.9
+        ],
+        "REF": [
+          8.2,
+          12.6
+        ],
+        "LD": [
+          1.0,
+          5.4
+        ],
+        "GRN": [
+          14.6,
+          19.0
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          22.2,
+          26.6
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 31.0,
+        "CON": 11.8,
+        "REF": 11.3,
+        "LD": 2.4,
+        "GRN": 15.5,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 27.9
+      },
+      "ranges": {
+        "LAB": [
+          26.3,
+          34.1
+        ],
+        "CON": [
+          8.5,
+          14.2
+        ],
+        "REF": [
+          8.9,
+          14.5
+        ],
+        "LD": [
+          0.0,
+          4.7
+        ],
+        "GRN": [
+          11.3,
+          18.3
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          22.9,
+          36.3
+        ]
+      }
+    }
+  },
+  "commentary": "LAB GAIN from OTH: Projected to win Leicester South with 31.0% (range 26.3\u201334.1%) vs OTH on 27.9%. Battleground alert: models diverge (UNS: OTH, RPS: LAB, DEM: LAB).",
+  "mp": {
+    "mp_id": 5120,
+    "mp_name": "Shockat Adam",
+    "mp_party": "Independent",
+    "mp_party_abbr": "Ind",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5120/Thumbnail",
+    "portrait_url": "/images/mps/5120.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5120/contact",
+    "constituency_id": 4142,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Leicester North East",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.4,
+        "CON": 36.5,
+        "REF": 0.0,
+        "LD": 17.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Leicester North East",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.0,
+        "CON": 34.2,
+        "REF": 0.0,
+        "LD": 11.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Leicester North East",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.8,
+        "CON": 45.9,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.3
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 38.6,
+        "CON": 41.8,
+        "REF": 0.0,
+        "LD": 16.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 43.2,
+        "CON": 40.9,
+        "REF": 0.0,
+        "LD": 11.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.4
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.4,
+        "CON": 42.6,
+        "REF": 0.0,
+        "LD": 9.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.8
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.3,
+        "CON": 40.3,
+        "REF": 0.0,
+        "LD": 17.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.8
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 44.2,
+        "CON": 40.8,
+        "REF": 0.0,
+        "LD": 13.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.2
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.3,
+        "CON": 34.6,
+        "REF": 0.0,
+        "LD": 11.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.3
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 58.0,
+        "CON": 23.7,
+        "REF": 0.0,
+        "LD": 13.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.4
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.5,
+        "CON": 23.1,
+        "REF": 0.0,
+        "LD": 17.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.3
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 39.3,
+        "CON": 17.8,
+        "REF": 0.0,
+        "LD": 30.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 12.3
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 45.6,
+        "CON": 21.4,
+        "REF": 0.0,
+        "LD": 26.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.2
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 59.8,
+        "CON": 21.0,
+        "REF": 0.0,
+        "LD": 4.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 14.6
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 73.6,
+        "CON": 21.6,
+        "REF": 0.0,
+        "LD": 2.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.3
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 67.0,
+        "CON": 21.8,
+        "REF": 0.0,
+        "LD": 5.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.7
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Leicester South",
+      "region": "East Midlands",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 32.9,
+        "CON": 11.5,
+        "REF": 5.9,
+        "LD": 3.4,
+        "GRN": 9.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 37.1
+      }
+    }
+  ],
+  "context": {
+    "slug": "leicester-south",
+    "ons_code": "E14001327",
+    "ward_count": 8,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Leicester",
+        "ons_code": "E06000016"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "IND",
+  "is_byelection": false
+}

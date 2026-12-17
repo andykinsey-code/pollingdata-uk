@@ -1,1 +1,513 @@
-{"id":"E14001417","slug":"orpington","name":"Orpington","region":"London","winner_2024":"CON","baseline_2024":{"LAB":26.9,"CON":38.0,"REF":19.3,"LD":10.3,"GRN":5.0,"SNP":0.0,"PC":0.0,"OTH":0.5},"is_tossup":false,"models":{"UNS":{"winner":"CON","shares":{"LAB":21.2,"CON":36.0,"REF":26.0,"LD":7.6,"GRN":8.5,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[18.0,24.4],"CON":[32.8,39.2],"REF":[22.8,29.2],"LD":[4.4,10.8],"GRN":[5.3,11.7],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"CON","shares":{"LAB":21.9,"CON":34.4,"REF":27.9,"LD":7.9,"GRN":7.6,"SNP":0.0,"PC":0.0,"OTH":0.3},"ranges":{"LAB":[19.3,24.5],"CON":[31.8,37.0],"REF":[25.3,30.5],"LD":[5.3,10.5],"GRN":[5.0,10.2],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.8]}},"DEM":{"winner":"CON","shares":{"LAB":21.9,"CON":34.4,"REF":27.9,"LD":7.9,"GRN":7.6,"SNP":0.0,"PC":0.0,"OTH":0.3},"ranges":{"LAB":[19.7,24.1],"CON":[32.2,36.6],"REF":[25.7,30.1],"LD":[5.7,10.1],"GRN":[5.4,9.8],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.8]}},"COMBO":{"winner":"CON","shares":{"LAB":21.7,"CON":34.9,"REF":27.3,"LD":7.8,"GRN":7.9,"SNP":0.1,"PC":0.2,"OTH":0.2},"ranges":{"LAB":[19.7,23.4],"CON":[32.9,37.5],"REF":[24.5,29.4],"LD":[6.1,9.4],"GRN":[6.1,10.0],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.8]}}},"commentary":"CON HOLD: Projected to retain Orpington with 34.9% (range 32.9–37.5%), ahead of REF (27.3%) by 7.6 pts.","mp":{"mp_id":4798,"mp_name":"Gareth Bacon","mp_party":"Conservative","mp_party_abbr":"Con","mp_since":"2019-12-12","remote_portrait_url":"https://members-api.parliament.uk/api/Members/4798/Thumbnail","portrait_url":"/images/mps/4798.jpg","parliament_url":"https://members.parliament.uk/member/4798/contact","constituency_id":4232,"official_roles":["Shadow Minister (Housing and Planning)"]},"timeline":[{"year":"1964","seat_name":"Orpington","region":"London","winner":"LD","shares":{"LAB":9.8,"CON":41.8,"REF":0.0,"LD":48.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Orpington","region":"London","winner":"LD","shares":{"LAB":10.0,"CON":43.3,"REF":0.0,"LD":46.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":8.0,"CON":47.3,"REF":0.0,"LD":44.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":12.1,"CON":47.2,"REF":0.0,"LD":40.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":15.6,"CON":47.0,"REF":0.0,"LD":37.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":11.9,"CON":58.0,"REF":0.0,"LD":29.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.2}},{"year":"1983","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":7.7,"CON":57.3,"REF":0.0,"LD":34.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.5}},{"year":"1987","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":10.7,"CON":58.2,"REF":0.0,"LD":31.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":11.5,"CON":57.2,"REF":0.0,"LD":30.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.1}},{"year":"1997","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":17.9,"CON":40.6,"REF":0.0,"LD":35.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.9}},{"year":"2001","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":10.8,"CON":43.9,"REF":0.0,"LD":43.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.0}},{"year":"2005","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":9.0,"CON":48.8,"REF":0.0,"LD":39.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.4}},{"year":"2010","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":9.0,"CON":59.7,"REF":0.0,"LD":24.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.8}},{"year":"2015","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":15.6,"CON":57.4,"REF":0.0,"LD":6.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":20.2}},{"year":"2017","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":24.4,"CON":62.9,"REF":0.0,"LD":6.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.1}},{"year":"2019","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":17.5,"CON":63.4,"REF":0.0,"LD":15.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.7}},{"year":"2024","seat_name":"Orpington","region":"London","winner":"CON","shares":{"LAB":26.9,"CON":38.0,"REF":19.3,"LD":10.3,"GRN":5.0,"SNP":0.0,"PC":0.0,"OTH":0.5}}]}
+{
+  "id": "E14001417",
+  "slug": "orpington",
+  "name": "Orpington",
+  "region": "London",
+  "winner_2024": "CON",
+  "baseline_2024": {
+    "LAB": 26.9,
+    "CON": 38.0,
+    "REF": 19.3,
+    "LD": 10.3,
+    "GRN": 5.0,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.5
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 21.2,
+        "CON": 36.0,
+        "REF": 26.0,
+        "LD": 7.6,
+        "GRN": 8.5,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          18.0,
+          24.4
+        ],
+        "CON": [
+          32.8,
+          39.2
+        ],
+        "REF": [
+          22.8,
+          29.2
+        ],
+        "LD": [
+          4.4,
+          10.8
+        ],
+        "GRN": [
+          5.3,
+          11.7
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 21.9,
+        "CON": 34.4,
+        "REF": 27.9,
+        "LD": 7.9,
+        "GRN": 7.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          19.3,
+          24.5
+        ],
+        "CON": [
+          31.8,
+          37.0
+        ],
+        "REF": [
+          25.3,
+          30.5
+        ],
+        "LD": [
+          5.3,
+          10.5
+        ],
+        "GRN": [
+          5.0,
+          10.2
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.8
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 21.9,
+        "CON": 34.4,
+        "REF": 27.9,
+        "LD": 7.9,
+        "GRN": 7.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          19.7,
+          24.1
+        ],
+        "CON": [
+          32.2,
+          36.6
+        ],
+        "REF": [
+          25.7,
+          30.1
+        ],
+        "LD": [
+          5.7,
+          10.1
+        ],
+        "GRN": [
+          5.4,
+          9.8
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.8
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 21.7,
+        "CON": 34.9,
+        "REF": 27.3,
+        "LD": 7.8,
+        "GRN": 7.9,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.2
+      },
+      "ranges": {
+        "LAB": [
+          19.7,
+          23.4
+        ],
+        "CON": [
+          32.9,
+          37.5
+        ],
+        "REF": [
+          24.5,
+          29.4
+        ],
+        "LD": [
+          6.1,
+          9.4
+        ],
+        "GRN": [
+          6.1,
+          10.0
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.8
+        ]
+      }
+    }
+  },
+  "commentary": "CON HOLD: Projected to retain Orpington with 34.9% (range 32.9\u201337.5%), ahead of REF (27.3%) by 7.6 pts.",
+  "mp": {
+    "mp_id": 4798,
+    "mp_name": "Gareth Bacon",
+    "mp_party": "Conservative",
+    "mp_party_abbr": "Con",
+    "mp_since": "2019-12-12",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/4798/Thumbnail",
+    "portrait_url": "/images/mps/4798.jpg",
+    "parliament_url": "https://members.parliament.uk/member/4798/contact",
+    "constituency_id": 4232,
+    "official_roles": [
+      "Shadow Minister (Housing and Planning)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "LD",
+      "shares": {
+        "LAB": 9.8,
+        "CON": 41.8,
+        "REF": 0.0,
+        "LD": 48.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "LD",
+      "shares": {
+        "LAB": 10.0,
+        "CON": 43.3,
+        "REF": 0.0,
+        "LD": 46.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 8.0,
+        "CON": 47.3,
+        "REF": 0.0,
+        "LD": 44.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.1,
+        "CON": 47.2,
+        "REF": 0.0,
+        "LD": 40.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 15.6,
+        "CON": 47.0,
+        "REF": 0.0,
+        "LD": 37.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 11.9,
+        "CON": 58.0,
+        "REF": 0.0,
+        "LD": 29.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.2
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 7.7,
+        "CON": 57.3,
+        "REF": 0.0,
+        "LD": 34.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 10.7,
+        "CON": 58.2,
+        "REF": 0.0,
+        "LD": 31.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 11.5,
+        "CON": 57.2,
+        "REF": 0.0,
+        "LD": 30.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.1
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 17.9,
+        "CON": 40.6,
+        "REF": 0.0,
+        "LD": 35.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.9
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 10.8,
+        "CON": 43.9,
+        "REF": 0.0,
+        "LD": 43.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 9.0,
+        "CON": 48.8,
+        "REF": 0.0,
+        "LD": 39.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.4
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 9.0,
+        "CON": 59.7,
+        "REF": 0.0,
+        "LD": 24.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.8
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 15.6,
+        "CON": 57.4,
+        "REF": 0.0,
+        "LD": 6.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 20.2
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.4,
+        "CON": 62.9,
+        "REF": 0.0,
+        "LD": 6.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.1
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 17.5,
+        "CON": 63.4,
+        "REF": 0.0,
+        "LD": 15.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.7
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Orpington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 26.9,
+        "CON": 38.0,
+        "REF": 19.3,
+        "LD": 10.3,
+        "GRN": 5.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      }
+    }
+  ],
+  "context": {
+    "slug": "orpington",
+    "ons_code": "E14001417",
+    "ward_count": 9,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Bromley",
+        "ons_code": "E09000006"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "CON",
+  "is_byelection": false
+}

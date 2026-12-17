@@ -1,1 +1,511 @@
-{"id":"E14001116","slug":"bournemouth-west","name":"Bournemouth West","region":"South West","winner_2024":"LAB","baseline_2024":{"LAB":36.4,"CON":28.3,"REF":16.9,"LD":10.9,"GRN":6.6,"SNP":0.0,"PC":0.0,"OTH":0.9},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":30.8,"CON":26.4,"REF":23.6,"LD":8.3,"GRN":10.1,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[27.6,34.0],"CON":[23.2,29.6],"REF":[20.4,26.8],"LD":[5.1,11.5],"GRN":[6.9,13.3],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"LAB","shares":{"LAB":30.2,"CON":26.0,"REF":24.7,"LD":8.5,"GRN":10.1,"SNP":0.0,"PC":0.0,"OTH":0.5},"ranges":{"LAB":[27.6,32.8],"CON":[23.4,28.6],"REF":[22.1,27.3],"LD":[5.9,11.1],"GRN":[7.5,12.7],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,1.0]}},"DEM":{"winner":"LAB","shares":{"LAB":30.2,"CON":26.0,"REF":24.7,"LD":8.5,"GRN":10.1,"SNP":0.0,"PC":0.0,"OTH":0.5},"ranges":{"LAB":[28.0,32.4],"CON":[23.8,28.2],"REF":[22.5,26.9],"LD":[6.3,10.7],"GRN":[7.9,12.3],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,1.0]}},"COMBO":{"winner":"LAB","shares":{"LAB":30.4,"CON":26.1,"REF":24.3,"LD":8.4,"GRN":10.1,"SNP":0.1,"PC":0.2,"OTH":0.3},"ranges":{"LAB":[28.7,32.3],"CON":[24.5,27.9],"REF":[22.1,26.2],"LD":[6.8,10.0],"GRN":[8.6,11.6],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,2.0]}}},"commentary":"LAB HOLD: Projected to retain Bournemouth West with 30.4% (range 28.7–32.3%), ahead of CON (26.1%) by 4.3 pts.","mp":{"mp_id":5202,"mp_name":"Jessica Toale","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5202/Thumbnail","portrait_url":"/images/mps/5202.jpg","parliament_url":"https://members.parliament.uk/member/5202/contact","constituency_id":3931,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Bournemouth West","region":"South East","winner":"CON","shares":{"LAB":27.0,"CON":50.4,"REF":0.0,"LD":22.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Bournemouth West","region":"South East","winner":"CON","shares":{"LAB":31.7,"CON":50.0,"REF":0.0,"LD":18.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Bournemouth West","region":"South East","winner":"CON","shares":{"LAB":27.6,"CON":56.2,"REF":0.0,"LD":16.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Bournemouth West","region":"South East","winner":"CON","shares":{"LAB":21.8,"CON":50.8,"REF":0.0,"LD":27.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Bournemouth West","region":"South East","winner":"CON","shares":{"LAB":25.1,"CON":50.7,"REF":0.0,"LD":24.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Bournemouth West","region":"South East","winner":"CON","shares":{"LAB":21.4,"CON":59.8,"REF":0.0,"LD":17.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.0}},{"year":"1983","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":12.5,"CON":56.9,"REF":0.0,"LD":30.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.4}},{"year":"1987","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":12.9,"CON":55.2,"REF":0.0,"LD":32.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":16.6,"CON":52.6,"REF":0.0,"LD":30.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.4}},{"year":"1997","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":24.6,"CON":41.7,"REF":0.0,"LD":27.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.0}},{"year":"2001","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":28.8,"CON":42.8,"REF":0.0,"LD":25.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.2}},{"year":"2005","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":23.1,"CON":41.4,"REF":0.0,"LD":29.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.9}},{"year":"2010","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":14.8,"CON":45.1,"REF":0.0,"LD":31.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":8.3}},{"year":"2015","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":17.7,"CON":48.2,"REF":0.0,"LD":7.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":26.2}},{"year":"2017","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":36.2,"CON":53.5,"REF":0.0,"LD":6.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.7}},{"year":"2019","seat_name":"Bournemouth West","region":"South West","winner":"CON","shares":{"LAB":31.3,"CON":53.4,"REF":0.0,"LD":10.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.6}},{"year":"2024","seat_name":"Bournemouth West","region":"South West","winner":"LAB","shares":{"LAB":36.4,"CON":28.3,"REF":16.9,"LD":10.9,"GRN":6.6,"SNP":0.0,"PC":0.0,"OTH":0.9}}]}
+{
+  "id": "E14001116",
+  "slug": "bournemouth-west",
+  "name": "Bournemouth West",
+  "region": "South West",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 36.4,
+    "CON": 28.3,
+    "REF": 16.9,
+    "LD": 10.9,
+    "GRN": 6.6,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.9
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 30.8,
+        "CON": 26.4,
+        "REF": 23.6,
+        "LD": 8.3,
+        "GRN": 10.1,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          27.6,
+          34.0
+        ],
+        "CON": [
+          23.2,
+          29.6
+        ],
+        "REF": [
+          20.4,
+          26.8
+        ],
+        "LD": [
+          5.1,
+          11.5
+        ],
+        "GRN": [
+          6.9,
+          13.3
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 30.2,
+        "CON": 26.0,
+        "REF": 24.7,
+        "LD": 8.5,
+        "GRN": 10.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      },
+      "ranges": {
+        "LAB": [
+          27.6,
+          32.8
+        ],
+        "CON": [
+          23.4,
+          28.6
+        ],
+        "REF": [
+          22.1,
+          27.3
+        ],
+        "LD": [
+          5.9,
+          11.1
+        ],
+        "GRN": [
+          7.5,
+          12.7
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 30.2,
+        "CON": 26.0,
+        "REF": 24.7,
+        "LD": 8.5,
+        "GRN": 10.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      },
+      "ranges": {
+        "LAB": [
+          28.0,
+          32.4
+        ],
+        "CON": [
+          23.8,
+          28.2
+        ],
+        "REF": [
+          22.5,
+          26.9
+        ],
+        "LD": [
+          6.3,
+          10.7
+        ],
+        "GRN": [
+          7.9,
+          12.3
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 30.4,
+        "CON": 26.1,
+        "REF": 24.3,
+        "LD": 8.4,
+        "GRN": 10.1,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.3
+      },
+      "ranges": {
+        "LAB": [
+          28.7,
+          32.3
+        ],
+        "CON": [
+          24.5,
+          27.9
+        ],
+        "REF": [
+          22.1,
+          26.2
+        ],
+        "LD": [
+          6.8,
+          10.0
+        ],
+        "GRN": [
+          8.6,
+          11.6
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          2.0
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Bournemouth West with 30.4% (range 28.7\u201332.3%), ahead of CON (26.1%) by 4.3 pts.",
+  "mp": {
+    "mp_id": 5202,
+    "mp_name": "Jessica Toale",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5202/Thumbnail",
+    "portrait_url": "/images/mps/5202.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5202/contact",
+    "constituency_id": 3931,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Bournemouth West",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 27.0,
+        "CON": 50.4,
+        "REF": 0.0,
+        "LD": 22.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Bournemouth West",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 31.7,
+        "CON": 50.0,
+        "REF": 0.0,
+        "LD": 18.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Bournemouth West",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 27.6,
+        "CON": 56.2,
+        "REF": 0.0,
+        "LD": 16.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Bournemouth West",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 21.8,
+        "CON": 50.8,
+        "REF": 0.0,
+        "LD": 27.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Bournemouth West",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 25.1,
+        "CON": 50.7,
+        "REF": 0.0,
+        "LD": 24.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Bournemouth West",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 21.4,
+        "CON": 59.8,
+        "REF": 0.0,
+        "LD": 17.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.0
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.5,
+        "CON": 56.9,
+        "REF": 0.0,
+        "LD": 30.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.4
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 12.9,
+        "CON": 55.2,
+        "REF": 0.0,
+        "LD": 32.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 16.6,
+        "CON": 52.6,
+        "REF": 0.0,
+        "LD": 30.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.4
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.6,
+        "CON": 41.7,
+        "REF": 0.0,
+        "LD": 27.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.0
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.8,
+        "CON": 42.8,
+        "REF": 0.0,
+        "LD": 25.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.2
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 23.1,
+        "CON": 41.4,
+        "REF": 0.0,
+        "LD": 29.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.9
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 14.8,
+        "CON": 45.1,
+        "REF": 0.0,
+        "LD": 31.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 8.3
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 17.7,
+        "CON": 48.2,
+        "REF": 0.0,
+        "LD": 7.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 26.2
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 36.2,
+        "CON": 53.5,
+        "REF": 0.0,
+        "LD": 6.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.7
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "CON",
+      "shares": {
+        "LAB": 31.3,
+        "CON": 53.4,
+        "REF": 0.0,
+        "LD": 10.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.6
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Bournemouth West",
+      "region": "South West",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 36.4,
+        "CON": 28.3,
+        "REF": 16.9,
+        "LD": 10.9,
+        "GRN": 6.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.9
+      }
+    }
+  ],
+  "context": {
+    "slug": "bournemouth-west",
+    "ons_code": "E14001116",
+    "ward_count": 8,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Bournemouth, Christchurch and Poole",
+        "ons_code": "E06000058"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

@@ -1,1 +1,519 @@
-{"id":"E14001109","slug":"bolsover","name":"Bolsover","region":"East Midlands","winner_2024":"LAB","baseline_2024":{"LAB":40.5,"CON":25.6,"REF":21.5,"LD":3.5,"GRN":8.8,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":34.5,"CON":23.6,"REF":28.0,"LD":0.9,"GRN":12.2,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[31.3,37.7],"CON":[20.4,26.8],"REF":[24.8,31.2],"LD":[0.0,4.1],"GRN":[9.0,15.4],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"LAB","shares":{"LAB":32.0,"CON":22.4,"REF":30.1,"LD":2.6,"GRN":12.9,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[29.4,34.6],"CON":[19.8,25.0],"REF":[27.5,32.7],"LD":[0.0,5.2],"GRN":[10.3,15.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"LAB","shares":{"LAB":32.0,"CON":22.4,"REF":30.1,"LD":2.6,"GRN":12.9,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[29.8,34.2],"CON":[20.2,24.6],"REF":[27.9,32.3],"LD":[0.4,4.8],"GRN":[10.7,15.1],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"LAB","shares":{"LAB":32.8,"CON":22.8,"REF":29.4,"LD":2.0,"GRN":12.7,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[30.5,36.0],"CON":[20.9,25.1],"REF":[26.5,31.6],"LD":[0.0,4.1],"GRN":[10.7,14.4],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"LAB HOLD: Projected to retain Bolsover with 32.8% (range 30.5–36.0%), ahead of REF (29.4%) by 3.4 pts.","mp":{"mp_id":5053,"mp_name":"Natalie Fleet","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5053/Thumbnail","portrait_url":"/images/mps/5053.jpg","parliament_url":"https://members.parliament.uk/member/5053/contact","constituency_id":3924,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":79.3,"CON":20.7,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":82.0,"CON":18.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":77.5,"CON":22.5,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":76.5,"CON":23.5,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":70.6,"CON":16.1,"REF":0.0,"LD":13.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":66.6,"CON":24.5,"REF":0.0,"LD":8.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1983","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":56.3,"CON":26.9,"REF":0.0,"LD":16.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":56.2,"CON":28.3,"REF":0.0,"LD":15.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":64.5,"CON":25.3,"REF":0.0,"LD":10.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1997","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":74.0,"CON":16.7,"REF":0.0,"LD":9.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2001","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":68.6,"CON":19.5,"REF":0.0,"LD":11.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2005","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":65.2,"CON":17.3,"REF":0.0,"LD":17.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2010","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":50.0,"CON":24.6,"REF":0.0,"LD":15.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.9}},{"year":"2015","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":51.2,"CON":24.5,"REF":0.0,"LD":3.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":21.0}},{"year":"2017","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":51.9,"CON":40.6,"REF":0.0,"LD":2.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.6}},{"year":"2019","seat_name":"Bolsover","region":"East Midlands","winner":"CON","shares":{"LAB":35.9,"CON":47.4,"REF":0.0,"LD":3.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":12.8}},{"year":"2024","seat_name":"Bolsover","region":"East Midlands","winner":"LAB","shares":{"LAB":40.5,"CON":25.6,"REF":21.5,"LD":3.5,"GRN":8.8,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001109",
+  "slug": "bolsover",
+  "name": "Bolsover",
+  "region": "East Midlands",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 40.5,
+    "CON": 25.6,
+    "REF": 21.5,
+    "LD": 3.5,
+    "GRN": 8.8,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 34.5,
+        "CON": 23.6,
+        "REF": 28.0,
+        "LD": 0.9,
+        "GRN": 12.2,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          31.3,
+          37.7
+        ],
+        "CON": [
+          20.4,
+          26.8
+        ],
+        "REF": [
+          24.8,
+          31.2
+        ],
+        "LD": [
+          0.0,
+          4.1
+        ],
+        "GRN": [
+          9.0,
+          15.4
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 32.0,
+        "CON": 22.4,
+        "REF": 30.1,
+        "LD": 2.6,
+        "GRN": 12.9,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          29.4,
+          34.6
+        ],
+        "CON": [
+          19.8,
+          25.0
+        ],
+        "REF": [
+          27.5,
+          32.7
+        ],
+        "LD": [
+          0.0,
+          5.2
+        ],
+        "GRN": [
+          10.3,
+          15.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 32.0,
+        "CON": 22.4,
+        "REF": 30.1,
+        "LD": 2.6,
+        "GRN": 12.9,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          29.8,
+          34.2
+        ],
+        "CON": [
+          20.2,
+          24.6
+        ],
+        "REF": [
+          27.9,
+          32.3
+        ],
+        "LD": [
+          0.4,
+          4.8
+        ],
+        "GRN": [
+          10.7,
+          15.1
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 32.8,
+        "CON": 22.8,
+        "REF": 29.4,
+        "LD": 2.0,
+        "GRN": 12.7,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          30.5,
+          36.0
+        ],
+        "CON": [
+          20.9,
+          25.1
+        ],
+        "REF": [
+          26.5,
+          31.6
+        ],
+        "LD": [
+          0.0,
+          4.1
+        ],
+        "GRN": [
+          10.7,
+          14.4
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Bolsover with 32.8% (range 30.5\u201336.0%), ahead of REF (29.4%) by 3.4 pts.",
+  "mp": {
+    "mp_id": 5053,
+    "mp_name": "Natalie Fleet",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5053/Thumbnail",
+    "portrait_url": "/images/mps/5053.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5053/contact",
+    "constituency_id": 3924,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 79.3,
+        "CON": 20.7,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 82.0,
+        "CON": 18.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 77.5,
+        "CON": 22.5,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 76.5,
+        "CON": 23.5,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 70.6,
+        "CON": 16.1,
+        "REF": 0.0,
+        "LD": 13.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 66.6,
+        "CON": 24.5,
+        "REF": 0.0,
+        "LD": 8.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 56.3,
+        "CON": 26.9,
+        "REF": 0.0,
+        "LD": 16.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 56.2,
+        "CON": 28.3,
+        "REF": 0.0,
+        "LD": 15.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 64.5,
+        "CON": 25.3,
+        "REF": 0.0,
+        "LD": 10.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 74.0,
+        "CON": 16.7,
+        "REF": 0.0,
+        "LD": 9.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 68.6,
+        "CON": 19.5,
+        "REF": 0.0,
+        "LD": 11.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 65.2,
+        "CON": 17.3,
+        "REF": 0.0,
+        "LD": 17.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.0,
+        "CON": 24.6,
+        "REF": 0.0,
+        "LD": 15.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.9
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.2,
+        "CON": 24.5,
+        "REF": 0.0,
+        "LD": 3.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 21.0
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.9,
+        "CON": 40.6,
+        "REF": 0.0,
+        "LD": 2.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.6
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.9,
+        "CON": 47.4,
+        "REF": 0.0,
+        "LD": 3.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 12.8
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Bolsover",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 40.5,
+        "CON": 25.6,
+        "REF": 21.5,
+        "LD": 3.5,
+        "GRN": 8.8,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "bolsover",
+    "ons_code": "E14001109",
+    "ward_count": 26,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Bolsover",
+        "ons_code": "E07000033"
+      },
+      {
+        "name": "North East Derbyshire",
+        "ons_code": "E07000038"
+      },
+      {
+        "name": "Mansfield",
+        "ons_code": "E07000174"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

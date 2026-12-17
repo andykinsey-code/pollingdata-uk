@@ -1,1 +1,511 @@
-{"id":"E14001276","slug":"hayes-and-harlington","name":"Hayes and Harlington","region":"London","winner_2024":"LAB","baseline_2024":{"LAB":53.3,"CON":21.9,"REF":10.7,"LD":3.4,"GRN":5.6,"SNP":0.0,"PC":0.0,"OTH":5.2},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":48.5,"CON":20.5,"REF":17.9,"LD":0.8,"GRN":9.2,"SNP":0.3,"PC":0.5,"OTH":2.3},"ranges":{"LAB":[45.3,51.7],"CON":[17.3,23.7],"REF":[14.7,21.1],"LD":[0.0,4.0],"GRN":[6.0,12.4],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,5.5]}},"RPS":{"winner":"LAB","shares":{"LAB":46.9,"CON":21.4,"REF":16.8,"LD":2.8,"GRN":9.1,"SNP":0.0,"PC":0.0,"OTH":3.0},"ranges":{"LAB":[44.3,49.5],"CON":[18.8,24.0],"REF":[14.2,19.4],"LD":[0.2,5.4],"GRN":[6.5,11.7],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.4,5.6]}},"DEM":{"winner":"LAB","shares":{"LAB":46.9,"CON":21.4,"REF":16.8,"LD":2.8,"GRN":9.1,"SNP":0.0,"PC":0.0,"OTH":3.0},"ranges":{"LAB":[44.7,49.1],"CON":[19.2,23.6],"REF":[14.6,19.0],"LD":[0.6,5.0],"GRN":[6.9,11.3],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.8,5.2]}},"COMBO":{"winner":"LAB","shares":{"LAB":47.4,"CON":21.1,"REF":17.2,"LD":2.1,"GRN":9.1,"SNP":0.1,"PC":0.2,"OTH":2.8},"ranges":{"LAB":[45.4,50.0],"CON":[19.0,22.9],"REF":[15.3,19.4],"LD":[0.0,4.3],"GRN":[7.6,10.7],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.8,4.5]}}},"commentary":"LAB HOLD: Projected to retain Hayes and Harlington with 47.4% (range 45.4–50.0%), ahead of CON (21.1%) by 26.3 pts.","mp":{"mp_id":178,"mp_name":"John McDonnell","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"1997-05-01","remote_portrait_url":"https://members-api.parliament.uk/api/Members/178/Thumbnail","portrait_url":"/images/mps/178.jpg","parliament_url":"https://members.parliament.uk/member/178/contact","constituency_id":4091,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":58.8,"CON":38.6,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.6}},{"year":"1966","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":62.2,"CON":35.7,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.1}},{"year":"1970","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":57.6,"CON":41.2,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.1}},{"year":"1974-Feb","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":58.7,"CON":34.8,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.5}},{"year":"1974-Oct","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":52.2,"CON":28.0,"REF":0.0,"LD":16.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.6}},{"year":"1979","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":48.3,"CON":40.5,"REF":0.0,"LD":9.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.0}},{"year":"1983","seat_name":"Hayes & Harlington","region":"London","winner":"CON","shares":{"LAB":29.9,"CON":40.3,"REF":0.0,"LD":29.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.8}},{"year":"1987","seat_name":"Hayes & Harlington","region":"London","winner":"CON","shares":{"LAB":35.5,"CON":49.2,"REF":0.0,"LD":15.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Hayes & Harlington","region":"London","winner":"CON","shares":{"LAB":44.8,"CON":44.9,"REF":0.0,"LD":10.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1997","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":62.0,"CON":27.2,"REF":0.0,"LD":7.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.4}},{"year":"2001","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":65.7,"CON":24.1,"REF":0.0,"LD":6.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.2}},{"year":"2005","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":58.7,"CON":25.2,"REF":0.0,"LD":9.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.3}},{"year":"2010","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":54.8,"CON":29.4,"REF":0.0,"LD":8.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":7.0}},{"year":"2015","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":59.6,"CON":24.7,"REF":0.0,"LD":2.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":13.7}},{"year":"2017","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":66.5,"CON":28.6,"REF":0.0,"LD":1.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.6}},{"year":"2019","seat_name":"Hayes & Harlington","region":"London","winner":"LAB","shares":{"LAB":55.8,"CON":34.7,"REF":0.0,"LD":4.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.0}},{"year":"2024","seat_name":"Hayes and Harlington","region":"London","winner":"LAB","shares":{"LAB":53.3,"CON":21.9,"REF":10.7,"LD":3.4,"GRN":5.6,"SNP":0.0,"PC":0.0,"OTH":5.2}}]}
+{
+  "id": "E14001276",
+  "slug": "hayes-and-harlington",
+  "name": "Hayes and Harlington",
+  "region": "London",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 53.3,
+    "CON": 21.9,
+    "REF": 10.7,
+    "LD": 3.4,
+    "GRN": 5.6,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 5.2
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.5,
+        "CON": 20.5,
+        "REF": 17.9,
+        "LD": 0.8,
+        "GRN": 9.2,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 2.3
+      },
+      "ranges": {
+        "LAB": [
+          45.3,
+          51.7
+        ],
+        "CON": [
+          17.3,
+          23.7
+        ],
+        "REF": [
+          14.7,
+          21.1
+        ],
+        "LD": [
+          0.0,
+          4.0
+        ],
+        "GRN": [
+          6.0,
+          12.4
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          5.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.9,
+        "CON": 21.4,
+        "REF": 16.8,
+        "LD": 2.8,
+        "GRN": 9.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.0
+      },
+      "ranges": {
+        "LAB": [
+          44.3,
+          49.5
+        ],
+        "CON": [
+          18.8,
+          24.0
+        ],
+        "REF": [
+          14.2,
+          19.4
+        ],
+        "LD": [
+          0.2,
+          5.4
+        ],
+        "GRN": [
+          6.5,
+          11.7
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.4,
+          5.6
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.9,
+        "CON": 21.4,
+        "REF": 16.8,
+        "LD": 2.8,
+        "GRN": 9.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.0
+      },
+      "ranges": {
+        "LAB": [
+          44.7,
+          49.1
+        ],
+        "CON": [
+          19.2,
+          23.6
+        ],
+        "REF": [
+          14.6,
+          19.0
+        ],
+        "LD": [
+          0.6,
+          5.0
+        ],
+        "GRN": [
+          6.9,
+          11.3
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.8,
+          5.2
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 47.4,
+        "CON": 21.1,
+        "REF": 17.2,
+        "LD": 2.1,
+        "GRN": 9.1,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 2.8
+      },
+      "ranges": {
+        "LAB": [
+          45.4,
+          50.0
+        ],
+        "CON": [
+          19.0,
+          22.9
+        ],
+        "REF": [
+          15.3,
+          19.4
+        ],
+        "LD": [
+          0.0,
+          4.3
+        ],
+        "GRN": [
+          7.6,
+          10.7
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.8,
+          4.5
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Hayes and Harlington with 47.4% (range 45.4\u201350.0%), ahead of CON (21.1%) by 26.3 pts.",
+  "mp": {
+    "mp_id": 178,
+    "mp_name": "John McDonnell",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "1997-05-01",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/178/Thumbnail",
+    "portrait_url": "/images/mps/178.jpg",
+    "parliament_url": "https://members.parliament.uk/member/178/contact",
+    "constituency_id": 4091,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 58.8,
+        "CON": 38.6,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.6
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 62.2,
+        "CON": 35.7,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.1
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 57.6,
+        "CON": 41.2,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.1
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 58.7,
+        "CON": 34.8,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.5
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 52.2,
+        "CON": 28.0,
+        "REF": 0.0,
+        "LD": 16.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.6
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.3,
+        "CON": 40.5,
+        "REF": 0.0,
+        "LD": 9.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.0
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 29.9,
+        "CON": 40.3,
+        "REF": 0.0,
+        "LD": 29.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.5,
+        "CON": 49.2,
+        "REF": 0.0,
+        "LD": 15.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "CON",
+      "shares": {
+        "LAB": 44.8,
+        "CON": 44.9,
+        "REF": 0.0,
+        "LD": 10.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 62.0,
+        "CON": 27.2,
+        "REF": 0.0,
+        "LD": 7.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.4
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 65.7,
+        "CON": 24.1,
+        "REF": 0.0,
+        "LD": 6.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.2
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 58.7,
+        "CON": 25.2,
+        "REF": 0.0,
+        "LD": 9.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.3
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 54.8,
+        "CON": 29.4,
+        "REF": 0.0,
+        "LD": 8.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.0
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 59.6,
+        "CON": 24.7,
+        "REF": 0.0,
+        "LD": 2.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 13.7
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 66.5,
+        "CON": 28.6,
+        "REF": 0.0,
+        "LD": 1.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.6
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Hayes & Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 55.8,
+        "CON": 34.7,
+        "REF": 0.0,
+        "LD": 4.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.0
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Hayes and Harlington",
+      "region": "London",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 53.3,
+        "CON": 21.9,
+        "REF": 10.7,
+        "LD": 3.4,
+        "GRN": 5.6,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.2
+      }
+    }
+  ],
+  "context": {
+    "slug": "hayes-and-harlington",
+    "ons_code": "E14001276",
+    "ward_count": 8,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Hillingdon",
+        "ons_code": "E09000017"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

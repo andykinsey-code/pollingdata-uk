@@ -1,1 +1,515 @@
-{"id":"E14001129","slug":"brighton-kemptown-and-peacehaven","name":"Brighton Kemptown and Peacehaven","region":"South East","winner_2024":"LAB","baseline_2024":{"LAB":44.0,"CON":20.2,"REF":0.0,"LD":9.7,"GRN":19.7,"SNP":0.0,"PC":0.0,"OTH":6.4},"is_tossup":false,"models":{"UNS":{"winner":"LAB","shares":{"LAB":39.1,"CON":18.8,"REF":7.0,"LD":7.2,"GRN":23.5,"SNP":0.3,"PC":0.5,"OTH":3.6},"ranges":{"LAB":[35.9,42.3],"CON":[15.6,22.0],"REF":[3.8,10.2],"LD":[4.0,10.4],"GRN":[20.3,26.7],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.4,6.8]}},"RPS":{"winner":"LAB","shares":{"LAB":37.9,"CON":19.3,"REF":0.0,"LD":7.9,"GRN":31.3,"SNP":0.0,"PC":0.0,"OTH":3.7},"ranges":{"LAB":[35.3,40.5],"CON":[16.7,21.9],"REF":[0.0,0.5],"LD":[5.3,10.5],"GRN":[28.7,33.9],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[1.1,6.3]}},"DEM":{"winner":"LAB","shares":{"LAB":37.9,"CON":19.3,"REF":0.0,"LD":7.9,"GRN":31.3,"SNP":0.0,"PC":0.0,"OTH":3.7},"ranges":{"LAB":[35.7,40.1],"CON":[17.1,21.5],"REF":[0.0,0.5],"LD":[5.7,10.1],"GRN":[29.1,33.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[1.5,5.9]}},"COMBO":{"winner":"LAB","shares":{"LAB":38.3,"CON":19.1,"REF":2.3,"LD":7.7,"GRN":28.7,"SNP":0.1,"PC":0.2,"OTH":3.7},"ranges":{"LAB":[36.4,40.6],"CON":[17.3,20.8],"REF":[0.0,8.5],"LD":[5.7,9.4],"GRN":[22.0,32.8],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[2.1,5.2]}}},"commentary":"LAB HOLD: Projected to retain Brighton Kemptown and Peacehaven with 38.3% (range 36.4–40.6%), ahead of GRN (28.7%) by 9.6 pts.","mp":{"mp_id":5276,"mp_name":"Chris Ward","mp_party":"Labour","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5276/Thumbnail","portrait_url":"/images/mps/5276.jpg","parliament_url":"https://members.parliament.uk/member/5276/contact","constituency_id":3944,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Brighton Kemptown","region":"South East","winner":"LAB","shares":{"LAB":50.0,"CON":50.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Brighton Kemptown","region":"South East","winner":"LAB","shares":{"LAB":50.8,"CON":49.2,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":42.9,"CON":49.3,"REF":0.0,"LD":7.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":38.1,"CON":46.0,"REF":0.0,"LD":15.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.3}},{"year":"1974-Oct","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":40.3,"CON":45.9,"REF":0.0,"LD":13.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.7}},{"year":"1979","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":36.8,"CON":53.6,"REF":0.0,"LD":8.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.8}},{"year":"1983","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":29.6,"CON":51.1,"REF":0.0,"LD":18.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.7}},{"year":"1987","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":32.9,"CON":53.5,"REF":0.0,"LD":13.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":41.2,"CON":48.1,"REF":0.0,"LD":10.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.5}},{"year":"1997","seat_name":"Brighton Kemptown","region":"South East","winner":"LAB","shares":{"LAB":46.6,"CON":38.9,"REF":0.0,"LD":9.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":4.8}},{"year":"2001","seat_name":"Brighton Kemptown","region":"South East","winner":"LAB","shares":{"LAB":47.8,"CON":35.3,"REF":0.0,"LD":10.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.6}},{"year":"2005","seat_name":"Brighton Kemptown","region":"South East","winner":"LAB","shares":{"LAB":39.9,"CON":33.0,"REF":0.0,"LD":16.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":10.5}},{"year":"2010","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":34.9,"CON":38.0,"REF":0.0,"LD":18.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":9.2}},{"year":"2015","seat_name":"Brighton Kemptown","region":"South East","winner":"CON","shares":{"LAB":39.2,"CON":40.7,"REF":0.0,"LD":3.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":17.2}},{"year":"2017","seat_name":"Brighton Kemptown","region":"South East","winner":"LAB","shares":{"LAB":58.3,"CON":38.3,"REF":0.0,"LD":3.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.4}},{"year":"2019","seat_name":"Brighton Kemptown","region":"South East","winner":"LAB","shares":{"LAB":51.6,"CON":35.0,"REF":0.0,"LD":6.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":7.3}},{"year":"2024","seat_name":"Brighton Kemptown and Peacehaven","region":"South East","winner":"LAB","shares":{"LAB":44.0,"CON":20.2,"REF":0.0,"LD":9.7,"GRN":19.7,"SNP":0.0,"PC":0.0,"OTH":6.4}}]}
+{
+  "id": "E14001129",
+  "slug": "brighton-kemptown-and-peacehaven",
+  "name": "Brighton Kemptown and Peacehaven",
+  "region": "South East",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 44.0,
+    "CON": 20.2,
+    "REF": 0.0,
+    "LD": 9.7,
+    "GRN": 19.7,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 6.4
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 39.1,
+        "CON": 18.8,
+        "REF": 7.0,
+        "LD": 7.2,
+        "GRN": 23.5,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 3.6
+      },
+      "ranges": {
+        "LAB": [
+          35.9,
+          42.3
+        ],
+        "CON": [
+          15.6,
+          22.0
+        ],
+        "REF": [
+          3.8,
+          10.2
+        ],
+        "LD": [
+          4.0,
+          10.4
+        ],
+        "GRN": [
+          20.3,
+          26.7
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.4,
+          6.8
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 37.9,
+        "CON": 19.3,
+        "REF": 0.0,
+        "LD": 7.9,
+        "GRN": 31.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.7
+      },
+      "ranges": {
+        "LAB": [
+          35.3,
+          40.5
+        ],
+        "CON": [
+          16.7,
+          21.9
+        ],
+        "REF": [
+          0.0,
+          0.5
+        ],
+        "LD": [
+          5.3,
+          10.5
+        ],
+        "GRN": [
+          28.7,
+          33.9
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          1.1,
+          6.3
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 37.9,
+        "CON": 19.3,
+        "REF": 0.0,
+        "LD": 7.9,
+        "GRN": 31.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.7
+      },
+      "ranges": {
+        "LAB": [
+          35.7,
+          40.1
+        ],
+        "CON": [
+          17.1,
+          21.5
+        ],
+        "REF": [
+          0.0,
+          0.5
+        ],
+        "LD": [
+          5.7,
+          10.1
+        ],
+        "GRN": [
+          29.1,
+          33.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          1.5,
+          5.9
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "LAB",
+      "shares": {
+        "LAB": 38.3,
+        "CON": 19.1,
+        "REF": 2.3,
+        "LD": 7.7,
+        "GRN": 28.7,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 3.7
+      },
+      "ranges": {
+        "LAB": [
+          36.4,
+          40.6
+        ],
+        "CON": [
+          17.3,
+          20.8
+        ],
+        "REF": [
+          0.0,
+          8.5
+        ],
+        "LD": [
+          5.7,
+          9.4
+        ],
+        "GRN": [
+          22.0,
+          32.8
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          2.1,
+          5.2
+        ]
+      }
+    }
+  },
+  "commentary": "LAB HOLD: Projected to retain Brighton Kemptown and Peacehaven with 38.3% (range 36.4\u201340.6%), ahead of GRN (28.7%) by 9.6 pts.",
+  "mp": {
+    "mp_id": 5276,
+    "mp_name": "Chris Ward",
+    "mp_party": "Labour",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5276/Thumbnail",
+    "portrait_url": "/images/mps/5276.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5276/contact",
+    "constituency_id": 3944,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.0,
+        "CON": 50.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.8,
+        "CON": 49.2,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 42.9,
+        "CON": 49.3,
+        "REF": 0.0,
+        "LD": 7.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 38.1,
+        "CON": 46.0,
+        "REF": 0.0,
+        "LD": 15.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.3
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 40.3,
+        "CON": 45.9,
+        "REF": 0.0,
+        "LD": 13.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.7
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 36.8,
+        "CON": 53.6,
+        "REF": 0.0,
+        "LD": 8.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 29.6,
+        "CON": 51.1,
+        "REF": 0.0,
+        "LD": 18.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.7
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 32.9,
+        "CON": 53.5,
+        "REF": 0.0,
+        "LD": 13.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 41.2,
+        "CON": 48.1,
+        "REF": 0.0,
+        "LD": 10.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.5
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.6,
+        "CON": 38.9,
+        "REF": 0.0,
+        "LD": 9.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 4.8
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 47.8,
+        "CON": 35.3,
+        "REF": 0.0,
+        "LD": 10.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.6
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 39.9,
+        "CON": 33.0,
+        "REF": 0.0,
+        "LD": 16.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 10.5
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 34.9,
+        "CON": 38.0,
+        "REF": 0.0,
+        "LD": 18.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 9.2
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.2,
+        "CON": 40.7,
+        "REF": 0.0,
+        "LD": 3.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 17.2
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 58.3,
+        "CON": 38.3,
+        "REF": 0.0,
+        "LD": 3.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.4
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Brighton Kemptown",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 51.6,
+        "CON": 35.0,
+        "REF": 0.0,
+        "LD": 6.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.3
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Brighton Kemptown and Peacehaven",
+      "region": "South East",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 44.0,
+        "CON": 20.2,
+        "REF": 0.0,
+        "LD": 9.7,
+        "GRN": 19.7,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.4
+      }
+    }
+  ],
+  "context": {
+    "slug": "brighton-kemptown-and-peacehaven",
+    "ons_code": "E14001129",
+    "ward_count": 12,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Brighton and Hove",
+        "ons_code": "E06000043"
+      },
+      {
+        "name": "Lewes",
+        "ons_code": "E07000063"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}

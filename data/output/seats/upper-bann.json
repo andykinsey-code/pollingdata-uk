@@ -1,1 +1,415 @@
-{"id":"N05000017","slug":"upper-bann","name":"Upper Bann","region":"Northern Ireland","winner_2024":"OTH","baseline_2024":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0},"is_tossup":false,"models":{"UNS":{"winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":6.4,"LD":0.0,"GRN":3.2,"SNP":0.3,"PC":0.5,"OTH":89.7},"ranges":{"LAB":[0.0,0.5],"CON":[0.0,0.5],"REF":[3.2,9.6],"LD":[0.0,0.5],"GRN":[0.0,6.4],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[86.5,92.9]}},"RPS":{"winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0},"ranges":{"LAB":[0.0,0.5],"CON":[0.0,0.5],"REF":[0.0,0.5],"LD":[0.0,0.5],"GRN":[0.0,0.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[97.4,100.0]}},"DEM":{"winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0},"ranges":{"LAB":[0.0,0.5],"CON":[0.0,0.5],"REF":[0.0,0.5],"LD":[0.0,0.5],"GRN":[0.0,0.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[97.8,100.0]}},"COMBO":{"winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":2.1,"LD":0.0,"GRN":1.1,"SNP":0.1,"PC":0.2,"OTH":96.6},"ranges":{"LAB":[0.0,1.5],"CON":[0.0,1.5],"REF":[0.0,7.9],"LD":[0.0,1.5],"GRN":[0.0,4.7],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[88.2,100.0]}}},"commentary":"OTH HOLD: Projected to retain Upper Bann with 96.6% (range 88.2–100.0%), ahead of REF (2.1%) by 94.5 pts.","mp":{"mp_id":4857,"mp_name":"Carla Lockhart","mp_party":"Independent","mp_party_abbr":"Ind","mp_since":"2019-12-12","remote_portrait_url":"https://members-api.parliament.uk/api/Members/4857/Thumbnail","portrait_url":"/images/mps/4857.jpg","parliament_url":"https://members.parliament.uk/member/4857/contact","constituency_id":4437,"official_roles":[]},"timeline":[{"year":"1983","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}},{"year":"1987","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}},{"year":"1992","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":3.4,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":96.6}},{"year":"1997","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":56.4}},{"year":"2001","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}},{"year":"2005","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}},{"year":"2010","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}},{"year":"2015","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.4,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":99.6}},{"year":"2017","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}},{"year":"2019","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}},{"year":"2024","seat_name":"Upper Bann","region":"Northern Ireland","winner":"OTH","shares":{"LAB":0.0,"CON":0.0,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":100.0}}]}
+{
+  "id": "N05000017",
+  "slug": "upper-bann",
+  "name": "Upper Bann",
+  "region": "Northern Ireland",
+  "winner_2024": "OTH",
+  "baseline_2024": {
+    "LAB": 0.0,
+    "CON": 0.0,
+    "REF": 0.0,
+    "LD": 0.0,
+    "GRN": 0.0,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 100.0
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 6.4,
+        "LD": 0.0,
+        "GRN": 3.2,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 89.7
+      },
+      "ranges": {
+        "LAB": [
+          0.0,
+          0.5
+        ],
+        "CON": [
+          0.0,
+          0.5
+        ],
+        "REF": [
+          3.2,
+          9.6
+        ],
+        "LD": [
+          0.0,
+          0.5
+        ],
+        "GRN": [
+          0.0,
+          6.4
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          86.5,
+          92.9
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      },
+      "ranges": {
+        "LAB": [
+          0.0,
+          0.5
+        ],
+        "CON": [
+          0.0,
+          0.5
+        ],
+        "REF": [
+          0.0,
+          0.5
+        ],
+        "LD": [
+          0.0,
+          0.5
+        ],
+        "GRN": [
+          0.0,
+          0.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          97.4,
+          100.0
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      },
+      "ranges": {
+        "LAB": [
+          0.0,
+          0.5
+        ],
+        "CON": [
+          0.0,
+          0.5
+        ],
+        "REF": [
+          0.0,
+          0.5
+        ],
+        "LD": [
+          0.0,
+          0.5
+        ],
+        "GRN": [
+          0.0,
+          0.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          97.8,
+          100.0
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 2.1,
+        "LD": 0.0,
+        "GRN": 1.1,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 96.6
+      },
+      "ranges": {
+        "LAB": [
+          0.0,
+          1.5
+        ],
+        "CON": [
+          0.0,
+          1.5
+        ],
+        "REF": [
+          0.0,
+          7.9
+        ],
+        "LD": [
+          0.0,
+          1.5
+        ],
+        "GRN": [
+          0.0,
+          4.7
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          88.2,
+          100.0
+        ]
+      }
+    }
+  },
+  "commentary": "OTH HOLD: Projected to retain Upper Bann with 96.6% (range 88.2\u2013100.0%), ahead of REF (2.1%) by 94.5 pts.",
+  "mp": {
+    "mp_id": 4857,
+    "mp_name": "Carla Lockhart",
+    "mp_party": "Independent",
+    "mp_party_abbr": "Ind",
+    "mp_since": "2019-12-12",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/4857/Thumbnail",
+    "portrait_url": "/images/mps/4857.jpg",
+    "parliament_url": "https://members.parliament.uk/member/4857/contact",
+    "constituency_id": 4437,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1983",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 3.4,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 96.6
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 56.4
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.4,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 99.6
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Upper Bann",
+      "region": "Northern Ireland",
+      "winner": "OTH",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 100.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "upper-bann",
+    "ons_code": "N05000017",
+    "ward_count": 23,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Armagh City, Banbridge and Craigavon",
+        "ons_code": "N09000002"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "IND",
+  "is_byelection": false
+}

@@ -1,1 +1,465 @@
-{"id":"E14001064","slug":"aldridge-brownhills","name":"Aldridge-Brownhills","region":"West Midlands","winner_2024":"CON","baseline_2024":{"LAB":28.4,"CON":38.9,"REF":24.2,"LD":4.3,"GRN":4.3,"SNP":0.0,"PC":0.0,"OTH":0.0},"is_tossup":false,"models":{"UNS":{"winner":"CON","shares":{"LAB":22.6,"CON":36.7,"REF":30.7,"LD":1.7,"GRN":7.7,"SNP":0.3,"PC":0.5,"OTH":0.0},"ranges":{"LAB":[19.4,25.8],"CON":[33.5,39.9],"REF":[27.5,33.9],"LD":[0.0,4.9],"GRN":[4.5,10.9],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[0.0,0.5]}},"RPS":{"winner":"CON","shares":{"LAB":22.5,"CON":34.1,"REF":34.0,"LD":3.2,"GRN":6.2,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[19.9,25.1],"CON":[31.5,36.7],"REF":[31.4,36.6],"LD":[0.6,5.8],"GRN":[3.6,8.8],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"DEM":{"winner":"CON","shares":{"LAB":22.5,"CON":34.1,"REF":34.0,"LD":3.2,"GRN":6.2,"SNP":0.0,"PC":0.0,"OTH":0.0},"ranges":{"LAB":[20.3,24.7],"CON":[31.9,36.3],"REF":[31.8,36.2],"LD":[1.0,5.4],"GRN":[4.0,8.4],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[0.0,0.5]}},"COMBO":{"winner":"CON","shares":{"LAB":22.5,"CON":35.0,"REF":32.9,"LD":2.7,"GRN":6.7,"SNP":0.1,"PC":0.2,"OTH":0.0},"ranges":{"LAB":[21.0,24.1],"CON":[32.6,38.2],"REF":[29.2,35.5],"LD":[0.2,4.7],"GRN":[4.7,9.2],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[0.0,1.5]}}},"commentary":"CON HOLD: Projected to retain Aldridge-Brownhills with 35.0% (range 32.6–38.2%), ahead of REF (32.9%) by 2.1 pts.","mp":{"mp_id":4358,"mp_name":"Wendy Morton","mp_party":"Conservative","mp_party_abbr":"Con","mp_since":"2015-05-07","remote_portrait_url":"https://members-api.parliament.uk/api/Members/4358/Thumbnail","portrait_url":"/images/mps/4358.jpg","parliament_url":"https://members.parliament.uk/member/4358/contact","constituency_id":3879,"official_roles":["Shadow Minister (Foreign, Commonwealth and Development Office)"]},"timeline":[{"year":"1974-Feb","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"LAB","shares":{"LAB":38.7,"CON":37.9,"REF":0.0,"LD":23.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Aldridge-Brownhill","region":"West Midlands","winner":"LAB","shares":{"LAB":43.5,"CON":38.4,"REF":0.0,"LD":17.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.4}},{"year":"1979","seat_name":"Aldridge-Brownhill","region":"West Midlands","winner":"CON","shares":{"LAB":39.4,"CON":50.3,"REF":0.0,"LD":10.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1983","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":24.9,"CON":50.7,"REF":0.0,"LD":24.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1987","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":28.3,"CON":53.3,"REF":0.0,"LD":18.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1992","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":33.3,"CON":54.3,"REF":0.0,"LD":12.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1997","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":41.7,"CON":47.1,"REF":0.0,"LD":11.2,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"2001","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":40.2,"CON":50.2,"REF":0.0,"LD":8.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.0}},{"year":"2005","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":33.5,"CON":47.4,"REF":0.0,"LD":12.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":6.9}},{"year":"2010","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":19.8,"CON":59.3,"REF":0.0,"LD":17.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.2}},{"year":"2015","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":22.4,"CON":52.0,"REF":0.0,"LD":3.4,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":22.2}},{"year":"2017","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":29.8,"CON":65.4,"REF":0.0,"LD":3.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.4}},{"year":"2019","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":20.4,"CON":70.8,"REF":0.0,"LD":6.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.8}},{"year":"2024","seat_name":"Aldridge-Brownhills","region":"West Midlands","winner":"CON","shares":{"LAB":28.4,"CON":38.9,"REF":24.2,"LD":4.3,"GRN":4.3,"SNP":0.0,"PC":0.0,"OTH":0.0}}]}
+{
+  "id": "E14001064",
+  "slug": "aldridge-brownhills",
+  "name": "Aldridge-Brownhills",
+  "region": "West Midlands",
+  "winner_2024": "CON",
+  "baseline_2024": {
+    "LAB": 28.4,
+    "CON": 38.9,
+    "REF": 24.2,
+    "LD": 4.3,
+    "GRN": 4.3,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 0.0
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 22.6,
+        "CON": 36.7,
+        "REF": 30.7,
+        "LD": 1.7,
+        "GRN": 7.7,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          19.4,
+          25.8
+        ],
+        "CON": [
+          33.5,
+          39.9
+        ],
+        "REF": [
+          27.5,
+          33.9
+        ],
+        "LD": [
+          0.0,
+          4.9
+        ],
+        "GRN": [
+          4.5,
+          10.9
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 22.5,
+        "CON": 34.1,
+        "REF": 34.0,
+        "LD": 3.2,
+        "GRN": 6.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          19.9,
+          25.1
+        ],
+        "CON": [
+          31.5,
+          36.7
+        ],
+        "REF": [
+          31.4,
+          36.6
+        ],
+        "LD": [
+          0.6,
+          5.8
+        ],
+        "GRN": [
+          3.6,
+          8.8
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 22.5,
+        "CON": 34.1,
+        "REF": 34.0,
+        "LD": 3.2,
+        "GRN": 6.2,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          20.3,
+          24.7
+        ],
+        "CON": [
+          31.9,
+          36.3
+        ],
+        "REF": [
+          31.8,
+          36.2
+        ],
+        "LD": [
+          1.0,
+          5.4
+        ],
+        "GRN": [
+          4.0,
+          8.4
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 22.5,
+        "CON": 35.0,
+        "REF": 32.9,
+        "LD": 2.7,
+        "GRN": 6.7,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 0.0
+      },
+      "ranges": {
+        "LAB": [
+          21.0,
+          24.1
+        ],
+        "CON": [
+          32.6,
+          38.2
+        ],
+        "REF": [
+          29.2,
+          35.5
+        ],
+        "LD": [
+          0.2,
+          4.7
+        ],
+        "GRN": [
+          4.7,
+          9.2
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          0.0,
+          1.5
+        ]
+      }
+    }
+  },
+  "commentary": "CON HOLD: Projected to retain Aldridge-Brownhills with 35.0% (range 32.6\u201338.2%), ahead of REF (32.9%) by 2.1 pts.",
+  "mp": {
+    "mp_id": 4358,
+    "mp_name": "Wendy Morton",
+    "mp_party": "Conservative",
+    "mp_party_abbr": "Con",
+    "mp_since": "2015-05-07",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/4358/Thumbnail",
+    "portrait_url": "/images/mps/4358.jpg",
+    "parliament_url": "https://members.parliament.uk/member/4358/contact",
+    "constituency_id": 3879,
+    "official_roles": [
+      "Shadow Minister (Foreign, Commonwealth and Development Office)"
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1974-Feb",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 38.7,
+        "CON": 37.9,
+        "REF": 0.0,
+        "LD": 23.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Aldridge-Brownhill",
+      "region": "West Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 43.5,
+        "CON": 38.4,
+        "REF": 0.0,
+        "LD": 17.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.4
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Aldridge-Brownhill",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.4,
+        "CON": 50.3,
+        "REF": 0.0,
+        "LD": 10.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 24.9,
+        "CON": 50.7,
+        "REF": 0.0,
+        "LD": 24.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.3,
+        "CON": 53.3,
+        "REF": 0.0,
+        "LD": 18.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.3,
+        "CON": 54.3,
+        "REF": 0.0,
+        "LD": 12.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 41.7,
+        "CON": 47.1,
+        "REF": 0.0,
+        "LD": 11.2,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 40.2,
+        "CON": 50.2,
+        "REF": 0.0,
+        "LD": 8.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.0
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.5,
+        "CON": 47.4,
+        "REF": 0.0,
+        "LD": 12.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 6.9
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 19.8,
+        "CON": 59.3,
+        "REF": 0.0,
+        "LD": 17.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.2
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 22.4,
+        "CON": 52.0,
+        "REF": 0.0,
+        "LD": 3.4,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 22.2
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 29.8,
+        "CON": 65.4,
+        "REF": 0.0,
+        "LD": 3.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.4
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 20.4,
+        "CON": 70.8,
+        "REF": 0.0,
+        "LD": 6.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.8
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Aldridge-Brownhills",
+      "region": "West Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.4,
+        "CON": 38.9,
+        "REF": 24.2,
+        "LD": 4.3,
+        "GRN": 4.3,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    }
+  ],
+  "context": {
+    "slug": "aldridge-brownhills",
+    "ons_code": "E14001064",
+    "ward_count": 8,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Walsall",
+        "ons_code": "E08000030"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "CON",
+  "is_byelection": false
+}

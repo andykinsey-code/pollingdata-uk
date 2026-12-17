@@ -1,1 +1,511 @@
-{"id":"E14001425","slug":"peterborough","name":"Peterborough","region":"East of England","winner_2024":"LAB","baseline_2024":{"LAB":32.0,"CON":31.8,"REF":12.8,"LD":4.2,"GRN":6.1,"SNP":0.0,"PC":0.0,"OTH":13.1},"is_tossup":false,"models":{"UNS":{"winner":"CON","shares":{"LAB":27.0,"CON":30.5,"REF":20.1,"LD":1.6,"GRN":9.7,"SNP":0.3,"PC":0.5,"OTH":10.4},"ranges":{"LAB":[23.8,30.2],"CON":[27.3,33.7],"REF":[16.9,23.3],"LD":[0.0,4.8],"GRN":[6.5,12.9],"SNP":[0.0,0.8],"PC":[0.0,1.0],"OTH":[7.2,13.6]}},"RPS":{"winner":"CON","shares":{"LAB":28.1,"CON":30.9,"REF":20.0,"LD":3.4,"GRN":9.9,"SNP":0.0,"PC":0.0,"OTH":7.6},"ranges":{"LAB":[25.5,30.7],"CON":[28.3,33.5],"REF":[17.4,22.6],"LD":[0.8,6.0],"GRN":[7.3,12.5],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[5.0,10.2]}},"DEM":{"winner":"CON","shares":{"LAB":28.1,"CON":30.9,"REF":20.0,"LD":3.4,"GRN":9.9,"SNP":0.0,"PC":0.0,"OTH":7.6},"ranges":{"LAB":[25.9,30.3],"CON":[28.7,33.1],"REF":[17.8,22.2],"LD":[1.2,5.6],"GRN":[7.7,12.1],"SNP":[0.0,0.5],"PC":[0.0,0.5],"OTH":[5.4,9.8]}},"COMBO":{"winner":"CON","shares":{"LAB":27.7,"CON":30.8,"REF":20.0,"LD":2.8,"GRN":9.8,"SNP":0.1,"PC":0.2,"OTH":8.5},"ranges":{"LAB":[25.5,29.6],"CON":[29.0,32.4],"REF":[18.5,21.6],"LD":[0.1,4.9],"GRN":[8.2,11.4],"SNP":[0.0,1.8],"PC":[0.0,2.0],"OTH":[6.1,11.9]}}},"commentary":"CON GAIN from LAB: Projected to win Peterborough with 30.8% (range 29.0–32.4%) vs LAB on 27.7%.","mp":{"mp_id":5243,"mp_name":"Andrew Pakes","mp_party":"Labour (Co-op)","mp_party_abbr":"Lab","mp_since":"2024-07-04","remote_portrait_url":"https://members-api.parliament.uk/api/Members/5243/Thumbnail","portrait_url":"/images/mps/5243.jpg","parliament_url":"https://members.parliament.uk/member/5243/contact","constituency_id":4240,"official_roles":[]},"timeline":[{"year":"1964","seat_name":"Peterborough","region":"East Midlands","winner":"CON","shares":{"LAB":41.5,"CON":46.6,"REF":0.0,"LD":12.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1966","seat_name":"Peterborough","region":"East Midlands","winner":"LAB","shares":{"LAB":46.1,"CON":46.1,"REF":0.0,"LD":7.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1970","seat_name":"Peterborough","region":"East Midlands","winner":"CON","shares":{"LAB":45.9,"CON":54.1,"REF":0.0,"LD":0.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Feb","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":39.5,"CON":39.6,"REF":0.0,"LD":20.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1974-Oct","seat_name":"Peterborough","region":"Eastern","winner":"LAB","shares":{"LAB":44.4,"CON":40.7,"REF":0.0,"LD":14.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.0}},{"year":"1979","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":39.8,"CON":48.8,"REF":0.0,"LD":10.0,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.4}},{"year":"1983","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":29.1,"CON":47.1,"REF":0.0,"LD":22.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.2}},{"year":"1987","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":33.6,"CON":49.4,"REF":0.0,"LD":16.1,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":0.8}},{"year":"1992","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":40.2,"CON":48.3,"REF":0.0,"LD":7.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.6}},{"year":"1997","seat_name":"Peterborough","region":"Eastern","winner":"LAB","shares":{"LAB":50.3,"CON":35.2,"REF":0.0,"LD":10.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":3.8}},{"year":"2001","seat_name":"Peterborough","region":"Eastern","winner":"LAB","shares":{"LAB":45.1,"CON":38.0,"REF":0.0,"LD":14.5,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":2.4}},{"year":"2005","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":35.5,"CON":42.1,"REF":0.0,"LD":16.7,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":5.7}},{"year":"2010","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":29.5,"CON":40.4,"REF":0.0,"LD":19.6,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":10.5}},{"year":"2015","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":35.6,"CON":39.7,"REF":0.0,"LD":3.8,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":20.9}},{"year":"2017","seat_name":"Peterborough","region":"Eastern","winner":"LAB","shares":{"LAB":48.1,"CON":46.8,"REF":0.0,"LD":3.3,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":1.8}},{"year":"2019","seat_name":"Peterborough","region":"Eastern","winner":"CON","shares":{"LAB":41.3,"CON":46.7,"REF":0.0,"LD":4.9,"GRN":0.0,"SNP":0.0,"PC":0.0,"OTH":7.1}},{"year":"2024","seat_name":"Peterborough","region":"East of England","winner":"LAB","shares":{"LAB":32.0,"CON":31.8,"REF":12.8,"LD":4.2,"GRN":6.1,"SNP":0.0,"PC":0.0,"OTH":13.1}}]}
+{
+  "id": "E14001425",
+  "slug": "peterborough",
+  "name": "Peterborough",
+  "region": "East of England",
+  "winner_2024": "LAB",
+  "baseline_2024": {
+    "LAB": 32.0,
+    "CON": 31.8,
+    "REF": 12.8,
+    "LD": 4.2,
+    "GRN": 6.1,
+    "SNP": 0.0,
+    "PC": 0.0,
+    "OTH": 13.1
+  },
+  "is_tossup": false,
+  "models": {
+    "UNS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 27.0,
+        "CON": 30.5,
+        "REF": 20.1,
+        "LD": 1.6,
+        "GRN": 9.7,
+        "SNP": 0.3,
+        "PC": 0.5,
+        "OTH": 10.4
+      },
+      "ranges": {
+        "LAB": [
+          23.8,
+          30.2
+        ],
+        "CON": [
+          27.3,
+          33.7
+        ],
+        "REF": [
+          16.9,
+          23.3
+        ],
+        "LD": [
+          0.0,
+          4.8
+        ],
+        "GRN": [
+          6.5,
+          12.9
+        ],
+        "SNP": [
+          0.0,
+          0.8
+        ],
+        "PC": [
+          0.0,
+          1.0
+        ],
+        "OTH": [
+          7.2,
+          13.6
+        ]
+      }
+    },
+    "RPS": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.1,
+        "CON": 30.9,
+        "REF": 20.0,
+        "LD": 3.4,
+        "GRN": 9.9,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.6
+      },
+      "ranges": {
+        "LAB": [
+          25.5,
+          30.7
+        ],
+        "CON": [
+          28.3,
+          33.5
+        ],
+        "REF": [
+          17.4,
+          22.6
+        ],
+        "LD": [
+          0.8,
+          6.0
+        ],
+        "GRN": [
+          7.3,
+          12.5
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          5.0,
+          10.2
+        ]
+      }
+    },
+    "DEM": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 28.1,
+        "CON": 30.9,
+        "REF": 20.0,
+        "LD": 3.4,
+        "GRN": 9.9,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.6
+      },
+      "ranges": {
+        "LAB": [
+          25.9,
+          30.3
+        ],
+        "CON": [
+          28.7,
+          33.1
+        ],
+        "REF": [
+          17.8,
+          22.2
+        ],
+        "LD": [
+          1.2,
+          5.6
+        ],
+        "GRN": [
+          7.7,
+          12.1
+        ],
+        "SNP": [
+          0.0,
+          0.5
+        ],
+        "PC": [
+          0.0,
+          0.5
+        ],
+        "OTH": [
+          5.4,
+          9.8
+        ]
+      }
+    },
+    "COMBO": {
+      "winner": "CON",
+      "shares": {
+        "LAB": 27.7,
+        "CON": 30.8,
+        "REF": 20.0,
+        "LD": 2.8,
+        "GRN": 9.8,
+        "SNP": 0.1,
+        "PC": 0.2,
+        "OTH": 8.5
+      },
+      "ranges": {
+        "LAB": [
+          25.5,
+          29.6
+        ],
+        "CON": [
+          29.0,
+          32.4
+        ],
+        "REF": [
+          18.5,
+          21.6
+        ],
+        "LD": [
+          0.1,
+          4.9
+        ],
+        "GRN": [
+          8.2,
+          11.4
+        ],
+        "SNP": [
+          0.0,
+          1.8
+        ],
+        "PC": [
+          0.0,
+          2.0
+        ],
+        "OTH": [
+          6.1,
+          11.9
+        ]
+      }
+    }
+  },
+  "commentary": "CON GAIN from LAB: Projected to win Peterborough with 30.8% (range 29.0\u201332.4%) vs LAB on 27.7%.",
+  "mp": {
+    "mp_id": 5243,
+    "mp_name": "Andrew Pakes",
+    "mp_party": "Labour (Co-op)",
+    "mp_party_abbr": "Lab",
+    "mp_since": "2024-07-04",
+    "remote_portrait_url": "https://members-api.parliament.uk/api/Members/5243/Thumbnail",
+    "portrait_url": "/images/mps/5243.jpg",
+    "parliament_url": "https://members.parliament.uk/member/5243/contact",
+    "constituency_id": 4240,
+    "official_roles": []
+  },
+  "timeline": [
+    {
+      "year": "1964",
+      "seat_name": "Peterborough",
+      "region": "East Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 41.5,
+        "CON": 46.6,
+        "REF": 0.0,
+        "LD": 12.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1966",
+      "seat_name": "Peterborough",
+      "region": "East Midlands",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 46.1,
+        "CON": 46.1,
+        "REF": 0.0,
+        "LD": 7.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1970",
+      "seat_name": "Peterborough",
+      "region": "East Midlands",
+      "winner": "CON",
+      "shares": {
+        "LAB": 45.9,
+        "CON": 54.1,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Feb",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.5,
+        "CON": 39.6,
+        "REF": 0.0,
+        "LD": 20.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1974-Oct",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 44.4,
+        "CON": 40.7,
+        "REF": 0.0,
+        "LD": 14.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
+    },
+    {
+      "year": "1979",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 39.8,
+        "CON": 48.8,
+        "REF": 0.0,
+        "LD": 10.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.4
+      }
+    },
+    {
+      "year": "1983",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 29.1,
+        "CON": 47.1,
+        "REF": 0.0,
+        "LD": 22.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.2
+      }
+    },
+    {
+      "year": "1987",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 33.6,
+        "CON": 49.4,
+        "REF": 0.0,
+        "LD": 16.1,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.8
+      }
+    },
+    {
+      "year": "1992",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 40.2,
+        "CON": 48.3,
+        "REF": 0.0,
+        "LD": 7.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.6
+      }
+    },
+    {
+      "year": "1997",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 50.3,
+        "CON": 35.2,
+        "REF": 0.0,
+        "LD": 10.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 3.8
+      }
+    },
+    {
+      "year": "2001",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 45.1,
+        "CON": 38.0,
+        "REF": 0.0,
+        "LD": 14.5,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 2.4
+      }
+    },
+    {
+      "year": "2005",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.5,
+        "CON": 42.1,
+        "REF": 0.0,
+        "LD": 16.7,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 5.7
+      }
+    },
+    {
+      "year": "2010",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 29.5,
+        "CON": 40.4,
+        "REF": 0.0,
+        "LD": 19.6,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 10.5
+      }
+    },
+    {
+      "year": "2015",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 35.6,
+        "CON": 39.7,
+        "REF": 0.0,
+        "LD": 3.8,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 20.9
+      }
+    },
+    {
+      "year": "2017",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 48.1,
+        "CON": 46.8,
+        "REF": 0.0,
+        "LD": 3.3,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 1.8
+      }
+    },
+    {
+      "year": "2019",
+      "seat_name": "Peterborough",
+      "region": "Eastern",
+      "winner": "CON",
+      "shares": {
+        "LAB": 41.3,
+        "CON": 46.7,
+        "REF": 0.0,
+        "LD": 4.9,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 7.1
+      }
+    },
+    {
+      "year": "2024",
+      "seat_name": "Peterborough",
+      "region": "East of England",
+      "winner": "LAB",
+      "shares": {
+        "LAB": 32.0,
+        "CON": 31.8,
+        "REF": 12.8,
+        "LD": 4.2,
+        "GRN": 6.1,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 13.1
+      }
+    }
+  ],
+  "context": {
+    "slug": "peterborough",
+    "ons_code": "E14001425",
+    "ward_count": 12,
+    "predecessor": null,
+    "councils": [
+      {
+        "name": "Peterborough",
+        "ons_code": "E06000031"
+      }
+    ],
+    "mayor": null,
+    "london_assembly": null
+  },
+  "current_party": "LAB",
+  "is_byelection": false
+}
