@@ -1,0 +1,72 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+
+interface BreadcrumbItem {
+  name: string;
+  url: string;
+}
+
+interface PersonData {
+  name: string;
+  jobTitle?: string;
+  affiliation?: string;
+  url?: string;
+}
+
+interface Props {
+  site: SiteConfig;
+  type: "Dataset" | "DataCatalog" | "BreadcrumbList" | "Person";
+  name?: string;
+  description?: string;
+  url?: string;
+  dateModified?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  person?: PersonData;
+}
+
+const {
+  site,
+  type,
+  name = site.name,
+  description = "",
+  url = site.url,
+  dateModified,
+  breadcrumbs = [],
+  person,
+} = Astro.props;
+
+let schema: Record<string, unknown> = { "@context": "https://schema.org", "@type": type };
+
+if (type === "Dataset" || type === "DataCatalog") {
+  schema = {
+    ...schema,
+    name,
+    description,
+    url,
+    creator: { "@type": "Organization", name: site.name, url: site.url },
+    license: site.licenseUrl ?? "https://creativecommons.org/licenses/by/4.0/",
+    ...(dateModified ? { dateModified } : {}),
+  };
+} else if (type === "BreadcrumbList") {
+  schema = {
+    ...schema,
+    itemListElement: breadcrumbs.map((b, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: b.name,
+      item: b.url,
+    })),
+  };
+} else if (type === "Person" && person) {
+  schema = {
+    ...schema,
+    name: person.name,
+    ...(person.jobTitle ? { jobTitle: person.jobTitle } : {}),
+    ...(person.affiliation
+      ? { affiliation: { "@type": "Organization", name: person.affiliation } }
+      : {}),
+    ...(person.url ? { url: person.url } : {}),
+  };
+}
+---
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

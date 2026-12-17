@@ -1,0 +1,67 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+
+interface Props {
+  site: SiteConfig;
+  title?: string;
+  updatedAt?: string;
+  dataUrl?: string;
+  dataLabel?: string;
+}
+
+const {
+  site,
+  title,
+  updatedAt,
+  dataUrl,
+  dataLabel = "Download raw data (JSON)",
+} = Astro.props;
+
+const citeParts = [
+  title ? `${title} —` : "",
+  `Source: ${site.name} (${site.url})`,
+  updatedAt ? `updated ${updatedAt}` : "",
+  site.licenseName ? `Licensed under ${site.licenseName}` : "",
+].filter(Boolean);
+
+const citationText = citeParts.join(", ").replace(" —, ", " — ");
+const uid = `cite-${Math.random().toString(36).slice(2, 9)}`;
+---
+<aside class="cite-box" aria-label="Cite or download this data">
+  <div class="cite-box-text">
+    <span class="stat-kicker">Cite this dataset</span>
+    <code id={uid} class="cite-snippet">{citationText}</code>
+  </div>
+  <div class="cite-box-actions">
+    <button
+      type="button"
+      class="filter-pill-btn cite-copy-btn"
+      data-copy-target={uid}
+      aria-label="Copy citation text"
+    >
+      Copy citation
+    </button>
+    {dataUrl && (
+      <a href={dataUrl} class="cite-download-link" download>
+        {dataLabel}
+      </a>
+    )}
+  </div>
+</aside>
+
+<script is:inline>
+  if (!window.__pdCiteBound) {
+    window.__pdCiteBound = true;
+    document.addEventListener("click", (ev) => {
+      const btn = ev.target.closest(".cite-copy-btn");
+      if (!btn) return;
+      const target = document.getElementById(btn.getAttribute("data-copy-target"));
+      if (!target || !navigator.clipboard) return;
+      navigator.clipboard.writeText(target.textContent.trim()).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = orig; }, 1800);
+      });
+    });
+  }
+</script>

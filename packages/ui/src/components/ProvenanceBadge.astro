@@ -1,0 +1,20 @@
+---
+interface Props {
+  status: "Verified" | "Estimated" | "Historical";
+  updatedAt?: string;
+  modelVersion?: string;
+}
+
+const { status, updatedAt, modelVersion } = Astro.props;
+const statusClass =
+  status === "Verified"
+    ? "prov-verified"
+    : status === "Estimated"
+      ? "prov-estimated"
+      : "prov-historical";
+---
+<span class={`provenance-badge ${statusClass}`} role="status">
+  <strong>{status}</strong>
+  {updatedAt && <span class="prov-meta">· Updated {updatedAt}</span>}
+  {modelVersion && <span class="prov-meta">· Model {modelVersion}</span>}
+</span>

@@ -15,7 +15,10 @@
     "./styles/tokens.css": "./src/styles/tokens.css",
     "./styles/base.css": "./src/styles/base.css",
     "./styles/maps.css": "./src/styles/maps.css",
-    "./styles/simulator.css": "./src/styles/simulator.css"
+    "./styles/simulator.css": "./src/styles/simulator.css",
+    "./ProvenanceBadge.astro": "./src/components/ProvenanceBadge.astro",
+    "./CiteBox.astro": "./src/components/CiteBox.astro",
+    "./JsonLd.astro": "./src/components/JsonLd.astro"
   },
   "dependencies": {
     "@pollingdata/schema": "workspace:*"
