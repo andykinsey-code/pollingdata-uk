@@ -1,15 +1,9 @@
 {
   "slug": "worsley-and-eccles",
   "ons_code": "E14001598",
+  "ward_count": 0,
   "predecessor": "Barbara Keeley (Labour, 2010\u20132024)",
-  "councils": [
-    {
-      "name": "Salford City Council",
-      "control": "Labour",
-      "total_seats": 60,
-      "url": "https://www.salford.gov.uk/"
-    }
-  ],
+  "councils": [],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

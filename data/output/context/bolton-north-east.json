@@ -1,23 +1,9 @@
 {
   "slug": "bolton-north-east",
   "ons_code": "E14001110",
+  "ward_count": 0,
   "predecessor": null,
-  "councils": [
-    {
-      "name": "Blackburn with Darwen Borough Council",
-      "control": null,
-      "total_seats": null,
-      "url": null,
-      "ons_code": "E06000008"
-    },
-    {
-      "name": "Bolton Borough Council",
-      "control": "No Overall Control",
-      "total_seats": 60,
-      "url": "https://www.bolton.gov.uk/",
-      "ons_code": "E08000001"
-    }
-  ],
+  "councils": [],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

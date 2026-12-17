@@ -1,37 +1,9 @@
 {
   "slug": "blackley-and-middleton-south",
   "ons_code": "E14001103",
+  "ward_count": 0,
   "predecessor": null,
-  "councils": [
-    {
-      "name": "Bury Borough Council",
-      "control": "Labour",
-      "total_seats": 51,
-      "url": "https://www.bury.gov.uk/",
-      "ons_code": "E08000002"
-    },
-    {
-      "name": "Oldham Borough Council",
-      "control": "No Overall Control",
-      "total_seats": 60,
-      "url": "https://www.oldham.gov.uk/",
-      "ons_code": "E08000004"
-    },
-    {
-      "name": "Rochdale Borough Council",
-      "control": "Labour",
-      "total_seats": 60,
-      "url": "https://www.rochdale.gov.uk/",
-      "ons_code": "E08000005"
-    },
-    {
-      "name": "Manchester City Council",
-      "control": "Labour",
-      "total_seats": 96,
-      "url": "https://www.manchester.gov.uk/",
-      "ons_code": "E08000003"
-    }
-  ],
+  "councils": [],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",
