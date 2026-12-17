@@ -106,7 +106,7 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
     <ModelSelect site={site} wrapperId="modelControlGroup" selectId="modelSelect" label="Active Model" />
   </div>
 
-  <main>
+  <main id="main-content">
     <div class="container">
       <!-- Split Hero: Historical + Forecast Confidence Fan (Left) & Automated Summary (Right) -->
       <article class="hero-split-card">
@@ -153,7 +153,14 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
           <h3 id="nationalTableTitle" style="margin:0;">National Seat Projection — Multi-Model Combo Table</h3>
           <span class="muted">House of Commons Seat Breakdown</span>
         </header>
-        <div class="overflow-auto">
+        <p class="muted" style="margin-bottom:0.5rem; font-size:0.88rem;">
+          <strong>So what?</strong> Compare raw polling averages alongside all four seat models—use the toggle below to show or hide the full breakdown.
+        </p>
+        <details open class="table-details">
+          <summary style="cursor:pointer; font-size:0.84rem; font-weight:700; margin-bottom:0.5rem;">
+            Explore vs Analyse: Full Multi-Model Table
+          </summary>
+          <div class="overflow-auto table-scroll">
           <table class="striped">
             <thead id="nationalTableHead">
               <tr>
@@ -178,7 +185,8 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
               ))}
             </tbody>
           </table>
-        </div>
+          </div>
+        </details>
       </article>
     </div>
 
@@ -207,7 +215,7 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
             </label>
           </header>
 
-          <div class="overflow-auto">
+          <div class="overflow-auto table-scroll">
             <table>
               <thead id="seatsTableHead">
                 <tr>
