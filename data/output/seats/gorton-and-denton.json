@@ -495,6 +495,22 @@
         "PC": 0.0,
         "OTH": 10.3
       }
+    },
+    {
+      "year": "2026 By-election",
+      "seat_name": "Gorton and Denton",
+      "region": "North West",
+      "winner": "GRN",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
     }
   ],
   "context": {

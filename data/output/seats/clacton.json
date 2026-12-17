@@ -298,6 +298,22 @@
         "PC": 0.0,
         "OTH": 1.1
       }
+    },
+    {
+      "year": "2026 By-election",
+      "seat_name": "Clacton",
+      "region": "East of England",
+      "winner": "RFM",
+      "shares": {
+        "LAB": 0.0,
+        "CON": 0.0,
+        "REF": 0.0,
+        "LD": 0.0,
+        "GRN": 0.0,
+        "SNP": 0.0,
+        "PC": 0.0,
+        "OTH": 0.0
+      }
     }
   ],
   "context": {
