@@ -765,21 +765,59 @@ const regionalPeers = loadSeatIndex()
       const btn = document.getElementById("constShareBtn");
       if (!btn || !window.PDShareModal) return;
 
-      function buildConstSvg(name, subtitle, commentary) {
+      function captureCanvas(canvas) {
+        try {
+          if (!canvas || typeof canvas.toDataURL !== "function") return null;
+          return canvas.toDataURL("image/png");
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function buildConstSvg(name, subtitle, commentary, state) {
         const ns = "http://www.w3.org/2000/svg";
         const svg = document.createElementNS(ns, "svg");
         svg.setAttribute("viewBox", "0 0 1200 630");
         svg.setAttribute("width", "1200");
         svg.setAttribute("height", "630");
         const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+        const includeMap = !!(state && state.includeMap);
+        const isGraph = state && state.mode === "graph";
+        const mapCanvas = document.querySelector("#constituencyMap canvas");
+        const chartCanvas = document.getElementById("constituencyFanChart");
+        const mapData = includeMap ? captureCanvas(mapCanvas) : null;
+        const chartData = isGraph ? captureCanvas(chartCanvas) : null;
+        const contentWidth = includeMap ? 700 : 1020;
+
+        let visualBlock = "";
+        if (isGraph && chartData) {
+          visualBlock += `<rect x="90" y="295" width="${contentWidth}" height="210" rx="12" fill="#0f172a"/>`;
+          visualBlock += `<image href="${chartData}" x="98" y="303" width="${contentWidth - 16}" height="194" preserveAspectRatio="xMidYMid meet"/>`;
+        } else {
+          visualBlock += `<text x="90" y="340" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="24">${esc((commentary || "").slice(0, includeMap ? 58 : 95))}${(commentary || "").length > (includeMap ? 58 : 95) ? "…" : ""}</text>`;
+        }
+
+        let mapBlock = "";
+        if (includeMap) {
+          if (mapData) {
+            mapBlock = `<rect x="820" y="190" width="290" height="315" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>` +
+                       `<image href="${mapData}" x="828" y="198" width="274" height="299" preserveAspectRatio="xMidYMid slice"/>`;
+          } else {
+            mapBlock = `<rect x="820" y="190" width="290" height="315" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>` +
+                       `<text x="965" y="345" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="18">Map preview unavailable</text>`;
+          }
+        }
+
         svg.innerHTML = `
           <rect width="1200" height="630" fill="#0f172a"/>
           <rect x="48" y="48" width="1104" height="534" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
           <text x="90" y="122" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="24" font-weight="700">POLLINGDATA.UK · CONSTITUENCY PROJECTION</text>
-          <text x="90" y="210" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="56" font-weight="800">${esc(name)}</text>
-          <text x="90" y="262" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="26">${esc(subtitle)}</text>
-          <text x="90" y="340" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="24">${esc((commentary || "").slice(0, 95))}${(commentary || "").length > 95 ? "…" : ""}</text>
-          <text x="90" y="535" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="22">Explore &amp; simulate all 650 seats at pollingdata.uk</text>
+          <text x="90" y="210" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="52" font-weight="800">${esc(name)}</text>
+          <text x="90" y="260" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="24">${esc(subtitle)}</text>
+          ${visualBlock}
+          ${mapBlock}
+          <text x="90" y="542" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="22">Explore &amp; simulate all 650 seats at pollingdata.uk</text>
         `;
         return svg;
       }
@@ -790,9 +828,8 @@ const regionalPeers = loadSeatIndex()
         const commentary = (document.getElementById("seatCommentary")?.textContent || "").trim();
         const url = window.location.href;
         const text = `Next GE projection for ${name} on PollingData.uk (${subtitle}): ${commentary} — Check the full forecast: ${url}`;
-        const svgEl = buildConstSvg(name, subtitle, commentary);
         window.PDShareModal.open("constShareModal", {
-          svgEl,
+          render: (state) => buildConstSvg(name, subtitle, commentary, state),
           text,
           url,
           filename: `pollingdata-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,

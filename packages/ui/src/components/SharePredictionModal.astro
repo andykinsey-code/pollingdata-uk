@@ -132,12 +132,38 @@ const {
         }
         updateSocialLinks(dialog, shareText, shareUrl);
 
-        if (previewEl) {
-          previewEl.innerHTML = "";
-          if (opts.svgEl) {
-            previewEl.appendChild(opts.svgEl.cloneNode(true));
-          }
+        const state = { mode: "result", includeMap: true };
+        const mapCheck = dialog.querySelector("[data-share-map]");
+        if (mapCheck) {
+          state.includeMap = mapCheck.checked;
         }
+
+        function renderPreview() {
+          if (!previewEl) return;
+          previewEl.innerHTML = "";
+          const el = typeof opts.render === "function" ? opts.render(state) : opts.svgEl;
+          if (el) previewEl.appendChild(el.cloneNode(true));
+        }
+
+        dialog.querySelectorAll("[data-share-mode]").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-share-mode") === state.mode);
+          btn.onclick = () => {
+            state.mode = btn.getAttribute("data-share-mode") || "result";
+            dialog.querySelectorAll("[data-share-mode]").forEach((b) =>
+              b.classList.toggle("active", b === btn)
+            );
+            renderPreview();
+          };
+        });
+
+        if (mapCheck) {
+          mapCheck.onchange = () => {
+            state.includeMap = mapCheck.checked;
+            renderPreview();
+          };
+        }
+
+        renderPreview();
 
         dialog.querySelectorAll("[data-download-fmt]").forEach((btn) => {
           btn.onclick = () => {
