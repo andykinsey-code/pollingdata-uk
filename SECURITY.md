@@ -2,11 +2,12 @@
 
 ## Supported Versions
 
-Security updates are actively applied to the current production deployment (`main` branch / `v1.0.x`) hosted at [https://pollingdata.uk](https://pollingdata.uk).
+Security updates are actively applied to the current production deployment (`main` branch / `v2.0.x`) hosted at [https://pollingdata.uk](https://pollingdata.uk).
 
 | Version | Supported |
 | ------- | --------- |
-| 1.0.x (`main`) | Yes |
+| 2.0.x (`main`) | Yes |
+| 1.0.x | No |
 | < 1.0.0 | No |
 
 ## Reporting a Vulnerability
