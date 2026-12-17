@@ -61,8 +61,7 @@
 }
 
 /* WCAG 2.2 AA Dark Mode Surface & Text Tokens */
-@media (prefers-color-scheme: dark) {
-  :root {
+[data-theme="dark"] {
     --pd-text: #f1f5f9;
     --pd-text-secondary: #cbd5e1;
     --pd-text-muted: #94a3b8;
@@ -82,4 +81,3 @@
     --pd-warn-text: #fde68a;
     --pd-warn-border: rgba(251, 191, 36, 0.4);
   }
-}

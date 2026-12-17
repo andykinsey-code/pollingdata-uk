@@ -95,11 +95,11 @@
 .share-btn.primary {
   background: var(--pd-accent) !important;
   border-color: var(--pd-accent) !important;
-  color: var(--pd-surface) !important;
+  color: var(--pd-text-on-dark) !important;
 }
 .share-btn.primary:hover {
   background: var(--pd-accent-dark) !important;
-  color: var(--pd-surface) !important;
+  color: var(--pd-text-on-dark) !important;
 }
 
 .const-picker-panel {
@@ -143,14 +143,14 @@
   gap: 0.75rem;
   padding: 0.6rem 0.85rem;
   background: var(--pd-navy);
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   border-radius: var(--pd-radius-md);
   border-left: 4px solid var(--pd-accent-bright);
 }
 .const-active-chip-name {
   font-size: 1rem;
   font-weight: 800;
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   line-height: 1.25;
   display: block;
 }
@@ -168,13 +168,13 @@
   white-space: nowrap;
 }
 .const-active-chip a:hover {
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   text-decoration: underline;
 }
 
 .sim-constituency-hero {
   background: linear-gradient(135deg, var(--pd-navy) 0%, var(--pd-navy-mid) 100%);
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   border-radius: 0.55rem;
   padding: 0.85rem 1.05rem;
   margin-bottom: 0.8rem;
@@ -209,7 +209,7 @@
   margin: 0;
   font-size: 1.45rem;
   font-weight: 800;
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   line-height: 1.2;
   letter-spacing: -0.01em;
 }
@@ -230,7 +230,7 @@
 .sim-constituency-profile-link:hover {
   background: var(--pd-accent);
   border-color: var(--pd-accent-bright);
-  color: var(--pd-surface) !important;
+  color: var(--pd-text-on-dark) !important;
 }
 
 .sim-scope-pill {

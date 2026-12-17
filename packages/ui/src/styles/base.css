@@ -20,7 +20,7 @@ pd-footer {
   color: inherit;
 }
 .site-header h1 {
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   margin-bottom: 0.15rem;
   font-size: 1.55rem;
 }
@@ -36,7 +36,7 @@ pd-footer {
 .site-header input {
   background-color: var(--pd-navy-mid);
   border-color: var(--pd-slate-control);
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   margin-bottom: 0;
   padding: 0.4rem 0.75rem;
   font-size: 0.85rem;
@@ -129,14 +129,14 @@ pd-footer {
   letter-spacing: 0.02em;
   vertical-align: middle;
 }
-.party-LAB { background-color: var(--party-lab); color: var(--pd-surface); }
-.party-CON { background-color: var(--party-con); color: var(--pd-surface); }
-.party-REF { background-color: var(--party-ref); color: var(--pd-surface); }
-.party-LD  { background-color: var(--party-ld); color: var(--pd-surface); }
-.party-GRN { background-color: var(--party-grn); color: var(--pd-surface); }
+.party-LAB { background-color: var(--party-lab); color: var(--pd-text-on-dark); }
+.party-CON { background-color: var(--party-con); color: var(--pd-text-on-dark); }
+.party-REF { background-color: var(--party-ref); color: var(--pd-text-on-dark); }
+.party-LD  { background-color: var(--party-ld); color: var(--pd-text-on-dark); }
+.party-GRN { background-color: var(--party-grn); color: var(--pd-text-on-dark); }
 .party-SNP { background-color: var(--party-snp-badge); color: var(--pd-navy); }
-.party-PC  { background-color: var(--party-pc); color: var(--pd-surface); }
-.party-OTH { background-color: var(--party-oth); color: var(--pd-surface); }
+.party-PC  { background-color: var(--party-pc); color: var(--pd-text-on-dark); }
+.party-OTH { background-color: var(--party-oth); color: var(--pd-text-on-dark); }
 
 .combo-col {
   background-color: rgba(2, 132, 199, 0.08);
@@ -238,7 +238,7 @@ dialog article footer {
 /* Full-Width Constituency Explorer Band */
 .constituency-band {
   width: 100%;
-  background: linear-gradient(180deg, var(--pd-accent-soft) 0%, var(--pd-surface-subtle) 100%);
+  background: var(--pd-accent-soft);
   border-top: 1px solid var(--pd-accent-border);
   border-bottom: 1px solid var(--pd-border-strong);
   padding: 2.25rem 0;
@@ -279,12 +279,12 @@ dialog article footer {
 .site-nav a:hover {
   background: rgba(56, 189, 248, 0.22);
   border-color: var(--pd-accent-bright);
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
 }
 .site-nav a[aria-current="page"] {
   background: var(--pd-accent);
   border-color: var(--pd-accent-bright);
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35);
 }
 
@@ -317,7 +317,7 @@ dialog article footer {
 .filter-pill-btn.active {
   background-color: var(--pd-accent) !important;
   border-color: var(--pd-accent) !important;
-  color: var(--pd-surface) !important;
+  color: var(--pd-text-on-dark) !important;
 }
 
 /* Hosted Pollster Logos Strip & CC BY 4.0 Footer */
@@ -365,14 +365,14 @@ dialog article footer {
   margin-top: 1.5rem;
   padding: 2.25rem 0 2.75rem 0;
   background-color: var(--pd-navy) !important;
-  color: var(--pd-surface-subtle) !important;
+  color: var(--pd-text-on-dark) !important;
   font-size: 0.9rem;
   line-height: 1.6;
   border-top: 3px solid var(--pd-accent-bright);
 }
 .site-footer strong,
 .site-footer h4 {
-  color: var(--pd-surface) !important;
+  color: var(--pd-text-on-dark) !important;
   font-weight: 700;
 }
 .site-footer p,
@@ -386,7 +386,7 @@ dialog article footer {
   font-weight: 500;
 }
 .site-footer a:hover {
-  color: var(--pd-surface) !important;
+  color: var(--pd-text-on-dark) !important;
 }
 .footer-grid {
   display: grid;
@@ -486,7 +486,7 @@ dialog article footer {
 }
 .chart-mode-btn.active {
   background: var(--pd-navy) !important;
-  color: var(--pd-surface) !important;
+  color: var(--pd-text-on-dark) !important;
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.2);
 }
 .poll-window-select {
@@ -525,7 +525,7 @@ dialog article footer {
 }
 .mp-tab-btn.active {
   background: var(--pd-accent);
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   border-color: var(--pd-accent);
 }
 .mp-role-chip {
@@ -604,7 +604,7 @@ dialog article footer {
   padding: 0.08rem 0.36rem;
   border-radius: var(--pd-radius-xs);
   margin-right: 0.3rem;
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   vertical-align: 1px;
 }
 .mp-vote-aye {

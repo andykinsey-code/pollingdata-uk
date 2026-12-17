@@ -50,7 +50,7 @@
   position: absolute;
   pointer-events: none;
   background: rgba(15, 23, 42, 0.94);
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
   padding: 0.45rem 0.7rem;
   border-radius: 0.4rem;
   font-size: 0.8rem;
@@ -112,5 +112,5 @@
   border-radius: 0.4rem;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--pd-surface);
+  color: var(--pd-text-on-dark);
 }
