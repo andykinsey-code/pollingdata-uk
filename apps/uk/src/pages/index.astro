@@ -481,7 +481,7 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
             ? matches.map(s => `
               <a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}" class="predictive-item">
                 <div><strong>${s.name}</strong><br/><small class="muted">${s.region}</small></div>
-                <div>${badge(s.winner_2024)} &rarr; ${badge(s.models[model].winner)}</div>
+                <div>${badge(s.current_party || s.winner_2024)} &rarr; ${badge(s.models[model].winner)}</div>
               </a>`).join("")
             : '<div class="predictive-item muted">No matching constituency</div>';
         } else if (historyData.elections[year]) {
