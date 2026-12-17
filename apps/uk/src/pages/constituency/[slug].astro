@@ -325,6 +325,17 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
       <header style="margin-bottom:0.5rem;">
         <h3 style="margin:0;">2024 Baseline vs. Multi-Model Projections</h3>
       </header>
+      {mp?.mp_since && mp.mp_since > "2024-07-04" && (
+        <div style="margin-bottom:0.75rem; padding:0.65rem 0.85rem; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); background:var(--pd-surface-subtle, rgba(148,163,184,0.08)); font-size:0.88rem; line-height:1.45;">
+          <strong>Post-2024 By-Election / Change:</strong>{" "}
+          <strong>{mp.mp_name}</strong> ({mp.mp_party}) elected on{" "}
+          <span class="mono">{mp.mp_since}</span>{" "}
+          <span class="muted">(2024 General Election winner: {partyNameMap[seat.winner_2024] || seat.winner_2024})</span>
+          {seatContext?.predecessor && (
+            <span> — succeeding {seatContext.predecessor}</span>
+          )}.
+        </div>
+      )}
       <div class="overflow-auto table-scroll">
         <table class="striped">
           <thead>
