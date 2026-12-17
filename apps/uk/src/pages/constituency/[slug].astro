@@ -1,5 +1,6 @@
 ---
 import Layout from "@pollingdata/ui/Layout.astro";
+import SharePredictionModal from "@pollingdata/ui/SharePredictionModal.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import ModelSelect from "@pollingdata/ui/ModelSelect.astro";
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
@@ -88,11 +89,11 @@ const regionalPeers = loadSeatIndex()
   </div>
 
   <main id="main-content" class="container">
-    <nav aria-label="breadcrumb" style="margin-bottom:0.75rem;">
+    <nav aria-label="breadcrumb">
       <ul>
         <li><a href="/"><strong>&larr; Home (All 650 Constituencies)</strong></a></li>
         <li id="breadcrumbRegion" class="muted">{seat.region}</li>
-        <li id="breadcrumbSeat" style="font-weight:600;">{seat.name}</li>
+        <li id="breadcrumbSeat" aria-current="page">{seat.name}</li>
       </ul>
     </nav>
 
@@ -125,10 +126,13 @@ const regionalPeers = loadSeatIndex()
             <span id="voteSplitText" style="font-weight:700; color:var(--pd-text);">{initialVoteSplit}</span>
           </div>
         </div>
-        <div>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem;">
           <a id="constSimPill" href={`/simulator?scope=CONSTITUENCY&seat=${encodeURIComponent(seat.slug)}`} style="display:inline-flex; align-items:center; gap:0.4rem; background:var(--pd-accent); color:#ffffff; text-decoration:none; font-size:0.82rem; font-weight:700; padding:0.38rem 0.85rem; border-radius:999px; box-shadow:0 1px 2px rgba(2,132,199,0.25);">
             Make Your Own Prediction for {seat.name} &rarr;
           </a>
+          <button type="button" id="constShareBtn" style="display:inline-flex; align-items:center; gap:0.4rem; background:var(--pd-navy); color:var(--pd-text-on-dark); border:1px solid var(--pd-navy-mid); font-size:0.82rem; font-weight:700; padding:0.38rem 0.85rem; border-radius:999px; margin:0; cursor:pointer;">
+            Share This Prediction
+          </button>
         </div>
       </div>
     </article>
@@ -752,6 +756,48 @@ const regionalPeers = loadSeatIndex()
       renderSwingAnalysis(currentSeat, currentHistory, m);
       renderHistoryChart(currentHistory);
       renderBoundaryMap(currentSeat.slug, currentSeat.winner_2024);
+    })();
+  </script>
+
+  <SharePredictionModal id="constShareModal" heading="Share this prediction" />
+  <script is:inline>
+    (function () {
+      const btn = document.getElementById("constShareBtn");
+      if (!btn || !window.PDShareModal) return;
+
+      function buildConstSvg(name, subtitle, commentary) {
+        const ns = "http://www.w3.org/2000/svg";
+        const svg = document.createElementNS(ns, "svg");
+        svg.setAttribute("viewBox", "0 0 1200 630");
+        svg.setAttribute("width", "1200");
+        svg.setAttribute("height", "630");
+        const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        svg.innerHTML = `
+          <rect width="1200" height="630" fill="#0f172a"/>
+          <rect x="48" y="48" width="1104" height="534" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+          <text x="90" y="122" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="24" font-weight="700">POLLINGDATA.UK · CONSTITUENCY PROJECTION</text>
+          <text x="90" y="210" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="56" font-weight="800">${esc(name)}</text>
+          <text x="90" y="262" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="26">${esc(subtitle)}</text>
+          <text x="90" y="340" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="24">${esc((commentary || "").slice(0, 95))}${(commentary || "").length > 95 ? "…" : ""}</text>
+          <text x="90" y="535" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="22">Explore &amp; simulate all 650 seats at pollingdata.uk</text>
+        `;
+        return svg;
+      }
+
+      btn.addEventListener("click", () => {
+        const name = (document.getElementById("seatTitle")?.textContent || "Constituency").trim();
+        const subtitle = (document.getElementById("seatSubtitle")?.textContent || "").trim().replace(/\s+/g, " ");
+        const commentary = (document.getElementById("seatCommentary")?.textContent || "").trim();
+        const url = window.location.href;
+        const text = `Next GE projection for ${name} on PollingData.uk (${subtitle}): ${commentary} — Check the full forecast: ${url}`;
+        const svgEl = buildConstSvg(name, subtitle, commentary);
+        window.PDShareModal.open("constShareModal", {
+          svgEl,
+          text,
+          url,
+          filename: `pollingdata-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
+        });
+      });
     })();
   </script>
 </Layout>

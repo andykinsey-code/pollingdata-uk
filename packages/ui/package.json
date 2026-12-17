@@ -18,7 +18,8 @@
     "./styles/simulator.css": "./src/styles/simulator.css",
     "./ProvenanceBadge.astro": "./src/components/ProvenanceBadge.astro",
     "./CiteBox.astro": "./src/components/CiteBox.astro",
-    "./JsonLd.astro": "./src/components/JsonLd.astro"
+    "./JsonLd.astro": "./src/components/JsonLd.astro",
+    "./SharePredictionModal.astro": "./src/components/SharePredictionModal.astro"
   },
   "dependencies": {
     "@pollingdata/schema": "workspace:*"

@@ -2,6 +2,7 @@
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import Layout from "@pollingdata/ui/Layout.astro";
+import SharePredictionModal from "@pollingdata/ui/SharePredictionModal.astro";
 import "@pollingdata/ui/styles/simulator.css";
 import { ukSiteConfig as site } from "../site.config";
 import { loadNational } from "../lib/data";
@@ -707,6 +708,28 @@ const initialNationalJson = JSON.stringify(national).replace(/</g, "\\u003c");
       }
 
       init();
+    })();
+  </script>
+
+  <SharePredictionModal id="simShareModal" heading="Share your projection" />
+  <script is:inline>
+    (function () {
+      const btn = document.getElementById("shareNativeBtn");
+      if (!btn || !window.PDShareModal) return;
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        const headline = (document.getElementById("simHeadline")?.textContent || "UK General Election Projection").trim();
+        const url = window.location.href;
+        const svgEl = document.querySelector("#shareCardPreview svg, .share-card-preview svg, svg[viewBox='0 0 1200 630']");
+        const text = `My UK General Election projection on PollingData.uk: ${headline} — Try your own prediction: ${url}`;
+        window.PDShareModal.open("simShareModal", {
+          svgEl,
+          text,
+          url,
+          filename: "pollingdata-uk-projection",
+        });
+      }, true);
     })();
   </script>
 </Layout>

@@ -21,9 +21,7 @@
     "binding": "ASSETS",
     "run_worker_first": [
       "/llms.txt",
-      "/og/*",
-      "/favicon.svg",
-      "/favicon.ico"
+      "/og/*"
     ]
   }
 }
