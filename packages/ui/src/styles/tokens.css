@@ -59,3 +59,27 @@
   --pd-shadow-card: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
   --pd-shadow-menu: 0 10px 25px -5px rgba(15, 23, 42, 0.15);
 }
+
+/* WCAG 2.2 AA Dark Mode Surface & Text Tokens */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --pd-text: #f1f5f9;
+    --pd-text-secondary: #cbd5e1;
+    --pd-text-muted: #94a3b8;
+    --pd-text-subtle: #64748b;
+
+    --pd-surface: #0f172a;
+    --pd-surface-muted: #1e293b;
+    --pd-surface-subtle: #1e293b;
+    --pd-border: #334155;
+    --pd-border-strong: #475569;
+
+    --pd-accent-soft: rgba(56, 189, 248, 0.16);
+    --pd-accent-tint: rgba(56, 189, 248, 0.08);
+    --pd-accent-border: rgba(56, 189, 248, 0.35);
+
+    --pd-warn-bg: rgba(251, 191, 36, 0.15);
+    --pd-warn-text: #fde68a;
+    --pd-warn-border: rgba(251, 191, 36, 0.4);
+  }
+}
