@@ -578,7 +578,7 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
           ? matches.map(s => `
             <a href="/constituency/${encodeURIComponent(s.slug)}?model=${m}" class="predictive-item">
               <div><strong>${s.name}</strong><br/><small class="muted">${s.region}</small></div>
-              <div>${badge(s.current_party || s.winner_2024)} &rarr; ${badge(s.models[m].winner)}</div>
+              <div>${s.is_byelection && s.current_party && s.current_party !== s.winner_2024 ? `${badge(s.winner_2024)} &rarr; ${badge(s.current_party)} <span class="muted" style="font-size:0.75em;">(Proj: ${s.models[m].winner})</span>` : `${badge(s.current_party || s.winner_2024)} &rarr; ${badge(s.models[m].winner)}`}</div>
             </a>`).join("")
           : '<div class="predictive-item muted">No matching constituency</div>';
         jumpDropdown.classList.remove("hidden");
