@@ -69,6 +69,15 @@ const mpSince = seat.mp?.mp_since || "";
 const mpSinceYear = mpSince ? Number(mpSince.slice(0, 4)) : null;
 const isFirstTermRecent = mpSinceYear !== null && mpSinceYear >= 2022;
 const mpRoles: string[] = Array.isArray(seat.mp?.official_roles) ? seat.mp.official_roles : [];
+const councilNames: string[] = Array.isArray(seatContext?.councils)
+  ? seatContext.councils.map((c: any) => c.name).filter(Boolean)
+  : [];
+const councilListText = councilNames.length === 0
+  ? ""
+  : councilNames.length === 1
+    ? councilNames[0]
+    : councilNames.slice(0, -1).join(", ") + " and " + councilNames[councilNames.length - 1];
+
 const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
   ? [...seat.timeline].reverse().find((t: any) => t.seat_name && t.seat_name.toLowerCase() !== seat.name.toLowerCase())
   : null;
@@ -396,7 +405,7 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
     <article class="pd-context-card" aria-label="Political context and representation">
       <h2 style="font-size:1.15rem; margin:0 0 0.6rem;">Political Context &amp; Representation</h2>
       <p style="margin:0 0 0.75rem; line-height:1.55;">
-        <strong>{seat.name}</strong> is represented by <strong>{seat.mp?.mp_name || "—"}</strong> ({seat.mp?.mp_party || seat.winner_2024}){mpSince ? `, first elected on ${mpSince}` : ""}.
+        <strong>{seat.name}</strong>{councilListText ? ` is overseen by ${councilListText}${councilNames.length > 1 ? " councils" : ""}${seatContext?.ward_count ? ` (${seatContext.ward_count} wards)` : ""} and` : ""} is represented by <strong>{seat.mp?.mp_name || "—"}</strong> ({seat.mp?.mp_party || seat.winner_2024}){mpSince ? `, first elected on ${mpSince}` : ""}.
         {isFirstTermRecent && (
           <span> This is a relatively new tenure (less than 5 years){seatContext?.predecessor ? `, succeeding ${seatContext.predecessor}` : ""}.</span>
         )}
