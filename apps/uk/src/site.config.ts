@@ -47,7 +47,6 @@ export const ukSiteConfig: SiteConfig = {
     { key: "simulator", href: "/simulator", label: "Seat Simulator" },
     { key: "maps", href: "/maps", label: "Interactive Maps" },
     { key: "voter-breakdown", href: "/voter-breakdown", label: "Voter Breakdown" },
-    { key: "poll-archive", href: "/poll-archive", label: "Poll Archive" }
   ],
   pollsters: [
     { name: "YouGov", query: "YouGov", logo: "/images/pollsters/yougov.svg" },

@@ -20,6 +20,7 @@ const { site } = Astro.props;
           {site.nav.map((item) => (
             <li><a href={item.href}>{item.label}</a></li>
           ))}
+          <li><a href="/poll-archive">Poll Archive</a></li>
         </ul>
       </div>
       <div>
