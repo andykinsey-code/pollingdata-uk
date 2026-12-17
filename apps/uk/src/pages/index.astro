@@ -481,7 +481,7 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
             ? matches.map(s => `
               <a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}" class="predictive-item">
                 <div><strong>${s.name}</strong><br/><small class="muted">${s.region}</small></div>
-                <div>${s.prev_winner ? `<span class="muted" style="font-size:0.78em;">${s.prev_year}</span> ${badge(s.prev_winner)} &rarr; <span class="muted" style="font-size:0.78em;">${s.latest_year}</span> ${badge(s.latest_winner)}` : `<span class="muted" style="font-size:0.78em;">${s.latest_year || "2024"}</span> ${badge(s.latest_winner || s.winner_2024)}`}</div>
+                <div>${badge(s.latest_winner || s.current_party || s.winner_2024)}</div>
               </a>`).join("")
             : '<div class="predictive-item muted">No matching constituency</div>';
         } else if (historyData.elections[year]) {
@@ -585,7 +585,7 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
             const rng = sel.top_range ?? sel.ranges?.[sel.winner];
             return `<tr data-seat-id="${s.id}" class="clickable-row">
               <td data-stop-modal><a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}" style="font-weight:700; text-decoration:underline;">${s.name}</a><br/><small class="muted">${s.region}</small></td>
-              <td>${badge(s.winner_2024)}</td><td>${badge(s.models.UNS.winner)}</td><td>${badge(s.models.RPS.winner)}</td><td>${badge(s.models.DEM.winner)}</td>
+              <div>${badge(s.latest_winner || s.current_party || s.winner_2024)}</div>
               <td>${badge(sel.winner)} <span class="mono" style="font-size:0.82rem; font-weight:700;">${topShare}%</span>${rng ? `<br/><small class="mono muted">Range: ${rng[0]}–${rng[1]}%</small>` : ""}</td>
               <td data-stop-modal><a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}" style="font-size:0.82rem; font-weight:600;">Full Page &rarr;</a></td>
             </tr>`;
