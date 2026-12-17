@@ -58,6 +58,21 @@ const seatJson = JSON.stringify(seat).replace(/</g, "\\u003c");
 const regionalPeers = loadSeatIndex()
   .filter((r) => r.region === seat.region && r.slug !== seat.slug)
   .slice(0, 6);
+
+import fs from "node:fs";
+import path from "node:path";
+
+const ctxFile = path.resolve(`apps/uk/public/data/output/context/${seat.slug}.json`);
+const seatContext = fs.existsSync(ctxFile) ? JSON.parse(fs.readFileSync(ctxFile, "utf8")) : null;
+
+const mpSince = seat.mp?.mp_since || "";
+const mpSinceYear = mpSince ? Number(mpSince.slice(0, 4)) : null;
+const isFirstTermRecent = mpSinceYear !== null && mpSinceYear >= 2022;
+const mpRoles: string[] = Array.isArray(seat.mp?.official_roles) ? seat.mp.official_roles : [];
+const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
+  ? [...seat.timeline].reverse().find((t: any) => t.seat_name && t.seat_name.toLowerCase() !== seat.name.toLowerCase())
+  : null;
+
 ---
 <Layout
   site={site}
@@ -375,6 +390,56 @@ const regionalPeers = loadSeatIndex()
           </tbody>
         </table>
       </div>
+    </article>
+
+    
+    <article class="pd-context-card" aria-label="Political context and representation">
+      <h2 style="font-size:1.15rem; margin:0 0 0.6rem;">Political Context &amp; Representation</h2>
+      <p style="margin:0 0 0.75rem; line-height:1.55;">
+        <strong>{seat.name}</strong> is represented by <strong>{seat.mp?.mp_name || "—"}</strong> ({seat.mp?.mp_party || seat.winner_2024}){mpSince ? `, first elected on ${mpSince}` : ""}.
+        {isFirstTermRecent && (
+          <span> This is a relatively new tenure (less than 5 years){seatContext?.predecessor ? `, succeeding ${seatContext.predecessor}` : ""}.</span>
+        )}
+        {mpRoles.length > 0 && (
+          <span> Official parliamentary role{mpRoles.length > 1 ? "s" : ""}: <strong>{mpRoles.join(", ")}</strong>.</span>
+        )}
+        {prevSeatEntry && (
+          <span> Prior boundary history includes the former <em>{prevSeatEntry.seat_name}</em> constituency ({prevSeatEntry.year}).</span>
+        )}
+      </p>
+
+      {(seatContext?.councils?.length > 0 || seatContext?.mayor || seatContext?.london_assembly) && (
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.75rem; margin-top:0.5rem;">
+          {seatContext?.councils?.map((c: any) => (
+            <div style="padding:0.7rem 0.85rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:8px; background:var(--pd-surface-subtle, #f8fafc);">
+              <small class="muted" style="display:block; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em;">Local Council</small>
+              <strong>{c.url ? <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a> : c.name}</strong>
+              <div style="font-size:0.86rem; margin-top:0.2rem;">
+                {c.control && <span>Control: <strong>{c.control}</strong></span>}
+                {c.total_seats && <span> • {c.total_seats} seats</span>}
+              </div>
+            </div>
+          ))}
+
+          {seatContext?.mayor && (
+            <div style="padding:0.7rem 0.85rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:8px; background:var(--pd-surface-subtle, #f8fafc);">
+              <small class="muted" style="display:block; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em;">{seatContext.mayor.title || "Devolved Mayor"}</small>
+              <strong>{seatContext.mayor.name}</strong>
+              {seatContext.mayor.party && <div style="font-size:0.86rem; margin-top:0.2rem;">{seatContext.mayor.party}</div>}
+            </div>
+          )}
+
+          {seatContext?.london_assembly && (
+            <div style="padding:0.7rem 0.85rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:8px; background:var(--pd-surface-subtle, #f8fafc);">
+              <small class="muted" style="display:block; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em;">London Assembly</small>
+              <strong>{seatContext.london_assembly.name}</strong>
+              <div style="font-size:0.86rem; margin-top:0.2rem;">
+                {seatContext.london_assembly.constituency}{seatContext.london_assembly.party ? ` • ${seatContext.london_assembly.party}` : ""}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
     </article>
 
     {regionalPeers.length > 0 && (
