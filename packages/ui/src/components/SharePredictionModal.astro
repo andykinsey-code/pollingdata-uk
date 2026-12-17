@@ -70,7 +70,9 @@ const {
     </div>
 
     <div class="pd-share-downloads">
-      <button type="button" class="share-btn primary" data-download-fmt="png">Download PNG</button>
+      <button type="button" class="share-btn primary" data-share-native style="display:none;">Share Image…</button>
+      <button type="button" class="share-btn" data-copy-image>Copy Image</button>
+      <button type="button" class="share-btn" data-download-fmt="png">Download PNG</button>
       <button type="button" class="share-btn" data-download-fmt="jpg">Download JPG</button>
       <button type="button" class="share-btn" data-copy-link>Copy Link</button>
     </div>
@@ -168,6 +170,71 @@ const {
               b.classList.toggle("active", b === btn)
             );
             renderPreview();
+
+        async function svgToPngBlob() {
+          const svg = previewEl ? previewEl.querySelector("svg") : null;
+          if (!svg) return null;
+          const xml = new XMLSerializer().serializeToString(svg);
+          const svgBlob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+          const blobUrl = URL.createObjectURL(svgBlob);
+          try {
+            const img = new Image();
+            await new Promise((resolve, reject) => {
+              img.onload = resolve;
+              img.onerror = reject;
+              img.src = blobUrl;
+            });
+            const canvas = document.createElement("canvas");
+            canvas.width = 1200;
+            canvas.height = 630;
+            const ctx = canvas.getContext("2d");
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            return await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
+          } finally {
+            URL.revokeObjectURL(blobUrl);
+          }
+        }
+
+        const copyImgBtn = dialog.querySelector("[data-copy-image]");
+        if (copyImgBtn) {
+          copyImgBtn.onclick = async () => {
+            const orig = copyImgBtn.textContent;
+            try {
+              const blob = await svgToPngBlob();
+              if (!blob || !window.ClipboardItem) throw new Error("Clipboard image unsupported");
+              await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+              copyImgBtn.textContent = "Copied!";
+            } catch (e) {
+              copyImgBtn.textContent = "Use Download";
+            }
+            setTimeout(() => { copyImgBtn.textContent = orig; }, 1800);
+          };
+        }
+
+        const nativeBtn = dialog.querySelector("[data-share-native]");
+        if (nativeBtn && navigator.share && navigator.canShare) {
+          nativeBtn.style.display = "inline-flex";
+          nativeBtn.onclick = async () => {
+            try {
+              const blob = await svgToPngBlob();
+              const fname = (opts.filename || "pollingdata-projection") + ".png";
+              const file = blob ? new File([blob], fname, { type: "image/png" }) : null;
+              const payload = {
+                title: document.title,
+                text: dialog.querySelector("[data-share-text]")?.value || opts.text || "",
+                url: opts.url || window.location.href,
+              };
+              if (file && navigator.canShare({ files: [file] })) {
+                payload.files = [file];
+              }
+              await navigator.share(payload);
+            } catch (e) {
+              // User cancelled or share failed silently
+            }
+          };
+        }
           };
         });
 

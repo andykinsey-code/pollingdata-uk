@@ -564,7 +564,7 @@ const closest30 = [...enrichedPreview].sort((a, b) => a.lead - b.lead).slice(0, 
           }
         });
         if (!geoMapInstance) {
-          geoMapInstance = new maplibregl.Map({ container: "geoMapContainer", style: "https://tiles.openfreemap.org/styles/positron", center: [-2.4, 54.4], zoom: 4.8 });
+          geoMapInstance = new maplibregl.Map({ container: "geoMapContainer", preserveDrawingBuffer: true, style: "https://tiles.openfreemap.org/styles/positron", center: [-2.4, 54.4], zoom: 4.8 });
           geoMapInstance.addControl(new maplibregl.NavigationControl(), "top-right");
           geoMapInstance.on("load", () => {
             geoMapInstance.addSource("seats", { type: "geojson", data: geoJsonData });
