@@ -918,3 +918,19 @@ nav[aria-label="breadcrumb"] li:last-child {
   padding-bottom: 0.6rem;
   border-bottom: 1px solid var(--pd-border);
 }
+
+.pd-share-socials {
+  margin-bottom: 0.65rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--pd-border);
+}
+.pd-share-socials .share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.pd-share-downloads {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
