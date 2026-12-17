@@ -19,7 +19,7 @@ const {
 
 const citeParts = [
   title ? `${title} —` : "",
-  `Source: ${site.name} (${site.url})`,
+  `Source: ${(site.name ?? site.brandName ?? 'PollingData.uk')} (${site.siteUrl})`,
   updatedAt ? `updated ${updatedAt}` : "",
   site.licenseName ? `Licensed under ${site.licenseName}` : "",
 ].filter(Boolean);

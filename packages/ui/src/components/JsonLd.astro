@@ -27,9 +27,9 @@ interface Props {
 const {
   site,
   type,
-  name = site.name,
+  name = (site.name ?? site.brandName ?? 'PollingData.uk'),
   description = "",
-  url = site.url,
+  url = site.siteUrl,
   dateModified,
   breadcrumbs = [],
   person,
@@ -43,7 +43,7 @@ if (type === "Dataset" || type === "DataCatalog") {
     name,
     description,
     url,
-    creator: { "@type": "Organization", name: site.name, url: site.url },
+    creator: { "@type": "Organization", name: (site.name ?? site.brandName ?? 'PollingData.uk'), url: site.siteUrl },
     license: site.licenseUrl ?? "https://creativecommons.org/licenses/by/4.0/",
     ...(dateModified ? { dateModified } : {}),
   };

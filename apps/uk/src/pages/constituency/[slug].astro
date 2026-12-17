@@ -2,6 +2,8 @@
 import Layout from "@pollingdata/ui/Layout.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import ModelSelect from "@pollingdata/ui/ModelSelect.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import { buildUnitGraphJsonLd } from "@pollingdata/schema";
 import { ukSiteConfig as site } from "../../site.config";
 import { loadMpActivityBySlug, loadSeatBySlug, loadSeatIndex } from "../../lib/data";
@@ -52,6 +54,9 @@ const memberId = mp?.mp_id ?? activity?.member_id ?? "";
 const canonicalPath = `/constituency/${encodeURIComponent(seat.slug)}`;
 const pageDesc = `${seat.commentary} View multi-model vote share ranges, MP profile, boundary map, and 1964–2024 General Election history for ${seat.name}.`;
 const seatJson = JSON.stringify(seat).replace(/</g, "\\u003c");
+const regionalPeers = loadSeatIndex()
+  .filter((r) => r.region === seat.region && r.slug !== seat.slug)
+  .slice(0, 6);
 ---
 <Layout
   site={site}
@@ -82,7 +87,7 @@ const seatJson = JSON.stringify(seat).replace(/</g, "\\u003c");
     <ModelSelect site={site} selectId="pageModelSelect" label="Projection Model" />
   </div>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <nav aria-label="breadcrumb" style="margin-bottom:0.75rem;">
       <ul>
         <li><a href="/"><strong>&larr; Home (All 650 Constituencies)</strong></a></li>
@@ -273,7 +278,7 @@ const seatJson = JSON.stringify(seat).replace(/</g, "\\u003c");
       <header style="margin-bottom:0.5rem;">
         <h3 style="margin:0;">2024 Baseline vs. Multi-Model Projections</h3>
       </header>
-      <div class="overflow-auto">
+      <div class="overflow-auto table-scroll">
         <table class="striped">
           <thead>
             <tr>
@@ -328,7 +333,7 @@ const seatJson = JSON.stringify(seat).replace(/</g, "\\u003c");
       <div id="histChartWrapper" class={`chart-box-lg${records.length >= 2 ? "" : " hidden"}`} style="margin-bottom:1.25rem;">
         <canvas id="historyLineChart"></canvas>
       </div>
-      <div class="overflow-auto">
+      <div class="overflow-auto table-scroll">
         <table class="striped">
           <thead>
             <tr>
@@ -366,6 +371,34 @@ const seatJson = JSON.stringify(seat).replace(/</g, "\\u003c");
           </tbody>
         </table>
       </div>
+    </article>
+
+    {regionalPeers.length > 0 && (
+      <article style="margin-top:1.25rem;">
+        <header style="margin-bottom:0.5rem;">
+          <h3 style="margin:0; font-size:1.05rem;">More Constituencies in {seat.region}</h3>
+          <small class="muted">Compare neighbouring and regional seats using the same multi-model baseline</small>
+        </header>
+        <div class="filter-pills">
+          {regionalPeers.map((peer) => (
+            <a href={`/constituency/${encodeURIComponent(peer.slug)}`} class="filter-pill-btn" style="text-decoration:none;">
+              {peer.name}
+            </a>
+          ))}
+        </div>
+      </article>
+    )}
+
+    <article style="margin-top:1.25rem;">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.5rem;">
+        <ProvenanceBadge status="Estimated" updatedAt={activity?.updated_at?.slice(0, 10)} modelVersion="v1.2" />
+        <small class="muted">Combined UNS / RPS / DEM / Combo consensus projection</small>
+      </div>
+      <CiteBox
+        site={site}
+        title={`${seat.name} Polling Projection`}
+        updatedAt={activity?.updated_at?.slice(0, 10)}
+      />
     </article>
   </main>
 
