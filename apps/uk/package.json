@@ -13,7 +13,7 @@
   "dependencies": {
     "@pollingdata/schema": "workspace:*",
     "@pollingdata/ui": "workspace:*",
-    "astro": "^5.7.0"
+    "astro": "^7.5.2"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
