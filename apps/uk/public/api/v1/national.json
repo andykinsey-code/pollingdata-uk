@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "source": "pollingdata.uk",
+    "version": "v1",
+    "generated_at": "2026-12-17T16:01:00Z",
+    "license": "CC BY 4.0 \u2014 Attribution required with a link to https://pollingdata.uk",
+    "methodology": "https://pollingdata.uk/methodology",
+    "editorial_standards": "https://pollingdata.uk/editorial-standards",
+    "sources": [
+      "UK Parliament Members API (data.parliament.uk)",
+      "ONS Open Geography Portal (Ward to PCON to LAD, July 2024)",
+      "Publicly published UK polling datasets"
+    ],
+    "canonical_url": "https://pollingdata.uk/"
+  },
+  "data": {
+    "total_seats": 650,
+    "majority_threshold": 326,
+    "largest_party": "LAB",
+    "largest_party_seats": 337,
+    "outcome_summary": "LAB majority of 24",
+    "projected_seats": {
+      "LAB": 337,
+      "CON": 138,
+      "LD": 66,
+      "REF": 57,
+      "OTH": 23,
+      "SNP": 18,
+      "GRN": 6,
+      "PC": 5
+    },
+    "baseline_2024_seats": {
+      "LAB": 411,
+      "CON": 121,
+      "LD": 72,
+      "OTH": 24,
+      "SNP": 9,
+      "REF": 5,
+      "GRN": 4,
+      "PC": 4
+    },
+    "net_change_vs_2024": {
+      "LAB": -74,
+      "CON": 17,
+      "LD": -6,
+      "REF": 52,
+      "OTH": -1,
+      "SNP": 9,
+      "GRN": 2,
+      "PC": 1
+    },
+    "by_region": {
+      "East Midlands": {
+        "LAB": 26,
+        "CON": 16,
+        "REF": 5
+      },
+      "East of England": {
+        "CON": 26,
+        "LAB": 20,
+        "REF": 8,
+        "LD": 6,
+        "GRN": 1
+      },
+      "London": {
+        "LAB": 55,
+        "CON": 11,
+        "LD": 6,
+        "REF": 2,
+        "OTH": 1
+      },
+      "North East": {
+        "LAB": 22,
+        "REF": 3,
+        "CON": 2
+      },
+      "North West": {
+        "LAB": 60,
+        "CON": 5,
+        "REF": 3,
+        "LD": 3,
+        "OTH": 2
+      },
+      "Northern Ireland": {
+        "OTH": 18
+      },
+      "Scotland": {
+        "LAB": 31,
+        "SNP": 18,
+        "LD": 5,
+        "CON": 3
+      },
+      "South East": {
+        "CON": 33,
+        "LAB": 24,
+        "LD": 22,
+        "REF": 11,
+        "GRN": 1
+      },
+      "South West": {
+        "LD": 21,
+        "LAB": 18,
+        "CON": 15,
+        "REF": 2,
+        "GRN": 2
+      },
+      "Wales": {
+        "LAB": 22,
+        "PC": 5,
+        "REF": 3,
+        "CON": 2
+      },
+      "West Midlands": {
+        "LAB": 27,
+        "CON": 17,
+        "REF": 10,
+        "LD": 2,
+        "GRN": 1
+      },
+      "Yorkshire and The Humber": {
+        "LAB": 32,
+        "REF": 10,
+        "CON": 8,
+        "OTH": 2,
+        "LD": 1,
+        "GRN": 1
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "meta": {
     "source": "pollingdata.uk",
     "version": "v1",
-    "generated_at": "2026-12-17T16:00:01Z",
+    "generated_at": "2026-12-17T16:01:00Z",
     "license": "CC BY 4.0 \u2014 Attribution required with a link to https://pollingdata.uk",
     "methodology": "https://pollingdata.uk/methodology",
     "editorial_standards": "https://pollingdata.uk/editorial-standards",
@@ -14,6 +14,7 @@
   },
   "endpoints": {
     "manifest": "https://pollingdata.uk/api/v1/manifest.json",
+    "national_forecast": "https://pollingdata.uk/api/v1/national.json",
     "seats_index": "https://pollingdata.uk/api/v1/seats.json",
     "seat_detail": "https://pollingdata.uk/api/v1/seats/{slug}.json",
     "seat_history": "https://pollingdata.uk/api/v1/seats/{slug}/history.json"

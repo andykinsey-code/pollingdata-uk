@@ -112,11 +112,52 @@ def build():
         json.dumps(index_payload, separators=(",", ":")) + "\n", encoding="utf-8"
     )
 
+    # 4b. Write /api/v1/national.json (aggregate headline forecast)
+    from collections import Counter, defaultdict
+    proj_counts = Counter()
+    base_counts = Counter()
+    region_proj = defaultdict(Counter)
+
+    for item in index_items:
+        w_proj = item.get("projected_winner") or "Unknown"
+        w_2024 = item.get("winner_2024") or "Unknown"
+        reg = item.get("region") or "Unknown"
+        proj_counts[w_proj] += 1
+        base_counts[w_2024] += 1
+        region_proj[reg][w_proj] += 1
+
+    all_parties = sorted(set(proj_counts.keys()) | set(base_counts.keys()), key=lambda k: -proj_counts[k])
+    net_change = {party: proj_counts[party] - base_counts[party] for party in all_parties}
+
+    largest_party, largest_seats = proj_counts.most_common(1)[0] if proj_counts else ("Unknown", 0)
+    majority_threshold = 326
+    diff = largest_seats - majority_threshold
+    outcome = f"{largest_party} majority of {largest_seats - (len(index_items) - largest_seats)}" if diff >= 0 else f"Hung Parliament ({largest_party} short by {abs(diff)})"
+
+    national_payload = {
+        "meta": {**META, "canonical_url": "https://pollingdata.uk/"},
+        "data": {
+            "total_seats": len(index_items),
+            "majority_threshold": majority_threshold,
+            "largest_party": largest_party,
+            "largest_party_seats": largest_seats,
+            "outcome_summary": outcome,
+            "projected_seats": dict(proj_counts.most_common()),
+            "baseline_2024_seats": dict(base_counts.most_common()),
+            "net_change_vs_2024": net_change,
+            "by_region": {r: dict(c.most_common()) for r, c in sorted(region_proj.items())},
+        },
+    }
+    (OUT_DIR / "national.json").write_text(
+        json.dumps(national_payload, indent=2) + "\n", encoding="utf-8"
+    )
+
     # 5. Write /api/v1/manifest.json
     manifest = {
         "meta": META,
         "endpoints": {
             "manifest": "https://pollingdata.uk/api/v1/manifest.json",
+            "national_forecast": "https://pollingdata.uk/api/v1/national.json",
             "seats_index": "https://pollingdata.uk/api/v1/seats.json",
             "seat_detail": "https://pollingdata.uk/api/v1/seats/{slug}.json",
             "seat_history": "https://pollingdata.uk/api/v1/seats/{slug}/history.json",
