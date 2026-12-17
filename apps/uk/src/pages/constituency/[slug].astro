@@ -1,0 +1,724 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
+import ModelSelect from "@pollingdata/ui/ModelSelect.astro";
+import { buildUnitGraphJsonLd } from "@pollingdata/schema";
+import { ukSiteConfig as site } from "../../site.config";
+import { loadMpActivityBySlug, loadSeatBySlug, loadSeatIndex } from "../../lib/data";
+
+export function getStaticPaths() {
+  return loadSeatIndex().map((row) => ({
+    params: { slug: row.slug }
+  }));
+}
+
+const { slug } = Astro.params;
+const seat = loadSeatBySlug(slug!);
+const activity = loadMpActivityBySlug(slug!);
+const mp = seat.mp ?? null;
+const records = seat.timeline ?? [];
+const timelineDesc = [...records].reverse();
+
+const partyNameMap = Object.fromEntries(site.parties.map((p) => [p.code, p.name]));
+const sortedParties = [...site.parties].sort(
+  (a, b) =>
+    ((seat.models.COMBO.shares[b.code] ?? 0) - (seat.models.COMBO.shares[a.code] ?? 0)) ||
+    ((seat.baseline_2024[b.code] ?? 0) - (seat.baseline_2024[a.code] ?? 0))
+);
+
+// Pre-compute tactical metrics for COMBO at build time (zero "Calculating..." spinners)
+const rankedCombo = Object.entries(seat.models.COMBO.shares).sort((a, b) => b[1] - a[1]);
+const p1 = rankedCombo[0] ?? ["OTH", 0];
+const p2 = rankedCombo[1] ?? ["OTH", 0];
+const swingReq = Math.max(0, (p1[1] - p2[1]) / 2).toFixed(1);
+const initialSwingNeeded = `${partyNameMap[p2[0]] || p2[0]} needs +${swingReq}% swing from ${partyNameMap[p1[0]] || p1[0]}`;
+const rightCombined = Number(((seat.models.COMBO.shares.CON || 0) + (seat.models.COMBO.shares.REF || 0)).toFixed(1));
+const progCombined = Number(((seat.models.COMBO.shares.LAB || 0) + (seat.models.COMBO.shares.LD || 0) + (seat.models.COMBO.shares.GRN || 0)).toFixed(1));
+const initialVoteSplit = p1[1] < 36.0
+  ? `Plurality win on ${p1[1]}% (CON+REF: ${rightCombined}%, LAB+LD+GRN: ${progCombined}%)`
+  : `Clear lead on ${p1[1]}% (CON+REF: ${rightCombined}%, LAB+LD+GRN: ${progCombined}%)`;
+
+function fmtDate(val?: string) {
+  if (!val) return "";
+  const d = new Date(val.length <= 10 ? `${val}T12:00:00Z` : val);
+  return Number.isNaN(d.getTime()) ? "" : d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+}
+
+const updatedLabel = activity?.updated_at
+  ? ` · Updated ${new Date(activity.updated_at).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" })}`
+  : "";
+const memberId = mp?.mp_id ?? activity?.member_id ?? "";
+
+const canonicalPath = `/constituency/${encodeURIComponent(seat.slug)}`;
+const pageDesc = `${seat.commentary} View multi-model vote share ranges, MP profile, boundary map, and 1964–2024 General Election history for ${seat.name}.`;
+const seatJson = JSON.stringify(seat).replace(/</g, "\\u003c");
+---
+<Layout
+  site={site}
+  activeNav="constituency"
+  ogType="article"
+  title={`${seat.name} Polling Projection & Election History (1964–2026) | PollingData.uk`}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  ogImage={`${site.siteUrl}/og/${encodeURIComponent(seat.slug)}.svg`}
+  ogImageAlt={`${seat.name} UK General Election polling projection summary card`}
+  needsChartJs={true}
+  needsMapLibre={true}
+  jsonLd={buildUnitGraphJsonLd(site, {
+    name: seat.name,
+    region: seat.region,
+    description: pageDesc,
+    canonicalUrl: `${site.siteUrl}${canonicalPath}`
+  })}
+>
+  <div class="header-controls" slot="header-controls">
+    <div class="search-wrap">
+      <label for="quickJumpInput">Jump to Constituency</label>
+      <div class="search-anchor-wrap">
+        <input id="quickJumpInput" type="search" autocomplete="off" placeholder="Search all 650 seats..." />
+        <div id="quickJumpDropdown" class="predictive-menu hidden"></div>
+      </div>
+    </div>
+    <ModelSelect site={site} selectId="pageModelSelect" label="Projection Model" />
+  </div>
+
+  <main class="container">
+    <nav aria-label="breadcrumb" style="margin-bottom:0.75rem;">
+      <ul>
+        <li><a href="/"><strong>&larr; Home (All 650 Constituencies)</strong></a></li>
+        <li id="breadcrumbRegion" class="muted">{seat.region}</li>
+        <li id="breadcrumbSeat" style="font-weight:600;">{seat.name}</li>
+      </ul>
+    </nav>
+
+    <article class="hero-split-card">
+      <div class="hero-chart-pane">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.4rem;">
+          <strong class="eyebrow">Vote Share Trajectory &amp; Forecast Cone</strong>
+          <small class="muted">Historical Results &rarr; Next GE Range (%)</small>
+        </div>
+        <div class="hero-chart-box">
+          <canvas id="constituencyFanChart"></canvas>
+        </div>
+      </div>
+      <div class="hero-summary-pane">
+        <div style="margin-bottom:0.55rem;">
+          <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">Next GE Constituency Projection</span>
+          <h2 id="seatTitle" style="margin:0 0 0.2rem 0; font-size:1.45rem;">{seat.name}</h2>
+          <small id="seatSubtitle" class="muted" style="display:block;">
+            {seat.region} • ONS ID: {seat.id} • 2024 Winner: {seat.winner_2024}
+          </small>
+        </div>
+        <p id="seatCommentary" style="margin-bottom:0.5rem; font-size:0.96rem; line-height:1.6;">{seat.commentary}</p>
+        <div id="tacticalMetricsBox" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.55rem; margin:0.75rem 0; padding:0.65rem 0.8rem; background:var(--pd-surface-muted); border:1px solid var(--pd-border); border-radius:0.5rem; font-size:0.84rem;">
+          <div>
+            <strong class="stat-kicker">Uniform Swing to Flip</strong>
+            <span id="swingNeededText" style="font-weight:700; color:var(--pd-text);">{initialSwingNeeded}</span>
+          </div>
+          <div>
+            <strong class="stat-kicker">FPTP Vote-Split Indicator</strong>
+            <span id="voteSplitText" style="font-weight:700; color:var(--pd-text);">{initialVoteSplit}</span>
+          </div>
+        </div>
+        <div>
+          <a id="constSimPill" href={`/simulator?scope=CONSTITUENCY&seat=${encodeURIComponent(seat.slug)}`} style="display:inline-flex; align-items:center; gap:0.4rem; background:var(--pd-accent); color:#ffffff; text-decoration:none; font-size:0.82rem; font-weight:700; padding:0.38rem 0.85rem; border-radius:999px; box-shadow:0 1px 2px rgba(2,132,199,0.25);">
+            Make Your Own Prediction for {seat.name} &rarr;
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <div id="profileMapGrid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
+      <article id="mpProfileCard" style="margin-bottom:0; display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <header style="margin-bottom:0.65rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem;">
+            <strong class="eyebrow">Current Member of Parliament</strong>
+            <div role="group" class="mp-tab-group">
+              <button type="button" class="mp-tab-btn active" data-mp-tab="profile">Profile</button>
+              <button type="button" class="mp-tab-btn" data-mp-tab="contact">Contact Your MP</button>
+              <button type="button" class="mp-tab-btn" data-mp-tab="activity">Latest Activity</button>
+            </div>
+          </header>
+
+          <!-- Tab 1: MP Profile (Static HTML Pre-rendered) -->
+          <div id="mpTabProfile" class="mp-tab-panel">
+            <div style="display:flex; gap:1rem; align-items:center;">
+              <img
+                id="mpPortrait"
+                src={mp?.portrait_url || "/favicon.svg"}
+                alt={mp?.mp_name ? `Official portrait of ${mp.mp_name}, MP for ${seat.name}` : `Official MP portrait for ${seat.name}`}
+                style="width:92px; height:122px; object-fit:cover; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); background:var(--pd-border); flex-shrink:0;"
+              />
+              <div>
+                <h4 id="mpName" style="margin:0 0 0.25rem 0;">{mp?.mp_name || `${partyNameMap[seat.winner_2024] || seat.winner_2024} Held`}</h4>
+                <div id="mpPartyBadge" style="margin-bottom:0.35rem;">
+                  <PartyBadge site={site} code={seat.winner_2024} />{" "}
+                  {mp?.mp_party && <span style="font-size:0.82rem; font-weight:600;">{mp.mp_party}</span>}
+                </div>
+                {mp?.official_roles && mp.official_roles.length > 0 && (
+                  <div id="mpRoles" style="margin-bottom:0.35rem;">
+                    {mp.official_roles.map((role) => <span class="mp-role-chip">{role}</span>)}
+                  </div>
+                )}
+                <small id="mpMeta" class="muted" style="display:block; line-height:1.4;">
+                  {mp?.mp_since ? `MP since: ${mp.mp_since}` : "House of Commons Representative"}
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Contact Your MP (Static HTML Pre-rendered) -->
+          <div id="mpTabContact" class="mp-tab-panel" style="display:none; font-size:0.84rem; line-height:1.45; max-height:255px; overflow-y:auto;">
+            {activity && activity.contacts.length > 0 ? (
+              activity.contacts.map((c) => {
+                const web = /^https?:\/\//i.test(c.website || "") ? c.website : "";
+                return (
+                  <div class="mp-contact-card">
+                    <strong class="mp-contact-type">{c.type || "Office"}</strong>
+                    {c.email && <div><strong>Email:</strong> <a href={`mailto:${c.email}`}>{c.email}</a></div>}
+                    {c.phone && <div><strong>Phone:</strong> <a href={`tel:${c.phone.replace(/[^0-9+]/g, "")}`}>{c.phone}</a></div>}
+                    {web && <div><strong>Website:</strong> <a href={web} target="_blank" rel="noopener">{web.replace(/^https?:\/\//i, "")} &rarr;</a></div>}
+                    {c.address && c.address !== web && <div><strong>Address:</strong> {c.address}</div>}
+                  </div>
+                );
+              })
+            ) : (
+              <p class="muted" style="margin:0;">
+                No public office addresses listed. Visit the{" "}
+                <a href={memberId ? `https://members.parliament.uk/member/${memberId}/contact` : "https://members.parliament.uk"} target="_blank" rel="noopener">
+                  Parliament contact page
+                </a>.
+              </p>
+            )}
+          </div>
+
+          <!-- Tab 3: Latest Parliamentary Activity (Static HTML Pre-rendered) -->
+          <div id="mpTabActivity" class="mp-tab-panel" style="display:none; font-size:0.82rem; line-height:1.4; max-height:255px; overflow-y:auto;">
+            <div class="mp-activity-heading">Latest Commons votes</div>
+            {activity && activity.votes.length > 0 ? (
+              <ul class="mp-activity-list">
+                {activity.votes.map((v) => (
+                  <li>
+                    <span class={`mp-vote ${v.vote === "Aye" ? "mp-vote-aye" : "mp-vote-no"}`}>
+                      {v.vote === "Aye" ? "AYE" : "NO"}
+                    </span>
+                    <a href={`https://votes.parliament.uk/votes/commons/division/${v.division_id}`} target="_blank" rel="noopener">
+                      {v.title}
+                    </a>
+                    {v.rebel && <span class="mp-flag mp-flag-rebel" title="Voted against the majority of their own party">Against party</span>}
+                    {v.teller && <span class="mp-flag">Teller</span>}
+                    {v.proxy && <span class="mp-flag">Proxy</span>}
+                    <div class="mp-activity-meta">
+                      {fmtDate(v.date)} · {v.passed ? "Passed" : "Defeated"} {v.ayes}–{v.noes}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p class="muted mp-activity-empty">No recent Commons votes recorded.</p>
+            )}
+
+            <div class="mp-activity-heading">Recent debates (Hansard)</div>
+            {activity && activity.speeches.length > 0 ? (
+              <ul class="mp-activity-list">
+                {activity.speeches.map((s) => (
+                  <li>
+                    <a href={s.url || (memberId ? `https://members.parliament.uk/member/${memberId}/contributions` : "https://hansard.parliament.uk")} target="_blank" rel="noopener">
+                      {s.title}
+                    </a>
+                    <div class="mp-activity-meta">
+                      {fmtDate(s.date)} · {s.contributions} contribution{s.contributions === 1 ? "" : "s"}
+                      {s.section && s.section !== "Commons Chamber" ? ` · ${s.section}` : ""}
+                    </div>
+                    {s.snippet && <div class="mp-activity-snippet">“{s.snippet}”</div>}
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p class="muted mp-activity-empty">No recent spoken contributions found.</p>
+            )}
+          </div>
+        </div>
+
+        <footer style="margin-top:0.85rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color); display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+          <small class="muted">Source: UK Parliament<span id="mpActivityUpdated">{updatedLabel}</span></small>
+          <a id="mpParliamentLink" href={mp?.parliament_url || "https://members.parliament.uk"} target="_blank" rel="noopener" style="font-size:0.82rem; font-weight:700;">
+            Official Parliament Page &rarr;
+          </a>
+        </footer>
+      </article>
+
+      <article id="boundaryMapCard" style="margin-bottom:0;">
+        <header class="header-flex" style="margin-bottom:0.5rem;">
+          <strong class="eyebrow">Constituency Boundary Map</strong>
+          <small class="muted">2024 Westminster Boundaries</small>
+        </header>
+        <div id="constituencyMap" style="height:210px; width:100%; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); z-index:1;"></div>
+      </article>
+    </div>
+
+    <article id="projectionChartCard">
+      <header class="header-flex" style="margin-bottom:0.5rem;">
+        <div>
+          <h3 style="margin:0;">2024 Actual vs. Projected Vote Share (%)</h3>
+          <small class="muted">Hover over any projected bar to view the model's min–max confidence interval</small>
+        </div>
+      </header>
+      <div class="chart-box-lg">
+        <canvas id="rangeChart"></canvas>
+      </div>
+    </article>
+
+    <article id="modelTableCard">
+      <header style="margin-bottom:0.5rem;">
+        <h3 style="margin:0;">2024 Baseline vs. Multi-Model Projections</h3>
+      </header>
+      <div class="overflow-auto">
+        <table class="striped">
+          <thead>
+            <tr>
+              <th>Party</th>
+              <th>2024 Actual</th>
+              <th>Uniform (UNS)</th>
+              <th>Regional (RPS)</th>
+              <th>Demographic (DEM)</th>
+              <th class="combo-col">Combo (Min–Max Range)</th>
+            </tr>
+          </thead>
+          <tbody id="modelTableBody">
+            {sortedParties.map((party) => {
+              const rng = seat.models.COMBO.ranges?.[party.code];
+              return (
+                <tr>
+                  <td><PartyBadge site={site} code={party.code} /> <strong>{party.name}</strong></td>
+                  <td class="mono">{seat.baseline_2024[party.code] ?? 0}%</td>
+                  <td class="mono">{seat.models.UNS.shares[party.code] ?? 0}%</td>
+                  <td class="mono">{seat.models.RPS.shares[party.code] ?? 0}%</td>
+                  <td class="mono">{seat.models.DEM.shares[party.code] ?? 0}%</td>
+                  <td class="mono combo-col">
+                    {seat.models.COMBO.shares[party.code] ?? 0}%{" "}
+                    {rng && <small class="muted" style="font-weight:400;">({rng[0]}–{rng[1]}%)</small>}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article id="swingAnalysisCard" class={records.length ? "" : "hidden"}>
+      <header class="header-flex" style="margin-bottom:0.5rem;">
+        <div>
+          <h3 style="margin:0;">Electoral Trajectory &amp; Vote Share Swing Analysis</h3>
+          <small class="muted">Comparing 2019 &rarr; 2024 actual vote share shifts against current projected changes</small>
+        </div>
+      </header>
+      <p id="swingNarrative" style="font-size:0.88rem; margin-bottom:0.9rem;"></p>
+      <div class="chart-box-lg" style="height:240px;">
+        <canvas id="swingChart"></canvas>
+      </div>
+    </article>
+
+    <article>
+      <header style="margin-bottom:0.75rem;">
+        <h3 style="margin:0;">Historical Election Results (1964–2024)</h3>
+        <small class="muted">Matched across General Elections and boundary reviews</small>
+      </header>
+      <div id="histChartWrapper" class={`chart-box-lg${records.length >= 2 ? "" : " hidden"}`} style="margin-bottom:1.25rem;">
+        <canvas id="historyLineChart"></canvas>
+      </div>
+      <div class="overflow-auto">
+        <table class="striped">
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Constituency Name (Era)</th>
+              <th>Winner</th>
+              <th>LAB</th>
+              <th>CON</th>
+              <th>LD / Lib</th>
+              <th>REF</th>
+              <th>GRN</th>
+              <th>SNP / PC</th>
+              <th>OTH</th>
+            </tr>
+          </thead>
+          <tbody id="historyTableBody">
+            {timelineDesc.length > 0 ? (
+              timelineDesc.map((r) => (
+                <tr>
+                  <td><strong>{r.year}</strong></td>
+                  <td class="muted">{r.seat_name || ""}</td>
+                  <td><PartyBadge site={site} code={r.winner} /></td>
+                  <td class="mono">{r.shares.LAB ?? 0}%</td>
+                  <td class="mono">{r.shares.CON ?? 0}%</td>
+                  <td class="mono">{r.shares.LD ?? 0}%</td>
+                  <td class="mono">{r.shares.REF ?? 0}%</td>
+                  <td class="mono">{r.shares.GRN ?? 0}%</td>
+                  <td class="mono">{r.shares.SNP || r.shares.PC || 0}%</td>
+                  <td class="mono">{r.shares.OTH ?? 0}%</td>
+                </tr>
+              ))
+            ) : (
+              <tr><td colspan="10" class="muted">No historical records matched this constituency.</td></tr>
+            )}
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <script is:inline define:vars={{ seatJson }}>
+    (function () {
+      const { PARTY_NAMES, PARTY_COLORS, badge, foldAscii } = window.PD;
+      const currentSeat = JSON.parse(seatJson);
+      const currentHistory = Array.isArray(currentSeat.timeline) ? currentSeat.timeline : [];
+      let allSeats = [];
+      let seatIndexPromise = null;
+      let rangeChart = null;
+      let swingChart = null;
+      let constFanChart = null;
+
+      const params = new URLSearchParams(window.location.search);
+      const initialModel = params.get("model") || "COMBO";
+      const modelSelect = document.getElementById("pageModelSelect");
+      if (modelSelect && currentSeat.models[initialModel]) {
+        modelSelect.value = initialModel;
+      }
+
+      // MP Tabs — instant CSS display toggle over pre-rendered static HTML panels
+      document.querySelectorAll(".mp-tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const target = btn.dataset.mpTab;
+          document.querySelectorAll(".mp-tab-btn").forEach(b => {
+            b.classList.toggle("active", b.dataset.mpTab === target);
+          });
+          document.getElementById("mpTabProfile").style.display = target === "profile" ? "block" : "none";
+          document.getElementById("mpTabContact").style.display = target === "contact" ? "block" : "none";
+          document.getElementById("mpTabActivity").style.display = target === "activity" ? "block" : "none";
+        });
+      });
+
+      const mpImg = document.getElementById("mpPortrait");
+      if (mpImg) {
+        mpImg.addEventListener("error", () => {
+          if (!mpImg.src.endsWith("/favicon.svg")) mpImg.src = "/favicon.svg";
+        });
+      }
+
+      // Quick-jump predictive search
+      const jumpInput = document.getElementById("quickJumpInput");
+      const jumpDropdown = document.getElementById("quickJumpDropdown");
+
+      function ensureSeatIndex() {
+        if (allSeats.length) return Promise.resolve(allSeats);
+        if (!seatIndexPromise) {
+          seatIndexPromise = fetch("/data/output/index.json")
+            .then(r => (r.ok ? r.json() : []))
+            .catch(() => [])
+            .then(rows => { allSeats = Array.isArray(rows) ? rows : []; return allSeats; });
+        }
+        return seatIndexPromise;
+      }
+
+      jumpInput.addEventListener("focus", () => { ensureSeatIndex(); });
+      jumpInput.addEventListener("input", async () => {
+        const q = jumpInput.value.toLowerCase().trim();
+        if (!q) { jumpDropdown.classList.add("hidden"); return; }
+        if (!allSeats.length) await ensureSeatIndex();
+        if (jumpInput.value.toLowerCase().trim() !== q || !allSeats.length) return;
+        const qFold = foldAscii(q);
+        const matches = allSeats.filter(s =>
+          s.name.toLowerCase().includes(q) || s.region.toLowerCase().includes(q) || foldAscii(s.name).includes(qFold)
+        ).slice(0, 8);
+        const m = modelSelect.value;
+        jumpDropdown.innerHTML = matches.length
+          ? matches.map(s => `
+            <a href="/constituency/${encodeURIComponent(s.slug)}?model=${m}" class="predictive-item">
+              <div><strong>${s.name}</strong><br/><small class="muted">${s.region}</small></div>
+              <div>${badge(s.winner_2024)} &rarr; ${badge(s.models[m].winner)}</div>
+            </a>`).join("")
+          : '<div class="predictive-item muted">No matching constituency</div>';
+        jumpDropdown.classList.remove("hidden");
+      });
+      document.addEventListener("click", e => {
+        if (!jumpInput.contains(e.target) && !jumpDropdown.contains(e.target)) {
+          jumpDropdown.classList.add("hidden");
+        }
+      });
+
+      function updateTacticalMetrics(seat, modelKey) {
+        const activeMod = seat.models[modelKey] || seat.models.COMBO;
+        if (!activeMod?.shares) return;
+        const ranked = Object.entries(activeMod.shares).sort((a, b) => b[1] - a[1]);
+        if (ranked.length < 2) return;
+        const p1 = ranked[0], p2 = ranked[1];
+        const swingReq = Math.max(0, (p1[1] - p2[1]) / 2).toFixed(1);
+        document.getElementById("swingNeededText").textContent =
+          `${PARTY_NAMES[p2[0]] || p2[0]} needs +${swingReq}% swing from ${PARTY_NAMES[p1[0]] || p1[0]}`;
+        const rightCombined = Number(((activeMod.shares.CON || 0) + (activeMod.shares.REF || 0)).toFixed(1));
+        const progCombined = Number(((activeMod.shares.LAB || 0) + (activeMod.shares.LD || 0) + (activeMod.shares.GRN || 0)).toFixed(1));
+        document.getElementById("voteSplitText").textContent = p1[1] < 36.0
+          ? `Plurality win on ${p1[1]}% (CON+REF: ${rightCombined}%, LAB+LD+GRN: ${progCombined}%)`
+          : `Clear lead on ${p1[1]}% (CON+REF: ${rightCombined}%, LAB+LD+GRN: ${progCombined}%)`;
+      }
+
+      function renderModelTable(seat, modelKey) {
+        const sorted = Object.keys(PARTY_NAMES).sort((a, b) =>
+          ((seat.models[modelKey]?.shares[b]) || 0) - ((seat.models[modelKey]?.shares[a]) || 0) ||
+          ((seat.baseline_2024?.[b]) || 0) - ((seat.baseline_2024?.[a]) || 0)
+        );
+        document.getElementById("modelTableBody").innerHTML = sorted.map(p => {
+          const rng = seat.models.COMBO.ranges?.[p];
+          return `<tr>
+            <td>${badge(p)} <strong>${PARTY_NAMES[p]}</strong></td>
+            <td class="mono">${seat.baseline_2024?.[p] ?? 0}%</td>
+            <td class="mono">${seat.models.UNS.shares[p]}%</td>
+            <td class="mono">${seat.models.RPS.shares[p]}%</td>
+            <td class="mono">${seat.models.DEM.shares[p]}%</td>
+            <td class="mono combo-col">${seat.models.COMBO.shares[p]}% ${rng ? `<small class="muted" style="font-weight:400;">(${rng[0]}–${rng[1]}%)</small>` : ""}</td>
+          </tr>`;
+        }).join("");
+      }
+
+      function renderConstituencyFanChart() {
+        const canvas = document.getElementById("constituencyFanChart");
+        if (!canvas || !window.Chart) return;
+        const ctx = canvas.getContext("2d");
+        if (constFanChart) constFanChart.destroy();
+
+        const modelKey = modelSelect.value || "COMBO";
+        const modelObj = currentSeat.models[modelKey] || currentSeat.models.COMBO;
+        const topParties = Object.keys(PARTY_NAMES)
+          .filter(p => (currentSeat.baseline_2024[p] || 0) > 1 || (modelObj.shares[p] || 0) > 1)
+          .sort((a, b) => (modelObj.shares[b] || 0) - (modelObj.shares[a] || 0))
+          .slice(0, 4);
+
+        const recentHist = currentHistory.slice(-5);
+        const has2024 = recentHist.some(r => String(r.year) === "2024");
+        const labels = [...recentHist.map(r => String(r.year)), ...(has2024 ? [] : ["2024"]), "Next GE"];
+        const anchorIdx = labels.length - 2;
+        const projIdx = labels.length - 1;
+        const hexToRgba = (hex, a) => `rgba(${parseInt(hex.slice(1, 3), 16)}, ${parseInt(hex.slice(3, 5), 16)}, ${parseInt(hex.slice(5, 7), 16)}, ${a})`;
+
+        const datasets = [];
+        topParties.forEach(p => {
+          const hex = PARTY_COLORS[p] || "#64748b";
+          const histVals = recentHist.map(r => r.shares?.[p] ?? 0);
+          if (!has2024) histVals.push(currentSeat.baseline_2024[p] ?? 0);
+          const base2024 = histVals[anchorIdx];
+          const projVal = modelObj.shares[p] ?? 0;
+          const rng = modelObj.ranges?.[p] || [Math.max(0, projVal - 3), Math.min(100, projVal + 3)];
+          const lowerBand = Array(labels.length).fill(null);
+          const upperBand = Array(labels.length).fill(null);
+          lowerBand[anchorIdx] = base2024; lowerBand[projIdx] = rng[0];
+          upperBand[anchorIdx] = base2024; upperBand[projIdx] = rng[1];
+
+          datasets.push({ label: `${PARTY_NAMES[p]} Low`, data: lowerBand, borderColor: "transparent", backgroundColor: "transparent", pointRadius: 0, fill: false });
+          datasets.push({ label: `${PARTY_NAMES[p]} Range`, data: upperBand, borderColor: hex, borderWidth: 1, borderDash: [2, 2], backgroundColor: hexToRgba(hex, 0.15), pointRadius: 0, fill: "-1" });
+          datasets.push({
+            label: PARTY_NAMES[p], data: [...histVals, projVal], borderColor: hex, backgroundColor: hex, borderWidth: 2.5,
+            pointRadius: c => (c.dataIndex === projIdx ? 5 : 3.2), tension: 0.15,
+            segment: { borderDash: c => (c.p0DataIndex >= anchorIdx ? [6, 4] : undefined) }
+          });
+        });
+
+        constFanChart = new Chart(ctx, {
+          type: "line",
+          data: { labels, datasets },
+          options: {
+            responsive: true, maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+            scales: {
+              y: { beginAtZero: true, suggestedMax: 60, grid: { color: "#f1f5f9" }, title: { display: true, text: "Vote Share (%)" } },
+              x: { grid: { display: false } }
+            },
+            plugins: {
+              legend: { position: "bottom", labels: { usePointStyle: true, boxWidth: 8, filter: item => !item.text.endsWith("Low") && !item.text.endsWith("Range") } },
+              tooltip: {
+                filter: item => !item.dataset.label.endsWith("Low") && !item.dataset.label.endsWith("Range"),
+                callbacks: {
+                  afterLabel: c => c.dataIndex === projIdx ? `Model Cone: ${datasets[c.datasetIndex - 2].data[projIdx]}% – ${datasets[c.datasetIndex - 1].data[projIdx]}%` : ""
+                }
+              }
+            }
+          }
+        });
+      }
+
+      function renderRangeChart(seat, modelKey) {
+        if (!window.Chart) return;
+        const ctx = document.getElementById("rangeChart").getContext("2d");
+        if (rangeChart) rangeChart.destroy();
+        updateTacticalMetrics(seat, modelKey);
+        const activeParties = Object.keys(PARTY_NAMES)
+          .filter(p => (seat.baseline_2024[p] || 0) > 0.5 || (seat.models[modelKey].shares[p] || 0) > 0.5)
+          .sort((a, b) => (seat.models[modelKey].shares[b] || 0) - (seat.models[modelKey].shares[a] || 0));
+        rangeChart = new Chart(ctx, {
+          type: "bar",
+          data: {
+            labels: activeParties.map(p => PARTY_NAMES[p]),
+            datasets: [
+              { label: "2024 Actual (%)", data: activeParties.map(p => seat.baseline_2024[p] || 0), backgroundColor: "#cbd5e1", borderRadius: 5, barPercentage: 0.72 },
+              { label: `${modelKey} Projected (%)`, data: activeParties.map(p => seat.models[modelKey].shares[p] || 0), backgroundColor: activeParties.map(p => PARTY_COLORS[p]), borderRadius: 5, barPercentage: 0.72 }
+            ]
+          },
+          options: {
+            indexAxis: "y", responsive: true, maintainAspectRatio: false,
+            scales: { x: { beginAtZero: true, max: 75, grid: { color: "#f1f5f9" }, title: { display: true, text: "Vote Share (%)" } }, y: { grid: { display: false } } },
+            plugins: {
+              tooltip: {
+                callbacks: {
+                  afterLabel: c => {
+                    if (c.datasetIndex === 1) {
+                      const rng = seat.models[modelKey].ranges?.[activeParties[c.dataIndex]];
+                      return rng ? `Confidence Range: ${rng[0]}% – ${rng[1]}%` : "";
+                    }
+                    return "";
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+
+      function renderSwingAnalysis(seat, records, modelKey) {
+        if (!records.length || !window.Chart) return;
+        let changes = 0, peakParty = "OTH", peakShare = 0, peakYear = "";
+        records.forEach((r, idx) => {
+          if (idx > 0 && r.winner !== records[idx - 1].winner) changes += 1;
+          Object.entries(r.shares || {}).forEach(([p, val]) => {
+            if (val > peakShare) { peakShare = val; peakParty = p; peakYear = r.year; }
+          });
+        });
+        const rec2024 = records[records.length - 1];
+        const rec2019 = records.length >= 2 ? records[records.length - 2] : null;
+        const volatilityText = changes === 0
+          ? `Safe stronghold — held continuously by ${PARTY_NAMES[rec2024.winner] || rec2024.winner} across all ${records.length} recorded elections.`
+          : `Changed hands ${changes} time${changes > 1 ? "s" : ""} across ${records.length} recorded General Elections.`;
+        let prevCompText = "";
+        if (rec2019) {
+          const w24 = rec2024.winner, w19 = rec2019.winner;
+          const deltaW = ((rec2024.shares[w24] || 0) - (rec2019.shares[w24] || 0)).toFixed(1);
+          const sign = Number(deltaW) >= 0 ? "+" : "";
+          prevCompText = w24 === w19
+            ? ` Retained by ${PARTY_NAMES[w24] || w24} in ${rec2024.year} (${sign}${deltaW} pts vs. ${rec2019.year}).`
+            : ` In ${rec2024.year}, ${PARTY_NAMES[w24] || w24} gained the seat from ${PARTY_NAMES[w19] || w19} (${sign}${deltaW} pts vs. ${rec2019.year}).`;
+        }
+        document.getElementById("swingNarrative").innerHTML =
+          `<strong>Historical Profile:</strong> ${volatilityText}${prevCompText} All-time highest single-party share: <strong>${PARTY_NAMES[peakParty] || peakParty} (${peakShare}% in ${peakYear})</strong>.`;
+
+        const activeParties = ["LAB", "CON", "REF", "LD", "GRN", "SNP", "PC"].filter(p =>
+          ((rec2024?.shares[p]) || 0) > 1 || ((rec2019?.shares[p]) || 0) > 1 || ((seat?.models[modelKey]?.shares[p]) || 0) > 1
+        );
+        const datasets = [];
+        if (rec2019) {
+          datasets.push({
+            label: `${rec2019.year} → ${rec2024.year} Actual Swing (pts)`,
+            data: activeParties.map(p => Number(((rec2024.shares[p] || 0) - (rec2019.shares[p] || 0)).toFixed(1))),
+            backgroundColor: "#94a3b8", borderRadius: 4
+          });
+        }
+        datasets.push({
+          label: `2024 → ${modelKey} Projected Swing (pts)`,
+          data: activeParties.map(p => Number(((seat.models[modelKey].shares[p] || 0) - (seat.baseline_2024[p] || 0)).toFixed(1))),
+          backgroundColor: activeParties.map(p => PARTY_COLORS[p]), borderRadius: 4
+        });
+        const ctx = document.getElementById("swingChart").getContext("2d");
+        if (swingChart) swingChart.destroy();
+        swingChart = new Chart(ctx, {
+          type: "bar",
+          data: { labels: activeParties.map(p => PARTY_NAMES[p]), datasets },
+          options: {
+            indexAxis: "y", responsive: true, maintainAspectRatio: false,
+            scales: {
+              x: { grid: { color: "#f1f5f9" }, title: { display: true, text: "Vote Share Change (Percentage Points)" } },
+              y: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      function renderHistoryChart(records) {
+        if (records.length < 2 || !window.Chart) return;
+        const ctx = document.getElementById("historyLineChart").getContext("2d");
+        new Chart(ctx, {
+          type: "line",
+          data: {
+            labels: records.map(r => r.year),
+            datasets: ["LAB", "CON", "LD", "REF", "SNP", "PC"].filter(p => records.some(r => (r.shares[p] || 0) > 0)).map(p => ({
+              label: PARTY_NAMES[p],
+              data: records.map(r => r.shares[p] || 0),
+              borderColor: PARTY_COLORS[p],
+              backgroundColor: PARTY_COLORS[p],
+              tension: 0.25,
+              borderWidth: 2.5,
+              pointRadius: 4
+            }))
+          },
+          options: {
+            responsive: true, maintainAspectRatio: false,
+            scales: { y: { beginAtZero: true, max: 75, title: { display: true, text: "Vote Share (%)" } } }
+          }
+        });
+      }
+
+      function computeGeoBounds(geojson) {
+        let minLng = Infinity, minLat = Infinity, maxLng = -Infinity, maxLat = -Infinity;
+        function scan(coords) {
+          if (typeof coords[0] === "number") {
+            if (coords[0] < minLng) minLng = coords[0];
+            if (coords[0] > maxLng) maxLng = coords[0];
+            if (coords[1] < minLat) minLat = coords[1];
+            if (coords[1] > maxLat) maxLat = coords[1];
+          } else coords.forEach(scan);
+        }
+        const features = geojson.type === "FeatureCollection" ? geojson.features : [geojson];
+        features.forEach(f => { const g = f.geometry || f; if (g?.coordinates) scan(g.coordinates); });
+        return minLng < Infinity ? [[minLng, minLat], [maxLng, maxLat]] : null;
+      }
+
+      function renderBoundaryMap(slug, winnerCode) {
+        if (!window.maplibregl) return;
+        const map = new maplibregl.Map({
+          container: "constituencyMap",
+          style: "https://tiles.openfreemap.org/styles/positron",
+          center: [-2.5, 54.5],
+          zoom: 5,
+          scrollZoom: false
+        });
+        map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+        map.on("load", async () => {
+          try {
+            const res = await fetch(`/data/boundaries/${encodeURIComponent(slug)}.json`);
+            if (!res.ok) return;
+            const geo = await res.json();
+            const color = PARTY_COLORS[winnerCode] || "#0284c7";
+            map.addSource("constituency-boundary", { type: "geojson", data: geo });
+            map.addLayer({ id: "constituency-fill", type: "fill", source: "constituency-boundary", paint: { "fill-color": color, "fill-opacity": 0.24 } });
+            map.addLayer({ id: "constituency-outline", type: "line", source: "constituency-boundary", paint: { "line-color": color, "line-width": 2.5 } });
+            const bounds = computeGeoBounds(geo);
+            if (bounds) map.fitBounds(bounds, { padding: 24, duration: 0 });
+          } catch (_) {}
+        });
+      }
+
+      modelSelect.addEventListener("change", () => {
+        const m = modelSelect.value;
+        renderModelTable(currentSeat, m);
+        renderRangeChart(currentSeat, m);
+        renderConstituencyFanChart();
+        if (currentHistory.length) renderSwingAnalysis(currentSeat, currentHistory, m);
+      });
+
+      const m = modelSelect.value;
+      if (m !== "COMBO") renderModelTable(currentSeat, m);
+      renderRangeChart(currentSeat, m);
+      renderConstituencyFanChart();
+      renderSwingAnalysis(currentSeat, currentHistory, m);
+      renderHistoryChart(currentHistory);
+      renderBoundaryMap(currentSeat.slug, currentSeat.winner_2024);
+    })();
+  </script>
+</Layout>

@@ -1,0 +1,29 @@
+{
+  "name": "pollingdata-uk",
+  "main": "../../worker.js",
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.05
+    }
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/llms.txt",
+      "/og/*",
+      "/favicon.svg",
+      "/favicon.ico"
+    ]
+  }
+}

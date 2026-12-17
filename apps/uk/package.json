@@ -1,0 +1,21 @@
+{
+  "name": "@pollingdata/uk",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "wrangler dev",
+    "deploy": "astro build && wrangler deploy",
+    "dry-run": "astro build && wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@pollingdata/schema": "workspace:*",
+    "@pollingdata/ui": "workspace:*",
+    "astro": "^5.7.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

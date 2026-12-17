@@ -1,0 +1,11 @@
+{
+  "name": "@pollingdata/schema",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./config": "./src/config.ts",
+    "./jsonld": "./src/jsonld.ts"
+  }
+}

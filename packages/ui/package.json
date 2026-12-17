@@ -1,0 +1,23 @@
+{
+  "name": "@pollingdata/ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./Layout.astro": "./src/components/Layout.astro",
+    "./SiteHeader.astro": "./src/components/SiteHeader.astro",
+    "./SiteFooter.astro": "./src/components/SiteFooter.astro",
+    "./PollsterStrip.astro": "./src/components/PollsterStrip.astro",
+    "./PartyBadge.astro": "./src/components/PartyBadge.astro",
+    "./ModelSelect.astro": "./src/components/ModelSelect.astro",
+    "./TrustBadge.astro": "./src/components/TrustBadge.astro",
+    "./ProjectionTable.astro": "./src/components/ProjectionTable.astro",
+    "./styles/tokens.css": "./src/styles/tokens.css",
+    "./styles/base.css": "./src/styles/base.css",
+    "./styles/maps.css": "./src/styles/maps.css",
+    "./styles/simulator.css": "./src/styles/simulator.css"
+  },
+  "dependencies": {
+    "@pollingdata/schema": "workspace:*"
+  }
+}

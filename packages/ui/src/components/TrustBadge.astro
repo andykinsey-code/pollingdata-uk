@@ -1,0 +1,16 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+
+interface Props {
+  site: SiteConfig;
+  updatedAt?: string;
+}
+
+const { site, updatedAt } = Astro.props;
+---
+<div class="trust-bar" role="region" aria-label="Methodology and Data Provenance">
+  <span><strong>Accredited Sources:</strong> {site.accreditationBody}</span>
+  <span><strong>Scope:</strong> All {site.totalSeats} {site.unitLabelPlural} ({site.chamberName})</span>
+  <span><strong>License:</strong> {site.licenseName}</span>
+  {updatedAt && <span><strong>Updated:</strong> {updatedAt}</span>}
+</div>

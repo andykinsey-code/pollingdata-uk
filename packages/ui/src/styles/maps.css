@@ -1,0 +1,116 @@
+/* Interactive UK Data Maps (/maps) */
+.datamap-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .datamap-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.map-canvas-wrap {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  background: var(--pd-surface-muted);
+  border: 1px solid var(--pd-border-strong);
+  border-radius: var(--pd-radius-lg);
+  overflow: hidden;
+}
+
+#hexSvg {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  user-select: none;
+}
+#hexSvg:active {
+  cursor: grabbing;
+}
+
+.hex-cell {
+  stroke: var(--pd-surface);
+  stroke-width: 1.1;
+  transition: opacity 0.15s ease, stroke-width 0.12s ease;
+  cursor: pointer;
+}
+.hex-cell:hover,
+.hex-cell.selected {
+  stroke: var(--pd-navy);
+  stroke-width: 2.4;
+}
+.hex-cell.dimmed {
+  opacity: 0.14;
+}
+
+.map-floating-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(15, 23, 42, 0.94);
+  color: var(--pd-surface);
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.4rem;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  z-index: 20;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  max-width: 240px;
+}
+
+.legend-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+  font-size: 0.78rem;
+}
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--pd-surface-muted);
+  border: 1px solid var(--pd-border);
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--pd-radius-pill);
+  font-weight: 600;
+}
+.legend-swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.filter-grid-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+.filter-grid-bar label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+.filter-grid-bar select {
+  font-size: 0.84rem;
+  padding: 0.4rem 0.6rem;
+  margin-bottom: 0;
+}
+
+.seat-tally-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.65rem 0;
+}
+.tally-chip {
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--pd-surface);
+}

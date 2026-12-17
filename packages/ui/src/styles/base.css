@@ -1,0 +1,632 @@
+/* Custom domain & reusable component styles layered over Pico CSS v2 */
+
+/* Custom Element hosts act as transparent layout wrappers */
+pd-brand-nav,
+pd-pollster-strip,
+pd-footer {
+  display: block;
+}
+
+/* Dark Slate Brand Header */
+.site-header {
+  background: var(--pd-navy);
+  color: var(--pd-text-on-dark);
+  padding: 1.1rem 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--pd-navy-mid);
+}
+.site-brand-link {
+  text-decoration: none;
+  color: inherit;
+}
+.site-header h1 {
+  color: var(--pd-surface);
+  margin-bottom: 0.15rem;
+  font-size: 1.55rem;
+}
+.site-header h1 span {
+  color: var(--pd-accent-bright);
+}
+.site-header .subtitle {
+  color: var(--pd-text-subtle);
+  font-size: 0.8rem;
+  margin: 0;
+}
+.site-header select,
+.site-header input {
+  background-color: var(--pd-navy-mid);
+  border-color: var(--pd-slate-control);
+  color: var(--pd-surface);
+  margin-bottom: 0;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+}
+.site-header label {
+  color: var(--pd-text-on-dark-label);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.2rem;
+}
+
+.header-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.header-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+/* Reusable Layout & Typography Primitives */
+.eyebrow {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--pd-accent);
+}
+.card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+.accent-top-card {
+  border-top: 4px solid var(--pd-accent);
+  margin-bottom: 1.25rem;
+}
+.search-anchor-wrap {
+  position: relative;
+  width: 100%;
+}
+.faq-answer {
+  font-size: 0.92rem;
+  margin-top: 0.4rem;
+}
+.stat-kicker {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--pd-text-muted);
+}
+
+/* Briefing Callout */
+.briefing-card {
+  border-left: 4px solid var(--pd-accent);
+  padding: 1rem 1.25rem;
+}
+.briefing-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+.briefing-badge {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--pd-accent);
+}
+
+/* UK Political Party Badges */
+.party-badge {
+  display: inline-block;
+  padding: 0.12rem 0.45rem;
+  border-radius: var(--pd-radius-xs);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+.party-LAB { background-color: var(--party-lab); color: var(--pd-surface); }
+.party-CON { background-color: var(--party-con); color: var(--pd-surface); }
+.party-REF { background-color: var(--party-ref); color: var(--pd-surface); }
+.party-LD  { background-color: var(--party-ld); color: var(--pd-surface); }
+.party-GRN { background-color: var(--party-grn); color: var(--pd-surface); }
+.party-SNP { background-color: var(--party-snp-badge); color: var(--pd-navy); }
+.party-PC  { background-color: var(--party-pc); color: var(--pd-surface); }
+.party-OTH { background-color: var(--party-oth); color: var(--pd-surface); }
+
+.combo-col {
+  background-color: rgba(2, 132, 199, 0.08);
+  font-weight: 700;
+}
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.muted {
+  color: var(--pico-muted-color);
+  font-size: 0.78rem;
+}
+.clickable-row {
+  cursor: pointer;
+}
+.clickable-row:hover td {
+  background-color: rgba(2, 132, 199, 0.06);
+}
+
+/* Predictive Autocomplete Dropdown */
+.search-wrap {
+  position: relative;
+  min-width: 17rem;
+}
+.search-wrap input {
+  margin-bottom: 0;
+}
+.predictive-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  margin-top: 0.25rem;
+  z-index: 1000;
+  background: var(--pico-card-background-color, var(--pd-surface));
+  border: 1px solid var(--pd-border-strong);
+  border-radius: 0.5rem;
+  box-shadow: var(--pd-shadow-menu);
+  max-height: 300px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+.predictive-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  text-decoration: none;
+  color: var(--pico-color);
+  font-size: 0.82rem;
+}
+.predictive-item:last-child {
+  border-bottom: none;
+}
+.predictive-item:hover {
+  background-color: rgba(2, 132, 199, 0.08);
+}
+
+/* Chart Containers */
+.chart-box-sm {
+  position: relative;
+  height: 215px;
+  width: 100%;
+}
+.chart-box-lg {
+  position: relative;
+  height: 310px;
+  width: 100%;
+}
+
+/* Compact Modal Tuning */
+dialog article {
+  max-width: 720px;
+  width: 100%;
+  margin: 1rem;
+  padding: 1.25rem;
+}
+dialog article header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.65rem;
+}
+dialog article footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+}
+.hidden {
+  display: none !important;
+}
+
+/* Full-Width Constituency Explorer Band */
+.constituency-band {
+  width: 100%;
+  background: linear-gradient(180deg, var(--pd-accent-soft) 0%, var(--pd-surface-subtle) 100%);
+  border-top: 1px solid var(--pd-accent-border);
+  border-bottom: 1px solid var(--pd-border-strong);
+  padding: 2.25rem 0;
+  margin: 1.75rem 0;
+}
+.constituency-band article {
+  margin-bottom: 0;
+  box-shadow: var(--pd-shadow-card);
+  border: 1px solid var(--pd-border-strong);
+}
+.constituency-band input[type="search"] {
+  border: 2px solid var(--pd-accent);
+  background-color: var(--pd-surface);
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
+}
+
+/* Clickable Pill Navigation */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+}
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.34rem 0.78rem;
+  border-radius: var(--pd-radius-pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--pd-text-on-dark-muted);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: all 0.15s ease;
+}
+.site-nav a:hover {
+  background: rgba(56, 189, 248, 0.22);
+  border-color: var(--pd-accent-bright);
+  color: var(--pd-surface);
+}
+.site-nav a[aria-current="page"] {
+  background: var(--pd-accent);
+  border-color: var(--pd-accent-bright);
+  color: var(--pd-surface);
+  box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35);
+}
+
+/* Sub-group Quick Filter Pills */
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+.filter-pill-btn {
+  padding: 0.38rem 0.88rem;
+  border-radius: var(--pd-radius-pill);
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid var(--pd-border-strong);
+  background-color: var(--pd-surface-subtle) !important;
+  color: var(--pd-text) !important;
+  margin: 0;
+  width: auto;
+  box-shadow: none;
+  transition: all 0.15s ease;
+}
+.filter-pill-btn:hover {
+  border-color: var(--pd-accent);
+  background-color: var(--pd-accent-soft) !important;
+  color: var(--pd-accent-dark) !important;
+}
+.filter-pill-btn.active {
+  background-color: var(--pd-accent) !important;
+  border-color: var(--pd-accent) !important;
+  color: var(--pd-surface) !important;
+}
+
+/* Hosted Pollster Logos Strip & CC BY 4.0 Footer */
+.pollster-strip {
+  margin-top: 2.25rem;
+  padding: 1.25rem;
+  background: var(--pd-surface-muted);
+  border: 1px solid var(--pd-border);
+  border-radius: 0.65rem;
+  text-align: center;
+}
+.pollster-strip-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--pd-text-muted);
+  margin-bottom: 0.85rem;
+  display: block;
+}
+.pollster-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+.pollster-logo-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 7px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.pollster-logo-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.1);
+}
+.pollster-logo-link img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.site-footer {
+  margin-top: 1.5rem;
+  padding: 2.25rem 0 2.75rem 0;
+  background-color: var(--pd-navy) !important;
+  color: var(--pd-surface-subtle) !important;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  border-top: 3px solid var(--pd-accent-bright);
+}
+.site-footer strong,
+.site-footer h4 {
+  color: var(--pd-surface) !important;
+  font-weight: 700;
+}
+.site-footer p,
+.site-footer li {
+  color: var(--pd-text-on-dark-muted) !important;
+}
+.site-footer a {
+  color: var(--pd-accent-link-dark) !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 500;
+}
+.site-footer a:hover {
+  color: var(--pd-surface) !important;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+.footer-brand {
+  font-size: 1.1rem;
+}
+.footer-brand span {
+  color: var(--pd-accent-bright);
+}
+.footer-brand-copy {
+  margin-top: 0.5rem;
+}
+.footer-heading {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  line-height: 1.9;
+}
+.footer-license-copy {
+  margin: 0;
+}
+
+/* Top Split Hero Card (Chart Left + Summary Right) */
+.hero-split-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  border-left: 4px solid var(--pd-accent);
+  margin-bottom: 1.25rem;
+}
+.hero-chart-pane {
+  min-width: 0;
+}
+.hero-chart-box {
+  position: relative;
+  height: 270px;
+  width: 100%;
+}
+.hero-summary-pane {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+@media (max-width: 900px) {
+  .hero-split-card {
+    grid-template-columns: 1fr;
+  }
+  .hero-chart-box {
+    height: 240px;
+  }
+}
+
+/* Interactive Hero Chart View Switcher */
+.chart-mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+.chart-mode-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  background: var(--pd-surface-subtle);
+  padding: 0.25rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--pd-border-strong);
+}
+.chart-mode-btn {
+  padding: 0.3rem 0.72rem;
+  border-radius: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  background: transparent !important;
+  color: var(--pd-text-secondary) !important;
+  margin: 0;
+  width: auto;
+  box-shadow: none;
+  transition: all 0.15s ease;
+}
+.chart-mode-btn:hover {
+  color: var(--pd-text) !important;
+  background: rgba(255, 255, 255, 0.65) !important;
+}
+.chart-mode-btn.active {
+  background: var(--pd-navy) !important;
+  color: var(--pd-surface) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.2);
+}
+.poll-window-select {
+  padding: 0.22rem 0.6rem !important;
+  font-size: 0.78rem !important;
+  height: auto !important;
+  margin: 0 !important;
+  width: auto !important;
+  border-radius: 0.4rem !important;
+}
+
+/* Constituency MP Card Tabs, Contacts & Parliamentary Activity */
+.mp-tab-group {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0;
+  width: auto;
+}
+.mp-tab-btn {
+  padding: 0.2rem 0.55rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  border-radius: var(--pd-radius-sm);
+  margin: 0;
+  width: auto;
+  background: var(--pd-surface-subtle);
+  color: var(--pd-text);
+  border: 1px solid var(--pd-border-strong);
+  box-shadow: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.mp-tab-btn:hover {
+  background: var(--pd-border);
+  color: var(--pd-text);
+  border-color: var(--pd-text-subtle);
+}
+.mp-tab-btn.active {
+  background: var(--pd-accent);
+  color: var(--pd-surface);
+  border-color: var(--pd-accent);
+}
+.mp-role-chip {
+  display: inline-block;
+  background: var(--pd-accent-soft);
+  color: var(--pd-accent-dark);
+  border: 1px solid var(--pd-accent-border);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.12rem 0.5rem;
+  border-radius: 0.3rem;
+  margin: 0.15rem 0.25rem 0.15rem 0;
+}
+.mp-contact-card {
+  padding: 0.45rem 0.6rem;
+  background: var(--pd-surface-muted);
+  border: 1px solid var(--pd-border);
+  border-radius: 0.4rem;
+  margin-bottom: 0.45rem;
+}
+.mp-contact-card:last-child {
+  margin-bottom: 0;
+}
+.mp-contact-type {
+  color: var(--pd-accent);
+  display: block;
+  margin-bottom: 0.15rem;
+}
+.mp-activity-heading {
+  color: var(--pd-text);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin: 0.1rem 0 0.35rem 0;
+}
+.mp-activity-heading + .mp-activity-list + .mp-activity-heading,
+.mp-activity-empty + .mp-activity-heading {
+  margin-top: 0.75rem;
+}
+.mp-activity-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mp-activity-list li {
+  padding: 0.35rem 0;
+  margin: 0;
+  border-bottom: 1px solid var(--pd-surface-subtle);
+}
+.mp-activity-list li:last-child {
+  border-bottom: none;
+}
+.mp-activity-list a {
+  font-weight: 600;
+}
+.mp-activity-meta {
+  font-size: 0.73rem;
+  color: var(--pd-text-muted);
+  margin-top: 0.1rem;
+}
+.mp-activity-snippet {
+  font-size: 0.75rem;
+  color: var(--pd-text-secondary);
+  font-style: italic;
+  margin-top: 0.15rem;
+  line-height: 1.35;
+}
+.mp-activity-empty {
+  margin: 0.2rem 0 0.5rem 0;
+}
+.mp-vote {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 0.08rem 0.36rem;
+  border-radius: var(--pd-radius-xs);
+  margin-right: 0.3rem;
+  color: var(--pd-surface);
+  vertical-align: 1px;
+}
+.mp-vote-aye {
+  background: var(--pd-positive);
+}
+.mp-vote-no {
+  background: var(--pd-negative);
+}
+.mp-flag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.05rem 0.32rem;
+  border-radius: var(--pd-radius-xs);
+  margin-left: 0.3rem;
+  background: var(--pd-surface-subtle);
+  color: var(--pd-text-secondary);
+  border: 1px solid var(--pd-border-strong);
+  vertical-align: 1px;
+}
+.mp-flag-rebel {
+  background: var(--pd-warn-bg);
+  color: var(--pd-warn-text);
+  border-color: var(--pd-warn-border);
+}

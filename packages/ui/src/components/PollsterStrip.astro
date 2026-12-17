@@ -1,0 +1,29 @@
+---
+import type { SiteConfig } from "@pollingdata/schema";
+
+interface Props {
+  site: SiteConfig;
+}
+
+const { site } = Astro.props;
+---
+{site.pollsters.length > 0 && (
+  <section class="container" aria-label={`Tracked ${site.accreditationBody} Pollsters`}>
+    <div class="pollster-strip">
+      <span class="pollster-strip-title">
+        Tracked {site.accreditationBody} Pollsters
+      </span>
+      <div class="pollster-logos">
+        {site.pollsters.map((p) => (
+          <a
+            href={`/poll-archive?pollster=${encodeURIComponent(p.query)}`}
+            class="pollster-logo-link"
+            title={`Filter archive by ${p.name} polls`}
+          >
+            <img src={p.logo} alt={`${p.name} logo`} loading="lazy" />
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
