@@ -10,6 +10,7 @@ node_modules
 package.json
 package-lock.json
 worker.js
+js/og.js
 wrangler.jsonc
 wrangler.json
 wrangler.toml
