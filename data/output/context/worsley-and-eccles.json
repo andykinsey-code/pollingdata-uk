@@ -1,5 +1,6 @@
 {
   "slug": "worsley-and-eccles",
+  "ons_code": "E14001598",
   "predecessor": "Barbara Keeley (Labour, 2010\u20132024)",
   "councils": [
     {
@@ -11,8 +12,8 @@
   ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
-    "name": "Andy Burnham",
-    "party": "Labour & Co-op"
+    "name": "Bev Craig",
+    "party": "Labour"
   },
   "london_assembly": null
 }
