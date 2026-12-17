@@ -1,9 +1,14 @@
 {
   "slug": "beckenham-and-penge",
   "ons_code": "E14001083",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bromley",
+      "ons_code": "E09000006"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

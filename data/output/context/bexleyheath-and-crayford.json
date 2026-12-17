@@ -1,9 +1,14 @@
 {
   "slug": "bexleyheath-and-crayford",
   "ons_code": "E14001089",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bexley",
+      "ons_code": "E09000004"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

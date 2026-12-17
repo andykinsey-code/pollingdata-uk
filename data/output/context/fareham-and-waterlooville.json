@@ -1,9 +1,22 @@
 {
   "slug": "fareham-and-waterlooville",
   "ons_code": "E14001233",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Fareham",
+      "ons_code": "E07000087"
+    },
+    {
+      "name": "Havant",
+      "ons_code": "E07000090"
+    },
+    {
+      "name": "Winchester",
+      "ons_code": "E07000094"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

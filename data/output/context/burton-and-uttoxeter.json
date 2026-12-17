@@ -1,9 +1,14 @@
 {
   "slug": "burton-and-uttoxeter",
   "ons_code": "E14001143",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Staffordshire",
+      "ons_code": "E07000193"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

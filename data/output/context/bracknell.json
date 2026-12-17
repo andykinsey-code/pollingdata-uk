@@ -1,9 +1,14 @@
 {
   "slug": "bracknell",
   "ons_code": "E14001117",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bracknell Forest",
+      "ons_code": "E06000036"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

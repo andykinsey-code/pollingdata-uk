@@ -1,9 +1,14 @@
 {
   "slug": "gedling",
   "ons_code": "E14001245",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Gedling",
+      "ons_code": "E07000173"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "bury-north",
   "ons_code": "E14001144",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bury",
+      "ons_code": "E08000002"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

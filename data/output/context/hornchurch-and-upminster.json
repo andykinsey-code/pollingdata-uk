@@ -1,9 +1,14 @@
 {
   "slug": "hornchurch-and-upminster",
   "ons_code": "E14001292",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Havering",
+      "ons_code": "E09000016"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

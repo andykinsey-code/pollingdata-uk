@@ -1,9 +1,18 @@
 {
   "slug": "stirling-and-strathallan",
   "ons_code": "S14000105",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stirling",
+      "ons_code": "S12000030"
+    },
+    {
+      "name": "Perth and Kinross",
+      "ons_code": "S12000048"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

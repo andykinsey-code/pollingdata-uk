@@ -1,9 +1,14 @@
 {
   "slug": "thornbury-and-yate",
   "ons_code": "E14001545",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Gloucestershire",
+      "ons_code": "E06000025"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

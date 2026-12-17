@@ -1,9 +1,14 @@
 {
   "slug": "basingstoke",
   "ons_code": "E14001078",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Basingstoke and Deane",
+      "ons_code": "E07000084"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

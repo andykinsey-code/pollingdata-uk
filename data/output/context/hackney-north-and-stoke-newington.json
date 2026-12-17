@@ -1,9 +1,14 @@
 {
   "slug": "hackney-north-and-stoke-newington",
   "ons_code": "E14001259",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hackney",
+      "ons_code": "E09000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "st-neots-and-mid-cambridgeshire",
   "ons_code": "E14001512",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Huntingdonshire",
+      "ons_code": "E07000011"
+    },
+    {
+      "name": "South Cambridgeshire",
+      "ons_code": "E07000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

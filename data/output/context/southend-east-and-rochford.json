@@ -1,9 +1,18 @@
 {
   "slug": "southend-east-and-rochford",
   "ons_code": "E14001501",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Southend-on-Sea",
+      "ons_code": "E06000033"
+    },
+    {
+      "name": "Rochford",
+      "ons_code": "E07000075"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

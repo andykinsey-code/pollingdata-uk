@@ -1,9 +1,22 @@
 {
   "slug": "ribble-valley",
   "ons_code": "E14001443",
-  "ward_count": 0,
+  "ward_count": 27,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Ribble",
+      "ons_code": "E07000126"
+    },
+    {
+      "name": "Preston",
+      "ons_code": "E07000123"
+    },
+    {
+      "name": "Ribble Valley",
+      "ons_code": "E07000124"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

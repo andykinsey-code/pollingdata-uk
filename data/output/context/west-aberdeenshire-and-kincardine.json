@@ -1,9 +1,14 @@
 {
   "slug": "west-aberdeenshire-and-kincardine",
   "ons_code": "S14000111",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Aberdeenshire",
+      "ons_code": "S12000034"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

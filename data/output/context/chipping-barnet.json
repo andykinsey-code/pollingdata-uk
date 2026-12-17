@@ -1,9 +1,14 @@
 {
   "slug": "chipping-barnet",
   "ons_code": "E14001169",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barnet",
+      "ons_code": "E09000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

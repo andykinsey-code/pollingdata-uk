@@ -1,9 +1,22 @@
 {
   "slug": "hamble-valley",
   "ons_code": "E14001263",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Eastleigh",
+      "ons_code": "E07000086"
+    },
+    {
+      "name": "Fareham",
+      "ons_code": "E07000087"
+    },
+    {
+      "name": "Winchester",
+      "ons_code": "E07000094"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

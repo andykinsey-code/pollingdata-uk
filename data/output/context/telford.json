@@ -1,9 +1,14 @@
 {
   "slug": "telford",
   "ons_code": "E14001541",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Telford and Wrekin",
+      "ons_code": "E06000020"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

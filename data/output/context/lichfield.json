@@ -1,9 +1,18 @@
 {
   "slug": "lichfield",
   "ons_code": "E14001335",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lichfield",
+      "ons_code": "E07000194"
+    },
+    {
+      "name": "East Staffordshire",
+      "ons_code": "E07000193"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

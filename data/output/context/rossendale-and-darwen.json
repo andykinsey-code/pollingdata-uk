@@ -1,9 +1,18 @@
 {
   "slug": "rossendale-and-darwen",
   "ons_code": "E14001450",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Blackburn with Darwen",
+      "ons_code": "E06000008"
+    },
+    {
+      "name": "Rossendale",
+      "ons_code": "E07000125"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

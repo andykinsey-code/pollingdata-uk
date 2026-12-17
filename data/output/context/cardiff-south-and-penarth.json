@@ -1,9 +1,18 @@
 {
   "slug": "cardiff-south-and-penarth",
   "ons_code": "W07000091",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cardiff",
+      "ons_code": "W06000015"
+    },
+    {
+      "name": "Vale of Glamorgan",
+      "ons_code": "W06000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

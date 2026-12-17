@@ -1,9 +1,14 @@
 {
   "slug": "northampton-south",
   "ons_code": "E14001407",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Northamptonshire",
+      "ons_code": "E06000062"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

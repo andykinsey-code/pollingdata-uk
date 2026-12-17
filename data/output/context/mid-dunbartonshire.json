@@ -1,9 +1,14 @@
 {
   "slug": "mid-dunbartonshire",
   "ons_code": "S14000097",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Dunbartonshire",
+      "ons_code": "S12000045"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

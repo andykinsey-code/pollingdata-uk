@@ -1,9 +1,14 @@
 {
   "slug": "na-h-eileanan-an-iar",
   "ons_code": "S14000027",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Na h-Eileanan Siar",
+      "ons_code": "S12000013"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

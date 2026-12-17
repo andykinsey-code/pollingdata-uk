@@ -1,9 +1,14 @@
 {
   "slug": "st-austell-and-newquay",
   "ons_code": "E14001508",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cornwall",
+      "ons_code": "E06000052"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

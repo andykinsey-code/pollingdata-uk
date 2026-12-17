@@ -1,9 +1,18 @@
 {
   "slug": "ilford-south",
   "ons_code": "E14001301",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barking and Dagenham",
+      "ons_code": "E09000002"
+    },
+    {
+      "name": "Redbridge",
+      "ons_code": "E09000026"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

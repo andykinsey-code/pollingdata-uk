@@ -1,9 +1,14 @@
 {
   "slug": "stalybridge-and-hyde",
   "ons_code": "E14001515",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Tameside",
+      "ons_code": "E08000008"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

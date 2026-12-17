@@ -1,9 +1,22 @@
 {
   "slug": "central-suffolk-and-north-ipswich",
   "ons_code": "E14001156",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ipswich",
+      "ons_code": "E07000202"
+    },
+    {
+      "name": "Mid Suffolk",
+      "ons_code": "E07000203"
+    },
+    {
+      "name": "East Suffolk",
+      "ons_code": "E07000244"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

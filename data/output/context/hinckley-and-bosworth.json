@@ -1,9 +1,18 @@
 {
   "slug": "hinckley-and-bosworth",
   "ons_code": "E14001288",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hinckley and Bosworth",
+      "ons_code": "E07000132"
+    },
+    {
+      "name": "North West Leicestershire",
+      "ons_code": "E07000134"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

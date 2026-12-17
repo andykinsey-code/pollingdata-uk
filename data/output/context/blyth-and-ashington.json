@@ -1,9 +1,14 @@
 {
   "slug": "blyth-and-ashington",
   "ons_code": "E14001107",
-  "ward_count": 0,
+  "ward_count": 21,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Northumberland",
+      "ons_code": "E06000057"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

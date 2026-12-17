@@ -1,9 +1,18 @@
 {
   "slug": "north-west-hampshire",
   "ons_code": "E14001403",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Basingstoke and Deane",
+      "ons_code": "E07000084"
+    },
+    {
+      "name": "Test Valley",
+      "ons_code": "E07000093"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

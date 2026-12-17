@@ -1,9 +1,14 @@
 {
   "slug": "old-bexley-and-sidcup",
   "ons_code": "E14001414",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bexley",
+      "ons_code": "E09000004"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,22 @@
 {
   "slug": "clwyd-east",
   "ons_code": "W07000094",
-  "ward_count": 0,
+  "ward_count": 32,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Denbighshire",
+      "ons_code": "W06000004"
+    },
+    {
+      "name": "Flintshire",
+      "ons_code": "W06000005"
+    },
+    {
+      "name": "Wrexham",
+      "ons_code": "W06000006"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

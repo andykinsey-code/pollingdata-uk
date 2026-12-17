@@ -1,9 +1,14 @@
 {
   "slug": "oxford-east",
   "ons_code": "E14001419",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Oxford",
+      "ons_code": "E07000178"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

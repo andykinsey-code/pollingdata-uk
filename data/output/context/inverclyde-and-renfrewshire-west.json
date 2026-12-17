@@ -1,9 +1,18 @@
 {
   "slug": "inverclyde-and-renfrewshire-west",
   "ons_code": "S14000093",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Inverclyde",
+      "ons_code": "S12000018"
+    },
+    {
+      "name": "Renfrewshire",
+      "ons_code": "S12000038"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "chelsea-and-fulham",
   "ons_code": "E14001160",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hammersmith and Fulham",
+      "ons_code": "E09000013"
+    },
+    {
+      "name": "Kensington and Chelsea",
+      "ons_code": "E09000020"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

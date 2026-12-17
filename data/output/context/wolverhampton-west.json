@@ -1,9 +1,14 @@
 {
   "slug": "wolverhampton-west",
   "ons_code": "E14001596",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wolverhampton",
+      "ons_code": "E08000031"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

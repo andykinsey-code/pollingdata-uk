@@ -1,9 +1,18 @@
 {
   "slug": "stafford",
   "ons_code": "E14001513",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stafford",
+      "ons_code": "E07000197"
+    },
+    {
+      "name": "Newcastle-under-Lyme",
+      "ons_code": "E07000195"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

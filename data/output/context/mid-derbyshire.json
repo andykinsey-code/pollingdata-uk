@@ -1,9 +1,22 @@
 {
   "slug": "mid-derbyshire",
   "ons_code": "E14001362",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Derby",
+      "ons_code": "E06000015"
+    },
+    {
+      "name": "Amber Valley",
+      "ons_code": "E07000032"
+    },
+    {
+      "name": "Erewash",
+      "ons_code": "E07000036"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

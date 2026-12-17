@@ -1,9 +1,14 @@
 {
   "slug": "south-west-wiltshire",
   "ons_code": "E14001498",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wiltshire",
+      "ons_code": "E06000054"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

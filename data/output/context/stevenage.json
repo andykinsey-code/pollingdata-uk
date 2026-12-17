@@ -1,9 +1,22 @@
 {
   "slug": "stevenage",
   "ons_code": "E14001516",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stevenage",
+      "ons_code": "E07000243"
+    },
+    {
+      "name": "North Hertfordshire",
+      "ons_code": "E07000099"
+    },
+    {
+      "name": "East Hertfordshire",
+      "ons_code": "E07000242"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

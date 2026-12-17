@@ -1,9 +1,18 @@
 {
   "slug": "brigg-and-immingham",
   "ons_code": "E14001128",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North East Lincolnshire",
+      "ons_code": "E06000012"
+    },
+    {
+      "name": "North Lincolnshire",
+      "ons_code": "E06000013"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

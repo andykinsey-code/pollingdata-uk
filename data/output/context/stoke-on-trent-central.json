@@ -1,9 +1,14 @@
 {
   "slug": "stoke-on-trent-central",
   "ons_code": "E14001520",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stoke-on-Trent",
+      "ons_code": "E06000021"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

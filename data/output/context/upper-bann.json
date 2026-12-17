@@ -1,9 +1,14 @@
 {
   "slug": "upper-bann",
   "ons_code": "N05000017",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Armagh City, Banbridge and Craigavon",
+      "ons_code": "N09000002"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

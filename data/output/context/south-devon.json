@@ -1,9 +1,18 @@
 {
   "slug": "south-devon",
   "ons_code": "E14001484",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Torbay",
+      "ons_code": "E06000027"
+    },
+    {
+      "name": "South Hams",
+      "ons_code": "E07000044"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

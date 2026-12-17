@@ -1,9 +1,18 @@
 {
   "slug": "maldon",
   "ons_code": "E14001351",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Chelmsford",
+      "ons_code": "E07000070"
+    },
+    {
+      "name": "Maldon",
+      "ons_code": "E07000074"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

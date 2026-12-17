@@ -1,9 +1,14 @@
 {
   "slug": "north-devon",
   "ons_code": "E14001387",
-  "ward_count": 0,
+  "ward_count": 25,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Devon",
+      "ons_code": "E07000043"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

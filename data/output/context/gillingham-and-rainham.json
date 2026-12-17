@@ -1,9 +1,14 @@
 {
   "slug": "gillingham-and-rainham",
   "ons_code": "E14001246",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Medway",
+      "ons_code": "E06000035"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

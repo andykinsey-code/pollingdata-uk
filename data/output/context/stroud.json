@@ -1,9 +1,14 @@
 {
   "slug": "stroud",
   "ons_code": "E14001529",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stroud",
+      "ons_code": "E07000082"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

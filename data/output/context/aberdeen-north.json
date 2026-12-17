@@ -1,9 +1,14 @@
 {
   "slug": "aberdeen-north",
   "ons_code": "S14000060",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Aberdeen City",
+      "ons_code": "S12000033"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

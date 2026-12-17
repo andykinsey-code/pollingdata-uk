@@ -1,9 +1,14 @@
 {
   "slug": "makerfield",
   "ons_code": "E14001350",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": "Josh Simons (Labour)",
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wigan",
+      "ons_code": "E08000010"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

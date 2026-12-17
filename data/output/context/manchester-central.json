@@ -1,9 +1,18 @@
 {
   "slug": "manchester-central",
   "ons_code": "E14001352",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Manchester",
+      "ons_code": "E08000003"
+    },
+    {
+      "name": "Oldham",
+      "ons_code": "E08000004"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

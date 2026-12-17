@@ -1,9 +1,14 @@
 {
   "slug": "sittingbourne-and-sheppey",
   "ons_code": "E14001474",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Swale",
+      "ons_code": "E07000113"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

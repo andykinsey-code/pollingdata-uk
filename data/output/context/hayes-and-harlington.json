@@ -1,9 +1,14 @@
 {
   "slug": "hayes-and-harlington",
   "ons_code": "E14001276",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hillingdon",
+      "ons_code": "E09000017"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

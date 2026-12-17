@@ -1,9 +1,18 @@
 {
   "slug": "sevenoaks",
   "ons_code": "E14001465",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dartford",
+      "ons_code": "E07000107"
+    },
+    {
+      "name": "Sevenoaks",
+      "ons_code": "E07000111"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

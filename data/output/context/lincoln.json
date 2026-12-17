@@ -1,9 +1,18 @@
 {
   "slug": "lincoln",
   "ons_code": "E14001336",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lincoln",
+      "ons_code": "E07000138"
+    },
+    {
+      "name": "North Kesteven",
+      "ons_code": "E07000139"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

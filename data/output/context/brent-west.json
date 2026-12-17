@@ -1,9 +1,14 @@
 {
   "slug": "brent-west",
   "ons_code": "E14001123",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Brent",
+      "ons_code": "E09000005"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

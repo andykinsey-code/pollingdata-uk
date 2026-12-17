@@ -1,9 +1,18 @@
 {
   "slug": "farnham-and-bordon",
   "ons_code": "E14001234",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Hampshire",
+      "ons_code": "E07000085"
+    },
+    {
+      "name": "Waverley",
+      "ons_code": "E07000216"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

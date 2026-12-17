@@ -1,9 +1,18 @@
 {
   "slug": "ruislip-northwood-and-pinner",
   "ons_code": "E14001454",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Harrow",
+      "ons_code": "E09000015"
+    },
+    {
+      "name": "Hillingdon",
+      "ons_code": "E09000017"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

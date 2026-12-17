@@ -1,9 +1,14 @@
 {
   "slug": "mid-and-south-pembrokeshire",
   "ons_code": "W07000100",
-  "ward_count": 0,
+  "ward_count": 48,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Pembrokeshire",
+      "ons_code": "W06000009"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

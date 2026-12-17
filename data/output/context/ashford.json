@@ -1,9 +1,18 @@
 {
   "slug": "ashford",
   "ons_code": "E14001069",
-  "ward_count": 0,
+  "ward_count": 26,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ashford",
+      "ons_code": "E07000105"
+    },
+    {
+      "name": "Folkestone and Hythe",
+      "ons_code": "E07000112"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

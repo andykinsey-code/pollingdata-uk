@@ -1,9 +1,18 @@
 {
   "slug": "wolverhampton-south-east",
   "ons_code": "E14001595",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Walsall",
+      "ons_code": "E08000030"
+    },
+    {
+      "name": "Wolverhampton",
+      "ons_code": "E08000031"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "erith-and-thamesmead",
   "ons_code": "E14001229",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bexley",
+      "ons_code": "E09000004"
+    },
+    {
+      "name": "Greenwich",
+      "ons_code": "E09000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

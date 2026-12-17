@@ -1,9 +1,18 @@
 {
   "slug": "faversham-and-mid-kent",
   "ons_code": "E14001235",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Maidstone",
+      "ons_code": "E07000110"
+    },
+    {
+      "name": "Swale",
+      "ons_code": "E07000113"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

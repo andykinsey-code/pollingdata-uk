@@ -1,9 +1,14 @@
 {
   "slug": "louth-and-horncastle",
   "ons_code": "E14001343",
-  "ward_count": 0,
+  "ward_count": 26,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Lindsey",
+      "ons_code": "E07000137"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

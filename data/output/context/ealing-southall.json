@@ -1,9 +1,14 @@
 {
   "slug": "ealing-southall",
   "ons_code": "E14001209",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ealing",
+      "ons_code": "E09000009"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

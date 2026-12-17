@@ -1,9 +1,22 @@
 {
   "slug": "dumfriesshire-clydesdale-and-tweeddale",
   "ons_code": "S14000074",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dumfries and Galloway",
+      "ons_code": "S12000006"
+    },
+    {
+      "name": "Scottish Borders",
+      "ons_code": "S12000026"
+    },
+    {
+      "name": "South Lanarkshire",
+      "ons_code": "S12000029"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

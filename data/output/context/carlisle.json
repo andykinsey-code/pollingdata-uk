@@ -1,9 +1,14 @@
 {
   "slug": "carlisle",
   "ons_code": "E14001152",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cumberland",
+      "ons_code": "E06000063"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

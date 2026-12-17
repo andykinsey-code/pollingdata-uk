@@ -1,9 +1,18 @@
 {
   "slug": "bristol-north-east",
   "ons_code": "E14001133",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bristol, City of",
+      "ons_code": "E06000023"
+    },
+    {
+      "name": "South Gloucestershire",
+      "ons_code": "E06000025"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

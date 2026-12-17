@@ -1,9 +1,22 @@
 {
   "slug": "north-cotswolds",
   "ons_code": "E14001386",
-  "ward_count": 0,
+  "ward_count": 26,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cotswold",
+      "ons_code": "E07000079"
+    },
+    {
+      "name": "Stroud",
+      "ons_code": "E07000082"
+    },
+    {
+      "name": "Tewkesbury",
+      "ons_code": "E07000083"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

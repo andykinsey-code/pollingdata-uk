@@ -1,9 +1,18 @@
 {
   "slug": "alloa-and-grangemouth",
   "ons_code": "S14000064",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Clackmannanshire",
+      "ons_code": "S12000005"
+    },
+    {
+      "name": "Falkirk",
+      "ons_code": "S12000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

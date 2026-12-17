@@ -1,9 +1,18 @@
 {
   "slug": "rawmarsh-and-conisbrough",
   "ons_code": "E14001436",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Doncaster",
+      "ons_code": "E08000017"
+    },
+    {
+      "name": "Rotherham",
+      "ons_code": "E08000018"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

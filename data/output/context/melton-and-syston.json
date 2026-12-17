@@ -1,9 +1,18 @@
 {
   "slug": "melton-and-syston",
   "ons_code": "E14001357",
-  "ward_count": 0,
+  "ward_count": 21,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Melton",
+      "ons_code": "E07000133"
+    },
+    {
+      "name": "Charnwood",
+      "ons_code": "E07000130"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

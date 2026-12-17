@@ -1,9 +1,18 @@
 {
   "slug": "didcot-and-wantage",
   "ons_code": "E14001197",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Oxfordshire",
+      "ons_code": "E07000179"
+    },
+    {
+      "name": "Vale of White Horse",
+      "ons_code": "E07000180"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

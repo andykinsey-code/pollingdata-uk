@@ -1,9 +1,18 @@
 {
   "slug": "tonbridge",
   "ons_code": "E14001549",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sevenoaks",
+      "ons_code": "E07000111"
+    },
+    {
+      "name": "Tonbridge and Malling",
+      "ons_code": "E07000115"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

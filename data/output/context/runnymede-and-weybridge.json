@@ -1,9 +1,18 @@
 {
   "slug": "runnymede-and-weybridge",
   "ons_code": "E14001456",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Elmbridge",
+      "ons_code": "E07000207"
+    },
+    {
+      "name": "Runnymede",
+      "ons_code": "E07000212"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

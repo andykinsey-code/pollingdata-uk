@@ -1,9 +1,22 @@
 {
   "slug": "windsor",
   "ons_code": "E14001588",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Slough",
+      "ons_code": "E06000039"
+    },
+    {
+      "name": "Windsor and Maidenhead",
+      "ons_code": "E06000040"
+    },
+    {
+      "name": "Runnymede",
+      "ons_code": "E07000212"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

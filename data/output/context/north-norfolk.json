@@ -1,9 +1,14 @@
 {
   "slug": "north-norfolk",
   "ons_code": "E14001396",
-  "ward_count": 0,
+  "ward_count": 27,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Norfolk",
+      "ons_code": "E07000147"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

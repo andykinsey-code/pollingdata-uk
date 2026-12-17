@@ -1,9 +1,14 @@
 {
   "slug": "tynemouth",
   "ons_code": "E14001557",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Tyneside",
+      "ons_code": "E08000022"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

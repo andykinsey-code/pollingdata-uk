@@ -1,9 +1,14 @@
 {
   "slug": "cannock-chase",
   "ons_code": "E14001150",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cannock Chase",
+      "ons_code": "E07000192"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "east-renfrewshire",
   "ons_code": "S14000021",
-  "ward_count": 0,
+  "ward_count": 5,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Renfrewshire",
+      "ons_code": "S12000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

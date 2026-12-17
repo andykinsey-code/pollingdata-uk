@@ -1,9 +1,14 @@
 {
   "slug": "redcar",
   "ons_code": "E14001440",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Redcar and Cleveland",
+      "ons_code": "E06000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

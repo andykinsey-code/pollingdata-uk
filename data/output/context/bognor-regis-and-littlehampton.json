@@ -1,9 +1,14 @@
 {
   "slug": "bognor-regis-and-littlehampton",
   "ons_code": "E14001108",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Arun",
+      "ons_code": "E07000224"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

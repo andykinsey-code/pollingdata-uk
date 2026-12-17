@@ -1,9 +1,18 @@
 {
   "slug": "maidstone-and-malling",
   "ons_code": "E14001349",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Maidstone",
+      "ons_code": "E07000110"
+    },
+    {
+      "name": "Tonbridge and Malling",
+      "ons_code": "E07000115"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

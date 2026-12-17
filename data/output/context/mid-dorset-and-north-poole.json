@@ -1,9 +1,18 @@
 {
   "slug": "mid-dorset-and-north-poole",
   "ons_code": "E14001363",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bournemouth, Christchurch and Poole",
+      "ons_code": "E06000058"
+    },
+    {
+      "name": "Dorset",
+      "ons_code": "E06000059"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

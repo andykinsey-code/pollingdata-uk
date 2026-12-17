@@ -1,9 +1,18 @@
 {
   "slug": "middlesbrough-and-thornaby-east",
   "ons_code": "E14001367",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Middlesbrough",
+      "ons_code": "E06000002"
+    },
+    {
+      "name": "Stockton-on-Tees",
+      "ons_code": "E06000004"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

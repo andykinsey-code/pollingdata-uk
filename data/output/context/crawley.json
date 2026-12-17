@@ -1,9 +1,14 @@
 {
   "slug": "crawley",
   "ons_code": "E14001184",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Crawley",
+      "ons_code": "E07000226"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

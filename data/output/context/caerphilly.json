@@ -1,9 +1,14 @@
 {
   "slug": "caerphilly",
   "ons_code": "W07000088",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Caerphilly",
+      "ons_code": "W06000018"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

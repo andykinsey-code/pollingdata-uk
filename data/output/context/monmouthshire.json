@@ -1,9 +1,14 @@
 {
   "slug": "monmouthshire",
   "ons_code": "W07000101",
-  "ward_count": 0,
+  "ward_count": 39,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Monmouthshire",
+      "ons_code": "W06000021"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "chorley",
   "ons_code": "E14001170",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Chorley",
+      "ons_code": "E07000118"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

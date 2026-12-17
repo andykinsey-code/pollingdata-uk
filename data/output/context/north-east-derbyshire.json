@@ -1,9 +1,18 @@
 {
   "slug": "north-east-derbyshire",
   "ons_code": "E14001391",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North East Derbyshire",
+      "ons_code": "E07000038"
+    },
+    {
+      "name": "Chesterfield",
+      "ons_code": "E07000034"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

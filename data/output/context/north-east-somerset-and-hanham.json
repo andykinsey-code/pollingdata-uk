@@ -1,9 +1,18 @@
 {
   "slug": "north-east-somerset-and-hanham",
   "ons_code": "E14001394",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Gloucestershire",
+      "ons_code": "E06000025"
+    },
+    {
+      "name": "Bath and North East Somerset",
+      "ons_code": "E06000022"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

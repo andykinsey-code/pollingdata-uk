@@ -1,9 +1,14 @@
 {
   "slug": "bradford-south",
   "ons_code": "E14001119",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bradford",
+      "ons_code": "E08000032"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

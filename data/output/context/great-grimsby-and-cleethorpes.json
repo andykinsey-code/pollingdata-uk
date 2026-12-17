@@ -1,9 +1,14 @@
 {
   "slug": "great-grimsby-and-cleethorpes",
   "ons_code": "E14001255",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North East Lincolnshire",
+      "ons_code": "E06000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

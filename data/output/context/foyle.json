@@ -1,9 +1,14 @@
 {
   "slug": "foyle",
   "ons_code": "N05000008",
-  "ward_count": 0,
+  "ward_count": 25,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Derry City and Strabane",
+      "ons_code": "N09000005"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

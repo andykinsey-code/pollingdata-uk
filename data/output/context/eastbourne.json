@@ -1,9 +1,14 @@
 {
   "slug": "eastbourne",
   "ons_code": "E14001219",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Eastbourne",
+      "ons_code": "E07000061"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "bristol-north-west",
   "ons_code": "E14001134",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bristol, City of",
+      "ons_code": "E06000023"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

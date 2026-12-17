@@ -1,9 +1,18 @@
 {
   "slug": "angus-and-perthshire-glens",
   "ons_code": "S14000065",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Angus",
+      "ons_code": "S12000041"
+    },
+    {
+      "name": "Perth and Kinross",
+      "ons_code": "S12000048"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

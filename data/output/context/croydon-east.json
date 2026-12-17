@@ -1,9 +1,14 @@
 {
   "slug": "croydon-east",
   "ons_code": "E14001186",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Croydon",
+      "ons_code": "E09000008"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

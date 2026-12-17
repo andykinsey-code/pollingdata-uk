@@ -1,9 +1,14 @@
 {
   "slug": "sleaford-and-north-hykeham",
   "ons_code": "E14001476",
-  "ward_count": 0,
+  "ward_count": 21,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Kesteven",
+      "ons_code": "E07000139"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

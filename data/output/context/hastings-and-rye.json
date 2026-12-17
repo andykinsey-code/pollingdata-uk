@@ -1,9 +1,18 @@
 {
   "slug": "hastings-and-rye",
   "ons_code": "E14001274",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hastings",
+      "ons_code": "E07000062"
+    },
+    {
+      "name": "Rother",
+      "ons_code": "E07000064"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

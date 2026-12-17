@@ -1,9 +1,22 @@
 {
   "slug": "central-devon",
   "ons_code": "E14001155",
-  "ward_count": 0,
+  "ward_count": 24,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Mid Devon",
+      "ons_code": "E07000042"
+    },
+    {
+      "name": "Teignbridge",
+      "ons_code": "E07000045"
+    },
+    {
+      "name": "West Devon",
+      "ons_code": "E07000047"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

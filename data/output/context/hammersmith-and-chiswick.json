@@ -1,9 +1,18 @@
 {
   "slug": "hammersmith-and-chiswick",
   "ons_code": "E14001264",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hounslow",
+      "ons_code": "E09000018"
+    },
+    {
+      "name": "Hammersmith and Fulham",
+      "ons_code": "E09000013"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

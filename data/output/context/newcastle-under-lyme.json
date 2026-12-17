@@ -1,9 +1,14 @@
 {
   "slug": "newcastle-under-lyme",
   "ons_code": "E14001380",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Newcastle-under-Lyme",
+      "ons_code": "E07000195"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

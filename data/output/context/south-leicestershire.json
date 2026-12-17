@@ -1,9 +1,18 @@
 {
   "slug": "south-leicestershire",
   "ons_code": "E14001488",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Blaby",
+      "ons_code": "E07000129"
+    },
+    {
+      "name": "Harborough",
+      "ons_code": "E07000131"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

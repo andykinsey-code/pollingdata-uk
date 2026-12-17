@@ -1,9 +1,14 @@
 {
   "slug": "aberdeen-south",
   "ons_code": "S14000061",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": "Stephen Flynn (Scottish National Party)",
-  "councils": [],
+  "councils": [
+    {
+      "name": "Aberdeen City",
+      "ons_code": "S12000033"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

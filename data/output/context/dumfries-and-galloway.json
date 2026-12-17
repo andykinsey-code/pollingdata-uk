@@ -1,9 +1,14 @@
 {
   "slug": "dumfries-and-galloway",
   "ons_code": "S14000073",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dumfries and Galloway",
+      "ons_code": "S12000006"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

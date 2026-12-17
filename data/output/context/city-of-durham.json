@@ -1,9 +1,14 @@
 {
   "slug": "city-of-durham",
   "ons_code": "E14001173",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "County Durham",
+      "ons_code": "E06000047"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

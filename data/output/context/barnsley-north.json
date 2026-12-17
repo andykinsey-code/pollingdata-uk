@@ -1,9 +1,14 @@
 {
   "slug": "barnsley-north",
   "ons_code": "E14001074",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barnsley",
+      "ons_code": "E08000016"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

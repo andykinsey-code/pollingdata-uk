@@ -1,9 +1,14 @@
 {
   "slug": "folkestone-and-hythe",
   "ons_code": "E14001239",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Folkestone and Hythe",
+      "ons_code": "E07000112"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

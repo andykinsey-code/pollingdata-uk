@@ -1,9 +1,18 @@
 {
   "slug": "kensington-and-bayswater",
   "ons_code": "E14001310",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Kensington and Chelsea",
+      "ons_code": "E09000020"
+    },
+    {
+      "name": "Westminster",
+      "ons_code": "E09000033"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

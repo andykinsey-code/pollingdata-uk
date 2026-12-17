@@ -1,9 +1,14 @@
 {
   "slug": "walthamstow",
   "ons_code": "E14001563",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Waltham Forest",
+      "ons_code": "E09000031"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

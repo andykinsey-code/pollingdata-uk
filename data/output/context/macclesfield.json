@@ -1,9 +1,14 @@
 {
   "slug": "macclesfield",
   "ons_code": "E14001347",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cheshire East",
+      "ons_code": "E06000049"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

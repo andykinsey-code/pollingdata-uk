@@ -1,9 +1,18 @@
 {
   "slug": "gosport",
   "ons_code": "E14001252",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Fareham",
+      "ons_code": "E07000087"
+    },
+    {
+      "name": "Gosport",
+      "ons_code": "E07000088"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

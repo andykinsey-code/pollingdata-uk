@@ -1,9 +1,14 @@
 {
   "slug": "dunstable-and-leighton-buzzard",
   "ons_code": "E14001206",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Central Bedfordshire",
+      "ons_code": "E06000056"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

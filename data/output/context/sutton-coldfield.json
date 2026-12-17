@@ -1,9 +1,14 @@
 {
   "slug": "sutton-coldfield",
   "ons_code": "E14001535",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Birmingham",
+      "ons_code": "E08000025"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

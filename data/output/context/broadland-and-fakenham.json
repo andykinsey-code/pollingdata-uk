@@ -1,9 +1,18 @@
 {
   "slug": "broadland-and-fakenham",
   "ons_code": "E14001136",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Broadland",
+      "ons_code": "E07000144"
+    },
+    {
+      "name": "North Norfolk",
+      "ons_code": "E07000147"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

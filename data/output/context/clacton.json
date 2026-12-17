@@ -1,9 +1,14 @@
 {
   "slug": "clacton",
   "ons_code": "E14001174",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Tendring",
+      "ons_code": "E07000076"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

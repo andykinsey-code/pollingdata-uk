@@ -1,9 +1,18 @@
 {
   "slug": "mid-bedfordshire",
   "ons_code": "E14001359",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bedford",
+      "ons_code": "E06000055"
+    },
+    {
+      "name": "Central Bedfordshire",
+      "ons_code": "E06000056"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

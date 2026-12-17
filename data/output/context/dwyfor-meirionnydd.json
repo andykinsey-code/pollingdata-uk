@@ -1,9 +1,18 @@
 {
   "slug": "dwyfor-meirionnydd",
   "ons_code": "W07000096",
-  "ward_count": 0,
+  "ward_count": 56,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Gwynedd",
+      "ons_code": "W06000002"
+    },
+    {
+      "name": "Denbighshire",
+      "ons_code": "W06000004"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

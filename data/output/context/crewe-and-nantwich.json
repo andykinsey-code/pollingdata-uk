@@ -1,9 +1,14 @@
 {
   "slug": "crewe-and-nantwich",
   "ons_code": "E14001185",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cheshire East",
+      "ons_code": "E06000049"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

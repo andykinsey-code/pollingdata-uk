@@ -1,9 +1,14 @@
 {
   "slug": "blackpool-south",
   "ons_code": "E14001105",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Blackpool",
+      "ons_code": "E06000009"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

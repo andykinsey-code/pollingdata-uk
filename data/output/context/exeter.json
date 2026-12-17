@@ -1,9 +1,14 @@
 {
   "slug": "exeter",
   "ons_code": "E14001231",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Exeter",
+      "ons_code": "E07000041"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

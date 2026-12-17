@@ -1,9 +1,18 @@
 {
   "slug": "godalming-and-ash",
   "ons_code": "E14001249",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Waverley",
+      "ons_code": "E07000216"
+    },
+    {
+      "name": "Guildford",
+      "ons_code": "E07000209"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

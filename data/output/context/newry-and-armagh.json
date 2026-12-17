@@ -1,9 +1,18 @@
 {
   "slug": "newry-and-armagh",
   "ons_code": "N05000011",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Armagh City, Banbridge and Craigavon",
+      "ons_code": "N09000002"
+    },
+    {
+      "name": "Newry, Mourne and Down",
+      "ons_code": "N09000010"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

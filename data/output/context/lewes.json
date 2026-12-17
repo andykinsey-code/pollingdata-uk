@@ -1,9 +1,18 @@
 {
   "slug": "lewes",
   "ons_code": "E14001330",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lewes",
+      "ons_code": "E07000063"
+    },
+    {
+      "name": "Wealden",
+      "ons_code": "E07000065"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

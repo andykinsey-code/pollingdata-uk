@@ -1,9 +1,14 @@
 {
   "slug": "calder-valley",
   "ons_code": "E14001147",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Calderdale",
+      "ons_code": "E08000033"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

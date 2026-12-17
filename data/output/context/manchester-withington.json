@@ -1,9 +1,14 @@
 {
   "slug": "manchester-withington",
   "ons_code": "E14001354",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Manchester",
+      "ons_code": "E08000003"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

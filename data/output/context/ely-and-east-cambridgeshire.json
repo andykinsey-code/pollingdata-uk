@@ -1,9 +1,18 @@
 {
   "slug": "ely-and-east-cambridgeshire",
   "ons_code": "E14001224",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Cambridgeshire",
+      "ons_code": "E07000009"
+    },
+    {
+      "name": "South Cambridgeshire",
+      "ons_code": "E07000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "wellingborough-and-rushden",
   "ons_code": "E14001571",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Northamptonshire",
+      "ons_code": "E06000061"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

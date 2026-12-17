@@ -1,9 +1,14 @@
 {
   "slug": "leeds-south",
   "ons_code": "E14001323",
-  "ward_count": 0,
+  "ward_count": 5,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Leeds",
+      "ons_code": "E08000035"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

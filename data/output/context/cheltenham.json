@@ -1,9 +1,14 @@
 {
   "slug": "cheltenham",
   "ons_code": "E14001161",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cheltenham",
+      "ons_code": "E07000078"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

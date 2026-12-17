@@ -1,9 +1,14 @@
 {
   "slug": "glastonbury-and-somerton",
   "ons_code": "E14001247",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Somerset",
+      "ons_code": "E06000066"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

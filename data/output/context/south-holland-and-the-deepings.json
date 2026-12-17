@@ -1,9 +1,18 @@
 {
   "slug": "south-holland-and-the-deepings",
   "ons_code": "E14001487",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Holland",
+      "ons_code": "E07000140"
+    },
+    {
+      "name": "South Kesteven",
+      "ons_code": "E07000141"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

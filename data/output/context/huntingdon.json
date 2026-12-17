@@ -1,9 +1,14 @@
 {
   "slug": "huntingdon",
   "ons_code": "E14001298",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Huntingdonshire",
+      "ons_code": "E07000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

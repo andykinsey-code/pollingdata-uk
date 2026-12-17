@@ -1,9 +1,18 @@
 {
   "slug": "aberafan-maesteg",
   "ons_code": "W07000081",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Neath Port Talbot",
+      "ons_code": "W06000012"
+    },
+    {
+      "name": "Bridgend",
+      "ons_code": "W06000013"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

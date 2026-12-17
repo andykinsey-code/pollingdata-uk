@@ -1,9 +1,14 @@
 {
   "slug": "rotherham",
   "ons_code": "E14001452",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Rotherham",
+      "ons_code": "E08000018"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

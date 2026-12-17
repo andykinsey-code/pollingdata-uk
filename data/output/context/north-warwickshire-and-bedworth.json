@@ -1,9 +1,18 @@
 {
   "slug": "north-warwickshire-and-bedworth",
   "ons_code": "E14001400",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Warwickshire",
+      "ons_code": "E07000218"
+    },
+    {
+      "name": "Nuneaton and Bedworth",
+      "ons_code": "E07000219"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

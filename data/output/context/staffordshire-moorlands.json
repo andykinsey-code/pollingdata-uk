@@ -1,9 +1,14 @@
 {
   "slug": "staffordshire-moorlands",
   "ons_code": "E14001514",
-  "ward_count": 0,
+  "ward_count": 25,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Staffordshire Moorlands",
+      "ons_code": "E07000198"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

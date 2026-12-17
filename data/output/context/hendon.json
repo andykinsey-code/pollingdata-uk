@@ -1,9 +1,14 @@
 {
   "slug": "hendon",
   "ons_code": "E14001279",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barnet",
+      "ons_code": "E09000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

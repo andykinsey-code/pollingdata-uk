@@ -1,9 +1,14 @@
 {
   "slug": "woking",
   "ons_code": "E14001592",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Woking",
+      "ons_code": "E07000217"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

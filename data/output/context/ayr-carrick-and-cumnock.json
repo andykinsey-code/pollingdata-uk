@@ -1,9 +1,18 @@
 {
   "slug": "ayr-carrick-and-cumnock",
   "ons_code": "S14000107",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Ayrshire",
+      "ons_code": "S12000008"
+    },
+    {
+      "name": "South Ayrshire",
+      "ons_code": "S12000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

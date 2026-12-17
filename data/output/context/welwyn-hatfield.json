@@ -1,9 +1,14 @@
 {
   "slug": "welwyn-hatfield",
   "ons_code": "E14001573",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Welwyn Hatfield",
+      "ons_code": "E07000241"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

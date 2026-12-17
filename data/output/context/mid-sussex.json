@@ -1,9 +1,14 @@
 {
   "slug": "mid-sussex",
   "ons_code": "E14001366",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Mid Sussex",
+      "ons_code": "E07000228"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "inverness-skye-and-west-ross-shire",
   "ons_code": "S14000094",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Highland",
+      "ons_code": "S12000017"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

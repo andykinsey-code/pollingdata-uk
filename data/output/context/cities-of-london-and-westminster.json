@@ -1,9 +1,18 @@
 {
   "slug": "cities-of-london-and-westminster",
   "ons_code": "E14001172",
-  "ward_count": 0,
+  "ward_count": 35,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "City of London",
+      "ons_code": "E09000001"
+    },
+    {
+      "name": "Westminster",
+      "ons_code": "E09000033"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "daventry",
   "ons_code": "E14001192",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Northamptonshire",
+      "ons_code": "E06000061"
+    },
+    {
+      "name": "West Northamptonshire",
+      "ons_code": "E06000062"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

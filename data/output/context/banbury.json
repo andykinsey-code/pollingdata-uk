@@ -1,9 +1,18 @@
 {
   "slug": "banbury",
   "ons_code": "E14001072",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cherwell",
+      "ons_code": "E07000177"
+    },
+    {
+      "name": "West Oxfordshire",
+      "ons_code": "E07000181"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

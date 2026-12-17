@@ -1,9 +1,22 @@
 {
   "slug": "stoke-on-trent-south",
   "ons_code": "E14001522",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stoke-on-Trent",
+      "ons_code": "E06000021"
+    },
+    {
+      "name": "Stafford",
+      "ons_code": "E07000197"
+    },
+    {
+      "name": "Staffordshire Moorlands",
+      "ons_code": "E07000198"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

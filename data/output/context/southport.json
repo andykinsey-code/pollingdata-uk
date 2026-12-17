@@ -1,9 +1,18 @@
 {
   "slug": "southport",
   "ons_code": "E14001504",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Lancashire",
+      "ons_code": "E07000127"
+    },
+    {
+      "name": "Sefton",
+      "ons_code": "E08000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

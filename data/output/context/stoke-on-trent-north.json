@@ -1,9 +1,18 @@
 {
   "slug": "stoke-on-trent-north",
   "ons_code": "E14001521",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stoke-on-Trent",
+      "ons_code": "E06000021"
+    },
+    {
+      "name": "Newcastle-under-Lyme",
+      "ons_code": "E07000195"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "beaconsfield",
   "ons_code": "E14001082",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Buckinghamshire",
+      "ons_code": "E06000060"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

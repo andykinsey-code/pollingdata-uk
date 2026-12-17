@@ -1,9 +1,14 @@
 {
   "slug": "putney",
   "ons_code": "E14001434",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wandsworth",
+      "ons_code": "E09000032"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

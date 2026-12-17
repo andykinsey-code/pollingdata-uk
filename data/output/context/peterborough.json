@@ -1,9 +1,14 @@
 {
   "slug": "peterborough",
   "ons_code": "E14001425",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Peterborough",
+      "ons_code": "E06000031"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

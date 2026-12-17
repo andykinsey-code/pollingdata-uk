@@ -1,9 +1,14 @@
 {
   "slug": "north-ayrshire-and-arran",
   "ons_code": "S14000048",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Ayrshire",
+      "ons_code": "S12000021"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "tottenham",
   "ons_code": "E14001553",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hackney",
+      "ons_code": "E09000012"
+    },
+    {
+      "name": "Haringey",
+      "ons_code": "E09000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

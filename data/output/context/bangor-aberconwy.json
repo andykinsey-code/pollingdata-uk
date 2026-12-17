@@ -1,9 +1,22 @@
 {
   "slug": "bangor-aberconwy",
   "ons_code": "W07000083",
-  "ward_count": 0,
+  "ward_count": 31,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Conwy",
+      "ons_code": "W06000003"
+    },
+    {
+      "name": "Gwynedd",
+      "ons_code": "W06000002"
+    },
+    {
+      "name": "Denbighshire",
+      "ons_code": "W06000004"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

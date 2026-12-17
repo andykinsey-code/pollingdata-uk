@@ -1,9 +1,14 @@
 {
   "slug": "gower",
   "ons_code": "W07000097",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Swansea",
+      "ons_code": "W06000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

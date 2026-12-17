@@ -1,9 +1,18 @@
 {
   "slug": "argyll-bute-and-south-lochaber",
   "ons_code": "S14000067",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Highland",
+      "ons_code": "S12000017"
+    },
+    {
+      "name": "Argyll and Bute",
+      "ons_code": "S12000035"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

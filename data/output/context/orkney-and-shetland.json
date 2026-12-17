@@ -1,9 +1,18 @@
 {
   "slug": "orkney-and-shetland",
   "ons_code": "S14000051",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Orkney Islands",
+      "ons_code": "S12000023"
+    },
+    {
+      "name": "Shetland Islands",
+      "ons_code": "S12000027"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

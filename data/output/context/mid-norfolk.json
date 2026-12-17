@@ -1,9 +1,18 @@
 {
   "slug": "mid-norfolk",
   "ons_code": "E14001365",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Breckland",
+      "ons_code": "E07000143"
+    },
+    {
+      "name": "South Norfolk",
+      "ons_code": "E07000149"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

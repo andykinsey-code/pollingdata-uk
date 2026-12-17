@@ -1,9 +1,18 @@
 {
   "slug": "aldershot",
   "ons_code": "E14001063",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hart",
+      "ons_code": "E07000089"
+    },
+    {
+      "name": "Rushmoor",
+      "ons_code": "E07000092"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

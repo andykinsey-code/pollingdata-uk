@@ -1,9 +1,18 @@
 {
   "slug": "burnley",
   "ons_code": "E14001142",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Burnley",
+      "ons_code": "E07000117"
+    },
+    {
+      "name": "Pendle",
+      "ons_code": "E07000122"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

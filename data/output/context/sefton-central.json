@@ -1,9 +1,14 @@
 {
   "slug": "sefton-central",
   "ons_code": "E14001463",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sefton",
+      "ons_code": "E08000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "moray-west-nairn-and-strathspey",
   "ons_code": "S14000098",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Highland",
+      "ons_code": "S12000017"
+    },
+    {
+      "name": "Moray",
+      "ons_code": "S12000020"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

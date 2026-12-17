@@ -1,9 +1,18 @@
 {
   "slug": "blaydon-and-consett",
   "ons_code": "E14001106",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "County Durham",
+      "ons_code": "E06000047"
+    },
+    {
+      "name": "Gateshead",
+      "ons_code": "E08000037"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

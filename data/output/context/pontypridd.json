@@ -1,9 +1,14 @@
 {
   "slug": "pontypridd",
   "ons_code": "W07000106",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Rhondda Cynon Taf",
+      "ons_code": "W06000016"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

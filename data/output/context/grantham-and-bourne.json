@@ -1,9 +1,18 @@
 {
   "slug": "grantham-and-bourne",
   "ons_code": "E14001253",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Kesteven",
+      "ons_code": "E07000139"
+    },
+    {
+      "name": "South Kesteven",
+      "ons_code": "E07000141"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

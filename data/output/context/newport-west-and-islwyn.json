@@ -1,9 +1,18 @@
 {
   "slug": "newport-west-and-islwyn",
   "ons_code": "W07000105",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Caerphilly",
+      "ons_code": "W06000018"
+    },
+    {
+      "name": "Newport",
+      "ons_code": "W06000022"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

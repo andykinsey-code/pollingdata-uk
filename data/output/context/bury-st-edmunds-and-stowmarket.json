@@ -1,9 +1,18 @@
 {
   "slug": "bury-st-edmunds-and-stowmarket",
   "ons_code": "E14001146",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Mid Suffolk",
+      "ons_code": "E07000203"
+    },
+    {
+      "name": "West Suffolk",
+      "ons_code": "E07000245"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

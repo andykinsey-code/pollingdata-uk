@@ -1,9 +1,14 @@
 {
   "slug": "bedford",
   "ons_code": "E14001084",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bedford",
+      "ons_code": "E06000055"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

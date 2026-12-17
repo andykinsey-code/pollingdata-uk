@@ -1,9 +1,18 @@
 {
   "slug": "north-down",
   "ons_code": "N05000013",
-  "ward_count": 0,
+  "ward_count": 25,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ards and North Down",
+      "ons_code": "N09000011"
+    },
+    {
+      "name": "Belfast",
+      "ons_code": "N09000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

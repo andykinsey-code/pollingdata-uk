@@ -1,9 +1,14 @@
 {
   "slug": "paisley-and-renfrewshire-south",
   "ons_code": "S14000102",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Renfrewshire",
+      "ons_code": "S12000038"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

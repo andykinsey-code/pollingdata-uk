@@ -1,9 +1,14 @@
 {
   "slug": "tunbridge-wells",
   "ons_code": "E14001555",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Tunbridge Wells",
+      "ons_code": "E07000116"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

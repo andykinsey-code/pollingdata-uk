@@ -1,9 +1,14 @@
 {
   "slug": "dudley",
   "ons_code": "E14001204",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dudley",
+      "ons_code": "E08000027"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "forest-of-dean",
   "ons_code": "E14001240",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Forest of Dean",
+      "ons_code": "E07000080"
+    },
+    {
+      "name": "Tewkesbury",
+      "ons_code": "E07000083"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

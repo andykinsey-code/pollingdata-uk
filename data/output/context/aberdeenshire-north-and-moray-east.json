@@ -1,9 +1,18 @@
 {
   "slug": "aberdeenshire-north-and-moray-east",
   "ons_code": "S14000062",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Moray",
+      "ons_code": "S12000020"
+    },
+    {
+      "name": "Aberdeenshire",
+      "ons_code": "S12000034"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

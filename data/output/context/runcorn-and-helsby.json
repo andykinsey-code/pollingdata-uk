@@ -1,9 +1,18 @@
 {
   "slug": "runcorn-and-helsby",
   "ons_code": "E14001455",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": "Mike Amesbury (Independent)",
-  "councils": [],
+  "councils": [
+    {
+      "name": "Halton",
+      "ons_code": "E06000006"
+    },
+    {
+      "name": "Cheshire West and Chester",
+      "ons_code": "E06000050"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "harrow-east",
   "ons_code": "E14001270",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Brent",
+      "ons_code": "E09000005"
+    },
+    {
+      "name": "Harrow",
+      "ons_code": "E09000015"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

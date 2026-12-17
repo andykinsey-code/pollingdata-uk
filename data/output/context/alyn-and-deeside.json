@@ -1,9 +1,14 @@
 {
   "slug": "alyn-and-deeside",
   "ons_code": "W07000082",
-  "ward_count": 0,
+  "ward_count": 27,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Flintshire",
+      "ons_code": "W06000005"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

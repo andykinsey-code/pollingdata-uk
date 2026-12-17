@@ -1,9 +1,14 @@
 {
   "slug": "ashfield",
   "ons_code": "E14001068",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ashfield",
+      "ons_code": "E07000170"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

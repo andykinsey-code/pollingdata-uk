@@ -1,9 +1,14 @@
 {
   "slug": "gainsborough",
   "ons_code": "E14001243",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Lindsey",
+      "ons_code": "E07000142"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -62,7 +62,7 @@ const regionalPeers = loadSeatIndex()
 import fs from "node:fs";
 import path from "node:path";
 
-const ctxFile = path.resolve(`apps/uk/public/data/output/context/${seat.slug}.json`);
+const ctxFile = path.resolve(`public/data/output/context/${seat.slug}.json`);
 const seatContext = fs.existsSync(ctxFile) ? JSON.parse(fs.readFileSync(ctxFile, "utf8")) : null;
 
 const mpSince = seat.mp?.mp_since || "";

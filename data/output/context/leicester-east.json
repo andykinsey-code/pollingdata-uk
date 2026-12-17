@@ -1,9 +1,14 @@
 {
   "slug": "leicester-east",
   "ons_code": "E14001326",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Leicester",
+      "ons_code": "E06000016"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

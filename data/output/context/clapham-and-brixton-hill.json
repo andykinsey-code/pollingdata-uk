@@ -1,9 +1,14 @@
 {
   "slug": "clapham-and-brixton-hill",
   "ons_code": "E14001175",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lambeth",
+      "ons_code": "E09000022"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

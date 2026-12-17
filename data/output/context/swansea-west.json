@@ -1,9 +1,14 @@
 {
   "slug": "swansea-west",
   "ons_code": "W07000108",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Swansea",
+      "ons_code": "W06000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

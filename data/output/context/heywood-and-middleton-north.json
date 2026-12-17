@@ -1,9 +1,14 @@
 {
   "slug": "heywood-and-middleton-north",
   "ons_code": "E14001286",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Rochdale",
+      "ons_code": "E08000005"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

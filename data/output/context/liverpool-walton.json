@@ -1,9 +1,18 @@
 {
   "slug": "liverpool-walton",
   "ons_code": "E14001339",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Liverpool",
+      "ons_code": "E08000012"
+    },
+    {
+      "name": "Sefton",
+      "ons_code": "E08000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

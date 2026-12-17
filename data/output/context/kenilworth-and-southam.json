@@ -1,9 +1,22 @@
 {
   "slug": "kenilworth-and-southam",
   "ons_code": "E14001309",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Rugby",
+      "ons_code": "E07000220"
+    },
+    {
+      "name": "Stratford-on-Avon",
+      "ons_code": "E07000221"
+    },
+    {
+      "name": "Warwick",
+      "ons_code": "E07000222"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

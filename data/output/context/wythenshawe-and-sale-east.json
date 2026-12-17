@@ -1,9 +1,18 @@
 {
   "slug": "wythenshawe-and-sale-east",
   "ons_code": "E14001602",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Manchester",
+      "ons_code": "E08000003"
+    },
+    {
+      "name": "Trafford",
+      "ons_code": "E08000009"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

@@ -1,9 +1,14 @@
 {
   "slug": "south-norfolk",
   "ons_code": "E14001489",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Norfolk",
+      "ons_code": "E07000149"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

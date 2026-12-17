@@ -1,9 +1,22 @@
 {
   "slug": "fermanagh-and-south-tyrone",
   "ons_code": "N05000007",
-  "ward_count": 0,
+  "ward_count": 34,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Mid Ulster",
+      "ons_code": "N09000009"
+    },
+    {
+      "name": "Armagh City, Banbridge and Craigavon",
+      "ons_code": "N09000002"
+    },
+    {
+      "name": "Fermanagh and Omagh",
+      "ons_code": "N09000006"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

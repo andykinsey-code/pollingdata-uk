@@ -1,9 +1,14 @@
 {
   "slug": "basildon-and-billericay",
   "ons_code": "E14001077",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Basildon",
+      "ons_code": "E07000066"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

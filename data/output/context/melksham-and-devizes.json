@@ -1,9 +1,14 @@
 {
   "slug": "melksham-and-devizes",
   "ons_code": "E14001356",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wiltshire",
+      "ons_code": "E06000054"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "blackpool-north-and-fleetwood",
   "ons_code": "E14001104",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Blackpool",
+      "ons_code": "E06000009"
+    },
+    {
+      "name": "Wyre",
+      "ons_code": "E07000128"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

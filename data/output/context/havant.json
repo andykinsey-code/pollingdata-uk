@@ -1,9 +1,14 @@
 {
   "slug": "havant",
   "ons_code": "E14001275",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Havant",
+      "ons_code": "E07000090"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

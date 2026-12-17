@@ -1,9 +1,14 @@
 {
   "slug": "dewsbury-and-batley",
   "ons_code": "E14001196",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Kirklees",
+      "ons_code": "E08000034"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

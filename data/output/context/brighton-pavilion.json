@@ -1,9 +1,14 @@
 {
   "slug": "brighton-pavilion",
   "ons_code": "E14001130",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Brighton and Hove",
+      "ons_code": "E06000043"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

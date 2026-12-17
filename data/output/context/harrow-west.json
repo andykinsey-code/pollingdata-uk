@@ -1,9 +1,14 @@
 {
   "slug": "harrow-west",
   "ons_code": "E14001271",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Harrow",
+      "ons_code": "E09000015"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "sheffield-central",
   "ons_code": "E14001467",
-  "ward_count": 0,
+  "ward_count": 4,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sheffield",
+      "ons_code": "E08000019"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

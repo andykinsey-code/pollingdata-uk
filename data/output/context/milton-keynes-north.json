@@ -1,9 +1,14 @@
 {
   "slug": "milton-keynes-north",
   "ons_code": "E14001370",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Milton Keynes",
+      "ons_code": "E06000042"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "torfaen",
   "ons_code": "W07000109",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Torfaen",
+      "ons_code": "W06000020"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

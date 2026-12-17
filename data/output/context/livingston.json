@@ -1,9 +1,14 @@
 {
   "slug": "livingston",
   "ons_code": "S14000095",
-  "ward_count": 0,
+  "ward_count": 5,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Lothian",
+      "ons_code": "S12000040"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

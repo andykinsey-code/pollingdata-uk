@@ -1,9 +1,18 @@
 {
   "slug": "earley-and-woodley",
   "ons_code": "E14001210",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Reading",
+      "ons_code": "E06000038"
+    },
+    {
+      "name": "Wokingham",
+      "ons_code": "E06000041"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

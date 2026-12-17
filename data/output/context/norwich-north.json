@@ -1,9 +1,18 @@
 {
   "slug": "norwich-north",
   "ons_code": "E14001408",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Broadland",
+      "ons_code": "E07000144"
+    },
+    {
+      "name": "Norwich",
+      "ons_code": "E07000148"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

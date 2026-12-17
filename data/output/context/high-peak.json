@@ -1,9 +1,14 @@
 {
   "slug": "high-peak",
   "ons_code": "E14001287",
-  "ward_count": 0,
+  "ward_count": 28,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "High Peak",
+      "ons_code": "E07000037"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

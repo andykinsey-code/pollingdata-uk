@@ -1,9 +1,14 @@
 {
   "slug": "colne-valley",
   "ons_code": "E14001177",
-  "ward_count": 0,
+  "ward_count": 5,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Kirklees",
+      "ons_code": "E08000034"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

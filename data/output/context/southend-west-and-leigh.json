@@ -1,9 +1,14 @@
 {
   "slug": "southend-west-and-leigh",
   "ons_code": "E14001502",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Southend-on-Sea",
+      "ons_code": "E06000033"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

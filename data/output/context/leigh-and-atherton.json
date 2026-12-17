@@ -1,9 +1,14 @@
 {
   "slug": "leigh-and-atherton",
   "ons_code": "E14001329",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wigan",
+      "ons_code": "E08000010"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

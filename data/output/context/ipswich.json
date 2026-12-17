@@ -1,9 +1,14 @@
 {
   "slug": "ipswich",
   "ons_code": "E14001302",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ipswich",
+      "ons_code": "E07000202"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

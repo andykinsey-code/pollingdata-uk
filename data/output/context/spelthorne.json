@@ -1,9 +1,14 @@
 {
   "slug": "spelthorne",
   "ons_code": "E14001505",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Spelthorne",
+      "ons_code": "E07000213"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

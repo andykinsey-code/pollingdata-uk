@@ -1,9 +1,22 @@
 {
   "slug": "west-tyrone",
   "ons_code": "N05000018",
-  "ward_count": 0,
+  "ward_count": 31,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Derry City and Strabane",
+      "ons_code": "N09000005"
+    },
+    {
+      "name": "Fermanagh and Omagh",
+      "ons_code": "N09000006"
+    },
+    {
+      "name": "Mid Ulster",
+      "ons_code": "N09000009"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

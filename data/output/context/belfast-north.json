@@ -1,9 +1,18 @@
 {
   "slug": "belfast-north",
   "ons_code": "N05000002",
-  "ward_count": 0,
+  "ward_count": 24,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Antrim and Newtownabbey",
+      "ons_code": "N09000001"
+    },
+    {
+      "name": "Belfast",
+      "ons_code": "N09000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

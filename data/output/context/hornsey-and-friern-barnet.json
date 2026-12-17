@@ -1,9 +1,18 @@
 {
   "slug": "hornsey-and-friern-barnet",
   "ons_code": "E14001293",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barnet",
+      "ons_code": "E09000003"
+    },
+    {
+      "name": "Haringey",
+      "ons_code": "E09000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

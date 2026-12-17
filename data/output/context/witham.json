@@ -1,9 +1,22 @@
 {
   "slug": "witham",
   "ons_code": "E14001590",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Braintree",
+      "ons_code": "E07000067"
+    },
+    {
+      "name": "Colchester",
+      "ons_code": "E07000071"
+    },
+    {
+      "name": "Maldon",
+      "ons_code": "E07000074"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "broxbourne",
   "ons_code": "E14001139",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Broxbourne",
+      "ons_code": "E07000095"
+    },
+    {
+      "name": "East Hertfordshire",
+      "ons_code": "E07000242"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

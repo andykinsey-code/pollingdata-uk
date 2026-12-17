@@ -1,9 +1,14 @@
 {
   "slug": "north-shropshire",
   "ons_code": "E14001398",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Shropshire",
+      "ons_code": "E06000051"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

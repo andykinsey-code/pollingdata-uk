@@ -1,9 +1,14 @@
 {
   "slug": "isle-of-wight-west",
   "ons_code": "E14001304",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Isle of Wight",
+      "ons_code": "E06000046"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

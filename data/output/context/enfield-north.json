@@ -1,9 +1,14 @@
 {
   "slug": "enfield-north",
   "ons_code": "E14001225",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Enfield",
+      "ons_code": "E09000010"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

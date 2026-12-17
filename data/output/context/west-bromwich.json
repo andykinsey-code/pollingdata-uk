@@ -1,9 +1,14 @@
 {
   "slug": "west-bromwich",
   "ons_code": "E14001574",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sandwell",
+      "ons_code": "E08000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

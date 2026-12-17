@@ -1,9 +1,14 @@
 {
   "slug": "hertford-and-stortford",
   "ons_code": "E14001283",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Hertfordshire",
+      "ons_code": "E07000242"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

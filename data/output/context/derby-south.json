@@ -1,9 +1,14 @@
 {
   "slug": "derby-south",
   "ons_code": "E14001194",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Derby",
+      "ons_code": "E06000015"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

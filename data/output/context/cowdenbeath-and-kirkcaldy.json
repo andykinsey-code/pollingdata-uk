@@ -1,9 +1,14 @@
 {
   "slug": "cowdenbeath-and-kirkcaldy",
   "ons_code": "S14000071",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Fife",
+      "ons_code": "S12000047"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

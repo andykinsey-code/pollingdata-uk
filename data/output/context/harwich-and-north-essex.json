@@ -1,9 +1,18 @@
 {
   "slug": "harwich-and-north-essex",
   "ons_code": "E14001273",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Colchester",
+      "ons_code": "E07000071"
+    },
+    {
+      "name": "Tendring",
+      "ons_code": "E07000076"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "doncaster-central",
   "ons_code": "E14001198",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Doncaster",
+      "ons_code": "E08000017"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "barrow-and-furness",
   "ons_code": "E14001076",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cumberland",
+      "ons_code": "E06000063"
+    },
+    {
+      "name": "Westmorland and Furness",
+      "ons_code": "E06000064"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

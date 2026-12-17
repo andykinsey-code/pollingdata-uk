@@ -1,9 +1,18 @@
 {
   "slug": "hertsmere",
   "ons_code": "E14001284",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hertsmere",
+      "ons_code": "E07000098"
+    },
+    {
+      "name": "Welwyn Hatfield",
+      "ons_code": "E07000241"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

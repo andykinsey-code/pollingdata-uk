@@ -1,9 +1,14 @@
 {
   "slug": "sunderland-central",
   "ons_code": "E14001531",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sunderland",
+      "ons_code": "E08000024"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

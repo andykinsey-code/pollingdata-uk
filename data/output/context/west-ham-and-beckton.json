@@ -1,9 +1,14 @@
 {
   "slug": "west-ham-and-beckton",
   "ons_code": "E14001576",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Newham",
+      "ons_code": "E09000025"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

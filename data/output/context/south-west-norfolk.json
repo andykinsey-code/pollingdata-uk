@@ -1,9 +1,18 @@
 {
   "slug": "south-west-norfolk",
   "ons_code": "E14001497",
-  "ward_count": 0,
+  "ward_count": 24,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Breckland",
+      "ons_code": "E07000143"
+    },
+    {
+      "name": "King's Lynn and West Norfolk",
+      "ons_code": "E07000146"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

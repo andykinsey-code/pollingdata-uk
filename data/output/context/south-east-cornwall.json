@@ -1,9 +1,14 @@
 {
   "slug": "south-east-cornwall",
   "ons_code": "E14001486",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cornwall",
+      "ons_code": "E06000052"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

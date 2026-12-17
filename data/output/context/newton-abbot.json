@@ -1,9 +1,14 @@
 {
   "slug": "newton-abbot",
   "ons_code": "E14001381",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Teignbridge",
+      "ons_code": "E07000045"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

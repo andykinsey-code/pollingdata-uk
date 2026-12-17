@@ -1,9 +1,22 @@
 {
   "slug": "cramlington-and-killingworth",
   "ons_code": "E14001183",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Northumberland",
+      "ons_code": "E06000057"
+    },
+    {
+      "name": "Newcastle upon Tyne",
+      "ons_code": "E08000021"
+    },
+    {
+      "name": "North Tyneside",
+      "ons_code": "E08000022"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

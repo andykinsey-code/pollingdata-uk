@@ -1,9 +1,18 @@
 {
   "slug": "bexhill-and-battle",
   "ons_code": "E14001088",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Rother",
+      "ons_code": "E07000064"
+    },
+    {
+      "name": "Wealden",
+      "ons_code": "E07000065"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "brentford-and-isleworth",
   "ons_code": "E14001124",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hounslow",
+      "ons_code": "E09000018"
+    },
+    {
+      "name": "Richmond upon Thames",
+      "ons_code": "E09000027"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

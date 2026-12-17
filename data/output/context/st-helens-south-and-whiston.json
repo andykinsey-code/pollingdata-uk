@@ -1,9 +1,18 @@
 {
   "slug": "st-helens-south-and-whiston",
   "ons_code": "E14001510",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "St. Helens",
+      "ons_code": "E08000013"
+    },
+    {
+      "name": "Knowsley",
+      "ons_code": "E08000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "brentwood-and-ongar",
   "ons_code": "E14001125",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Brentwood",
+      "ons_code": "E07000068"
+    },
+    {
+      "name": "Epping Forest",
+      "ons_code": "E07000072"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

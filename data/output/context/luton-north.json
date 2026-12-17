@@ -1,9 +1,14 @@
 {
   "slug": "luton-north",
   "ons_code": "E14001345",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Luton",
+      "ons_code": "E06000032"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

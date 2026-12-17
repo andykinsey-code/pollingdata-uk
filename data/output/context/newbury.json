@@ -1,9 +1,14 @@
 {
   "slug": "newbury",
   "ons_code": "E14001376",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Berkshire",
+      "ons_code": "E06000037"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

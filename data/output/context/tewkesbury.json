@@ -1,9 +1,22 @@
 {
   "slug": "tewkesbury",
   "ons_code": "E14001542",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cheltenham",
+      "ons_code": "E07000078"
+    },
+    {
+      "name": "Gloucester",
+      "ons_code": "E07000081"
+    },
+    {
+      "name": "Tewkesbury",
+      "ons_code": "E07000083"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

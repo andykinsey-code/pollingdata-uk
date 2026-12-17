@@ -1,9 +1,14 @@
 {
   "slug": "henley-and-thame",
   "ons_code": "E14001280",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Oxfordshire",
+      "ons_code": "E07000179"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

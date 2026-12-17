@@ -1,9 +1,18 @@
 {
   "slug": "braintree",
   "ons_code": "E14001121",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Braintree",
+      "ons_code": "E07000067"
+    },
+    {
+      "name": "Uttlesford",
+      "ons_code": "E07000077"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

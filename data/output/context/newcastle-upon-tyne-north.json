@@ -1,9 +1,18 @@
 {
   "slug": "newcastle-upon-tyne-north",
   "ons_code": "E14001379",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Tyneside",
+      "ons_code": "E08000022"
+    },
+    {
+      "name": "Newcastle upon Tyne",
+      "ons_code": "E08000021"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

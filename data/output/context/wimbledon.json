@@ -1,9 +1,18 @@
 {
   "slug": "wimbledon",
   "ons_code": "E14001586",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Kingston upon Thames",
+      "ons_code": "E09000021"
+    },
+    {
+      "name": "Merton",
+      "ons_code": "E09000024"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

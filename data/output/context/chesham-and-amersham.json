@@ -1,9 +1,14 @@
 {
   "slug": "chesham-and-amersham",
   "ons_code": "E14001162",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Buckinghamshire",
+      "ons_code": "E06000060"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

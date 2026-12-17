@@ -1,9 +1,14 @@
 {
   "slug": "south-suffolk",
   "ons_code": "E14001494",
-  "ward_count": 0,
+  "ward_count": 24,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Babergh",
+      "ons_code": "E07000200"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

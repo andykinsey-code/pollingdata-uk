@@ -1,9 +1,18 @@
 {
   "slug": "st-ives",
   "ons_code": "E14001511",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cornwall",
+      "ons_code": "E06000052"
+    },
+    {
+      "name": "Isles of Scilly",
+      "ons_code": "E06000053"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

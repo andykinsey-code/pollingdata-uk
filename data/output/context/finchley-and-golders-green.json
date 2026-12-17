@@ -1,9 +1,14 @@
 {
   "slug": "finchley-and-golders-green",
   "ons_code": "E14001238",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barnet",
+      "ons_code": "E09000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

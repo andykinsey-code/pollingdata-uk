@@ -1,9 +1,18 @@
 {
   "slug": "southgate-and-wood-green",
   "ons_code": "E14001503",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Enfield",
+      "ons_code": "E09000010"
+    },
+    {
+      "name": "Haringey",
+      "ons_code": "E09000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "liverpool-west-derby",
   "ons_code": "E14001341",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Knowsley",
+      "ons_code": "E08000011"
+    },
+    {
+      "name": "Liverpool",
+      "ons_code": "E08000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

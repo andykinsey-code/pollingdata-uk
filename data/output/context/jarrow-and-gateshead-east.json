@@ -1,9 +1,18 @@
 {
   "slug": "jarrow-and-gateshead-east",
   "ons_code": "E14001307",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Tyneside",
+      "ons_code": "E08000023"
+    },
+    {
+      "name": "Gateshead",
+      "ons_code": "E08000037"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

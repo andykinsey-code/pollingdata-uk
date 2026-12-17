@@ -1,9 +1,14 @@
 {
   "slug": "pontefract-castleford-and-knottingley",
   "ons_code": "E14001428",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wakefield",
+      "ons_code": "E08000036"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

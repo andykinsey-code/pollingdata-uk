@@ -1,9 +1,18 @@
 {
   "slug": "ellesmere-port-and-bromborough",
   "ons_code": "E14001222",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cheshire West and Chester",
+      "ons_code": "E06000050"
+    },
+    {
+      "name": "Wirral",
+      "ons_code": "E08000015"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,22 @@
 {
   "slug": "rutland-and-stamford",
   "ons_code": "E14001458",
-  "ward_count": 0,
+  "ward_count": 27,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Harborough",
+      "ons_code": "E07000131"
+    },
+    {
+      "name": "South Kesteven",
+      "ons_code": "E07000141"
+    },
+    {
+      "name": "Rutland",
+      "ons_code": "E06000017"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

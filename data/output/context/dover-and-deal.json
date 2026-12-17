@@ -1,9 +1,14 @@
 {
   "slug": "dover-and-deal",
   "ons_code": "E14001202",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dover",
+      "ons_code": "E07000108"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "stockton-west",
   "ons_code": "E14001519",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stockton-on-Tees",
+      "ons_code": "E06000004"
+    },
+    {
+      "name": "Darlington",
+      "ons_code": "E06000005"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

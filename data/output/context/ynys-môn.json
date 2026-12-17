@@ -1,9 +1,14 @@
 {
   "slug": "ynys-m\u00f4n",
   "ons_code": "W07000112",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Isle of Anglesey",
+      "ons_code": "W06000001"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "belfast-east",
   "ons_code": "N05000001",
-  "ward_count": 0,
+  "ward_count": 21,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lisburn and Castlereagh",
+      "ons_code": "N09000007"
+    },
+    {
+      "name": "Belfast",
+      "ons_code": "N09000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

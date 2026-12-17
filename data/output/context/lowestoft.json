@@ -1,9 +1,14 @@
 {
   "slug": "lowestoft",
   "ons_code": "E14001344",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Suffolk",
+      "ons_code": "E07000244"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

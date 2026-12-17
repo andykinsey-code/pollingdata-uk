@@ -1,9 +1,14 @@
 {
   "slug": "dundee-central",
   "ons_code": "S14000075",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dundee City",
+      "ons_code": "S12000042"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

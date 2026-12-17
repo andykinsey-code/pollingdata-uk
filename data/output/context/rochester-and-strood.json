@@ -1,9 +1,14 @@
 {
   "slug": "rochester-and-strood",
   "ons_code": "E14001447",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Medway",
+      "ons_code": "E06000035"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

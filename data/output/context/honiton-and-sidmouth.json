@@ -1,9 +1,18 @@
 {
   "slug": "honiton-and-sidmouth",
   "ons_code": "E14001291",
-  "ward_count": 0,
+  "ward_count": 24,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Devon",
+      "ons_code": "E07000040"
+    },
+    {
+      "name": "Mid Devon",
+      "ons_code": "E07000042"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

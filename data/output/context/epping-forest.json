@@ -1,9 +1,14 @@
 {
   "slug": "epping-forest",
   "ons_code": "E14001226",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Epping Forest",
+      "ons_code": "E07000072"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

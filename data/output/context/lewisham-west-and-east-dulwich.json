@@ -1,9 +1,18 @@
 {
   "slug": "lewisham-west-and-east-dulwich",
   "ons_code": "E14001333",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lewisham",
+      "ons_code": "E09000023"
+    },
+    {
+      "name": "Southwark",
+      "ons_code": "E09000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

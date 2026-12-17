@@ -1,9 +1,18 @@
 {
   "slug": "eastleigh",
   "ons_code": "E14001220",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Eastleigh",
+      "ons_code": "E07000086"
+    },
+    {
+      "name": "Test Valley",
+      "ons_code": "E07000093"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

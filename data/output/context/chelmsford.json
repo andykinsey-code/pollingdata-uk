@@ -1,9 +1,14 @@
 {
   "slug": "chelmsford",
   "ons_code": "E14001159",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Chelmsford",
+      "ons_code": "E07000070"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

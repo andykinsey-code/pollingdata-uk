@@ -1,9 +1,14 @@
 {
   "slug": "new-forest-west",
   "ons_code": "E14001374",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "New Forest",
+      "ons_code": "E07000091"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "north-west-essex",
   "ons_code": "E14001402",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Uttlesford",
+      "ons_code": "E07000077"
+    },
+    {
+      "name": "Chelmsford",
+      "ons_code": "E07000070"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

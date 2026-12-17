@@ -1,9 +1,14 @@
 {
   "slug": "edinburgh-south",
   "ons_code": "S14000080",
-  "ward_count": 0,
+  "ward_count": 4,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "City of Edinburgh",
+      "ons_code": "S12000036"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

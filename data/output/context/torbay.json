@@ -1,9 +1,14 @@
 {
   "slug": "torbay",
   "ons_code": "E14001551",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Torbay",
+      "ons_code": "E06000027"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

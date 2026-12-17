@@ -1,9 +1,18 @@
 {
   "slug": "harpenden-and-berkhamsted",
   "ons_code": "E14001268",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dacorum",
+      "ons_code": "E07000096"
+    },
+    {
+      "name": "St Albans",
+      "ons_code": "E07000240"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,22 @@
 {
   "slug": "derbyshire-dales",
   "ons_code": "E14001195",
-  "ward_count": 0,
+  "ward_count": 25,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Amber Valley",
+      "ons_code": "E07000032"
+    },
+    {
+      "name": "Derbyshire Dales",
+      "ons_code": "E07000035"
+    },
+    {
+      "name": "South Derbyshire",
+      "ons_code": "E07000039"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

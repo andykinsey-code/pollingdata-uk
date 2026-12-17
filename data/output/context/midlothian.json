@@ -1,9 +1,14 @@
 {
   "slug": "midlothian",
   "ons_code": "S14000045",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Midlothian",
+      "ons_code": "S12000019"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

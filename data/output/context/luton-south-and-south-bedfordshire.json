@@ -1,9 +1,18 @@
 {
   "slug": "luton-south-and-south-bedfordshire",
   "ons_code": "E14001346",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Luton",
+      "ons_code": "E06000032"
+    },
+    {
+      "name": "Central Bedfordshire",
+      "ons_code": "E06000056"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

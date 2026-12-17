@@ -1,9 +1,18 @@
 {
   "slug": "west-worcestershire",
   "ons_code": "E14001579",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Malvern Hills",
+      "ons_code": "E07000235"
+    },
+    {
+      "name": "Wychavon",
+      "ons_code": "E07000238"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

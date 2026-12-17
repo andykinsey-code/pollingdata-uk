@@ -1,9 +1,14 @@
 {
   "slug": "south-dorset",
   "ons_code": "E14001485",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dorset",
+      "ons_code": "E06000059"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

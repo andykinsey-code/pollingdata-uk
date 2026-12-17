@@ -1,9 +1,14 @@
 {
   "slug": "peckham",
   "ons_code": "E14001421",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Southwark",
+      "ons_code": "E09000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

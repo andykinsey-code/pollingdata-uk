@@ -1,9 +1,14 @@
 {
   "slug": "great-yarmouth",
   "ons_code": "E14001256",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Great Yarmouth",
+      "ons_code": "E07000145"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

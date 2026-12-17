@@ -1,9 +1,22 @@
 {
   "slug": "south-cotswolds",
   "ons_code": "E14001482",
-  "ward_count": 0,
+  "ward_count": 27,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cotswold",
+      "ons_code": "E07000079"
+    },
+    {
+      "name": "Stroud",
+      "ons_code": "E07000082"
+    },
+    {
+      "name": "Wiltshire",
+      "ons_code": "E06000054"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

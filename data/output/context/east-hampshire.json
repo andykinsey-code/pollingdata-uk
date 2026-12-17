@@ -1,9 +1,18 @@
 {
   "slug": "east-hampshire",
   "ons_code": "E14001214",
-  "ward_count": 0,
+  "ward_count": 25,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Hampshire",
+      "ons_code": "E07000085"
+    },
+    {
+      "name": "Basingstoke and Deane",
+      "ons_code": "E07000084"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

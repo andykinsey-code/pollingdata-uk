@@ -1,9 +1,18 @@
 {
   "slug": "dulwich-and-west-norwood",
   "ons_code": "E14001205",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Southwark",
+      "ons_code": "E09000028"
+    },
+    {
+      "name": "Lambeth",
+      "ons_code": "E09000022"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

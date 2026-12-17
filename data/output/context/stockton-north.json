@@ -1,9 +1,14 @@
 {
   "slug": "stockton-north",
   "ons_code": "E14001518",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stockton-on-Tees",
+      "ons_code": "E06000004"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

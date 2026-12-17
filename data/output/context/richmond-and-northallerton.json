@@ -1,9 +1,14 @@
 {
   "slug": "richmond-and-northallerton",
   "ons_code": "E14001444",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Yorkshire",
+      "ons_code": "E06000065"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "sheffield-south-east",
   "ons_code": "E14001470",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sheffield",
+      "ons_code": "E08000019"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

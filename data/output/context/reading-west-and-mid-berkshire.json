@@ -1,9 +1,18 @@
 {
   "slug": "reading-west-and-mid-berkshire",
   "ons_code": "E14001439",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Berkshire",
+      "ons_code": "E06000037"
+    },
+    {
+      "name": "Reading",
+      "ons_code": "E06000038"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "liverpool-garston",
   "ons_code": "E14001337",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Liverpool",
+      "ons_code": "E08000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

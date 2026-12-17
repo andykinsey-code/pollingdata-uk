@@ -1,9 +1,18 @@
 {
   "slug": "exmouth-and-exeter-east",
   "ons_code": "E14001232",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Devon",
+      "ons_code": "E07000040"
+    },
+    {
+      "name": "Exeter",
+      "ons_code": "E07000041"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

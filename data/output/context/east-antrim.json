@@ -1,9 +1,22 @@
 {
   "slug": "east-antrim",
   "ons_code": "N05000005",
-  "ward_count": 0,
+  "ward_count": 28,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Antrim and Newtownabbey",
+      "ons_code": "N09000001"
+    },
+    {
+      "name": "Causeway Coast and Glens",
+      "ons_code": "N09000004"
+    },
+    {
+      "name": "Mid and East Antrim",
+      "ons_code": "N09000008"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

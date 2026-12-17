@@ -1,9 +1,18 @@
 {
   "slug": "chingford-and-woodford-green",
   "ons_code": "E14001167",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Redbridge",
+      "ons_code": "E09000026"
+    },
+    {
+      "name": "Waltham Forest",
+      "ons_code": "E09000031"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "kingswinford-and-south-staffordshire",
   "ons_code": "E14001316",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dudley",
+      "ons_code": "E08000027"
+    },
+    {
+      "name": "South Staffordshire",
+      "ons_code": "E07000196"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

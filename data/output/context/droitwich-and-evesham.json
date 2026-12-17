@@ -1,9 +1,14 @@
 {
   "slug": "droitwich-and-evesham",
   "ons_code": "E14001203",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wychavon",
+      "ons_code": "E07000238"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "hartlepool",
   "ons_code": "E14001272",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hartlepool",
+      "ons_code": "E06000001"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

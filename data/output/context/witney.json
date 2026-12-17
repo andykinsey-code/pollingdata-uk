@@ -1,9 +1,18 @@
 {
   "slug": "witney",
   "ons_code": "E14001591",
-  "ward_count": 0,
+  "ward_count": 21,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Vale of White Horse",
+      "ons_code": "E07000180"
+    },
+    {
+      "name": "West Oxfordshire",
+      "ons_code": "E07000181"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

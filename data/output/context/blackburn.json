@@ -1,9 +1,14 @@
 {
   "slug": "blackburn",
   "ons_code": "E14001102",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Blackburn with Darwen",
+      "ons_code": "E06000008"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

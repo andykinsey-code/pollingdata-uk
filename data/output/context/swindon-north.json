@@ -1,9 +1,14 @@
 {
   "slug": "swindon-north",
   "ons_code": "E14001536",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Swindon",
+      "ons_code": "E06000030"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

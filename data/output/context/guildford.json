@@ -1,9 +1,14 @@
 {
   "slug": "guildford",
   "ons_code": "E14001258",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Guildford",
+      "ons_code": "E07000209"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

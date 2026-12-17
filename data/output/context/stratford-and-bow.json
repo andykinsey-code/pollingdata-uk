@@ -1,9 +1,18 @@
 {
   "slug": "stratford-and-bow",
   "ons_code": "E14001525",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Newham",
+      "ons_code": "E09000025"
+    },
+    {
+      "name": "Tower Hamlets",
+      "ons_code": "E09000030"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "castle-point",
   "ons_code": "E14001154",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Castle Point",
+      "ons_code": "E07000069"
+    },
+    {
+      "name": "Basildon",
+      "ons_code": "E07000066"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

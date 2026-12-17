@@ -1,9 +1,14 @@
 {
   "slug": "newport-east",
   "ons_code": "W07000104",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Newport",
+      "ons_code": "W06000022"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

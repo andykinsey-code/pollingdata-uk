@@ -1,9 +1,18 @@
 {
   "slug": "north-west-cambridgeshire",
   "ons_code": "E14001401",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Peterborough",
+      "ons_code": "E06000031"
+    },
+    {
+      "name": "Huntingdonshire",
+      "ons_code": "E07000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

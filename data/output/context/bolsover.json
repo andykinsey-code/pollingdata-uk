@@ -1,9 +1,22 @@
 {
   "slug": "bolsover",
   "ons_code": "E14001109",
-  "ward_count": 0,
+  "ward_count": 26,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bolsover",
+      "ons_code": "E07000033"
+    },
+    {
+      "name": "North East Derbyshire",
+      "ons_code": "E07000038"
+    },
+    {
+      "name": "Mansfield",
+      "ons_code": "E07000174"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

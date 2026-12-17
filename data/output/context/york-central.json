@@ -1,9 +1,14 @@
 {
   "slug": "york-central",
   "ons_code": "E14001604",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "York",
+      "ons_code": "E06000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

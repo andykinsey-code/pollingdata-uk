@@ -1,9 +1,14 @@
 {
   "slug": "perth-and-kinross-shire",
   "ons_code": "S14000103",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Perth and Kinross",
+      "ons_code": "S12000048"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "goole-and-pocklington",
   "ons_code": "E14001250",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Riding of Yorkshire",
+      "ons_code": "E06000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

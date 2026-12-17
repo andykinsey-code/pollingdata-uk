@@ -1,9 +1,18 @@
 {
   "slug": "surrey-heath",
   "ons_code": "E14001532",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Guildford",
+      "ons_code": "E07000209"
+    },
+    {
+      "name": "Surrey Heath",
+      "ons_code": "E07000214"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

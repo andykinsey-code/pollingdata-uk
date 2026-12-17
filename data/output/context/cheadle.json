@@ -1,9 +1,14 @@
 {
   "slug": "cheadle",
   "ons_code": "E14001158",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stockport",
+      "ons_code": "E08000007"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

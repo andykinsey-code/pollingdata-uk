@@ -1,9 +1,14 @@
 {
   "slug": "bromsgrove",
   "ons_code": "E14001138",
-  "ward_count": 0,
+  "ward_count": 30,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bromsgrove",
+      "ons_code": "E07000234"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

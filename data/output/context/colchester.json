@@ -1,9 +1,14 @@
 {
   "slug": "colchester",
   "ons_code": "E14001176",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Colchester",
+      "ons_code": "E07000071"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

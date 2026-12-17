@@ -1,9 +1,14 @@
 {
   "slug": "rushcliffe",
   "ons_code": "E14001457",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Rushcliffe",
+      "ons_code": "E07000176"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

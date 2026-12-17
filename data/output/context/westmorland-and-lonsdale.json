@@ -1,9 +1,14 @@
 {
   "slug": "westmorland-and-lonsdale",
   "ons_code": "E14001580",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Westmorland and Furness",
+      "ons_code": "E06000064"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "bermondsey-and-old-southwark",
   "ons_code": "E14001085",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Southwark",
+      "ons_code": "E09000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

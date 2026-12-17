@@ -1,9 +1,14 @@
 {
   "slug": "warrington-north",
   "ons_code": "E14001564",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Warrington",
+      "ons_code": "E06000007"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

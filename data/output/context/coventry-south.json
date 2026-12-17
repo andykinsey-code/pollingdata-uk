@@ -1,9 +1,14 @@
 {
   "slug": "coventry-south",
   "ons_code": "E14001182",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Coventry",
+      "ons_code": "E08000026"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

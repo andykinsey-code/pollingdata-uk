@@ -1,9 +1,18 @@
 {
   "slug": "watford",
   "ons_code": "E14001568",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hertsmere",
+      "ons_code": "E07000098"
+    },
+    {
+      "name": "Watford",
+      "ons_code": "E07000103"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

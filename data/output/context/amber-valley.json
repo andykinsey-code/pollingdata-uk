@@ -1,9 +1,14 @@
 {
   "slug": "amber-valley",
   "ons_code": "E14001066",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Amber Valley",
+      "ons_code": "E07000032"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

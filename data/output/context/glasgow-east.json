@@ -1,9 +1,14 @@
 {
   "slug": "glasgow-east",
   "ons_code": "S14000084",
-  "ward_count": 0,
+  "ward_count": 5,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Glasgow City",
+      "ons_code": "S12000049"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "west-lancashire",
   "ons_code": "E14001577",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Lancashire",
+      "ons_code": "E07000127"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

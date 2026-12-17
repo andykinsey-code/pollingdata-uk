@@ -1,9 +1,14 @@
 {
   "slug": "worcester",
   "ons_code": "E14001597",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Worcester",
+      "ons_code": "E07000237"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

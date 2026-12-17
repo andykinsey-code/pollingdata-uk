@@ -1,9 +1,22 @@
 {
   "slug": "south-west-devon",
   "ons_code": "E14001495",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Plymouth",
+      "ons_code": "E06000026"
+    },
+    {
+      "name": "South Hams",
+      "ons_code": "E07000044"
+    },
+    {
+      "name": "West Devon",
+      "ons_code": "E07000047"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

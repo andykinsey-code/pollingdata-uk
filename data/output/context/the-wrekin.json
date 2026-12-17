@@ -1,9 +1,18 @@
 {
   "slug": "the-wrekin",
   "ons_code": "E14001543",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Telford and Wrekin",
+      "ons_code": "E06000020"
+    },
+    {
+      "name": "Shropshire",
+      "ons_code": "E06000051"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

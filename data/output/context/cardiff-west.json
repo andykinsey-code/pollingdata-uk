@@ -1,9 +1,18 @@
 {
   "slug": "cardiff-west",
   "ons_code": "W07000092",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cardiff",
+      "ons_code": "W06000015"
+    },
+    {
+      "name": "Rhondda Cynon Taf",
+      "ons_code": "W06000016"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

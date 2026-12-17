@@ -1,9 +1,14 @@
 {
   "slug": "carshalton-and-wallington",
   "ons_code": "E14001153",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sutton",
+      "ons_code": "E09000029"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "washington-and-gateshead-south",
   "ons_code": "E14001567",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sunderland",
+      "ons_code": "E08000024"
+    },
+    {
+      "name": "Gateshead",
+      "ons_code": "E08000037"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

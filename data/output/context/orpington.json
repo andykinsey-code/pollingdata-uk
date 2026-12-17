@@ -1,9 +1,14 @@
 {
   "slug": "orpington",
   "ons_code": "E14001417",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bromley",
+      "ons_code": "E09000006"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

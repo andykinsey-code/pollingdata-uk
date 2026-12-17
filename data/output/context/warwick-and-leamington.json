@@ -1,9 +1,14 @@
 {
   "slug": "warwick-and-leamington",
   "ons_code": "E14001566",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Warwick",
+      "ons_code": "E07000222"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

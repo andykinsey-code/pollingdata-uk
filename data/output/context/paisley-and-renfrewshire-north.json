@@ -1,9 +1,18 @@
 {
   "slug": "paisley-and-renfrewshire-north",
   "ons_code": "S14000101",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Renfrewshire",
+      "ons_code": "S12000038"
+    },
+    {
+      "name": "Glasgow City",
+      "ons_code": "S12000049"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

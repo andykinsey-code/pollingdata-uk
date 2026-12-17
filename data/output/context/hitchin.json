@@ -1,9 +1,18 @@
 {
   "slug": "hitchin",
   "ons_code": "E14001289",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Central Bedfordshire",
+      "ons_code": "E06000056"
+    },
+    {
+      "name": "North Hertfordshire",
+      "ons_code": "E07000099"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

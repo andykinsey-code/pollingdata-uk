@@ -1,9 +1,18 @@
 {
   "slug": "south-cambridgeshire",
   "ons_code": "E14001481",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cambridge",
+      "ons_code": "E07000008"
+    },
+    {
+      "name": "South Cambridgeshire",
+      "ons_code": "E07000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

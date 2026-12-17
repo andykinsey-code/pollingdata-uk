@@ -1,9 +1,14 @@
 {
   "slug": "wyre-forest",
   "ons_code": "E14001601",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wyre Forest",
+      "ons_code": "E07000239"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

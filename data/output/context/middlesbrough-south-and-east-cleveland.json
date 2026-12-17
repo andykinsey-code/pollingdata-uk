@@ -1,9 +1,18 @@
 {
   "slug": "middlesbrough-south-and-east-cleveland",
   "ons_code": "E14001368",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Middlesbrough",
+      "ons_code": "E06000002"
+    },
+    {
+      "name": "Redcar and Cleveland",
+      "ons_code": "E06000003"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

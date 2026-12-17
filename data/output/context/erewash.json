@@ -1,9 +1,14 @@
 {
   "slug": "erewash",
   "ons_code": "E14001228",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Erewash",
+      "ons_code": "E07000036"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

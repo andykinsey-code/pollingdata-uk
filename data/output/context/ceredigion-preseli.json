@@ -1,9 +1,18 @@
 {
   "slug": "ceredigion-preseli",
   "ons_code": "W07000093",
-  "ward_count": 0,
+  "ward_count": 46,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Pembrokeshire",
+      "ons_code": "W06000009"
+    },
+    {
+      "name": "Ceredigion",
+      "ons_code": "W06000008"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

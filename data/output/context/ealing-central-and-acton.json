@@ -1,9 +1,18 @@
 {
   "slug": "ealing-central-and-acton",
   "ons_code": "E14001207",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ealing",
+      "ons_code": "E09000009"
+    },
+    {
+      "name": "Hammersmith and Fulham",
+      "ons_code": "E09000013"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

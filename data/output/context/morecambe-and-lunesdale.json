@@ -1,9 +1,18 @@
 {
   "slug": "morecambe-and-lunesdale",
   "ons_code": "E14001372",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lancaster",
+      "ons_code": "E07000121"
+    },
+    {
+      "name": "Westmorland and Furness",
+      "ons_code": "E06000064"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

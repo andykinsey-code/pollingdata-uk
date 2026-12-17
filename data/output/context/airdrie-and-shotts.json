@@ -1,9 +1,14 @@
 {
   "slug": "airdrie-and-shotts",
   "ons_code": "S14000063",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Lanarkshire",
+      "ons_code": "S12000050"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

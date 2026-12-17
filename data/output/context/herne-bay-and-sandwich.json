@@ -1,9 +1,22 @@
 {
   "slug": "herne-bay-and-sandwich",
   "ons_code": "E14001282",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Canterbury",
+      "ons_code": "E07000106"
+    },
+    {
+      "name": "Dover",
+      "ons_code": "E07000108"
+    },
+    {
+      "name": "Thanet",
+      "ons_code": "E07000114"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

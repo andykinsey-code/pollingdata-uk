@@ -1,9 +1,18 @@
 {
   "slug": "boston-and-skegness",
   "ons_code": "E14001114",
-  "ward_count": 0,
+  "ward_count": 26,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Boston",
+      "ons_code": "E07000136"
+    },
+    {
+      "name": "East Lindsey",
+      "ons_code": "E07000137"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

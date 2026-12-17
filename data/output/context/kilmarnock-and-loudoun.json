@@ -1,9 +1,14 @@
 {
   "slug": "kilmarnock-and-loudoun",
   "ons_code": "S14000110",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Ayrshire",
+      "ons_code": "S12000008"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

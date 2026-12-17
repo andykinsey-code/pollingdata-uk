@@ -1,9 +1,18 @@
 {
   "slug": "lagan-valley",
   "ons_code": "N05000009",
-  "ward_count": 0,
+  "ward_count": 29,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lisburn and Castlereagh",
+      "ons_code": "N09000007"
+    },
+    {
+      "name": "Armagh City, Banbridge and Craigavon",
+      "ons_code": "N09000002"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "broxtowe",
   "ons_code": "E14001140",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Broxtowe",
+      "ons_code": "E07000172"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

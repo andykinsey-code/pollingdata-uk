@@ -1,9 +1,18 @@
 {
   "slug": "north-east-hampshire",
   "ons_code": "E14001392",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Basingstoke and Deane",
+      "ons_code": "E07000084"
+    },
+    {
+      "name": "Hart",
+      "ons_code": "E07000089"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

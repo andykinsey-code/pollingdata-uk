@@ -1,9 +1,18 @@
 {
   "slug": "hexham",
   "ons_code": "E14001285",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Northumberland",
+      "ons_code": "E06000057"
+    },
+    {
+      "name": "Newcastle upon Tyne",
+      "ons_code": "E08000021"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

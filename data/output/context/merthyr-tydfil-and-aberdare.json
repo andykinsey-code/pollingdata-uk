@@ -1,9 +1,18 @@
 {
   "slug": "merthyr-tydfil-and-aberdare",
   "ons_code": "W07000099",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Rhondda Cynon Taf",
+      "ons_code": "W06000016"
+    },
+    {
+      "name": "Merthyr Tydfil",
+      "ons_code": "W06000024"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "brighton-kemptown-and-peacehaven",
   "ons_code": "E14001129",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Brighton and Hove",
+      "ons_code": "E06000043"
+    },
+    {
+      "name": "Lewes",
+      "ons_code": "E07000063"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

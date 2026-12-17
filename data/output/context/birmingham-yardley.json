@@ -1,9 +1,14 @@
 {
   "slug": "birmingham-yardley",
   "ons_code": "E14001100",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Birmingham",
+      "ons_code": "E08000025"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "caerfyrddin",
   "ons_code": "W07000087",
-  "ward_count": 0,
+  "ward_count": 29,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Carmarthenshire",
+      "ons_code": "W06000010"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

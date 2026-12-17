@@ -1,9 +1,14 @@
 {
   "slug": "north-west-leicestershire",
   "ons_code": "E14001404",
-  "ward_count": 0,
+  "ward_count": 36,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North West Leicestershire",
+      "ons_code": "E07000134"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

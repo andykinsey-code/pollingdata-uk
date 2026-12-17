@@ -1,9 +1,18 @@
 {
   "slug": "redditch",
   "ons_code": "E14001441",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Redditch",
+      "ons_code": "E07000236"
+    },
+    {
+      "name": "Wychavon",
+      "ons_code": "E07000238"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

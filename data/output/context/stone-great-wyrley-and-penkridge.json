@@ -1,9 +1,18 @@
 {
   "slug": "stone-great-wyrley-and-penkridge",
   "ons_code": "E14001523",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Staffordshire",
+      "ons_code": "E07000196"
+    },
+    {
+      "name": "Stafford",
+      "ons_code": "E07000197"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

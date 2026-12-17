@@ -1,9 +1,22 @@
 {
   "slug": "tatton",
   "ons_code": "E14001539",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Warrington",
+      "ons_code": "E06000007"
+    },
+    {
+      "name": "Cheshire East",
+      "ons_code": "E06000049"
+    },
+    {
+      "name": "Cheshire West and Chester",
+      "ons_code": "E06000050"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

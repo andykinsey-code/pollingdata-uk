@@ -1,9 +1,14 @@
 {
   "slug": "feltham-and-heston",
   "ons_code": "E14001236",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Hounslow",
+      "ons_code": "E09000018"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

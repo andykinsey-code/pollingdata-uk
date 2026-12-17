@@ -1,9 +1,14 @@
 {
   "slug": "bournemouth-west",
   "ons_code": "E14001116",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bournemouth, Christchurch and Poole",
+      "ons_code": "E06000058"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

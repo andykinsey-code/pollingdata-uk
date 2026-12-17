@@ -1,9 +1,14 @@
 {
   "slug": "bristol-east",
   "ons_code": "E14001132",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bristol, City of",
+      "ons_code": "E06000023"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

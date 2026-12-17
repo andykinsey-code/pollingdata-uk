@@ -1,9 +1,18 @@
 {
   "slug": "clwyd-north",
   "ons_code": "W07000095",
-  "ward_count": 0,
+  "ward_count": 24,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Conwy",
+      "ons_code": "W06000003"
+    },
+    {
+      "name": "Denbighshire",
+      "ons_code": "W06000004"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

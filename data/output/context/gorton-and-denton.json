@@ -1,9 +1,18 @@
 {
   "slug": "gorton-and-denton",
   "ons_code": "E14001251",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": "Andrew Gwynne (Independent)",
-  "councils": [],
+  "councils": [
+    {
+      "name": "Manchester",
+      "ons_code": "E08000003"
+    },
+    {
+      "name": "Tameside",
+      "ons_code": "E08000008"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

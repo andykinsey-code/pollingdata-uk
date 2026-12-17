@@ -1,9 +1,18 @@
 {
   "slug": "east-londonderry",
   "ons_code": "N05000006",
-  "ward_count": 0,
+  "ward_count": 29,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Causeway Coast and Glens",
+      "ons_code": "N09000004"
+    },
+    {
+      "name": "Derry City and Strabane",
+      "ons_code": "N09000005"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

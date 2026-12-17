@@ -1,9 +1,18 @@
 {
   "slug": "south-antrim",
   "ons_code": "N05000014",
-  "ward_count": 0,
+  "ward_count": 28,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Antrim and Newtownabbey",
+      "ons_code": "N09000001"
+    },
+    {
+      "name": "Lisburn and Castlereagh",
+      "ons_code": "N09000007"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

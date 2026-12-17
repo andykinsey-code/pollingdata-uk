@@ -1,9 +1,14 @@
 {
   "slug": "bolton-west",
   "ons_code": "E14001112",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bolton",
+      "ons_code": "E08000001"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

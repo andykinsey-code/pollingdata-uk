@@ -1,9 +1,14 @@
 {
   "slug": "suffolk-coastal",
   "ons_code": "E14001530",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Suffolk",
+      "ons_code": "E07000244"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

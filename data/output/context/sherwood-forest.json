@@ -1,9 +1,22 @@
 {
   "slug": "sherwood-forest",
   "ons_code": "E14001471",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ashfield",
+      "ons_code": "E07000170"
+    },
+    {
+      "name": "Gedling",
+      "ons_code": "E07000173"
+    },
+    {
+      "name": "Newark and Sherwood",
+      "ons_code": "E07000175"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

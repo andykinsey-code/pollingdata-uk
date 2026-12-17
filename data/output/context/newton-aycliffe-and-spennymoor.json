@@ -1,9 +1,14 @@
 {
   "slug": "newton-aycliffe-and-spennymoor",
   "ons_code": "E14001382",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "County Durham",
+      "ons_code": "E06000047"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

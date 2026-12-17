@@ -1,9 +1,14 @@
 {
   "slug": "bridgend",
   "ons_code": "W07000086",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bridgend",
+      "ons_code": "W06000013"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

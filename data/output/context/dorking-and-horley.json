@@ -1,9 +1,22 @@
 {
   "slug": "dorking-and-horley",
   "ons_code": "E14001201",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Mole Valley",
+      "ons_code": "E07000210"
+    },
+    {
+      "name": "Reigate and Banstead",
+      "ons_code": "E07000211"
+    },
+    {
+      "name": "Waverley",
+      "ons_code": "E07000216"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "lancaster-and-wyre",
   "ons_code": "E14001318",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lancaster",
+      "ons_code": "E07000121"
+    },
+    {
+      "name": "Wyre",
+      "ons_code": "E07000128"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

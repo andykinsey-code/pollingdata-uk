@@ -1,9 +1,14 @@
 {
   "slug": "reigate",
   "ons_code": "E14001442",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Reigate and Banstead",
+      "ons_code": "E07000211"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

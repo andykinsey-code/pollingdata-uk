@@ -1,9 +1,18 @@
 {
   "slug": "tipton-and-wednesbury",
   "ons_code": "E14001547",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dudley",
+      "ons_code": "E08000027"
+    },
+    {
+      "name": "Sandwell",
+      "ons_code": "E08000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

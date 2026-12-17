@@ -1,9 +1,22 @@
 {
   "slug": "mid-leicestershire",
   "ons_code": "E14001364",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Blaby",
+      "ons_code": "E07000129"
+    },
+    {
+      "name": "Charnwood",
+      "ons_code": "E07000130"
+    },
+    {
+      "name": "Hinckley and Bosworth",
+      "ons_code": "E07000132"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

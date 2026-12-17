@@ -1,9 +1,14 @@
 {
   "slug": "hemel-hempstead",
   "ons_code": "E14001278",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dacorum",
+      "ons_code": "E07000096"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

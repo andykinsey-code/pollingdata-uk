@@ -1,9 +1,14 @@
 {
   "slug": "oldham-east-and-saddleworth",
   "ons_code": "E14001415",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Oldham",
+      "ons_code": "E08000004"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

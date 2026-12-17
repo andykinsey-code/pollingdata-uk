@@ -1,9 +1,14 @@
 {
   "slug": "mitcham-and-morden",
   "ons_code": "E14001371",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Merton",
+      "ons_code": "E09000024"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

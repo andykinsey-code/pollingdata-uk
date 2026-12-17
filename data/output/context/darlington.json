@@ -1,9 +1,14 @@
 {
   "slug": "darlington",
   "ons_code": "E14001190",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Darlington",
+      "ons_code": "E06000005"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

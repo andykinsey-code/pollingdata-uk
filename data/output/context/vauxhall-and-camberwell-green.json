@@ -1,9 +1,18 @@
 {
   "slug": "vauxhall-and-camberwell-green",
   "ons_code": "E14001559",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lambeth",
+      "ons_code": "E09000022"
+    },
+    {
+      "name": "Southwark",
+      "ons_code": "E09000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "stratford-on-avon",
   "ons_code": "E14001526",
-  "ward_count": 0,
+  "ward_count": 31,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Stratford-on-Avon",
+      "ons_code": "E07000221"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

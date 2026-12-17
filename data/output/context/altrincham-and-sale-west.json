@@ -1,9 +1,14 @@
 {
   "slug": "altrincham-and-sale-west",
   "ons_code": "E14001065",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Trafford",
+      "ons_code": "E08000009"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

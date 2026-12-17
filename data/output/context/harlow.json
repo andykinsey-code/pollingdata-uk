@@ -1,9 +1,22 @@
 {
   "slug": "harlow",
   "ons_code": "E14001267",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Epping Forest",
+      "ons_code": "E07000072"
+    },
+    {
+      "name": "Harlow",
+      "ons_code": "E07000073"
+    },
+    {
+      "name": "Uttlesford",
+      "ons_code": "E07000077"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

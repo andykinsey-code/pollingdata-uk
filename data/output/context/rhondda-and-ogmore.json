@@ -1,9 +1,18 @@
 {
   "slug": "rhondda-and-ogmore",
   "ons_code": "W07000107",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bridgend",
+      "ons_code": "W06000013"
+    },
+    {
+      "name": "Rhondda Cynon Taf",
+      "ons_code": "W06000016"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

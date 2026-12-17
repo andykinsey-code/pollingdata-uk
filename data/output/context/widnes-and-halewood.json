@@ -1,9 +1,18 @@
 {
   "slug": "widnes-and-halewood",
   "ons_code": "E14001584",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Halton",
+      "ons_code": "E06000006"
+    },
+    {
+      "name": "Knowsley",
+      "ons_code": "E08000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "holborn-and-st-pancras",
   "ons_code": "E14001290",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": "Sir Keir Starmer (Labour)",
-  "councils": [],
+  "councils": [
+    {
+      "name": "Camden",
+      "ons_code": "E09000007"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

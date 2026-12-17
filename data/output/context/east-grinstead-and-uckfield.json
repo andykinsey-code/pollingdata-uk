@@ -1,9 +1,22 @@
 {
   "slug": "east-grinstead-and-uckfield",
   "ons_code": "E14001212",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lewes",
+      "ons_code": "E07000063"
+    },
+    {
+      "name": "Wealden",
+      "ons_code": "E07000065"
+    },
+    {
+      "name": "Mid Sussex",
+      "ons_code": "E07000228"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

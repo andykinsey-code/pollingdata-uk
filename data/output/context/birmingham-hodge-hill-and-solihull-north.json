@@ -1,9 +1,18 @@
 {
   "slug": "birmingham-hodge-hill-and-solihull-north",
   "ons_code": "E14001095",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Birmingham",
+      "ons_code": "E08000025"
+    },
+    {
+      "name": "Solihull",
+      "ons_code": "E08000029"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

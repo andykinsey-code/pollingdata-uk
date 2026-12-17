@@ -1,9 +1,18 @@
 {
   "slug": "pendle-and-clitheroe",
   "ons_code": "E14001422",
-  "ward_count": 0,
+  "ward_count": 20,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Pendle",
+      "ons_code": "E07000122"
+    },
+    {
+      "name": "Ribble Valley",
+      "ons_code": "E07000124"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

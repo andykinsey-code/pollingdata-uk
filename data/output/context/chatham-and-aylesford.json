@@ -1,9 +1,18 @@
 {
   "slug": "chatham-and-aylesford",
   "ons_code": "E14001157",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Medway",
+      "ons_code": "E06000035"
+    },
+    {
+      "name": "Tonbridge and Malling",
+      "ons_code": "E07000115"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

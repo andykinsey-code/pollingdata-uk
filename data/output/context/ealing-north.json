@@ -1,9 +1,14 @@
 {
   "slug": "ealing-north",
   "ons_code": "E14001208",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Ealing",
+      "ons_code": "E09000009"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

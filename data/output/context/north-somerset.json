@@ -1,9 +1,14 @@
 {
   "slug": "north-somerset",
   "ons_code": "E14001399",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Somerset",
+      "ons_code": "E06000024"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

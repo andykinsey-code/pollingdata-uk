@@ -1,9 +1,14 @@
 {
   "slug": "north-east-cambridgeshire",
   "ons_code": "E14001390",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Fenland",
+      "ons_code": "E07000010"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

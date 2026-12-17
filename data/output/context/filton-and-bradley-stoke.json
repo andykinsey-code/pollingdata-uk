@@ -1,9 +1,14 @@
 {
   "slug": "filton-and-bradley-stoke",
   "ons_code": "E14001237",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Gloucestershire",
+      "ons_code": "E06000025"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

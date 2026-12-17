@@ -1,9 +1,22 @@
 {
   "slug": "arundel-and-south-downs",
   "ons_code": "E14001067",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Arun",
+      "ons_code": "E07000224"
+    },
+    {
+      "name": "Chichester",
+      "ons_code": "E07000225"
+    },
+    {
+      "name": "Horsham",
+      "ons_code": "E07000227"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

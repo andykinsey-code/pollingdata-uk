@@ -1,9 +1,18 @@
 {
   "slug": "kingston-upon-hull-west-and-haltemprice",
   "ons_code": "E14001315",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Kingston upon Hull, City of",
+      "ons_code": "E06000010"
+    },
+    {
+      "name": "East Riding of Yorkshire",
+      "ons_code": "E06000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

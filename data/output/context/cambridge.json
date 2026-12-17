@@ -1,9 +1,14 @@
 {
   "slug": "cambridge",
   "ons_code": "E14001149",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cambridge",
+      "ons_code": "E07000008"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

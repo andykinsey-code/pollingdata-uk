@@ -1,9 +1,18 @@
 {
   "slug": "arbroath-and-broughty-ferry",
   "ons_code": "S14000066",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": "Stephen Gethins (Scottish National Party)",
-  "councils": [],
+  "councils": [
+    {
+      "name": "Dundee City",
+      "ons_code": "S12000042"
+    },
+    {
+      "name": "Angus",
+      "ons_code": "S12000041"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

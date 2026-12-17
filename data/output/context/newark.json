@@ -1,9 +1,22 @@
 {
   "slug": "newark",
   "ons_code": "E14001375",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bassetlaw",
+      "ons_code": "E07000171"
+    },
+    {
+      "name": "Newark and Sherwood",
+      "ons_code": "E07000175"
+    },
+    {
+      "name": "Rushcliffe",
+      "ons_code": "E07000176"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

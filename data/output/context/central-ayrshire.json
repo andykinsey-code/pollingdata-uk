@@ -1,9 +1,18 @@
 {
   "slug": "central-ayrshire",
   "ons_code": "S14000109",
-  "ward_count": 0,
+  "ward_count": 9,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Ayrshire",
+      "ons_code": "S12000021"
+    },
+    {
+      "name": "South Ayrshire",
+      "ons_code": "S12000028"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

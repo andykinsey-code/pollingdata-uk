@@ -1,9 +1,18 @@
 {
   "slug": "eltham-and-chislehurst",
   "ons_code": "E14001223",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bromley",
+      "ons_code": "E09000006"
+    },
+    {
+      "name": "Greenwich",
+      "ons_code": "E09000011"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,22 @@
 {
   "slug": "waveney-valley",
   "ons_code": "E14001569",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Norfolk",
+      "ons_code": "E07000149"
+    },
+    {
+      "name": "Mid Suffolk",
+      "ons_code": "E07000203"
+    },
+    {
+      "name": "East Suffolk",
+      "ons_code": "E07000244"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

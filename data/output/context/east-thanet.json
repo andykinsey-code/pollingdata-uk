@@ -1,9 +1,14 @@
 {
   "slug": "east-thanet",
   "ons_code": "E14001216",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Thanet",
+      "ons_code": "E07000114"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

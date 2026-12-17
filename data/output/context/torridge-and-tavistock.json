@@ -1,9 +1,18 @@
 {
   "slug": "torridge-and-tavistock",
   "ons_code": "E14001552",
-  "ward_count": 0,
+  "ward_count": 25,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Torridge",
+      "ons_code": "E07000046"
+    },
+    {
+      "name": "West Devon",
+      "ons_code": "E07000047"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

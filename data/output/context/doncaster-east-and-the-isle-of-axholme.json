@@ -1,9 +1,18 @@
 {
   "slug": "doncaster-east-and-the-isle-of-axholme",
   "ons_code": "E14001199",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Lincolnshire",
+      "ons_code": "E06000013"
+    },
+    {
+      "name": "Doncaster",
+      "ons_code": "E08000017"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "canterbury",
   "ons_code": "E14001151",
-  "ward_count": 0,
+  "ward_count": 14,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Canterbury",
+      "ons_code": "E07000106"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

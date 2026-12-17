@@ -1,9 +1,18 @@
 {
   "slug": "edinburgh-east-and-musselburgh",
   "ons_code": "S14000078",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "East Lothian",
+      "ons_code": "S12000010"
+    },
+    {
+      "name": "City of Edinburgh",
+      "ons_code": "S12000036"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "harborough-oadby-and-wigston",
   "ons_code": "E14001266",
-  "ward_count": 0,
+  "ward_count": 17,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Harborough",
+      "ons_code": "E07000131"
+    },
+    {
+      "name": "Oadby and Wigston",
+      "ons_code": "E07000135"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

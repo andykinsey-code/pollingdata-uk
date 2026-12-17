@@ -1,9 +1,14 @@
 {
   "slug": "north-herefordshire",
   "ons_code": "E14001395",
-  "ward_count": 0,
+  "ward_count": 26,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Herefordshire, County of",
+      "ons_code": "E06000019"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

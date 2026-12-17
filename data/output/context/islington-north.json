@@ -1,9 +1,14 @@
 {
   "slug": "islington-north",
   "ons_code": "E14001305",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Islington",
+      "ons_code": "E09000019"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

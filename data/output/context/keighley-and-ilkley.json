@@ -1,9 +1,14 @@
 {
   "slug": "keighley-and-ilkley",
   "ons_code": "E14001308",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bradford",
+      "ons_code": "E08000032"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "southampton-itchen",
   "ons_code": "E14001499",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Southampton",
+      "ons_code": "E06000045"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

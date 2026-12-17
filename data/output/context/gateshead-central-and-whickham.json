@@ -1,9 +1,14 @@
 {
   "slug": "gateshead-central-and-whickham",
   "ons_code": "E14001244",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Gateshead",
+      "ons_code": "E08000037"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

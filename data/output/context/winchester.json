@@ -1,9 +1,14 @@
 {
   "slug": "winchester",
   "ons_code": "E14001587",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Winchester",
+      "ons_code": "E07000094"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

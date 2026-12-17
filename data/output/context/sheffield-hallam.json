@@ -1,9 +1,14 @@
 {
   "slug": "sheffield-hallam",
   "ons_code": "E14001468",
-  "ward_count": 0,
+  "ward_count": 5,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Sheffield",
+      "ons_code": "E08000019"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "dagenham-and-rainham",
   "ons_code": "E14001189",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barking and Dagenham",
+      "ons_code": "E09000002"
+    },
+    {
+      "name": "Havering",
+      "ons_code": "E09000016"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "tiverton-and-minehead",
   "ons_code": "E14001548",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Somerset",
+      "ons_code": "E06000066"
+    },
+    {
+      "name": "Mid Devon",
+      "ons_code": "E07000042"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

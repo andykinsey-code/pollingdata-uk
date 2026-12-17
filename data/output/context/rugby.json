@@ -1,9 +1,18 @@
 {
   "slug": "rugby",
   "ons_code": "E14001453",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Nuneaton and Bedworth",
+      "ons_code": "E07000219"
+    },
+    {
+      "name": "Rugby",
+      "ons_code": "E07000220"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

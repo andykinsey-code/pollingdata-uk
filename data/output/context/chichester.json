@@ -1,9 +1,18 @@
 {
   "slug": "chichester",
   "ons_code": "E14001166",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Arun",
+      "ons_code": "E07000224"
+    },
+    {
+      "name": "Chichester",
+      "ons_code": "E07000225"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

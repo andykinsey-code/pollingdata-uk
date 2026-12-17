@@ -1,9 +1,18 @@
 {
   "slug": "romsey-and-southampton-north",
   "ons_code": "E14001449",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Southampton",
+      "ons_code": "E06000045"
+    },
+    {
+      "name": "Test Valley",
+      "ons_code": "E07000093"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

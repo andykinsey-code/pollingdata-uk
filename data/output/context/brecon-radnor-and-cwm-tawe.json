@@ -1,9 +1,18 @@
 {
   "slug": "brecon-radnor-and-cwm-tawe",
   "ons_code": "W07000085",
-  "ward_count": 0,
+  "ward_count": 38,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Powys",
+      "ons_code": "W06000023"
+    },
+    {
+      "name": "Neath Port Talbot",
+      "ons_code": "W06000012"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

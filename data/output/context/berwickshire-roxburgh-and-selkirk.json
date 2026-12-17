@@ -1,9 +1,14 @@
 {
   "slug": "berwickshire-roxburgh-and-selkirk",
   "ons_code": "S14000108",
-  "ward_count": 0,
+  "ward_count": 10,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Scottish Borders",
+      "ons_code": "S12000026"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,18 @@
 {
   "slug": "south-ribble",
   "ons_code": "E14001491",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Chorley",
+      "ons_code": "E07000118"
+    },
+    {
+      "name": "South Ribble",
+      "ons_code": "E07000126"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

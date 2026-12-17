@@ -1,9 +1,14 @@
 {
   "slug": "hamilton-and-clyde-valley",
   "ons_code": "S14000092",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "South Lanarkshire",
+      "ons_code": "S12000029"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

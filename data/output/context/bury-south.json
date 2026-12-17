@@ -1,9 +1,18 @@
 {
   "slug": "bury-south",
   "ons_code": "E14001145",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Bury",
+      "ons_code": "E08000002"
+    },
+    {
+      "name": "Salford",
+      "ons_code": "E08000006"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

@@ -1,9 +1,14 @@
 {
   "slug": "falkirk",
   "ons_code": "S14000083",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Falkirk",
+      "ons_code": "S12000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

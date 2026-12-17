@@ -1,9 +1,14 @@
 {
   "slug": "chesterfield",
   "ons_code": "E14001165",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Chesterfield",
+      "ons_code": "E07000034"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

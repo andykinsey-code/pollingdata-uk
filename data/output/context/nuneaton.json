@@ -1,9 +1,18 @@
 {
   "slug": "nuneaton",
   "ons_code": "E14001413",
-  "ward_count": 0,
+  "ward_count": 15,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Warwickshire",
+      "ons_code": "E07000218"
+    },
+    {
+      "name": "Nuneaton and Bedworth",
+      "ons_code": "E07000219"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

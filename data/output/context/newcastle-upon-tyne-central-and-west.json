@@ -1,9 +1,14 @@
 {
   "slug": "newcastle-upon-tyne-central-and-west",
   "ons_code": "E14001377",
-  "ward_count": 0,
+  "ward_count": 11,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Newcastle upon Tyne",
+      "ons_code": "E08000021"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

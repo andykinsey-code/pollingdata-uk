@@ -1,9 +1,18 @@
 {
   "slug": "east-surrey",
   "ons_code": "E14001215",
-  "ward_count": 0,
+  "ward_count": 19,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Reigate and Banstead",
+      "ons_code": "E07000211"
+    },
+    {
+      "name": "Tandridge",
+      "ons_code": "E07000215"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

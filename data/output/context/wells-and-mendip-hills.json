@@ -1,9 +1,18 @@
 {
   "slug": "wells-and-mendip-hills",
   "ons_code": "E14001572",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Somerset",
+      "ons_code": "E06000024"
+    },
+    {
+      "name": "Somerset",
+      "ons_code": "E06000066"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

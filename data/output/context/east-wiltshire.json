@@ -1,9 +1,18 @@
 {
   "slug": "east-wiltshire",
   "ons_code": "E14001217",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Swindon",
+      "ons_code": "E06000030"
+    },
+    {
+      "name": "Wiltshire",
+      "ons_code": "E06000054"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

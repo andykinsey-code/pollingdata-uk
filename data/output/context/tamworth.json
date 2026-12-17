@@ -1,9 +1,18 @@
 {
   "slug": "tamworth",
   "ons_code": "E14001538",
-  "ward_count": 0,
+  "ward_count": 16,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lichfield",
+      "ons_code": "E07000194"
+    },
+    {
+      "name": "Tamworth",
+      "ons_code": "E07000199"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

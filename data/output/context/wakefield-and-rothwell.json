@@ -1,9 +1,18 @@
 {
   "slug": "wakefield-and-rothwell",
   "ons_code": "E14001560",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Leeds",
+      "ons_code": "E08000035"
+    },
+    {
+      "name": "Wakefield",
+      "ons_code": "E08000036"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

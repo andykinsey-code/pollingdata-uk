@@ -1,9 +1,18 @@
 {
   "slug": "penistone-and-stocksbridge",
   "ons_code": "E14001423",
-  "ward_count": 0,
+  "ward_count": 6,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Barnsley",
+      "ons_code": "E08000016"
+    },
+    {
+      "name": "Sheffield",
+      "ons_code": "E08000019"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

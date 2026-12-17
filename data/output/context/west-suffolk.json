@@ -1,9 +1,14 @@
 {
   "slug": "west-suffolk",
   "ons_code": "E14001578",
-  "ward_count": 0,
+  "ward_count": 28,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "West Suffolk",
+      "ons_code": "E07000245"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

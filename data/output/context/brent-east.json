@@ -1,9 +1,14 @@
 {
   "slug": "brent-east",
   "ons_code": "E14001122",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Brent",
+      "ons_code": "E09000005"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

@@ -1,9 +1,14 @@
 {
   "slug": "north-northumberland",
   "ons_code": "E14001397",
-  "ward_count": 0,
+  "ward_count": 18,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Northumberland",
+      "ons_code": "E06000057"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

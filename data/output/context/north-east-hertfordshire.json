@@ -1,9 +1,18 @@
 {
   "slug": "north-east-hertfordshire",
   "ons_code": "E14001393",
-  "ward_count": 0,
+  "ward_count": 22,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "North Hertfordshire",
+      "ons_code": "E07000099"
+    },
+    {
+      "name": "East Hertfordshire",
+      "ons_code": "E07000242"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

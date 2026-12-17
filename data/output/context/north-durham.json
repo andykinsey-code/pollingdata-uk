@@ -1,9 +1,14 @@
 {
   "slug": "north-durham",
   "ons_code": "E14001389",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "County Durham",
+      "ons_code": "E06000047"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

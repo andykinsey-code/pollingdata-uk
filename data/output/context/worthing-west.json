@@ -1,9 +1,18 @@
 {
   "slug": "worthing-west",
   "ons_code": "E14001599",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Arun",
+      "ons_code": "E07000224"
+    },
+    {
+      "name": "Worthing",
+      "ons_code": "E07000229"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

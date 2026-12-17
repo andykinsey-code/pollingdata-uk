@@ -1,9 +1,18 @@
 {
   "slug": "buckingham-and-bletchley",
   "ons_code": "E14001141",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Milton Keynes",
+      "ons_code": "E06000042"
+    },
+    {
+      "name": "Buckinghamshire",
+      "ons_code": "E06000060"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

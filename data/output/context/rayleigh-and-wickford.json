@@ -1,9 +1,18 @@
 {
   "slug": "rayleigh-and-wickford",
   "ons_code": "E14001437",
-  "ward_count": 0,
+  "ward_count": 13,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Basildon",
+      "ons_code": "E07000066"
+    },
+    {
+      "name": "Rochford",
+      "ons_code": "E07000075"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

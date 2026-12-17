@@ -1,9 +1,14 @@
 {
   "slug": "mansfield",
   "ons_code": "E14001355",
-  "ward_count": 0,
+  "ward_count": 36,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Mansfield",
+      "ons_code": "E07000174"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

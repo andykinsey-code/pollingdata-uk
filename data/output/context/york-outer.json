@@ -1,9 +1,14 @@
 {
   "slug": "york-outer",
   "ons_code": "E14001605",
-  "ward_count": 0,
+  "ward_count": 12,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "York",
+      "ons_code": "E06000014"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

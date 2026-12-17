@@ -1,9 +1,14 @@
 {
   "slug": "lewisham-east",
   "ons_code": "E14001331",
-  "ward_count": 0,
+  "ward_count": 7,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Lewisham",
+      "ons_code": "E09000023"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

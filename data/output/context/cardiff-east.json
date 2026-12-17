@@ -1,9 +1,14 @@
 {
   "slug": "cardiff-east",
   "ons_code": "W07000089",
-  "ward_count": 0,
+  "ward_count": 8,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Cardiff",
+      "ons_code": "W06000015"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }

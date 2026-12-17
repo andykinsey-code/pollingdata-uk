@@ -1,9 +1,14 @@
 {
   "slug": "sussex-weald",
   "ons_code": "E14001533",
-  "ward_count": 0,
+  "ward_count": 23,
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Wealden",
+      "ons_code": "E07000065"
+    }
+  ],
   "mayor": null,
   "london_assembly": null
 }
