@@ -337,14 +337,14 @@
       "region": "North West",
       "winner": "RFM",
       "shares": {
-        "LAB": 0.0,
-        "CON": 0.0,
-        "REF": 0.0,
-        "LD": 0.0,
-        "GRN": 0.0,
+        "LAB": 38.7,
+        "CON": 7.2,
+        "REF": 38.7,
+        "LD": 2.9,
+        "GRN": 7.1,
         "SNP": 0.0,
         "PC": 0.0,
-        "OTH": 0.0
+        "OTH": 5.4
       }
     }
   ],

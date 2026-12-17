@@ -40,7 +40,7 @@ def _timeline_with_byelection(seat):
                 "seat_name": seat.get("name", seat.get("slug", "")),
                 "region": seat.get("region", ""),
                 "winner": winner,
-                "shares": {"LAB": 0.0, "CON": 0.0, "REF": 0.0, "LD": 0.0, "GRN": 0.0, "SNP": 0.0, "PC": 0.0, "OTH": 0.0},
+                "shares": (json.loads(Path("data/byelections.json").read_text(encoding="utf-8")).get(seat.get("slug", ""), {}).get("shares") if Path("data/byelections.json").exists() else None) or {"LAB": 0.0, "CON": 0.0, "REF": 0.0, "LD": 0.0, "GRN": 0.0, "SNP": 0.0, "PC": 0.0, "OTH": 0.0},
             })
     return tl
 

@@ -404,14 +404,14 @@
       "region": "North West",
       "winner": "LAB",
       "shares": {
-        "LAB": 0.0,
-        "CON": 0.0,
-        "REF": 0.0,
-        "LD": 0.0,
-        "GRN": 0.0,
+        "LAB": 54.8,
+        "CON": 2.2,
+        "REF": 34.5,
+        "LD": 0.4,
+        "GRN": 0.7,
         "SNP": 0.0,
         "PC": 0.0,
-        "OTH": 0.0
+        "OTH": 7.4
       }
     }
   ],
