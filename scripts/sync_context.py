@@ -86,9 +86,13 @@ def fetch_json(url: str, timeout: int = 15):
 
 
 def lookup_mapit_councils(ons_code: str):
-    """Query MapIt API for local councils overlapping a Westminster constituency ONS code."""
-    url = f"https://mapit.mysociety.org/area/{ons_code}/covered?type=MTD,UTA,LBO,DIS"
-    data = fetch_json(url)
+    """Query MapIt API: resolve GSS code -> numeric area ID -> coverlaps councils."""
+    area_info = fetch_json(f"https://mapit.mysociety.org/area/{ons_code}")
+    if not isinstance(area_info, dict) or not area_info.get("id"):
+        return []
+    area_id = area_info["id"]
+    time.sleep(0.2)
+    data = fetch_json(f"https://mapit.mysociety.org/area/{area_id}/coverlaps?type=MTD,UTA,LBO,DIS")
     if not isinstance(data, dict):
         return []
     councils = []
@@ -96,7 +100,8 @@ def lookup_mapit_councils(ons_code: str):
         name = str(area.get("name", "")).strip()
         if not name:
             continue
-        meta = GM_COUNCILS.get(name, {})
+        # Match GM_COUNCILS keys even if MapIt returns "Salford City Council" or "Manchester City Council"
+        meta = next((v for k, v in GM_COUNCILS.items() if k.lower() in name.lower()), {})
         councils.append({
             "name": name if "Council" in name else f"{name} Council",
             "control": meta.get("control"),

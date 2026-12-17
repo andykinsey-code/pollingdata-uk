@@ -2,7 +2,29 @@
   "slug": "bolton-south-and-walkden",
   "ons_code": "E14001111",
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Salford City Council",
+      "control": "Labour",
+      "total_seats": 60,
+      "url": "https://www.salford.gov.uk/",
+      "ons_code": "E08000006"
+    },
+    {
+      "name": "Bolton Borough Council",
+      "control": "No Overall Control",
+      "total_seats": 60,
+      "url": "https://www.bolton.gov.uk/",
+      "ons_code": "E08000001"
+    },
+    {
+      "name": "Wigan Borough Council",
+      "control": "Labour",
+      "total_seats": 75,
+      "url": "https://www.wigan.gov.uk/",
+      "ons_code": "E08000010"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

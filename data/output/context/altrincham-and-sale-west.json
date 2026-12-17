@@ -2,7 +2,29 @@
   "slug": "altrincham-and-sale-west",
   "ons_code": "E14001065",
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Trafford Borough Council",
+      "control": "Labour",
+      "total_seats": 63,
+      "url": "https://www.trafford.gov.uk/",
+      "ons_code": "E08000009"
+    },
+    {
+      "name": "Cheshire East Council",
+      "control": null,
+      "total_seats": null,
+      "url": null,
+      "ons_code": "E06000049"
+    },
+    {
+      "name": "Warrington Borough Council",
+      "control": null,
+      "total_seats": null,
+      "url": null,
+      "ons_code": "E06000007"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

@@ -2,7 +2,29 @@
   "slug": "bolton-west",
   "ons_code": "E14001112",
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Chorley Borough Council",
+      "control": null,
+      "total_seats": null,
+      "url": null,
+      "ons_code": "E07000118"
+    },
+    {
+      "name": "Bolton Borough Council",
+      "control": "No Overall Control",
+      "total_seats": 60,
+      "url": "https://www.bolton.gov.uk/",
+      "ons_code": "E08000001"
+    },
+    {
+      "name": "Wigan Borough Council",
+      "control": "Labour",
+      "total_seats": 75,
+      "url": "https://www.wigan.gov.uk/",
+      "ons_code": "E08000010"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",

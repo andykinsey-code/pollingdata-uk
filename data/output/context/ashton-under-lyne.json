@@ -2,7 +2,15 @@
   "slug": "ashton-under-lyne",
   "ons_code": "E14001070",
   "predecessor": null,
-  "councils": [],
+  "councils": [
+    {
+      "name": "Tameside Borough Council",
+      "control": "Labour",
+      "total_seats": 57,
+      "url": "https://www.tameside.gov.uk/",
+      "ons_code": "E08000008"
+    }
+  ],
   "mayor": {
     "title": "Mayor of Greater Manchester",
     "name": "Bev Craig",
