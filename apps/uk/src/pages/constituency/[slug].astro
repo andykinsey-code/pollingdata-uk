@@ -578,7 +578,7 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
           ? matches.map(s => `
             <a href="/constituency/${encodeURIComponent(s.slug)}?model=${m}" class="predictive-item">
               <div><strong>${s.name}</strong><br/><small class="muted">${s.region}</small></div>
-              <div>${s.is_byelection && s.current_party && s.current_party !== s.winner_2024 ? `${badge(s.winner_2024)} &rarr; ${badge(s.current_party)} <span class="muted" style="font-size:0.75em;">(Proj: ${s.models[m].winner})</span>` : `${badge(s.current_party || s.winner_2024)} &rarr; ${badge(s.models[m].winner)}`}</div>
+              <div>${s.prev_winner ? `<span class="muted" style="font-size:0.78em;">${s.prev_year}</span> ${badge(s.prev_winner)} &rarr; <span class="muted" style="font-size:0.78em;">${s.latest_year}</span> ${badge(s.latest_winner)}` : `<span class="muted" style="font-size:0.78em;">${s.latest_year || "2024"}</span> ${badge(s.latest_winner || s.winner_2024)}`}</div>
             </a>`).join("")
           : '<div class="predictive-item muted">No matching constituency</div>';
         jumpDropdown.classList.remove("hidden");
@@ -788,7 +788,7 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
           type: "line",
           data: {
             labels: records.map(r => r.year),
-            datasets: ["LAB", "CON", "LD", "REF", "SNP", "PC"].filter(p => records.some(r => (r.shares[p] || 0) > 0)).map(p => ({
+            datasets: ["LAB", "CON", "LD", "REF", "GRN", "SNP", "PC"].filter(p => records.some(r => (r.shares[p] || 0) > 0)).map(p => ({
               label: PARTY_NAMES[p],
               data: records.map(r => r.shares[p] || 0),
               borderColor: PARTY_COLORS[p],

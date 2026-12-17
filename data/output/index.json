@@ -42,7 +42,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000060",
@@ -87,7 +91,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "SNP"
   },
   {
     "id": "S14000061",
@@ -132,7 +140,11 @@
     },
     "current_party": "CON",
     "mp_since": "2026-06-18",
-    "is_byelection": true
+    "is_byelection": true,
+    "prev_year": "2024",
+    "prev_winner": "SNP",
+    "latest_year": "2026",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000062",
@@ -177,7 +189,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "SNP"
   },
   {
     "id": "S14000063",
@@ -222,7 +238,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001063",
@@ -267,7 +287,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001064",
@@ -312,7 +336,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000064",
@@ -357,7 +385,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1979",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001065",
@@ -402,7 +434,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000082",
@@ -447,7 +483,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001066",
@@ -492,7 +532,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000065",
@@ -537,7 +581,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "SNP"
   },
   {
     "id": "S14000066",
@@ -582,7 +630,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2026-06-18",
-    "is_byelection": true
+    "is_byelection": true,
+    "prev_year": "2024",
+    "prev_winner": "SNP",
+    "latest_year": "2026",
+    "latest_winner": "SNP"
   },
   {
     "id": "S14000067",
@@ -627,7 +679,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "SNP"
   },
   {
     "id": "E14001067",
@@ -672,7 +728,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001068",
@@ -717,7 +777,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "REF"
   },
   {
     "id": "E14001069",
@@ -762,7 +826,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001070",
@@ -807,7 +875,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001071",
@@ -852,7 +924,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000107",
@@ -897,7 +973,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001072",
@@ -942,7 +1022,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000083",
@@ -987,7 +1071,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001073",
@@ -1032,7 +1120,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001074",
@@ -1077,7 +1169,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2011-03-03",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001075",
@@ -1122,7 +1218,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001076",
@@ -1167,7 +1267,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001077",
@@ -1212,7 +1316,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001078",
@@ -1257,7 +1365,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001079",
@@ -1302,7 +1414,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001080",
@@ -1347,7 +1463,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "S14000068",
@@ -1392,7 +1512,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001081",
@@ -1437,7 +1561,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001082",
@@ -1482,7 +1610,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001083",
@@ -1527,7 +1659,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001084",
@@ -1572,7 +1708,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000001",
@@ -1617,7 +1757,11 @@
     },
     "current_party": "DUP",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "N05000002",
@@ -1662,7 +1806,11 @@
     },
     "current_party": "SF",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "N05000003",
@@ -1707,7 +1855,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "N05000004",
@@ -1752,7 +1904,11 @@
     },
     "current_party": "SF",
     "mp_since": "2011-06-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001085",
@@ -1797,7 +1953,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000108",
@@ -1842,7 +2002,11 @@
     },
     "current_party": "CON",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001086",
@@ -1887,7 +2051,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001087",
@@ -1932,7 +2100,11 @@
     },
     "current_party": "CON",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001088",
@@ -1977,7 +2149,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001089",
@@ -2022,7 +2198,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001090",
@@ -2067,7 +2247,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001091",
@@ -2112,7 +2296,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001092",
@@ -2157,7 +2345,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001093",
@@ -2202,7 +2394,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2022-03-03",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001094",
@@ -2247,7 +2443,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001095",
@@ -2292,7 +2492,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2004-07-15",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001096",
@@ -2337,7 +2541,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001097",
@@ -2382,7 +2590,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001098",
@@ -2427,7 +2639,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001099",
@@ -2472,7 +2688,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001100",
@@ -2517,7 +2737,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001101",
@@ -2562,7 +2786,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001102",
@@ -2607,7 +2835,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001103",
@@ -2652,7 +2884,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001104",
@@ -2697,7 +2933,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001105",
@@ -2742,7 +2982,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-05-02",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000084",
@@ -2787,7 +3031,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001106",
@@ -2832,7 +3080,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001107",
@@ -2877,7 +3129,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001108",
@@ -2922,7 +3178,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001109",
@@ -2967,7 +3227,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001110",
@@ -3012,7 +3276,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001111",
@@ -3057,7 +3325,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001112",
@@ -3102,7 +3374,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001113",
@@ -3147,7 +3423,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001114",
@@ -3192,7 +3472,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "REF"
   },
   {
     "id": "E14001115",
@@ -3237,7 +3521,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001116",
@@ -3282,7 +3570,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001117",
@@ -3327,7 +3619,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001118",
@@ -3372,7 +3668,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001119",
@@ -3417,7 +3717,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001120",
@@ -3462,7 +3766,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001121",
@@ -3507,7 +3815,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "W07000085",
@@ -3552,7 +3864,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001122",
@@ -3597,7 +3913,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001123",
@@ -3642,7 +3962,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001124",
@@ -3687,7 +4011,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001125",
@@ -3732,7 +4060,11 @@
     },
     "current_party": "CON",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "W07000086",
@@ -3777,7 +4109,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2016-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001126",
@@ -3822,7 +4158,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001127",
@@ -3867,7 +4207,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1992",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001128",
@@ -3912,7 +4256,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001129",
@@ -3957,7 +4305,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001130",
@@ -4002,7 +4354,11 @@
     },
     "current_party": "GRN",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "GRN"
   },
   {
     "id": "E14001131",
@@ -4047,7 +4403,11 @@
     },
     "current_party": "GRN",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "GRN"
   },
   {
     "id": "E14001132",
@@ -4092,7 +4452,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001133",
@@ -4137,7 +4501,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-02-15",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001134",
@@ -4182,7 +4550,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001135",
@@ -4227,7 +4599,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001136",
@@ -4272,7 +4648,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001137",
@@ -4317,7 +4697,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001138",
@@ -4362,7 +4746,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001139",
@@ -4407,7 +4795,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001140",
@@ -4452,7 +4844,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001141",
@@ -4497,7 +4893,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001142",
@@ -4542,7 +4942,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001143",
@@ -4587,7 +4991,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001144",
@@ -4632,7 +5040,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001145",
@@ -4677,7 +5089,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001146",
@@ -4722,7 +5138,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000087",
@@ -4767,7 +5187,11 @@
     },
     "current_party": "PC",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "PC"
   },
   {
     "id": "W07000088",
@@ -4812,7 +5236,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000069",
@@ -4857,7 +5285,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001147",
@@ -4902,7 +5334,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001148",
@@ -4947,7 +5383,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001149",
@@ -4992,7 +5432,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001150",
@@ -5037,7 +5481,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001151",
@@ -5082,7 +5530,11 @@
     },
     "current_party": "IND",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000089",
@@ -5127,7 +5579,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000090",
@@ -5172,7 +5628,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000091",
@@ -5217,7 +5677,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2012-11-15",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000092",
@@ -5262,7 +5726,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001152",
@@ -5307,7 +5775,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001153",
@@ -5352,7 +5824,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001154",
@@ -5397,7 +5873,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000109",
@@ -5442,7 +5922,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001155",
@@ -5487,7 +5971,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001156",
@@ -5532,7 +6020,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "W07000093",
@@ -5577,7 +6069,11 @@
     },
     "current_party": "PC",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "PC",
+    "latest_year": "2024",
+    "latest_winner": "PC"
   },
   {
     "id": "E14001157",
@@ -5622,7 +6118,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001158",
@@ -5667,7 +6167,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001159",
@@ -5712,7 +6216,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001160",
@@ -5757,7 +6265,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001161",
@@ -5802,7 +6314,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001162",
@@ -5847,7 +6363,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2021-06-17",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001163",
@@ -5892,7 +6412,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2022-12-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001164",
@@ -5937,7 +6461,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001165",
@@ -5982,7 +6510,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001166",
@@ -6027,7 +6559,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001167",
@@ -6072,7 +6608,11 @@
     },
     "current_party": "CON",
     "mp_since": "1992-04-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001168",
@@ -6117,7 +6657,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001169",
@@ -6162,7 +6706,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001170",
@@ -6207,7 +6755,11 @@
     },
     "current_party": "SPK",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001171",
@@ -6252,7 +6804,11 @@
     },
     "current_party": "CON",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001172",
@@ -6297,7 +6853,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001173",
@@ -6342,7 +6902,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001174",
@@ -6387,7 +6951,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2026-08-13",
-    "is_byelection": true
+    "is_byelection": true,
+    "prev_year": "2024",
+    "prev_winner": "REF",
+    "latest_year": "2026",
+    "latest_winner": "RFM"
   },
   {
     "id": "E14001175",
@@ -6432,7 +7000,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1970",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000094",
@@ -6477,7 +7049,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000095",
@@ -6522,7 +7098,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000070",
@@ -6567,7 +7147,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001176",
@@ -6612,7 +7196,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001177",
@@ -6657,7 +7245,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001178",
@@ -6702,7 +7294,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001179",
@@ -6747,7 +7343,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001180",
@@ -6792,7 +7392,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001181",
@@ -6837,7 +7441,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001182",
@@ -6882,7 +7490,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000071",
@@ -6927,7 +7539,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001183",
@@ -6972,7 +7588,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001184",
@@ -7017,7 +7637,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001185",
@@ -7062,7 +7686,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001186",
@@ -7107,7 +7735,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001187",
@@ -7152,7 +7784,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001188",
@@ -7197,7 +7833,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000072",
@@ -7242,7 +7882,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001189",
@@ -7287,7 +7931,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001190",
@@ -7332,7 +7980,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001191",
@@ -7377,7 +8029,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001192",
@@ -7422,7 +8078,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001193",
@@ -7467,7 +8127,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001194",
@@ -7512,7 +8176,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001195",
@@ -7557,7 +8225,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001196",
@@ -7602,7 +8274,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001197",
@@ -7647,7 +8323,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001198",
@@ -7692,7 +8372,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001199",
@@ -7737,7 +8421,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001200",
@@ -7782,7 +8470,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001201",
@@ -7827,7 +8519,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1979",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001202",
@@ -7872,7 +8568,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001203",
@@ -7917,7 +8617,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001204",
@@ -7962,7 +8666,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001205",
@@ -8007,7 +8715,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000073",
@@ -8052,7 +8764,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000074",
@@ -8097,7 +8813,11 @@
     },
     "current_party": "CON",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000075",
@@ -8142,7 +8862,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "SNP"
   },
   {
     "id": "S14000076",
@@ -8187,7 +8911,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001206",
@@ -8232,7 +8960,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000096",
@@ -8277,7 +9009,11 @@
     },
     "current_party": "PC",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "PC",
+    "latest_year": "2024",
+    "latest_winner": "PC"
   },
   {
     "id": "E14001207",
@@ -8322,7 +9058,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001208",
@@ -8367,7 +9107,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001209",
@@ -8412,7 +9156,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001210",
@@ -8457,7 +9205,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001211",
@@ -8502,7 +9254,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000005",
@@ -8547,7 +9303,11 @@
     },
     "current_party": "DUP",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001212",
@@ -8592,7 +9352,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1979",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001213",
@@ -8637,7 +9401,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1994-06-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001214",
@@ -8682,7 +9450,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000077",
@@ -8727,7 +9499,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000006",
@@ -8772,7 +9548,11 @@
     },
     "current_party": "DUP",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "S14000021",
@@ -8817,7 +9597,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001215",
@@ -8862,7 +9646,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001216",
@@ -8907,7 +9695,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001217",
@@ -8952,7 +9744,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001218",
@@ -8997,7 +9793,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001219",
@@ -9042,7 +9842,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001220",
@@ -9087,7 +9891,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "S14000078",
@@ -9132,7 +9940,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000079",
@@ -9177,7 +9989,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000080",
@@ -9222,7 +10038,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000081",
@@ -9267,7 +10087,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000082",
@@ -9312,7 +10136,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001221",
@@ -9357,7 +10185,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001222",
@@ -9402,7 +10234,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001223",
@@ -9447,7 +10283,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001224",
@@ -9492,7 +10332,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001225",
@@ -9537,7 +10381,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001226",
@@ -9582,7 +10430,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001227",
@@ -9627,7 +10479,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001228",
@@ -9672,7 +10528,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001229",
@@ -9717,7 +10577,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001230",
@@ -9762,7 +10626,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001231",
@@ -9807,7 +10675,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001232",
@@ -9852,7 +10724,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000083",
@@ -9897,7 +10773,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001233",
@@ -9942,7 +10822,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001234",
@@ -9987,7 +10871,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1979",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001235",
@@ -10032,7 +10920,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001236",
@@ -10077,7 +10969,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2011-12-15",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000007",
@@ -10122,7 +11018,11 @@
     },
     "current_party": "SF",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001237",
@@ -10167,7 +11067,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001238",
@@ -10212,7 +11116,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001239",
@@ -10257,7 +11165,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001240",
@@ -10302,7 +11214,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000008",
@@ -10347,7 +11263,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001241",
@@ -10392,7 +11312,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001242",
@@ -10437,7 +11361,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001243",
@@ -10482,7 +11410,11 @@
     },
     "current_party": "CON",
     "mp_since": "1983-06-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001244",
@@ -10527,7 +11459,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001245",
@@ -10572,7 +11508,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001246",
@@ -10617,7 +11557,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000084",
@@ -10662,7 +11606,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000085",
@@ -10707,7 +11655,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000086",
@@ -10752,7 +11704,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000087",
@@ -10797,7 +11753,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000088",
@@ -10842,7 +11802,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000089",
@@ -10887,7 +11851,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001247",
@@ -10932,7 +11900,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2023-07-20",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "S14000090",
@@ -10977,7 +11949,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001248",
@@ -11022,7 +11998,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001249",
@@ -11067,7 +12047,11 @@
     },
     "current_party": "CON",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001250",
@@ -11112,7 +12096,11 @@
     },
     "current_party": "CON",
     "mp_since": "2008-07-10",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000091",
@@ -11157,7 +12145,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001251",
@@ -11202,7 +12194,11 @@
     },
     "current_party": "GRN",
     "mp_since": "2026-02-26",
-    "is_byelection": true
+    "is_byelection": true,
+    "prev_year": "2024",
+    "prev_winner": "LAB",
+    "latest_year": "2026",
+    "latest_winner": "GRN"
   },
   {
     "id": "E14001252",
@@ -11247,7 +12243,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "W07000097",
@@ -11292,7 +12292,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001253",
@@ -11337,7 +12341,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001254",
@@ -11382,7 +12390,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001255",
@@ -11427,7 +12439,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001256",
@@ -11472,7 +12488,11 @@
     },
     "current_party": "REF",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "REF"
   },
   {
     "id": "E14001257",
@@ -11517,7 +12537,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001258",
@@ -11562,7 +12586,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001259",
@@ -11607,7 +12635,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1987-06-11",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001260",
@@ -11652,7 +12684,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001261",
@@ -11697,7 +12733,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001262",
@@ -11742,7 +12782,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001263",
@@ -11787,7 +12831,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "S14000092",
@@ -11832,7 +12880,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001264",
@@ -11877,7 +12929,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001265",
@@ -11922,7 +12978,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001266",
@@ -11967,7 +13027,11 @@
     },
     "current_party": "CON",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001267",
@@ -12012,7 +13076,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001268",
@@ -12057,7 +13125,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001269",
@@ -12102,7 +13174,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001270",
@@ -12147,7 +13223,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001271",
@@ -12192,7 +13272,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001272",
@@ -12237,7 +13321,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001273",
@@ -12282,7 +13370,11 @@
     },
     "current_party": "CON",
     "mp_since": "1992-04-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001274",
@@ -12327,7 +13419,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001275",
@@ -12372,7 +13468,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001276",
@@ -12417,7 +13517,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001277",
@@ -12462,7 +13566,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001278",
@@ -12507,7 +13615,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001279",
@@ -12552,7 +13664,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001280",
@@ -12597,7 +13713,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001281",
@@ -12642,7 +13762,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001282",
@@ -12687,7 +13811,11 @@
     },
     "current_party": "CON",
     "mp_since": "1983-06-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001283",
@@ -12732,7 +13860,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001284",
@@ -12777,7 +13909,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001285",
@@ -12822,7 +13958,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001286",
@@ -12867,7 +14007,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001287",
@@ -12912,7 +14056,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001288",
@@ -12957,7 +14105,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001289",
@@ -13002,7 +14154,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2023-10-19",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001290",
@@ -13047,7 +14203,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2026-10-08",
-    "is_byelection": true
+    "is_byelection": true,
+    "prev_year": "2024",
+    "prev_winner": "LAB",
+    "latest_year": "2026",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001291",
@@ -13092,7 +14252,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2022-06-23",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001292",
@@ -13137,7 +14301,11 @@
     },
     "current_party": "CON",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001293",
@@ -13182,7 +14350,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001294",
@@ -13227,7 +14399,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001295",
@@ -13272,7 +14448,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001296",
@@ -13317,7 +14497,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001297",
@@ -13362,7 +14546,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001298",
@@ -13407,7 +14595,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001299",
@@ -13452,7 +14644,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001300",
@@ -13497,7 +14693,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001301",
@@ -13542,7 +14742,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000093",
@@ -13587,7 +14791,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000094",
@@ -13632,7 +14840,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001302",
@@ -13677,7 +14889,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001303",
@@ -13722,7 +14938,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001304",
@@ -13767,7 +14987,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001305",
@@ -13812,7 +15036,11 @@
     },
     "current_party": "OTH",
     "mp_since": "1983-06-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001306",
@@ -13857,7 +15085,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001307",
@@ -13902,7 +15134,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001308",
@@ -13947,7 +15183,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001309",
@@ -13992,7 +15232,11 @@
     },
     "current_party": "CON",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001310",
@@ -14037,7 +15281,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001311",
@@ -14082,7 +15330,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000110",
@@ -14127,7 +15379,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001312",
@@ -14172,7 +15428,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001313",
@@ -14217,7 +15477,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001314",
@@ -14262,7 +15526,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001315",
@@ -14307,7 +15575,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001316",
@@ -14352,7 +15624,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001317",
@@ -14397,7 +15673,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000009",
@@ -14442,7 +15722,11 @@
     },
     "current_party": "APNI",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001318",
@@ -14487,7 +15771,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001319",
@@ -14532,7 +15820,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001320",
@@ -14577,7 +15869,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001321",
@@ -14622,7 +15918,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001322",
@@ -14667,7 +15967,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001323",
@@ -14712,7 +16016,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1999-06-10",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001324",
@@ -14757,7 +16065,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001325",
@@ -14802,7 +16114,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001326",
@@ -14847,7 +16163,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001327",
@@ -14892,7 +16212,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001328",
@@ -14937,7 +16261,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001329",
@@ -14982,7 +16310,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001330",
@@ -15027,7 +16359,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001331",
@@ -15072,7 +16408,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2018-06-14",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001332",
@@ -15117,7 +16457,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001333",
@@ -15162,7 +16506,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001334",
@@ -15207,7 +16555,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001335",
@@ -15252,7 +16604,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001336",
@@ -15297,7 +16653,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001337",
@@ -15342,7 +16702,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001338",
@@ -15387,7 +16751,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001339",
@@ -15432,7 +16800,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001340",
@@ -15477,7 +16849,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001341",
@@ -15522,7 +16898,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000095",
@@ -15567,7 +16947,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000098",
@@ -15612,7 +16996,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000096",
@@ -15657,7 +17045,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001342",
@@ -15702,7 +17094,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001343",
@@ -15747,7 +17143,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001344",
@@ -15792,7 +17192,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1979",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001345",
@@ -15837,7 +17241,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001346",
@@ -15882,7 +17290,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001347",
@@ -15927,7 +17339,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001348",
@@ -15972,7 +17388,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001349",
@@ -16017,7 +17437,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001350",
@@ -16062,7 +17486,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2026-06-18",
-    "is_byelection": true
+    "is_byelection": true,
+    "prev_year": "2024",
+    "prev_winner": "LAB",
+    "latest_year": "2026",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001351",
@@ -16107,7 +17535,11 @@
     },
     "current_party": "CON",
     "mp_since": "1992-04-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001352",
@@ -16152,7 +17584,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2012-11-15",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001353",
@@ -16197,7 +17633,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001354",
@@ -16242,7 +17682,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001355",
@@ -16287,7 +17731,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001356",
@@ -16332,7 +17780,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001357",
@@ -16377,7 +17829,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001358",
@@ -16422,7 +17878,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "W07000099",
@@ -16467,7 +17927,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000100",
@@ -16512,7 +17976,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001359",
@@ -16557,7 +18025,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001360",
@@ -16602,7 +18074,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1970",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001361",
@@ -16647,7 +18123,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001362",
@@ -16692,7 +18172,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001363",
@@ -16737,7 +18221,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "S14000097",
@@ -16782,7 +18270,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001364",
@@ -16827,7 +18319,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001365",
@@ -16872,7 +18368,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001366",
@@ -16917,7 +18417,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "N05000010",
@@ -16962,7 +18466,11 @@
     },
     "current_party": "SF",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001367",
@@ -17007,7 +18515,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2012-11-29",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001368",
@@ -17052,7 +18564,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000045",
@@ -17097,7 +18613,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001369",
@@ -17142,7 +18662,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001370",
@@ -17187,7 +18711,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001371",
@@ -17232,7 +18760,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000101",
@@ -17277,7 +18809,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000102",
@@ -17322,7 +18858,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000098",
@@ -17367,7 +18907,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "SNP"
   },
   {
     "id": "E14001372",
@@ -17412,7 +18956,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000099",
@@ -17457,7 +19005,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000027",
@@ -17502,7 +19054,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000103",
@@ -17547,7 +19103,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001373",
@@ -17592,7 +19152,11 @@
     },
     "current_party": "CON",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001374",
@@ -17637,7 +19201,11 @@
     },
     "current_party": "CON",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001375",
@@ -17682,7 +19250,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2014-06-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001376",
@@ -17727,7 +19299,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001377",
@@ -17772,7 +19348,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001378",
@@ -17817,7 +19397,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001379",
@@ -17862,7 +19446,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001380",
@@ -17907,7 +19495,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000104",
@@ -17952,7 +19544,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000105",
@@ -17997,7 +19593,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-04-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000011",
@@ -18042,7 +19642,11 @@
     },
     "current_party": "SF",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001381",
@@ -18087,7 +19691,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001382",
@@ -18132,7 +19740,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001383",
@@ -18177,7 +19789,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1996-02-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000012",
@@ -18222,7 +19838,11 @@
     },
     "current_party": "TUV",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "S14000048",
@@ -18267,7 +19887,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001384",
@@ -18312,7 +19936,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001385",
@@ -18357,7 +19985,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001386",
@@ -18402,7 +20034,11 @@
     },
     "current_party": "CON",
     "mp_since": "1992-04-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001387",
@@ -18447,7 +20083,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001388",
@@ -18492,7 +20132,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "N05000013",
@@ -18537,7 +20181,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001389",
@@ -18582,7 +20230,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001390",
@@ -18627,7 +20279,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001391",
@@ -18672,7 +20328,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000100",
@@ -18717,7 +20377,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001392",
@@ -18762,7 +20426,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001393",
@@ -18807,7 +20475,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001394",
@@ -18852,7 +20524,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001395",
@@ -18897,7 +20573,11 @@
     },
     "current_party": "GRN",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "GRN"
   },
   {
     "id": "E14001396",
@@ -18942,7 +20622,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001397",
@@ -18987,7 +20671,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001398",
@@ -19032,7 +20720,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2021-12-16",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001399",
@@ -19077,7 +20769,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001400",
@@ -19122,7 +20818,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001401",
@@ -19167,7 +20867,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001402",
@@ -19212,7 +20916,11 @@
     },
     "current_party": "CON",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001403",
@@ -19257,7 +20965,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001404",
@@ -19302,7 +21014,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001405",
@@ -19347,7 +21063,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001406",
@@ -19392,7 +21112,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001407",
@@ -19437,7 +21161,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001408",
@@ -19482,7 +21210,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001409",
@@ -19527,7 +21259,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001410",
@@ -19572,7 +21308,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001411",
@@ -19617,7 +21357,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001412",
@@ -19662,7 +21406,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001413",
@@ -19707,7 +21455,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001414",
@@ -19752,7 +21504,11 @@
     },
     "current_party": "CON",
     "mp_since": "2021-12-02",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001415",
@@ -19797,7 +21553,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2011-01-13",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001416",
@@ -19842,7 +21602,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-12-03",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000051",
@@ -19887,7 +21651,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001417",
@@ -19932,7 +21700,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001418",
@@ -19977,7 +21749,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001419",
@@ -20022,7 +21798,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001420",
@@ -20067,7 +21847,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "S14000101",
@@ -20112,7 +21896,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000102",
@@ -20157,7 +21945,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001421",
@@ -20202,7 +21994,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001422",
@@ -20247,7 +22043,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001423",
@@ -20292,7 +22092,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001424",
@@ -20337,7 +22141,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000103",
@@ -20382,7 +22190,11 @@
     },
     "current_party": "SNP",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "SNP"
   },
   {
     "id": "E14001425",
@@ -20427,7 +22239,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001426",
@@ -20472,7 +22288,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001427",
@@ -20517,7 +22337,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001428",
@@ -20562,7 +22386,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000106",
@@ -20607,7 +22435,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001429",
@@ -20652,7 +22484,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001430",
@@ -20697,7 +22533,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001431",
@@ -20742,7 +22582,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001432",
@@ -20787,7 +22631,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001433",
@@ -20832,7 +22680,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2000-11-23",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001434",
@@ -20877,7 +22729,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001435",
@@ -20922,7 +22778,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1979",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001436",
@@ -20967,7 +22827,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001437",
@@ -21012,7 +22876,11 @@
     },
     "current_party": "CON",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001438",
@@ -21057,7 +22925,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001439",
@@ -21102,7 +22974,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001440",
@@ -21147,7 +23023,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001441",
@@ -21192,7 +23072,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001442",
@@ -21237,7 +23121,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "W07000107",
@@ -21282,7 +23170,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001443",
@@ -21327,7 +23219,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001444",
@@ -21372,7 +23268,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001445",
@@ -21417,7 +23317,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001446",
@@ -21462,7 +23366,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001447",
@@ -21507,7 +23415,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001448",
@@ -21552,7 +23464,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001449",
@@ -21597,7 +23513,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001450",
@@ -21642,7 +23562,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001451",
@@ -21687,7 +23611,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001452",
@@ -21732,7 +23660,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2012-11-29",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001453",
@@ -21777,7 +23709,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001454",
@@ -21822,7 +23758,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001455",
@@ -21867,7 +23807,11 @@
     },
     "current_party": "RFM",
     "mp_since": "2025-05-01",
-    "is_byelection": true
+    "is_byelection": true,
+    "prev_year": "2024",
+    "prev_winner": "LAB",
+    "latest_year": "2025",
+    "latest_winner": "RFM"
   },
   {
     "id": "E14001456",
@@ -21912,7 +23856,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001457",
@@ -21957,7 +23905,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000104",
@@ -22002,7 +23954,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2023-10-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001458",
@@ -22047,7 +24003,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001459",
@@ -22092,7 +24052,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001460",
@@ -22137,7 +24101,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001461",
@@ -22182,7 +24150,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001462",
@@ -22227,7 +24199,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001463",
@@ -22272,7 +24248,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001464",
@@ -22317,7 +24297,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2023-07-20",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001465",
@@ -22362,7 +24346,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001466",
@@ -22407,7 +24395,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2016-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001467",
@@ -22452,7 +24444,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001468",
@@ -22497,7 +24493,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001469",
@@ -22542,7 +24542,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001470",
@@ -22587,7 +24591,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1992-04-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001471",
@@ -22632,7 +24640,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001472",
@@ -22677,7 +24689,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001473",
@@ -22722,7 +24738,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001474",
@@ -22767,7 +24787,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001475",
@@ -22812,7 +24836,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001476",
@@ -22857,7 +24885,11 @@
     },
     "current_party": "CON",
     "mp_since": "2016-12-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001477",
@@ -22902,7 +24934,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001478",
@@ -22947,7 +24983,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1970",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001479",
@@ -22992,7 +25032,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "N05000014",
@@ -23037,7 +25081,11 @@
     },
     "current_party": "UUP",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001480",
@@ -23082,7 +25130,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "REF"
   },
   {
     "id": "E14001481",
@@ -23127,7 +25179,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001482",
@@ -23172,7 +25228,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001483",
@@ -23217,7 +25277,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001484",
@@ -23262,7 +25326,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001485",
@@ -23307,7 +25375,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000015",
@@ -23352,7 +25424,11 @@
     },
     "current_party": "SF",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001486",
@@ -23397,7 +25473,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001487",
@@ -23442,7 +25522,11 @@
     },
     "current_party": "CON",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001488",
@@ -23487,7 +25571,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001489",
@@ -23532,7 +25620,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001490",
@@ -23577,7 +25669,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001491",
@@ -23622,7 +25718,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001492",
@@ -23667,7 +25767,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2013-05-02",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001493",
@@ -23712,7 +25816,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001494",
@@ -23757,7 +25865,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001495",
@@ -23802,7 +25914,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001496",
@@ -23847,7 +25963,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001497",
@@ -23892,7 +26012,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001498",
@@ -23937,7 +26061,11 @@
     },
     "current_party": "CON",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001499",
@@ -23982,7 +26110,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001500",
@@ -24027,7 +26159,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001501",
@@ -24072,7 +26208,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001502",
@@ -24117,7 +26257,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001503",
@@ -24162,7 +26306,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001504",
@@ -24207,7 +26355,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001505",
@@ -24252,7 +26404,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001506",
@@ -24297,7 +26453,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2021-07-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001507",
@@ -24342,7 +26502,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001508",
@@ -24387,7 +26551,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001509",
@@ -24432,7 +26600,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001510",
@@ -24477,7 +26649,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001511",
@@ -24522,7 +26698,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001512",
@@ -24567,7 +26747,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001513",
@@ -24612,7 +26796,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001514",
@@ -24657,7 +26845,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001515",
@@ -24702,7 +26894,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001516",
@@ -24747,7 +26943,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000105",
@@ -24792,7 +26992,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001517",
@@ -24837,7 +27041,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001518",
@@ -24882,7 +27090,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001519",
@@ -24927,7 +27139,11 @@
     },
     "current_party": "CON",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001520",
@@ -24972,7 +27188,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001521",
@@ -25017,7 +27237,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001522",
@@ -25062,7 +27286,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001523",
@@ -25107,7 +27335,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001524",
@@ -25152,7 +27384,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000016",
@@ -25197,7 +27433,11 @@
     },
     "current_party": "DUP",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001525",
@@ -25242,7 +27482,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001526",
@@ -25287,7 +27531,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001527",
@@ -25332,7 +27580,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2012-11-29",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001528",
@@ -25377,7 +27629,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2022-12-15",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001529",
@@ -25422,7 +27678,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001530",
@@ -25467,7 +27727,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001531",
@@ -25512,7 +27776,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001532",
@@ -25557,7 +27825,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001533",
@@ -25602,7 +27874,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001534",
@@ -25647,7 +27923,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001535",
@@ -25692,7 +27972,11 @@
     },
     "current_party": "CON",
     "mp_since": "2001-06-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "W07000108",
@@ -25737,7 +28021,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001536",
@@ -25782,7 +28070,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001537",
@@ -25827,7 +28119,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001538",
@@ -25872,7 +28168,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2023-10-19",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001539",
@@ -25917,7 +28217,11 @@
     },
     "current_party": "CON",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001540",
@@ -25962,7 +28266,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001541",
@@ -26007,7 +28315,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001542",
@@ -26052,7 +28364,11 @@
     },
     "current_party": "IND",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001543",
@@ -26097,7 +28413,11 @@
     },
     "current_party": "CON",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001544",
@@ -26142,7 +28462,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001545",
@@ -26187,7 +28511,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001546",
@@ -26232,7 +28560,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001547",
@@ -26277,7 +28609,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "1970",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001548",
@@ -26322,7 +28658,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001549",
@@ -26367,7 +28707,11 @@
     },
     "current_party": "CON",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001550",
@@ -26412,7 +28756,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2016-06-16",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001551",
@@ -26457,7 +28805,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "W07000109",
@@ -26502,7 +28854,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001552",
@@ -26547,7 +28903,11 @@
     },
     "current_party": "CON",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001553",
@@ -26592,7 +28952,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2000-06-22",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001554",
@@ -26637,7 +29001,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001555",
@@ -26682,7 +29050,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001556",
@@ -26727,7 +29099,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001557",
@@ -26772,7 +29148,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "N05000017",
@@ -26817,7 +29197,11 @@
     },
     "current_party": "IND",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001558",
@@ -26862,7 +29246,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000110",
@@ -26907,7 +29295,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001559",
@@ -26952,7 +29344,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001560",
@@ -26997,7 +29393,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2022-06-23",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001561",
@@ -27042,7 +29442,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1992-04-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001562",
@@ -27087,7 +29491,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001563",
@@ -27132,7 +29540,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001564",
@@ -27177,7 +29589,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2019-12-12",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001565",
@@ -27222,7 +29638,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001566",
@@ -27267,7 +29687,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001567",
@@ -27312,7 +29736,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001568",
@@ -27357,7 +29785,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001569",
@@ -27402,7 +29834,11 @@
     },
     "current_party": "GRN",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "GRN"
   },
   {
     "id": "E14001570",
@@ -27447,7 +29883,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001571",
@@ -27492,7 +29932,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-02-15",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001572",
@@ -27537,7 +29981,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001573",
@@ -27582,7 +30030,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "S14000111",
@@ -27627,7 +30079,11 @@
     },
     "current_party": "CON",
     "mp_since": "2017-06-08",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001574",
@@ -27672,7 +30128,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001575",
@@ -27717,7 +30177,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "S14000106",
@@ -27762,7 +30226,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "SNP",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001576",
@@ -27807,7 +30275,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001577",
@@ -27852,7 +30324,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2023-02-09",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001578",
@@ -27897,7 +30373,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "N05000018",
@@ -27942,7 +30422,11 @@
     },
     "current_party": "SF",
     "mp_since": "2018-05-03",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "OTH",
+    "latest_year": "2024",
+    "latest_winner": "OTH"
   },
   {
     "id": "E14001579",
@@ -27987,7 +30471,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001580",
@@ -28032,7 +30520,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LD",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001581",
@@ -28077,7 +30569,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001582",
@@ -28122,7 +30618,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": null,
+    "prev_winner": null,
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001583",
@@ -28167,7 +30667,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001584",
@@ -28212,7 +30716,11 @@
     },
     "current_party": "LAB",
     "mp_since": "1997-05-01",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001585",
@@ -28257,7 +30765,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001586",
@@ -28302,7 +30814,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001587",
@@ -28347,7 +30863,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001588",
@@ -28392,7 +30912,11 @@
     },
     "current_party": "CON",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001589",
@@ -28437,7 +30961,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001590",
@@ -28482,7 +31010,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001591",
@@ -28527,7 +31059,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001592",
@@ -28572,7 +31108,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001593",
@@ -28617,7 +31157,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "E14001594",
@@ -28662,7 +31206,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001595",
@@ -28707,7 +31255,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2005-05-05",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001596",
@@ -28752,7 +31304,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001597",
@@ -28797,7 +31353,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001598",
@@ -28842,7 +31402,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001599",
@@ -28887,7 +31451,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "W07000111",
@@ -28932,7 +31500,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001600",
@@ -28977,7 +31549,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001601",
@@ -29022,7 +31598,11 @@
     },
     "current_party": "CON",
     "mp_since": "2010-05-06",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "CON"
   },
   {
     "id": "E14001602",
@@ -29067,7 +31647,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2014-02-13",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001603",
@@ -29112,7 +31696,11 @@
     },
     "current_party": "LDM",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LD"
   },
   {
     "id": "W07000112",
@@ -29157,7 +31745,11 @@
     },
     "current_party": "PC",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "PC"
   },
   {
     "id": "E14001604",
@@ -29202,7 +31794,11 @@
     },
     "current_party": "LAB",
     "mp_since": "2015-05-07",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "LAB",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   },
   {
     "id": "E14001605",
@@ -29247,6 +31843,10 @@
     },
     "current_party": "LAB",
     "mp_since": "2024-07-04",
-    "is_byelection": false
+    "is_byelection": false,
+    "prev_year": "2019",
+    "prev_winner": "CON",
+    "latest_year": "2024",
+    "latest_winner": "LAB"
   }
 ]
