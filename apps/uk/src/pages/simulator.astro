@@ -1,4 +1,6 @@
 ---
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import Layout from "@pollingdata/ui/Layout.astro";
 import "@pollingdata/ui/styles/simulator.css";
 import { ukSiteConfig as site } from "../site.config";
@@ -20,7 +22,7 @@ const initialNationalJson = JSON.stringify(national).replace(/</g, "\\u003c");
   ogImageAlt="PollingData.uk UK Election Seat Simulator projection card"
   showPollsters={false}
 >
-  <main class="container">
+  <main id="main-content" class="container">
     <!-- Top Scope & Preset Selector -->
     <article class="accent-top-card">
       <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
@@ -183,7 +185,7 @@ const initialNationalJson = JSON.stringify(national).replace(/</g, "\\u003c");
           <header style="margin-bottom:0.45rem;">
             <strong id="simTableHeading" style="font-size:0.9rem;">Simulated Seat Totals &amp; Gains/Losses vs. 2024</strong>
           </header>
-          <div class="overflow-auto">
+          <div class="overflow-auto table-scroll">
             <table class="striped" style="margin-bottom:0;">
               <thead id="simTableHead">
                 <tr><th>Party</th><th>Vote Share</th><th>2024 Seats</th><th>Simulated Seats</th><th>Net Change</th></tr>
@@ -211,6 +213,14 @@ const initialNationalJson = JSON.stringify(national).replace(/</g, "\\u003c");
         </article>
       </div>
     </div>
+
+    <article style="margin-top:1.25rem;">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.5rem;">
+        <ProvenanceBadge status="Estimated" modelVersion="v1.2" />
+        <small class="muted">PollingData.uk open-data release (CC BY 4.0)</small>
+      </div>
+      <CiteBox site={site} title="UK General Election Seat Simulator" />
+    </article>
   </main>
 
   <script is:inline define:vars={{ initialNationalJson }}>

@@ -1,4 +1,6 @@
 ---
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import Layout from "@pollingdata/ui/Layout.astro";
 import { ukSiteConfig as site } from "../site.config";
 import { loadVoterBreakdown } from "../lib/data";
@@ -28,7 +30,7 @@ const vbJson = JSON.stringify(vb).replace(/</g, "\\u003c");
   ogImageAlt="PollingData.uk UK Voter Breakdown summary card"
   needsChartJs={true}
 >
-  <main class="container">
+  <main id="main-content" class="container">
     <!-- Prominent Demographic Filter Bar -->
     <article class="accent-top-card">
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; align-items: end;">
@@ -88,7 +90,7 @@ const vbJson = JSON.stringify(vb).replace(/</g, "\\u003c");
           <small class="muted">Comparing how the 6 most active BPC pollsters read this voter cohort</small>
         </div>
       </header>
-      <div class="overflow-auto">
+      <div class="overflow-auto table-scroll">
         <table class="striped">
           <thead>
             <tr>
@@ -120,6 +122,14 @@ const vbJson = JSON.stringify(vb).replace(/</g, "\\u003c");
           </tbody>
         </table>
       </div>
+    </article>
+
+    <article style="margin-top:1.25rem;">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.5rem;">
+        <ProvenanceBadge status="Historical" modelVersion="v1.2" />
+        <small class="muted">PollingData.uk open-data release (CC BY 4.0)</small>
+      </div>
+      <CiteBox site={site} title="UK Demographic Voter Breakdown" />
     </article>
   </main>
 

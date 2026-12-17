@@ -1,4 +1,6 @@
 ---
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import Layout from "@pollingdata/ui/Layout.astro";
 import ModelSelect from "@pollingdata/ui/ModelSelect.astro";
 import { buildDatasetJsonLd } from "@pollingdata/schema";
@@ -50,7 +52,7 @@ const closest30 = [...enrichedPreview].sort((a, b) => a.lead - b.lead).slice(0, 
     <ModelSelect site={site} selectId="mapModelSelect" label="Projection Model" />
   </div>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <!-- Multi-Filter Control Panel -->
     <article class="accent-top-card">
       <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:0.85rem;">
@@ -183,7 +185,7 @@ const closest30 = [...enrichedPreview].sort((a, b) => a.lead - b.lead).slice(0, 
             <small id="inspMeta" class="muted">Hover or click a hexagon or boundary to inspect local projections, Brexit vote, and model ranges.</small>
           </header>
           <p id="inspCommentary" style="font-size:0.9rem; line-height:1.55; margin-bottom:0.75rem;"></p>
-          <div id="inspTableWrap" class="overflow-auto"></div>
+          <div id="inspTableWrap" class="overflow-auto table-scroll"></div>
           <footer style="margin-top:0.75rem; padding-top:0.6rem; border-top:1px solid var(--pico-muted-border-color); display:grid; grid-template-columns:1fr 1fr; gap:0.5rem;">
             <a id="inspProfileLink" href="/" role="button" class="outline" style="width:100%; text-align:center; font-size:0.82rem; padding:0.45rem 0.4rem;">
               View Full Data &rarr;
@@ -204,7 +206,7 @@ const closest30 = [...enrichedPreview].sort((a, b) => a.lead - b.lead).slice(0, 
           <small id="matchingTableSub" class="muted">Showing top 30 closest seats out of 650 matching constituencies</small>
         </div>
       </header>
-      <div class="overflow-auto">
+      <div class="overflow-auto table-scroll">
         <table class="striped">
           <thead>
             <tr>
@@ -235,6 +237,14 @@ const closest30 = [...enrichedPreview].sort((a, b) => a.lead - b.lead).slice(0, 
           </tbody>
         </table>
       </div>
+    </article>
+
+    <article style="margin-top:1.25rem;">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.5rem;">
+        <ProvenanceBadge status="Estimated" modelVersion="v1.2" />
+        <small class="muted">PollingData.uk open-data release (CC BY 4.0)</small>
+      </div>
+      <CiteBox site={site} title="UK Constituency Map & Projections" />
     </article>
   </main>
 

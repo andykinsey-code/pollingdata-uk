@@ -1,4 +1,6 @@
 ---
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import Layout from "@pollingdata/ui/Layout.astro";
 import { ukSiteConfig as site } from "../site.config";
 import { loadArchive } from "../lib/data";
@@ -25,7 +27,7 @@ const archiveJson = JSON.stringify(archive.polls).replace(/</g, "\\u003c");
     </div>
   </div>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <article class="briefing-card">
       <div class="briefing-meta">
         <span class="briefing-badge">Source Transparency &amp; Weighting Log</span>
@@ -46,7 +48,7 @@ const archiveJson = JSON.stringify(archive.polls).replace(/</g, "\\u003c");
           <input id="activeOnly" type="checkbox" /> Active 30-poll rolling window only
         </label>
       </header>
-      <div class="overflow-auto">
+      <div class="overflow-auto table-scroll">
         <table class="striped">
           <thead>
             <tr>
@@ -86,6 +88,14 @@ const archiveJson = JSON.stringify(archive.polls).replace(/</g, "\\u003c");
           </tbody>
         </table>
       </div>
+    </article>
+
+    <article style="margin-top:1.25rem;">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.5rem;">
+        <ProvenanceBadge status="Verified" modelVersion="v1.2" />
+        <small class="muted">PollingData.uk open-data release (CC BY 4.0)</small>
+      </div>
+      <CiteBox site={site} title="UK Voting Intention Poll Archive" />
     </article>
   </main>
 
