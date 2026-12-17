@@ -178,14 +178,33 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
             <div style="display:flex; gap:1rem; align-items:center;">
               <img
                 id="mpPortrait"
-                src={mp?.portrait_url || "/favicon.svg"}
+                src={mp?.portrait_url || mp?.remote_portrait_url || "/favicon.svg"}
+                onerror={mp?.remote_portrait_url ? `this.onerror=null;this.src='${mp.remote_portrait_url}';` : undefined}
                 alt={mp?.mp_name ? `Official portrait of ${mp.mp_name}, MP for ${seat.name}` : `Official MP portrait for ${seat.name}`}
                 style="width:92px; height:122px; object-fit:cover; border-radius:0.45rem; border:1px solid var(--pico-muted-border-color); background:var(--pd-border); flex-shrink:0;"
               />
               <div>
                 <h4 id="mpName" style="margin:0 0 0.25rem 0;">{mp?.mp_name || `${partyNameMap[seat.winner_2024] || seat.winner_2024} Held`}</h4>
                 <div id="mpPartyBadge" style="margin-bottom:0.35rem;">
-                  <PartyBadge site={site} code={seat.winner_2024} />{" "}
+                  <PartyBadge site={site} code={(() => {
+                    const p = (mp?.mp_party || "").toLowerCase();
+                    if (p.includes("labour")) return "LAB";
+                    if (p.includes("conservative")) return "CON";
+                    if (p.includes("liberal democrat")) return "LDM";
+                    if (p.includes("green")) return "GRN";
+                    if (p.includes("reform")) return "RFM";
+                    if (p.includes("scottish national")) return "SNP";
+                    if (p.includes("plaid")) return "PC";
+                    if (p.includes("sinn")) return "SF";
+                    if (p.includes("democratic unionist")) return "DUP";
+                    if (p.includes("alliance")) return "APNI";
+                    if (p.includes("sdlp")) return "SDLP";
+                    if (p.includes("ulster unionist")) return "UUP";
+                    if (p.includes("traditional unionist")) return "TUV";
+                    if (p.includes("independent")) return "IND";
+                    if (p.includes("speaker")) return "SPK";
+                    return seat.winner_2024;
+                  })()} />{" "}
                   {mp?.mp_party && <span style="font-size:0.82rem; font-weight:600;">{mp.mp_party}</span>}
                 </div>
                 {mp?.official_roles && mp.official_roles.length > 0 && (
