@@ -1,7 +1,7 @@
 [
   {
     "pollster": "YouGov",
-    "raw_date": "13\u201314 Dec",
+    "raw_date": "13–14 Dec",
     "sample_size": 2262,
     "LAB": 27.0,
     "CON": 21.0,
@@ -14,7 +14,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "9\u201311 Dec",
+    "raw_date": "9–11 Dec",
     "sample_size": 1552,
     "LAB": 29.0,
     "CON": 20.0,
@@ -27,7 +27,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "9\u201310 Dec",
+    "raw_date": "9–10 Dec",
     "sample_size": 2813,
     "LAB": 26.0,
     "CON": 21.0,
@@ -40,7 +40,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "8\u201310 Dec",
+    "raw_date": "8–10 Dec",
     "sample_size": 1998,
     "LAB": 30.0,
     "CON": 20.0,
@@ -53,7 +53,7 @@
   },
   {
     "pollster": "Ipsos",
-    "raw_date": "3\u201310 Dec",
+    "raw_date": "3–10 Dec",
     "sample_size": 1460,
     "LAB": 31.0,
     "CON": 21.0,
@@ -66,7 +66,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "6\u20137 Dec",
+    "raw_date": "6–7 Dec",
     "sample_size": 2221,
     "LAB": 26.0,
     "CON": 22.0,
@@ -79,7 +79,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "3\u20137 Dec",
+    "raw_date": "3–7 Dec",
     "sample_size": 5039,
     "LAB": 30.0,
     "CON": 26.0,
@@ -92,7 +92,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "4\u20136 Dec",
+    "raw_date": "4–6 Dec",
     "sample_size": 1588,
     "LAB": 29.0,
     "CON": 23.0,
@@ -105,7 +105,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "2\u20133 Dec",
+    "raw_date": "2–3 Dec",
     "sample_size": 2550,
     "LAB": 24.0,
     "CON": 23.0,
@@ -118,7 +118,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "27 Nov \u2013 1 Dec",
+    "raw_date": "27 Nov – 1 Dec",
     "sample_size": 2108,
     "LAB": 31.0,
     "CON": 23.0,
@@ -131,7 +131,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "29\u201330 Nov",
+    "raw_date": "29–30 Nov",
     "sample_size": 2255,
     "LAB": 25.0,
     "CON": 23.0,
@@ -144,7 +144,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "27\u201330 Nov",
+    "raw_date": "27–30 Nov",
     "sample_size": 2076,
     "LAB": 33.0,
     "CON": 22.0,
@@ -157,7 +157,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "26\u201327 Nov",
+    "raw_date": "26–27 Nov",
     "sample_size": 2009,
     "LAB": 28.0,
     "CON": 22.0,
@@ -170,7 +170,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "25\u201326 Nov",
+    "raw_date": "25–26 Nov",
     "sample_size": 2874,
     "LAB": 26.0,
     "CON": 21.0,
@@ -183,7 +183,7 @@
   },
   {
     "pollster": "BMG Research",
-    "raw_date": "24\u201326 Nov",
+    "raw_date": "24–26 Nov",
     "sample_size": 1504,
     "LAB": 32.0,
     "CON": 22.0,
@@ -196,7 +196,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "22\u201323 Nov",
+    "raw_date": "22–23 Nov",
     "sample_size": 2246,
     "LAB": 25.0,
     "CON": 22.0,
@@ -209,7 +209,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "20\u201323 Nov",
+    "raw_date": "20–23 Nov",
     "sample_size": 2533,
     "LAB": 28.0,
     "CON": 25.0,
@@ -222,7 +222,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "20\u201323 Nov",
+    "raw_date": "20–23 Nov",
     "sample_size": 1933,
     "LAB": 32.0,
     "CON": 22.0,
@@ -235,7 +235,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "18\u201321 Nov",
+    "raw_date": "18–21 Nov",
     "sample_size": 1663,
     "LAB": 29.0,
     "CON": 23.0,
@@ -248,7 +248,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "18\u201320 Nov",
+    "raw_date": "18–20 Nov",
     "sample_size": 2050,
     "LAB": 30.0,
     "CON": 21.0,
@@ -261,7 +261,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "18\u201319 Nov",
+    "raw_date": "18–19 Nov",
     "sample_size": 2941,
     "LAB": 27.0,
     "CON": 21.0,
@@ -274,7 +274,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "15\u201316 Nov",
+    "raw_date": "15–16 Nov",
     "sample_size": 2252,
     "LAB": 27.0,
     "CON": 23.0,
@@ -287,7 +287,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "13\u201316 Nov",
+    "raw_date": "13–16 Nov",
     "sample_size": 2026,
     "LAB": 31.0,
     "CON": 23.0,
@@ -300,7 +300,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "13\u201315 Nov",
+    "raw_date": "13–15 Nov",
     "sample_size": 2134,
     "LAB": 29.0,
     "CON": 25.0,
@@ -313,7 +313,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "11\u201312 Nov",
+    "raw_date": "11–12 Nov",
     "sample_size": 2641,
     "LAB": 27.0,
     "CON": 21.0,
@@ -326,7 +326,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "11\u201312 Nov",
+    "raw_date": "11–12 Nov",
     "sample_size": 2005,
     "LAB": 29.0,
     "CON": 21.0,
@@ -339,7 +339,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "6\u20139 Nov",
+    "raw_date": "6–9 Nov",
     "sample_size": 2023,
     "LAB": 31.0,
     "CON": 20.0,
@@ -352,7 +352,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "4\u20136 Nov",
+    "raw_date": "4–6 Nov",
     "sample_size": 2050,
     "LAB": 28.0,
     "CON": 20.0,
@@ -378,7 +378,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "1\u20132 Nov",
+    "raw_date": "1–2 Nov",
     "sample_size": 2355,
     "LAB": 26.0,
     "CON": 24.0,
@@ -391,7 +391,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "30 Oct \u2013 2 Nov",
+    "raw_date": "30 Oct – 2 Nov",
     "sample_size": 2215,
     "LAB": 30.0,
     "CON": 23.0,
@@ -404,7 +404,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "29 Oct \u2013 2 Nov",
+    "raw_date": "29 Oct – 2 Nov",
     "sample_size": 5253,
     "LAB": 31.0,
     "CON": 26.0,
@@ -417,7 +417,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "31 Oct \u2013 1 Nov",
+    "raw_date": "31 Oct – 1 Nov",
     "sample_size": 2602,
     "LAB": 29.0,
     "CON": 23.0,
@@ -430,7 +430,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "30 Oct \u2013 1 Nov",
+    "raw_date": "30 Oct – 1 Nov",
     "sample_size": 1219,
     "LAB": 30.0,
     "CON": 22.0,
@@ -443,7 +443,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "28\u201330 Oct",
+    "raw_date": "28–30 Oct",
     "sample_size": 1523,
     "LAB": 30.0,
     "CON": 20.0,
@@ -456,7 +456,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "28\u201329 Oct",
+    "raw_date": "28–29 Oct",
     "sample_size": 2514,
     "LAB": 28.0,
     "CON": 21.0,
@@ -469,7 +469,7 @@
   },
   {
     "pollster": "BMG Research",
-    "raw_date": "28\u201329 Oct",
+    "raw_date": "28–29 Oct",
     "sample_size": 1529,
     "LAB": 31.0,
     "CON": 21.0,
@@ -482,7 +482,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "23\u201326 Oct",
+    "raw_date": "23–26 Oct",
     "sample_size": 3286,
     "LAB": 28.0,
     "CON": 24.0,
@@ -495,7 +495,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "23\u201326 Oct",
+    "raw_date": "23–26 Oct",
     "sample_size": 1932,
     "LAB": 32.0,
     "CON": 21.0,
@@ -508,7 +508,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "21\u201323 Oct",
+    "raw_date": "21–23 Oct",
     "sample_size": 2050,
     "LAB": 30.0,
     "CON": 20.0,
@@ -521,7 +521,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "21\u201322 Oct",
+    "raw_date": "21–22 Oct",
     "sample_size": 2381,
     "LAB": 26.0,
     "CON": 21.0,
@@ -534,7 +534,7 @@
   },
   {
     "pollster": "Ipsos",
-    "raw_date": "15\u201322 Oct",
+    "raw_date": "15–22 Oct",
     "sample_size": 1100,
     "LAB": 32.0,
     "CON": 24.0,
@@ -547,7 +547,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "18\u201319 Oct",
+    "raw_date": "18–19 Oct",
     "sample_size": 2520,
     "LAB": 27.0,
     "CON": 23.0,
@@ -560,7 +560,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "16\u201319 Oct",
+    "raw_date": "16–19 Oct",
     "sample_size": 2092,
     "LAB": 30.0,
     "CON": 22.0,
@@ -573,7 +573,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "16\u201319 Oct",
+    "raw_date": "16–19 Oct",
     "sample_size": 3069,
     "LAB": 28.0,
     "CON": 23.0,
@@ -599,7 +599,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "11\u201312 Oct",
+    "raw_date": "11–12 Oct",
     "sample_size": 2393,
     "LAB": 24.0,
     "CON": 23.0,
@@ -612,7 +612,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "9\u201311 Oct",
+    "raw_date": "9–11 Oct",
     "sample_size": 1235,
     "LAB": 29.0,
     "CON": 22.0,
@@ -625,7 +625,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "7\u20139 Oct",
+    "raw_date": "7–9 Oct",
     "sample_size": 2050,
     "LAB": 29.0,
     "CON": 20.0,
@@ -651,7 +651,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "4\u20135 Oct",
+    "raw_date": "4–5 Oct",
     "sample_size": 2312,
     "LAB": 27.0,
     "CON": 20.0,
@@ -664,7 +664,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "3\u20135 Oct",
+    "raw_date": "3–5 Oct",
     "sample_size": 2088,
     "LAB": 29.0,
     "CON": 21.0,
@@ -677,7 +677,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "2\u20135 Oct",
+    "raw_date": "2–5 Oct",
     "sample_size": 1669,
     "LAB": 30.0,
     "CON": 19.0,
@@ -690,7 +690,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "30 Sep \u2013 2 Oct",
+    "raw_date": "30 Sep – 2 Oct",
     "sample_size": 1552,
     "LAB": 30.0,
     "CON": 17.0,
@@ -729,7 +729,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "25\u201329 Sep",
+    "raw_date": "25–29 Sep",
     "sample_size": 2041,
     "LAB": 27.0,
     "CON": 22.0,
@@ -742,7 +742,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "24\u201328 Sep",
+    "raw_date": "24–28 Sep",
     "sample_size": 5039,
     "LAB": 28.0,
     "CON": 22.0,
@@ -755,7 +755,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "23\u201325 Sep",
+    "raw_date": "23–25 Sep",
     "sample_size": 2050,
     "LAB": 28.0,
     "CON": 17.0,
@@ -781,7 +781,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "22\u201323 Sep",
+    "raw_date": "22–23 Sep",
     "sample_size": 1224,
     "LAB": 27.0,
     "CON": 21.0,
@@ -794,7 +794,7 @@
   },
   {
     "pollster": "More in Common (MRP)",
-    "raw_date": "21 Aug \u2013 21 Sep",
+    "raw_date": "21 Aug – 21 Sep",
     "sample_size": 15765,
     "LAB": 26.0,
     "CON": 22.0,
@@ -807,7 +807,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "16\u201318 Sep",
+    "raw_date": "16–18 Sep",
     "sample_size": 2050,
     "LAB": 27.0,
     "CON": 18.0,
@@ -820,7 +820,7 @@
   },
   {
     "pollster": "YouGov (MRP)",
-    "raw_date": "23 Aug \u2013 18 Sep",
+    "raw_date": "23 Aug – 18 Sep",
     "sample_size": 16758,
     "LAB": 24.0,
     "CON": 21.0,
@@ -846,7 +846,7 @@
   },
   {
     "pollster": "Trajectory Partnership",
-    "raw_date": "7\u201316 Sep",
+    "raw_date": "7–16 Sep",
     "sample_size": 1460,
     "LAB": 30.0,
     "CON": 21.0,
@@ -859,7 +859,7 @@
   },
   {
     "pollster": "Ipsos",
-    "raw_date": "10\u201315 Sep",
+    "raw_date": "10–15 Sep",
     "sample_size": 1033,
     "LAB": 27.0,
     "CON": 21.0,
@@ -872,7 +872,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "11\u201314 Sep",
+    "raw_date": "11–14 Sep",
     "sample_size": 2056,
     "LAB": 29.0,
     "CON": 19.0,
@@ -885,7 +885,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "9\u201311 Sep",
+    "raw_date": "9–11 Sep",
     "sample_size": 2050,
     "LAB": 27.0,
     "CON": 19.0,
@@ -898,7 +898,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "9\u201310 Sep",
+    "raw_date": "9–10 Sep",
     "sample_size": 2043,
     "LAB": 28.0,
     "CON": 21.0,
@@ -924,7 +924,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "4\u20136 Sep",
+    "raw_date": "4–6 Sep",
     "sample_size": 1249,
     "LAB": 26.0,
     "CON": 20.0,
@@ -937,7 +937,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "2\u20134 Sep",
+    "raw_date": "2–4 Sep",
     "sample_size": 2003,
     "LAB": 28.0,
     "CON": 18.0,
@@ -950,7 +950,7 @@
   },
   {
     "pollster": "Survation (MRP)",
-    "raw_date": "20 Aug \u2013 4 Sep",
+    "raw_date": "20 Aug – 4 Sep",
     "sample_size": 8124,
     "LAB": 28.0,
     "CON": 20.0,
@@ -976,7 +976,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "31 Aug \u2013 1 Sep",
+    "raw_date": "31 Aug – 1 Sep",
     "sample_size": 2244,
     "LAB": 23.0,
     "CON": 20.0,
@@ -989,7 +989,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "27 Aug \u2013 1 Sep",
+    "raw_date": "27 Aug – 1 Sep",
     "sample_size": 5063,
     "LAB": 28.0,
     "CON": 21.0,
@@ -1002,7 +1002,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "28\u201331 Aug",
+    "raw_date": "28–31 Aug",
     "sample_size": 2522,
     "LAB": 26.0,
     "CON": 23.0,
@@ -1015,7 +1015,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "26\u201328 Aug",
+    "raw_date": "26–28 Aug",
     "sample_size": 2003,
     "LAB": 27.0,
     "CON": 19.0,
@@ -1028,7 +1028,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "26\u201328 Aug",
+    "raw_date": "26–28 Aug",
     "sample_size": 2149,
     "LAB": 27.0,
     "CON": 19.0,
@@ -1054,7 +1054,7 @@
   },
   {
     "pollster": "BMG Research",
-    "raw_date": "25\u201326 Aug",
+    "raw_date": "25–26 Aug",
     "sample_size": 1579,
     "LAB": 27.0,
     "CON": 18.0,
@@ -1067,7 +1067,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "23\u201324 Aug",
+    "raw_date": "23–24 Aug",
     "sample_size": 2380,
     "LAB": 22.0,
     "CON": 20.0,
@@ -1080,7 +1080,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "21\u201324 Aug",
+    "raw_date": "21–24 Aug",
     "sample_size": 2022,
     "LAB": 30.0,
     "CON": 20.0,
@@ -1093,7 +1093,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "21\u201323 Aug",
+    "raw_date": "21–23 Aug",
     "sample_size": 3140,
     "LAB": 27.0,
     "CON": 22.0,
@@ -1132,7 +1132,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "14\u201317 Aug",
+    "raw_date": "14–17 Aug",
     "sample_size": 2017,
     "LAB": 29.0,
     "CON": 21.0,
@@ -1145,7 +1145,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "14\u201317 Aug",
+    "raw_date": "14–17 Aug",
     "sample_size": 2055,
     "LAB": 27.0,
     "CON": 22.0,
@@ -1158,7 +1158,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "12\u201314 Aug",
+    "raw_date": "12–14 Aug",
     "sample_size": 2050,
     "LAB": 27.0,
     "CON": 18.0,
@@ -1171,7 +1171,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "10\u201313 Aug",
+    "raw_date": "10–13 Aug",
     "sample_size": 2004,
     "LAB": 25.0,
     "CON": 19.0,
@@ -1197,7 +1197,7 @@
   },
   {
     "pollster": "JL Partners",
-    "raw_date": "8\u201311 Aug",
+    "raw_date": "8–11 Aug",
     "sample_size": 2017,
     "LAB": 28.0,
     "CON": 21.0,
@@ -1210,7 +1210,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "9\u201310 Aug",
+    "raw_date": "9–10 Aug",
     "sample_size": 2417,
     "LAB": 24.0,
     "CON": 21.0,
@@ -1223,7 +1223,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "7\u201310 Aug",
+    "raw_date": "7–10 Aug",
     "sample_size": 2128,
     "LAB": 27.0,
     "CON": 21.0,
@@ -1236,7 +1236,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "7\u201310 Aug",
+    "raw_date": "7–10 Aug",
     "sample_size": 1248,
     "LAB": 23.0,
     "CON": 23.0,
@@ -1249,7 +1249,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "5\u20137 Aug",
+    "raw_date": "5–7 Aug",
     "sample_size": 2050,
     "LAB": 27.0,
     "CON": 19.0,
@@ -1275,7 +1275,7 @@
   },
   {
     "pollster": "Ipsos",
-    "raw_date": "30 Jul \u2013 4 Aug",
+    "raw_date": "30 Jul – 4 Aug",
     "sample_size": 1033,
     "LAB": 28.0,
     "CON": 18.0,
@@ -1288,7 +1288,7 @@
   },
   {
     "pollster": "JL Partners",
-    "raw_date": "1\u20133 Aug",
+    "raw_date": "1–3 Aug",
     "sample_size": 2048,
     "LAB": 27.0,
     "CON": 20.0,
@@ -1301,7 +1301,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "30 Jul \u2013 3 Aug",
+    "raw_date": "30 Jul – 3 Aug",
     "sample_size": 5303,
     "LAB": 27.0,
     "CON": 23.0,
@@ -1314,7 +1314,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "31 Jul \u2013 2 Aug",
+    "raw_date": "31 Jul – 2 Aug",
     "sample_size": 3334,
     "LAB": 27.0,
     "CON": 22.0,
@@ -1327,7 +1327,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "29\u201331 Jul",
+    "raw_date": "29–31 Jul",
     "sample_size": 2050,
     "LAB": 27.0,
     "CON": 17.0,
@@ -1340,7 +1340,7 @@
   },
   {
     "pollster": "BMG Research",
-    "raw_date": "28\u201329 Jul",
+    "raw_date": "28–29 Jul",
     "sample_size": 974,
     "LAB": 28.0,
     "CON": 20.0,
@@ -1353,7 +1353,7 @@
   },
   {
     "pollster": "Convergent Opinion (MRP)",
-    "raw_date": "25\u201330 Jul",
+    "raw_date": "25–30 Jul",
     "sample_size": 10919,
     "LAB": 26.0,
     "CON": 21.0,
@@ -1379,7 +1379,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "25\u201327 Jul",
+    "raw_date": "25–27 Jul",
     "sample_size": 1012,
     "LAB": 26.0,
     "CON": 21.0,
@@ -1392,7 +1392,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "24\u201327 Jul",
+    "raw_date": "24–27 Jul",
     "sample_size": 2061,
     "LAB": 28.0,
     "CON": 22.0,
@@ -1405,7 +1405,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "24\u201327 Jul",
+    "raw_date": "24–27 Jul",
     "sample_size": 2021,
     "LAB": 27.0,
     "CON": 19.0,
@@ -1418,7 +1418,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "22\u201324 Jul",
+    "raw_date": "22–24 Jul",
     "sample_size": 1021,
     "LAB": 25.0,
     "CON": 19.0,
@@ -1431,7 +1431,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "22\u201323 Jul",
+    "raw_date": "22–23 Jul",
     "sample_size": 2262,
     "LAB": 21.0,
     "CON": 20.0,
@@ -1457,7 +1457,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "21\u201322 Jul",
+    "raw_date": "21–22 Jul",
     "sample_size": 3118,
     "LAB": 24.0,
     "CON": 22.0,
@@ -1470,7 +1470,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "19\u201320 Jul",
+    "raw_date": "19–20 Jul",
     "sample_size": 2325,
     "LAB": 20.0,
     "CON": 21.0,
@@ -1483,7 +1483,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "17\u201320 Jul",
+    "raw_date": "17–20 Jul",
     "sample_size": 2027,
     "LAB": 28.0,
     "CON": 18.0,
@@ -1496,7 +1496,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "15\u201317 Jul",
+    "raw_date": "15–17 Jul",
     "sample_size": 2050,
     "LAB": 22.0,
     "CON": 20.0,
@@ -1522,7 +1522,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "10\u201314 Jul",
+    "raw_date": "10–14 Jul",
     "sample_size": 1743,
     "LAB": 24.0,
     "CON": 21.0,
@@ -1535,7 +1535,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "12\u201313 Jul",
+    "raw_date": "12–13 Jul",
     "sample_size": 2334,
     "LAB": 19.0,
     "CON": 19.0,
@@ -1548,7 +1548,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "10\u201313 Jul",
+    "raw_date": "10–13 Jul",
     "sample_size": 2198,
     "LAB": 22.0,
     "CON": 22.0,
@@ -1561,7 +1561,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "7\u201310 Jul",
+    "raw_date": "7–10 Jul",
     "sample_size": 2050,
     "LAB": 19.0,
     "CON": 18.0,
@@ -1574,7 +1574,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "8\u20139 Jul",
+    "raw_date": "8–9 Jul",
     "sample_size": 2076,
     "LAB": 18.0,
     "CON": 20.0,
@@ -1587,7 +1587,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "5\u20136 Jul",
+    "raw_date": "5–6 Jul",
     "sample_size": 2285,
     "LAB": 20.0,
     "CON": 21.0,
@@ -1600,7 +1600,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "3\u20136 Jul",
+    "raw_date": "3–6 Jul",
     "sample_size": 2119,
     "LAB": 21.0,
     "CON": 22.0,
@@ -1613,7 +1613,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "3\u20135 Jul",
+    "raw_date": "3–5 Jul",
     "sample_size": 1240,
     "LAB": 20.0,
     "CON": 21.0,
@@ -1626,7 +1626,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "1\u20133 Jul",
+    "raw_date": "1–3 Jul",
     "sample_size": 2050,
     "LAB": 20.0,
     "CON": 19.0,
@@ -1639,7 +1639,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "1\u20132 Jul",
+    "raw_date": "1–2 Jul",
     "sample_size": 2002,
     "LAB": 21.0,
     "CON": 19.0,
@@ -1652,7 +1652,7 @@
   },
   {
     "pollster": "Ipsos",
-    "raw_date": "25\u201330 Jun",
+    "raw_date": "25–30 Jun",
     "sample_size": 1045,
     "LAB": 24.0,
     "CON": 18.0,
@@ -1665,7 +1665,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "25\u201329 Jun",
+    "raw_date": "25–29 Jun",
     "sample_size": 2041,
     "LAB": 21.0,
     "CON": 19.0,
@@ -1678,7 +1678,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "25\u201329 Jun",
+    "raw_date": "25–29 Jun",
     "sample_size": 5064,
     "LAB": 21.0,
     "CON": 21.0,
@@ -1691,7 +1691,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "26\u201328 Jun",
+    "raw_date": "26–28 Jun",
     "sample_size": 2852,
     "LAB": 24.0,
     "CON": 20.0,
@@ -1704,7 +1704,7 @@
   },
   {
     "pollster": "More in Common (MRP)",
-    "raw_date": "5\u201328 Jun",
+    "raw_date": "5–28 Jun",
     "sample_size": 14358,
     "LAB": 21.0,
     "CON": 21.0,
@@ -1730,7 +1730,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "24\u201325 Jun",
+    "raw_date": "24–25 Jun",
     "sample_size": 2140,
     "LAB": 21.0,
     "CON": 18.0,
@@ -1743,7 +1743,7 @@
   },
   {
     "pollster": "BMG Research",
-    "raw_date": "23\u201324 Jun",
+    "raw_date": "23–24 Jun",
     "sample_size": 1508,
     "LAB": 23.0,
     "CON": 20.0,
@@ -1756,7 +1756,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "21\u201322 Jun",
+    "raw_date": "21–22 Jun",
     "sample_size": 2345,
     "LAB": 18.0,
     "CON": 20.0,
@@ -1769,7 +1769,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "19\u201322 Jun",
+    "raw_date": "19–22 Jun",
     "sample_size": 2993,
     "LAB": 21.0,
     "CON": 22.0,
@@ -1782,7 +1782,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "17\u201319 Jun",
+    "raw_date": "17–19 Jun",
     "sample_size": 2050,
     "LAB": 20.0,
     "CON": 18.0,
@@ -1795,7 +1795,7 @@
   },
   {
     "pollster": "JL Partners",
-    "raw_date": "16\u201319 Jun",
+    "raw_date": "16–19 Jun",
     "sample_size": 1946,
     "LAB": 21.0,
     "CON": 21.0,
@@ -1808,7 +1808,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "17\u201318 Jun",
+    "raw_date": "17–18 Jun",
     "sample_size": 2113,
     "LAB": 15.0,
     "CON": 18.0,
@@ -1821,7 +1821,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "14\u201315 Jun",
+    "raw_date": "14–15 Jun",
     "sample_size": 2308,
     "LAB": 19.0,
     "CON": 19.0,
@@ -1834,7 +1834,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "12\u201315 Jun",
+    "raw_date": "12–15 Jun",
     "sample_size": 2097,
     "LAB": 22.0,
     "CON": 21.0,
@@ -1847,7 +1847,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "12\u201315 Jun",
+    "raw_date": "12–15 Jun",
     "sample_size": 2035,
     "LAB": 20.0,
     "CON": 17.0,
@@ -1860,7 +1860,7 @@
   },
   {
     "pollster": "Survation",
-    "raw_date": "11\u201315 Jun",
+    "raw_date": "11–15 Jun",
     "sample_size": 1003,
     "LAB": 19.0,
     "CON": 20.0,
@@ -1873,7 +1873,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "10\u201311 Jun",
+    "raw_date": "10–11 Jun",
     "sample_size": 2113,
     "LAB": 16.0,
     "CON": 18.0,
@@ -1886,7 +1886,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "5\u20139 Jun",
+    "raw_date": "5–9 Jun",
     "sample_size": 2087,
     "LAB": 20.0,
     "CON": 20.0,
@@ -1899,7 +1899,7 @@
   },
   {
     "pollster": "Good Growth Foundation",
-    "raw_date": "31 May \u2013 7 Jun",
+    "raw_date": "31 May – 7 Jun",
     "sample_size": 4000,
     "LAB": 20.0,
     "CON": 19.0,
@@ -1912,7 +1912,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "3\u20135 Jun",
+    "raw_date": "3–5 Jun",
     "sample_size": 2050,
     "LAB": 20.0,
     "CON": 17.0,
@@ -1925,7 +1925,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "3\u20134 Jun",
+    "raw_date": "3–4 Jun",
     "sample_size": 2940,
     "LAB": 15.0,
     "CON": 17.0,
@@ -1938,7 +1938,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "31 May \u2013 1 Jun",
+    "raw_date": "31 May – 1 Jun",
     "sample_size": 2342,
     "LAB": 18.0,
     "CON": 18.0,
@@ -1951,7 +1951,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "29 May \u2013 1 Jun",
+    "raw_date": "29 May – 1 Jun",
     "sample_size": 2211,
     "LAB": 22.0,
     "CON": 21.0,
@@ -1964,7 +1964,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "29\u201331 May",
+    "raw_date": "29–31 May",
     "sample_size": 1237,
     "LAB": 19.0,
     "CON": 19.0,
@@ -1977,7 +1977,7 @@
   },
   {
     "pollster": "BMG Research",
-    "raw_date": "26\u201328 May",
+    "raw_date": "26–28 May",
     "sample_size": 1511,
     "LAB": 21.0,
     "CON": 17.0,
@@ -2003,7 +2003,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "25\u201326 May",
+    "raw_date": "25–26 May",
     "sample_size": 2354,
     "LAB": 17.0,
     "CON": 19.0,
@@ -2016,7 +2016,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "21\u201326 May",
+    "raw_date": "21–26 May",
     "sample_size": 5263,
     "LAB": 19.0,
     "CON": 21.0,
@@ -2029,7 +2029,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "22\u201325 May",
+    "raw_date": "22–25 May",
     "sample_size": 2111,
     "LAB": 20.0,
     "CON": 19.0,
@@ -2042,7 +2042,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "20\u201322 May",
+    "raw_date": "20–22 May",
     "sample_size": 1500,
     "LAB": 20.0,
     "CON": 18.0,
@@ -2055,7 +2055,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "20\u201321 May",
+    "raw_date": "20–21 May",
     "sample_size": 2773,
     "LAB": 17.0,
     "CON": 17.0,
@@ -2068,7 +2068,7 @@
   },
   {
     "pollster": "JL Partners",
-    "raw_date": "14\u201321 May",
+    "raw_date": "14–21 May",
     "sample_size": 1741,
     "LAB": 21.0,
     "CON": 19.0,
@@ -2081,7 +2081,7 @@
   },
   {
     "pollster": "Ipsos",
-    "raw_date": "15\u201320 May",
+    "raw_date": "15–20 May",
     "sample_size": 1137,
     "LAB": 20.0,
     "CON": 19.0,
@@ -2094,7 +2094,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "15\u201319 May",
+    "raw_date": "15–19 May",
     "sample_size": 2599,
     "LAB": 23.0,
     "CON": 18.0,
@@ -2107,7 +2107,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "15\u201318 May",
+    "raw_date": "15–18 May",
     "sample_size": 1921,
     "LAB": 20.0,
     "CON": 17.0,
@@ -2120,7 +2120,7 @@
   },
   {
     "pollster": "Techne",
-    "raw_date": "13\u201315 May",
+    "raw_date": "13–15 May",
     "sample_size": 1639,
     "LAB": 17.0,
     "CON": 17.0,
@@ -2133,7 +2133,7 @@
   },
   {
     "pollster": "Trajectory Partnership",
-    "raw_date": "5\u201314 May",
+    "raw_date": "5–14 May",
     "sample_size": 1459,
     "LAB": 26.0,
     "CON": 18.0,
@@ -2159,7 +2159,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "9\u201312 May",
+    "raw_date": "9–12 May",
     "sample_size": 3070,
     "LAB": 21.0,
     "CON": 19.0,
@@ -2172,7 +2172,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "10\u201311 May",
+    "raw_date": "10–11 May",
     "sample_size": 2338,
     "LAB": 16.0,
     "CON": 17.0,
@@ -2185,7 +2185,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "9\u201310 May",
+    "raw_date": "9–10 May",
     "sample_size": 1243,
     "LAB": 18.0,
     "CON": 20.0,
@@ -2198,7 +2198,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "6\u20138 May",
+    "raw_date": "6–8 May",
     "sample_size": 2050,
     "LAB": 19.0,
     "CON": 18.0,
@@ -2224,7 +2224,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "1\u20134 May",
+    "raw_date": "1–4 May",
     "sample_size": 2016,
     "LAB": 21.0,
     "CON": 20.0,
@@ -2237,7 +2237,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "29 Apr \u2013 1 May",
+    "raw_date": "29 Apr – 1 May",
     "sample_size": 2051,
     "LAB": 19.0,
     "CON": 18.0,
@@ -2250,7 +2250,7 @@
   },
   {
     "pollster": "Deltapoll",
-    "raw_date": "26 Apr \u2013 1 May",
+    "raw_date": "26 Apr – 1 May",
     "sample_size": 3353,
     "LAB": 21.0,
     "CON": 19.0,
@@ -2263,7 +2263,7 @@
   },
   {
     "pollster": "BMG Research",
-    "raw_date": "29\u201330 Apr",
+    "raw_date": "29–30 Apr",
     "sample_size": 1521,
     "LAB": 19.0,
     "CON": 17.0,
@@ -2289,7 +2289,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "24\u201327 Apr",
+    "raw_date": "24–27 Apr",
     "sample_size": 2041,
     "LAB": 20.0,
     "CON": 21.0,
@@ -2302,7 +2302,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "23\u201327 Apr",
+    "raw_date": "23–27 Apr",
     "sample_size": 5094,
     "LAB": 18.0,
     "CON": 20.0,
@@ -2315,7 +2315,7 @@
   },
   {
     "pollster": "Techne",
-    "raw_date": "22\u201324 Apr",
+    "raw_date": "22–24 Apr",
     "sample_size": 1645,
     "LAB": 17.0,
     "CON": 18.0,
@@ -2328,7 +2328,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "22\u201324 Apr",
+    "raw_date": "22–24 Apr",
     "sample_size": 2050,
     "LAB": 19.0,
     "CON": 17.0,
@@ -2341,7 +2341,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "22\u201323 Apr",
+    "raw_date": "22–23 Apr",
     "sample_size": 2656,
     "LAB": 15.0,
     "CON": 16.0,
@@ -2354,7 +2354,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "19\u201320 Apr",
+    "raw_date": "19–20 Apr",
     "sample_size": 2472,
     "LAB": 16.0,
     "CON": 17.0,
@@ -2367,7 +2367,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "17\u201320 Apr",
+    "raw_date": "17–20 Apr",
     "sample_size": 2235,
     "LAB": 20.0,
     "CON": 22.0,
@@ -2380,7 +2380,7 @@
   },
   {
     "pollster": "Opinium",
-    "raw_date": "15\u201317 Apr",
+    "raw_date": "15–17 Apr",
     "sample_size": 2014,
     "LAB": 22.0,
     "CON": 17.0,
@@ -2393,7 +2393,7 @@
   },
   {
     "pollster": "Trajectory Partnership",
-    "raw_date": "7\u201316 Apr",
+    "raw_date": "7–16 Apr",
     "sample_size": 1457,
     "LAB": 25.0,
     "CON": 17.0,
@@ -2419,7 +2419,7 @@
   },
   {
     "pollster": "Ipsos",
-    "raw_date": "9\u201315 Apr",
+    "raw_date": "9–15 Apr",
     "sample_size": 1044,
     "LAB": 19.0,
     "CON": 19.0,
@@ -2432,7 +2432,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "12\u201313 Apr",
+    "raw_date": "12–13 Apr",
     "sample_size": 2367,
     "LAB": 17.0,
     "CON": 19.0,
@@ -2445,7 +2445,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "10\u201313 Apr",
+    "raw_date": "10–13 Apr",
     "sample_size": 2011,
     "LAB": 21.0,
     "CON": 22.0,
@@ -2458,7 +2458,7 @@
   },
   {
     "pollster": "Freshwater Strategy",
-    "raw_date": "10\u201312 Apr",
+    "raw_date": "10–12 Apr",
     "sample_size": 1250,
     "LAB": 22.0,
     "CON": 19.0,
@@ -2471,7 +2471,7 @@
   },
   {
     "pollster": "JL Partners",
-    "raw_date": "8\u20139 Apr",
+    "raw_date": "8–9 Apr",
     "sample_size": 3506,
     "LAB": 21.0,
     "CON": 18.0,
@@ -2497,7 +2497,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "2\u20137 Apr",
+    "raw_date": "2–7 Apr",
     "sample_size": 2009,
     "LAB": 20.0,
     "CON": 19.0,
@@ -2510,7 +2510,7 @@
   },
   {
     "pollster": "Find Out Now/ Electoral Calculus (MRP)",
-    "raw_date": "27 Mar \u2013 7 Apr",
+    "raw_date": "27 Mar – 7 Apr",
     "sample_size": 5599,
     "LAB": 17.0,
     "CON": 21.0,
@@ -2523,7 +2523,7 @@
   },
   {
     "pollster": "Find Out Now",
-    "raw_date": "1\u20132 Apr",
+    "raw_date": "1–2 Apr",
     "sample_size": 2330,
     "LAB": 15.0,
     "CON": 18.0,
@@ -2536,7 +2536,7 @@
   },
   {
     "pollster": "Good Growth Foundation",
-    "raw_date": "27 Mar \u2013 1 Apr",
+    "raw_date": "27 Mar – 1 Apr",
     "sample_size": 2005,
     "LAB": 20.0,
     "CON": 19.0,
@@ -2549,7 +2549,7 @@
   },
   {
     "pollster": "YouGov",
-    "raw_date": "29\u201330 Mar",
+    "raw_date": "29–30 Mar",
     "sample_size": 2368,
     "LAB": 18.0,
     "CON": 19.0,
@@ -2562,7 +2562,7 @@
   },
   {
     "pollster": "More in Common",
-    "raw_date": "28\u201330 Mar",
+    "raw_date": "28–30 Mar",
     "sample_size": 2003,
     "LAB": 19.0,
     "CON": 21.0,
@@ -2575,7 +2575,7 @@
   },
   {
     "pollster": "Lord Ashcroft Polls",
-    "raw_date": "26\u201330 Mar",
+    "raw_date": "26–30 Mar",
     "sample_size": 5447,
     "LAB": 17.0,
     "CON": 21.0,
@@ -2588,7 +2588,7 @@
   },
   {
     "pollster": "More in Common (MRP)",
-    "raw_date": "1\u201330 Mar",
+    "raw_date": "1–30 Mar",
     "sample_size": 15482,
     "LAB": 20.0,
     "CON": 21.0,
