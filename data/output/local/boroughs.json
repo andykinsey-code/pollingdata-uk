@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:09:14.900Z",
+  "updated_at": "2026-12-18T13:16:09.199Z",
   "total_boroughs": 361,
   "boroughs": [
     {
@@ -10,7 +10,7 @@
       "ward_count": 13,
       "byelection_count": 0,
       "total_voters": 88442,
-      "population": 0,
+      "population": 227430,
       "constituencies": [
         {
           "code": "S14000060",
@@ -50,7 +50,7 @@
       "ward_count": 19,
       "byelection_count": 0,
       "total_voters": 121261,
-      "population": 0,
+      "population": 262690,
       "constituencies": [
         {
           "code": "S14000062",
@@ -171,7 +171,7 @@
       "ward_count": 8,
       "byelection_count": 0,
       "total_voters": 52795,
-      "population": 0,
+      "population": 116120,
       "constituencies": [
         {
           "code": "S14000065",
@@ -209,7 +209,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 145640,
       "constituencies": [
         {
           "code": "N05000002",
@@ -238,7 +238,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 3099,
-      "population": 7724,
+      "population": 163648,
       "constituencies": [
         {
           "code": "N05000013",
@@ -274,7 +274,7 @@
       "ward_count": 11,
       "byelection_count": 0,
       "total_voters": 42468,
-      "population": 0,
+      "population": 86220,
       "constituencies": [
         {
           "code": "S14000067",
@@ -307,7 +307,7 @@
       "ward_count": 41,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 218671,
       "constituencies": [
         {
           "code": "N05000007",
@@ -860,7 +860,7 @@
       "ward_count": 60,
       "byelection_count": 0,
       "total_voters": 1144,
-      "population": 3639,
+      "population": 345443,
       "constituencies": [
         {
           "code": "N05000001",
@@ -2396,7 +2396,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 141747,
       "constituencies": [
         {
           "code": "N05000005",
@@ -2905,7 +2905,7 @@
       "ward_count": 17,
       "byelection_count": 0,
       "total_voters": 234252,
-      "population": 0,
+      "population": 526470,
       "constituencies": [
         {
           "code": "S14000078",
@@ -2979,7 +2979,7 @@
       "ward_count": 5,
       "byelection_count": 0,
       "total_voters": 22726,
-      "population": 0,
+      "population": 51540,
       "constituencies": [
         {
           "code": "S14000064",
@@ -3673,7 +3673,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 150754,
       "constituencies": [
         {
           "code": "N05000006",
@@ -3894,7 +3894,7 @@
       "ward_count": 12,
       "byelection_count": 0,
       "total_voters": 70804,
-      "population": 0,
+      "population": 148790,
       "constituencies": [
         {
           "code": "S14000073",
@@ -3934,7 +3934,7 @@
       "ward_count": 8,
       "byelection_count": 0,
       "total_voters": 57347,
-      "population": 0,
+      "population": 147720,
       "constituencies": [
         {
           "code": "S14000066",
@@ -4015,7 +4015,7 @@
       "ward_count": 9,
       "byelection_count": 0,
       "total_voters": 52747,
-      "population": 0,
+      "population": 122020,
       "constituencies": [
         {
           "code": "S14000107",
@@ -4126,7 +4126,7 @@
       "ward_count": 7,
       "byelection_count": 0,
       "total_voters": 58790,
-      "population": 0,
+      "population": 108900,
       "constituencies": [
         {
           "code": "S14000072",
@@ -4290,7 +4290,7 @@
       "ward_count": 6,
       "byelection_count": 0,
       "total_voters": 53861,
-      "population": 0,
+      "population": 109580,
       "constituencies": [
         {
           "code": "S14000078",
@@ -4330,7 +4330,7 @@
       "ward_count": 5,
       "byelection_count": 0,
       "total_voters": 50227,
-      "population": 0,
+      "population": 96580,
       "constituencies": [
         {
           "code": "S14000021",
@@ -4808,7 +4808,7 @@
       "ward_count": 9,
       "byelection_count": 0,
       "total_voters": 69824,
-      "population": 0,
+      "population": 160700,
       "constituencies": [
         {
           "code": "S14000064",
@@ -4929,7 +4929,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 116816,
       "constituencies": [
         {
           "code": "N05000007",
@@ -4953,7 +4953,7 @@
       "ward_count": 22,
       "byelection_count": 0,
       "total_voters": 162374,
-      "population": 0,
+      "population": 374730,
       "constituencies": [
         {
           "code": "S14000071",
@@ -5233,7 +5233,7 @@
       "ward_count": 23,
       "byelection_count": 0,
       "total_voters": 229482,
-      "population": 0,
+      "population": 635130,
       "constituencies": [
         {
           "code": "S14000084",
@@ -6152,7 +6152,7 @@
       "ward_count": 21,
       "byelection_count": 0,
       "total_voters": 111062,
-      "population": 0,
+      "population": 238060,
       "constituencies": [
         {
           "code": "S14000067",
@@ -6438,7 +6438,7 @@
       "ward_count": 7,
       "byelection_count": 0,
       "total_voters": 34886,
-      "population": 0,
+      "population": 76700,
       "constituencies": [
         {
           "code": "S14000093",
@@ -7266,7 +7266,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 149089,
       "constituencies": [
         {
           "code": "N05000001",
@@ -7753,7 +7753,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 139006,
       "constituencies": [
         {
           "code": "N05000005",
@@ -7901,7 +7901,7 @@
       "ward_count": 40,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 150291,
       "constituencies": [
         {
           "code": "N05000007",
@@ -7968,7 +7968,7 @@
       "ward_count": 6,
       "byelection_count": 0,
       "total_voters": 44165,
-      "population": 0,
+      "population": 94680,
       "constituencies": [
         {
           "code": "S14000045",
@@ -8117,7 +8117,7 @@
       "ward_count": 8,
       "byelection_count": 0,
       "total_voters": 41719,
-      "population": 0,
+      "population": 96410,
       "constituencies": [
         {
           "code": "S14000062",
@@ -8157,7 +8157,7 @@
       "ward_count": 11,
       "byelection_count": 0,
       "total_voters": 13530,
-      "population": 0,
+      "population": 26640,
       "constituencies": [
         {
           "code": "S14000027",
@@ -8490,7 +8490,7 @@
       "ward_count": 41,
       "byelection_count": 0,
       "total_voters": 0,
-      "population": 0,
+      "population": 182066,
       "constituencies": [
         {
           "code": "N05000003",
@@ -8524,7 +8524,7 @@
       "ward_count": 9,
       "byelection_count": 0,
       "total_voters": 60635,
-      "population": 0,
+      "population": 134220,
       "constituencies": [
         {
           "code": "S14000109",
@@ -8759,7 +8759,7 @@
       "ward_count": 21,
       "byelection_count": 0,
       "total_voters": 139336,
-      "population": 0,
+      "population": 341400,
       "constituencies": [
         {
           "code": "S14000063",
@@ -9419,7 +9419,7 @@
       "ward_count": 6,
       "byelection_count": 0,
       "total_voters": 10392,
-      "population": 0,
+      "population": 22540,
       "constituencies": [
         {
           "code": "S14000051",
@@ -9568,7 +9568,7 @@
       "ward_count": 12,
       "byelection_count": 0,
       "total_voters": 74933,
-      "population": 0,
+      "population": 153810,
       "constituencies": [
         {
           "code": "S14000065",
@@ -10015,7 +10015,7 @@
       "ward_count": 12,
       "byelection_count": 0,
       "total_voters": 82281,
-      "population": 0,
+      "population": 179940,
       "constituencies": [
         {
           "code": "S14000093",
@@ -10672,7 +10672,7 @@
       "ward_count": 11,
       "byelection_count": 0,
       "total_voters": 57023,
-      "population": 0,
+      "population": 116020,
       "constituencies": [
         {
           "code": "S14000108",
@@ -10856,7 +10856,7 @@
       "ward_count": 7,
       "byelection_count": 0,
       "total_voters": 10295,
-      "population": 0,
+      "population": 22940,
       "constituencies": [
         {
           "code": "S14000051",
@@ -11081,7 +11081,7 @@
       "ward_count": 8,
       "byelection_count": 0,
       "total_voters": 53713,
-      "population": 0,
+      "population": 112450,
       "constituencies": [
         {
           "code": "S14000107",
@@ -11364,7 +11364,7 @@
       "ward_count": 20,
       "byelection_count": 0,
       "total_voters": 150004,
-      "population": 0,
+      "population": 322630,
       "constituencies": [
         {
           "code": "S14000074",
@@ -11976,7 +11976,7 @@
       "ward_count": 7,
       "byelection_count": 0,
       "total_voters": 45097,
-      "population": 0,
+      "population": 93470,
       "constituencies": [
         {
           "code": "S14000105",
@@ -13782,7 +13782,7 @@
       "ward_count": 6,
       "byelection_count": 0,
       "total_voters": 38312,
-      "population": 0,
+      "population": 87790,
       "constituencies": [
         {
           "code": "S14000106",
@@ -13886,7 +13886,7 @@
       "ward_count": 9,
       "byelection_count": 0,
       "total_voters": 80022,
-      "population": 0,
+      "population": 185580,
       "constituencies": [
         {
           "code": "S14000068",

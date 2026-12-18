@@ -17,6 +17,7 @@ export function getStaticPaths() {
 
 const { borough, wards } = Astro.props;
 const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any) => b[1] - a[1]);
+const isNI = Boolean(borough.borough_code?.startsWith("N09"));
 ---
 <Layout title={`${borough.borough_name} Local & Ward Breakdown | PollingData.uk`} description={`Borough breakdown, Census 2021 population, overlapping Westminster constituencies, and ward-by-ward estimates for ${borough.borough_name}.`} site={site}>
   <main class="container" style="padding:2rem 0;">
@@ -61,7 +62,11 @@ const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any
             </tbody>
           </table>
         ) : (
-          <p class="muted">No 2024 GE estimate data available for this borough.</p>
+          <p class="muted">
+            {isNI
+              ? "GE 2024 ward MRP estimates cover Great Britain only (Northern Ireland is not included in jackobailey/ward_mrp)."
+              : "No 2024 GE estimate data available for this borough."}
+          </p>
         )}
       </section>
     </div>

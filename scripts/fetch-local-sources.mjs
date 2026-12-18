@@ -88,3 +88,37 @@ for (const tbl of CENSUS_TABLES) {
     }
   }
 }
+
+
+// 4. Sitting UK Councillors via Local Democracy UK (CC BY 4.0, no API key required)
+const cllrOut = path.join(INPUT_DIR, "councillors.json");
+if (forceRefresh || !fs.existsSync(cllrOut)) {
+  try {
+    console.log("Fetching sitting councillors from local-democracy.uk...");
+    const all = [];
+    const limit = 1000;
+    let offset = 0;
+    while (true) {
+      const url = `https://www.local-democracy.uk/api/councillors?limit=${limit}&offset=${offset}`;
+      const res = await fetch(url);
+      if (!res.ok) {
+        console.warn(`local-democracy.uk returned HTTP ${res.status} at offset ${offset}`);
+        break;
+      }
+      const data = await res.json();
+      const rows = Array.isArray(data) ? data : (data.councillors || data.results || data.data || []);
+      if (!rows.length) break;
+      all.push(...rows);
+      if (rows.length < limit) break;
+      offset += limit;
+    }
+    if (all.length) {
+      fs.writeFileSync(cllrOut, JSON.stringify(all, null, 2));
+      console.log(`Saved ${all.length} sitting councillors to ${cllrOut}`);
+    }
+  } catch (err) {
+    console.warn("Warning: Failed to fetch councillors from local-democracy.uk:", err.message);
+  }
+} else {
+  console.log("Skipping councillors.json (already exists)");
+}

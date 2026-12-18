@@ -255,6 +255,33 @@ if (fs.existsSync(ts001LtlaPath)) {
   }
 }
 
+// 3c. Optional devolved nation census CSVs (Scotland NRS 2022 & NI NISRA 2021)
+// Expected columns: geography_code, population, owner_occupied_pct, degree_pct
+for (const file of ["scotland_wards.csv", "ni_wards.csv"]) {
+  const p = path.join(CENSUS_DIR, file);
+  if (!fs.existsSync(p)) continue;
+  const rows = parseCsv(fs.readFileSync(p, "utf8"));
+  let merged = 0;
+  for (const r of rows) {
+    const code = r.geography_code || r["geography code"] || "";
+    const w = resolveWard(code, r.ward_name || r.geography || "", "");
+    if (!w) continue;
+    const pop = Number(r.population) || 0;
+    const owned = r.owner_occupied_pct !== "" && r.owner_occupied_pct != null ? Number(r.owner_occupied_pct) : null;
+    const degree = r.degree_pct !== "" && r.degree_pct != null ? Number(r.degree_pct) : null;
+    if (pop > 0 || owned != null || degree != null) {
+      w.demographics = {
+        ...(w.demographics || {}),
+        ...(pop > 0 ? { population: pop } : {}),
+        ...(owned != null ? { owner_occupied_pct: owned } : {}),
+        ...(degree != null ? { degree_pct: degree } : {}),
+      };
+      merged++;
+    }
+  }
+  console.log(`Merged ${merged} devolved census rows from ${file}`);
+}
+
 // 4. Merge Democracy Club recent local candidates (2022+ local.* ballots)
 const dcPath = path.join(INPUT_DIR, "dc_candidates.csv");
 if (fs.existsSync(dcPath)) {

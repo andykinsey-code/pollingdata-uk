@@ -17,7 +17,9 @@ const sortedDetails = details
   ? Object.entries(details).sort((a: any, b: any) => b[1].share_pct - a[1].share_pct)
   : [];
 const demo = ward.demographics || null;
+const councillors = ward.councillors || [];
 const candidates = ward.candidates || [];
+const isNI = Boolean(ward.borough_code?.startsWith("N09"));
 ---
 <Layout title={`${ward.ward_name}, ${ward.borough_name} | PollingData.uk`} description={`Census 2021 demographics, 2024 General Election estimate, and local election details for ${ward.ward_name} in ${ward.borough_name}.`} site={site}>
   <main class="container" style="padding:2rem 0;">
@@ -72,7 +74,11 @@ const candidates = ward.candidates || [];
             </tbody>
           </table>
         ) : (
-          <p class="muted">No 2024 GE MRP estimate available for this ward.</p>
+          <p class="muted">
+            {isNI
+              ? "GE 2024 ward MRP estimates cover Great Britain only (Northern Ireland is not included in jackobailey/ward_mrp)."
+              : "No 2024 GE MRP estimate available for this ward."}
+          </p>
         )}
       </section>
     </div>
@@ -92,6 +98,24 @@ const candidates = ward.candidates || [];
         ) : "—"}
       </p>
     </section>
+
+    {councillors.length > 0 && (
+      <section class="card" style="margin-top:1rem;">
+        <h2 style="margin-top:0;">Elected Councillors</h2>
+        <table>
+          <thead><tr><th>Name</th><th>Party</th></tr></thead>
+          <tbody>
+            {councillors.map((c: any) => (
+              <tr>
+                <td><strong>{c.name}</strong></td>
+                <td>{c.party || "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="muted" style="font-size:0.85rem; margin-top:0.5rem;">Source: <a href="https://www.local-democracy.uk/data" target="_blank" rel="noopener noreferrer">Local Democracy UK</a> (CC BY 4.0).</p>
+      </section>
+    )}
 
     {candidates.length > 0 && (
       <section class="card" style="margin-top:1rem;">
