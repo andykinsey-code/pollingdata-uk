@@ -63,6 +63,7 @@ const pageDesc = `Latest UK Westminster voting intention polling average, recent
               <th>Date</th>
               <th>Sample</th>
               <th>{party.name} Share</th>
+                <th>Source</th>
             </tr>
           </thead>
           <tbody>
@@ -73,9 +74,10 @@ const pageDesc = `Latest UK Westminster voting intention polling average, recent
               return (
                 <tr>
                   <td><a href={`/poll-archive/${pSlug}`}>{pName}</a></td>
-                  <td class="mono">{p?.date || p?.end_date || p?.fieldwork || "—"}</td>
+                  <td class="mono">{p?.raw_date || p?.date || p?.end_date || p?.fieldwork || "—"}</td>
                   <td class="mono">{p?.sample_size || p?.sample || "—"}</td>
                   <td class="mono" style="font-weight:700;">{typeof val === "number" ? `${val.toFixed(1)}%` : val}</td>
+                  <td>{p?.source_url ? <a href={p.source_url} target="_blank" rel="noopener noreferrer">Source</a> : "—"}</td>
                 </tr>
               );
             })}
