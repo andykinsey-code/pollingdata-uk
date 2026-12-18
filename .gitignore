@@ -21,3 +21,6 @@ apps/*/.astro/
 .dev.vars.*
 .env
 .env.*
+
+data/raw/
+data/input/local/dc_results_*.json
