@@ -64,7 +64,7 @@ const getCouncilEmail = (c: any): string | null => {
 };
 
 const fallbackSummary = [
-  `${ward.ward_name} is a local government ward in ${ward.borough_name}${ward.region ? ` (\${ward.region})` : ""}`,
+  `${ward.ward_name} is a local government ward in ${ward.borough_name}${ward.region ? ` (${ward.region})` : ""}`,
   ward.constituency_name ? `, situated within the ${ward.constituency_name} parliamentary constituency.` : ".",
   demo?.population ? ` It has an estimated usual resident population of ${Number(demo.population).toLocaleString("en-GB")}.` : "",
   nextElectionLabel ? ` The next scheduled local election is ${nextElectionLabel}.` : "",
