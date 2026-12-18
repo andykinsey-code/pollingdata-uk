@@ -56,7 +56,7 @@ export const ukSiteConfig: SiteConfig = {
     { name: "Savanta", query: "Savanta", logo: "/images/pollsters/savanta.png" },
     { name: "Survation", query: "Survation", logo: "/images/pollsters/survation.png" },
     { name: "Ipsos UK", query: "Ipsos", logo: "/images/pollsters/ipsos.svg" },
-    { name: "BMG Research", query: "BMG", logo: "/images/pollsters/bmg.png" },
+    { name: "BMG Research", query: "BMG Research", logo: "/images/pollsters/bmg.png" },
     { name: "Focaldata", query: "Focaldata", logo: "/images/pollsters/focaldata.png" },
     { name: "Techne UK", query: "Techne", logo: "/images/pollsters/techne.png" },
     { name: "Find Out Now", query: "Find Out Now", logo: "/images/pollsters/find-out-now.png" },

@@ -56,7 +56,7 @@ const pageDesc = `Track all ${pollster.polls.length} recorded UK Westminster pol
         <h1 style="margin:0;">{pollster.name} Polls</h1>
       </div>
       <p class="muted" style="margin-top:0.25rem;">{pageDesc}</p>
-      <ProvenanceBadge status="Live" updatedAt={recent[0]?.date?.slice?.(0, 10) || ""} modelVersion="COMBO" />
+      <ProvenanceBadge status="Live" updatedAt={recent[0]?.raw_date || recent[0]?.date?.slice?.(0, 10) || ""} modelVersion="COMBO" />
     </header>
 
     <article>
@@ -78,7 +78,7 @@ const pageDesc = `Track all ${pollster.polls.length} recorded UK Westminster pol
           <tbody>
             {recent.map((p: any) => (
               <tr>
-                <td class="mono">{p?.date || p?.end_date || p?.fieldwork || "—"}</td>
+                <td class="mono">{p?.raw_date || p?.date || p?.end_date || p?.fieldwork || "—"}</td>
                 <td class="mono">{p?.sample_size || p?.sample || "—"}</td>
                 {site.parties.filter((party) => party.code !== "OTH").map((party) => {
                   const val = p?.shares?.[party.code] ?? p?.[party.code] ?? "—";
