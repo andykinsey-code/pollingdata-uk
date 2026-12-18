@@ -222,23 +222,63 @@ const topText = partyText(projTop);
       </section>
     )}
 
-    {candidates.length > 0 && (
-      <section class="card" style="padding:1.25rem;">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Democracy Club</strong>
-        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">Latest Local Candidates ({candidates[0].election_date})</h2>
-        <table style="width:100%;">
-          <thead><tr><th style="text-align:left;">Name</th><th style="text-align:left;">Party</th></tr></thead>
-          <tbody>
-            {candidates.map((c: any) => (
+    {candidates.length > 0 && (() => {
+      const hasResults = candidates.some((c: any) => c.votes != null);
+      const latestResult = ward.latest_local_result;
+      const turnout = latestResult?.turnout_percentage;
+      const sourceUrl = latestResult?.source;
+      const electionDate = latestResult?.election_date || candidates[0].election_date;
+      const sorted = hasResults
+        ? [...candidates].sort((a: any, b: any) => (b.votes ?? -1) - (a.votes ?? -1))
+        : candidates;
+      return (
+        <section class="card" style="padding:1.25rem;">
+          <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Democracy Club</strong>
+          <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.5rem; margin-bottom:0.75rem;">
+            <h2 style="margin:0; font-size:1.15rem;">{hasResults ? `Latest Local Result (${electionDate})` : `Latest Local Candidates (${electionDate})`}</h2>
+            {hasResults && turnout != null && (
+              <span class="muted mono" style="font-size:0.85rem;">Turnout: <strong>{turnout}%</strong></span>
+            )}
+          </div>
+          <table style="width:100%;">
+            <thead>
               <tr>
-                <td><strong>{c.name}</strong></td>
-                <td>{c.party ? <PartyBadge site={site} code={normParty(c.party)} /> : "—"}</td>
+                <th style="text-align:left;">Name</th>
+                <th style="text-align:left;">Party</th>
+                {hasResults && <th style="text-align:right;">Votes</th>}
+                {hasResults && <th style="text-align:right;">Share</th>}
+                {hasResults && <th style="text-align:right;">Status</th>}
               </tr>
-            ))}
-          </tbody>
-        </table>
-        <p class="muted" style="font-size:0.8rem; margin:0.65rem 0 0;">Source: Democracy Club candidate records (local election export does not flag winners yet).</p>
-      </section>
-    )}
+            </thead>
+            <tbody>
+              {sorted.map((c: any) => (
+                <tr>
+                  <td><strong>{c.name}</strong></td>
+                  <td>{c.party ? <PartyBadge site={site} code={normParty(c.party)} /> : "—"}</td>
+                  {hasResults && <td class="mono" style="text-align:right;">{c.votes != null ? Number(c.votes).toLocaleString("en-GB") : "—"}</td>}
+                  {hasResults && <td class="mono" style="text-align:right;">{c.share_pct != null ? `${c.share_pct}%` : "—"}</td>}
+                  {hasResults && (
+                    <td style="text-align:right;">
+                      {c.elected ? (
+                        <span style="display:inline-block; padding:0.15rem 0.45rem; border-radius:999px; font-size:0.75rem; font-weight:600; background:#dcfce7; color:#166534;">Elected</span>
+                      ) : "—"}
+                    </td>
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p class="muted" style="font-size:0.8rem; margin:0.65rem 0 0;">
+            {hasResults ? (
+              <>
+                Source: Democracy Club results{sourceUrl ? <> · <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Official council notice</a></> : null}.
+              </>
+            ) : (
+              "Source: Democracy Club candidate records (no vote totals published for this ward yet)."
+            )}
+          </p>
+        </section>
+      );
+    })()}
   </main>
 </Layout>
