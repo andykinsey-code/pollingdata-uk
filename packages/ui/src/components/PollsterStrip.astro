@@ -16,7 +16,7 @@ const { site } = Astro.props;
       <div class="pollster-logos">
         {site.pollsters.map((p) => (
           <a
-            href={`/poll-archive?pollster=${encodeURIComponent(p.query)}`}
+            href={`/poll-archive/${String(p.query || p.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`}
             class="pollster-logo-link"
             title={`Filter archive by ${p.name} polls`}
           >
