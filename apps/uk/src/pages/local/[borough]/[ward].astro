@@ -21,11 +21,12 @@ const details = ward.ge_2024_estimate?.details || null;
 const sortedDetails = details
   ? Object.entries(details).sort((a: any, b: any) => b[1].share_pct - a[1].share_pct)
   : [];
+const may5Shares = Object.entries(ward.may5_projection?.shares || {}).sort((a: any, b: any) => b[1] - a[1]);
+const nextElectionLabel = ward.may5_projection?.date || "6 May 2027";
 const demo = ward.demographics || null;
 const councillors = ward.councillors || [];
 const candidates = ward.candidates || [];
 const isNI = Boolean(ward.borough_code?.startsWith("N09"));
-const may5Shares = Object.entries(ward.may5_projection?.shares || {}).sort((a: any, b: any) => b[1] - a[1]);
 
 const partyMetaMap = Object.fromEntries(site.parties.map((p: any) => [p.code.toUpperCase(), p]));
 const normParty = (raw: string) => {
@@ -43,20 +44,22 @@ const normParty = (raw: string) => {
 const partyColor = (raw: string) => partyMetaMap[normParty(raw)]?.color || "#64748b";
 const partyText = (raw: string) => partyMetaMap[normParty(raw)]?.textColor || "#ffffff";
 const partyName = (raw: string) => partyMetaMap[normParty(raw)]?.name || raw;
-const topParty = sortedDetails[0]?.[0] || "OTH";
-const topColor = partyColor(topParty);
-const topText = partyText(topParty);
+
+const projTop = may5Shares[0]?.[0] || sortedDetails[0]?.[0] || "OTH";
+const projTopPct = may5Shares[0]?.[1] ?? sortedDetails[0]?.[1]?.share_pct ?? null;
+const topColor = partyColor(projTop);
+const topText = partyText(projTop);
 ---
 <Layout
   site={site}
   activeNav="local"
   title={`${ward.ward_name}, ${ward.borough_name} | PollingData.uk`}
-  description={`Census 2021 demographics, 2024 General Election estimate, and local election details for ${ward.ward_name} in ${ward.borough_name}.`}
+  description={`Next local election projection (${nextElectionLabel}), sitting councillors, Census 2021 profile, and 2024 General Election baseline for ${ward.ward_name} in ${ward.borough_name}.`}
   canonicalPath={`/local/${ward.borough_slug}/${ward.ward_slug}`}
 >
-  <main id="main-content" class="container">
+  <main id="main-content" class="container" style="padding-bottom:3rem;">
     <nav aria-label="Breadcrumb" style="margin:1rem 0 0.75rem;">
-      <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.9rem;">
+      <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.88rem;">
         <li><a href="/local">Local</a></li>
         <li class="muted">&rsaquo;</li>
         <li><a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></li>
@@ -65,155 +68,166 @@ const topText = partyText(topParty);
       </ol>
     </nav>
 
-    <article class="hero-split-card" style={`border-top:4px solid ${sortedDetails.length ? topColor : "#2563eb"}; margin-bottom:1.25rem;`}>
-      <div class="hero-summary-pane" style="grid-column:1 / -1;">
-        <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">Ward Profile &amp; 2024 Estimate</span>
+    <article class="hero-split-card" style={`border-top:4px solid ${topColor}; margin-bottom:1.25rem;`}>
+      <div class="hero-summary-pane" style="grid-column:1 / -1; padding:1.5rem;">
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:1rem;">
           <div>
-            <h1 style="margin:0 0 0.35rem;">{ward.ward_name}</h1>
-            <small class="muted" style="display:block;">
-              {ward.borough_name}
+            <span class="briefing-badge" style="margin-bottom:0.5rem; display:inline-block;">
+              Ward Profile · Next Election {nextElectionLabel}
+            </span>
+            <h1 style="margin:0 0 0.35rem; font-size:clamp(1.6rem, 3vw, 2.2rem); line-height:1.15;">{ward.ward_name}</h1>
+            <small class="muted" style="display:block; font-size:0.9rem;">
+              <a href={`/local/${ward.borough_slug}`} style="font-weight:600; color:inherit;">{ward.borough_name}</a>
               {ward.region ? ` · ${ward.region}` : ""}
               · Ward code: <span class="mono">{ward.ward_code || "—"}</span>
             </small>
           </div>
-          {sortedDetails.length > 0 && (
-            <span
-              class="party-badge"
-              style={`background-color:${topColor};color:${topText};padding:0.3rem 0.75rem;border-radius:999px;font-size:0.85rem;font-weight:700;`}
-            >
-              {partyName(topParty)} Lead ({sortedDetails[0][1].share_pct}%)
-            </span>
+          {projTopPct != null && (
+            <div style="text-align:right;">
+              <span
+                class="party-badge"
+                style={`background-color:${topColor};color:${topText};padding:0.35rem 0.85rem;border-radius:999px;font-size:0.88rem;font-weight:700;display:inline-block;`}
+              >
+                {partyName(projTop)} Lead ({projTopPct}%)
+              </span>
+              <small class="muted" style="display:block; margin-top:0.3rem; font-size:0.78rem;">
+                Projected for {nextElectionLabel}
+              </small>
+            </div>
           )}
         </div>
       </div>
     </article>
 
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:1rem; margin-bottom:1.25rem;">
-      <section class="card">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Ward Demographics</strong>
-        <h2 style="margin-top:0;">Census &amp; Population</h2>
-        {demo ? (
-          <table>
-            <tbody>
-              {demo.population != null && (
-                <tr><td>Usual residents</td><td class="mono"><strong>{demo.population.toLocaleString()}</strong></td></tr>
-              )}
-              {demo.owner_occupied_pct != null && (
-                <tr><td>Owner-occupied households</td><td class="mono">{demo.owner_occupied_pct}%</td></tr>
-              )}
-              {demo.degree_pct != null && (
-                <tr><td>Degree / Level 4+ qualified</td><td class="mono">{demo.degree_pct}%</td></tr>
-              )}
-            </tbody>
-          </table>
-        ) : (
-          <p class="muted">No Census / population ward data matched for this ward code.</p>
-        )}
-      </section>
-
-      <section class="card">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">2024 General Election</strong>
-        <h2 style="margin-top:0;">Ward Estimate (MRP)</h2>
-        {sortedDetails.length ? (
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
+      {may5Shares.length > 0 && (
+        <section class="card" style="padding:1.25rem; border-left:4px solid var(--accent, #2563eb);">
+          <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">National Polling Projection</strong>
+          <h2 style="margin:0 0 0.4rem; font-size:1.2rem;">{nextElectionLabel} Local Forecast</h2>
+          <p class="muted" style="margin:0 0 1rem; font-size:0.82rem; line-height:1.4;">
+            <strong>Based on national polling</strong> (COMBO model swing on the 2024 ward MRP baseline{councillors.length ? ", blended with current sitting councillors" : ""}). Local results depend heavily on candidates, incumbency, and turnout.
+          </p>
           <div style="display:grid; gap:0.65rem;">
-            {sortedDetails.map(([party, d]: any) => {
-              const color = partyColor(party);
-              return (
-                <div>
-                  <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; margin-bottom:0.2rem;">
-                    <span><PartyBadge site={site} code={normParty(party)} /> <strong>{partyName(party)}</strong></span>
-                    <span class="mono">
-                      <strong>{d.share_pct}%</strong>
-                      {d.lci_pct != null && d.uci_pct != null && (
-                        <span class="muted" style="font-size:0.78rem;"> ({d.lci_pct}–{d.uci_pct}%)</span>
-                      )}
-                      <span class="muted" style="font-size:0.78rem;"> · {d.votes.toLocaleString()}</span>
-                    </span>
-                  </div>
-                  <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
-                    <div style={`height:100%; width:${Math.min(100, Number(d.share_pct) * 1.4)}%; background:${color}; border-radius:999px;`}></div>
-                  </div>
+            {may5Shares.map(([party, pct]: any) => (
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.88rem; margin-bottom:0.2rem;">
+                  <span style="display:inline-flex; align-items:center; gap:0.4rem;">
+                    <PartyBadge site={site} code={normParty(party)} />
+                    <strong>{partyName(party)}</strong>
+                  </span>
+                  <span class="mono"><strong>{pct}%</strong></span>
                 </div>
-              );
-            })}
+                <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
+                  <div style={`height:100%; width:${Math.min(100, Number(pct) * 1.4)}%; background:${partyColor(party)}; border-radius:999px;`}></div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section class="card" style="padding:1.25rem;">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">2024 General Election</strong>
+        <h2 style="margin:0 0 0.4rem; font-size:1.2rem;">Ward MRP Baseline</h2>
+        {sortedDetails.length ? (
+          <div style="display:grid; gap:0.65rem; margin-top:0.85rem;">
+            {sortedDetails.map(([party, d]: any) => (
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.88rem; margin-bottom:0.2rem;">
+                  <span style="display:inline-flex; align-items:center; gap:0.4rem;">
+                    <PartyBadge site={site} code={normParty(party)} />
+                    <strong>{partyName(party)}</strong>
+                  </span>
+                  <span class="mono">
+                    <strong>{d.share_pct}%</strong>
+                    {d.lci_pct != null && d.uci_pct != null && (
+                      <span class="muted" style="font-size:0.76rem;"> ({d.lci_pct}–{d.uci_pct}%)</span>
+                    )}
+                  </span>
+                </div>
+                <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
+                  <div style={`height:100%; width:${Math.min(100, Number(d.share_pct) * 1.4)}%; background:${partyColor(party)}; border-radius:999px;`}></div>
+                </div>
+              </div>
+            ))}
           </div>
         ) : (
-          <p class="muted">
+          <p class="muted" style="margin:0.5rem 0 0; font-size:0.88rem;">
             {isNI
-              ? "GE 2024 ward MRP estimates cover Great Britain only (Northern Ireland is not included in jackobailey/ward_mrp)."
+              ? "GE 2024 ward MRP estimates cover Great Britain only."
               : "No 2024 GE MRP estimate available for this ward."}
           </p>
         )}
       </section>
     </div>
 
-    
-    {may5Shares.length > 0 && (
-      <section class="card" style="margin-bottom:1.25rem; border-left:4px solid var(--accent, #2563eb);">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">National Polling Projection · ~5 May</strong>
-        <h2 style="margin-top:0;">Estimated 5 May Ward Share</h2>
-        <p class="muted" style="margin-top:0; font-size:0.88rem;">
-          Illustrative projection <strong>based on national polling</strong> (COMBO model swing applied to this ward's 2024 MRP baseline and dampened toward 5 May). Not a local ward poll.
-        </p>
-        <div style="display:grid; gap:0.6rem;">
-          {may5Shares.map(([party, pct]: any) => (
-            <div>
-              <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; margin-bottom:0.2rem;">
-                <span><PartyBadge site={site} code={normParty(party)} /> <strong>{partyName(party)}</strong></span>
-                <span class="mono"><strong>{pct}%</strong></span>
-              </div>
-              <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
-                <div style={`height:100%; width:${Math.min(100, Number(pct) * 1.4)}%; background:${partyColor(party)}; border-radius:999px;`}></div>
-              </div>
-            </div>
-          ))}
-        </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
+      <section class="card" style="padding:1.25rem;">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Ward Demographics</strong>
+        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">Census &amp; Population</h2>
+        {demo ? (
+          <table style="width:100%;">
+            <tbody>
+              {demo.population != null && (
+                <tr><td>Usual residents</td><td class="mono" style="text-align:right;"><strong>{demo.population.toLocaleString()}</strong></td></tr>
+              )}
+              {demo.owner_occupied_pct != null && (
+                <tr><td>Owner-occupied households</td><td class="mono" style="text-align:right;">{demo.owner_occupied_pct}%</td></tr>
+              )}
+              {demo.degree_pct != null && (
+                <tr><td>Degree / Level 4+ qualified</td><td class="mono" style="text-align:right;">{demo.degree_pct}%</td></tr>
+              )}
+            </tbody>
+          </table>
+        ) : (
+          <p class="muted" style="margin:0;">No Census / population ward data matched for this ward code.</p>
+        )}
       </section>
-    )}
 
-    <section class="card" style="margin-bottom:1.25rem;">
-      <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Boundaries</strong>
-      <h2 style="margin-top:0;">Constituency &amp; Borough</h2>
-      <p style="margin:0 0 0.35rem;"><strong>Borough:</strong> <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></p>
-      <p style="margin:0;">
-        <strong>Constituency:</strong>{" "}
-        {(ward.constituencies || []).length ? (
-          (ward.constituencies || []).map((c: any, idx: number) => (
-            <>
-              {idx > 0 && ", "}
-              <a href={`/constituency/${c.slug}`}>{c.name}</a>
-            </>
-          ))
-        ) : "—"}
-      </p>
-    </section>
+      <section class="card" style="padding:1.25rem;">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Boundaries</strong>
+        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">Constituency &amp; Borough</h2>
+        <p style="margin:0 0 0.5rem;"><strong>Borough:</strong> <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></p>
+        <p style="margin:0;">
+          <strong>Constituency:</strong>{" "}
+          {(ward.constituencies || []).length ? (
+            (ward.constituencies || []).map((c: any, idx: number) => (
+              <>
+                {idx > 0 && ", "}
+                <a href={`/constituency/${c.slug}`}>{c.name}</a>
+              </>
+            ))
+          ) : "—"}
+        </p>
+      </section>
+    </div>
 
     {councillors.length > 0 && (
-      <section class="card" style="margin-bottom:1.25rem;">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Local Representation</strong>
-        <h2 style="margin-top:0;">Elected Councillors</h2>
-        <table>
-          <thead><tr><th>Name</th><th>Party</th></tr></thead>
+      <section class="card" style="padding:1.25rem; margin-bottom:1.25rem;">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Current Representation</strong>
+        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">Sitting Councillors</h2>
+        <table style="width:100%;">
+          <thead><tr><th style="text-align:left;">Name</th><th style="text-align:left;">Party</th><th style="text-align:right;">Next Election</th></tr></thead>
           <tbody>
             {councillors.map((c: any) => (
               <tr>
                 <td><strong>{c.name}</strong></td>
                 <td>{c.party ? <PartyBadge site={site} code={normParty(c.party)} /> : "—"}</td>
+                <td class="mono" style="text-align:right;">{c.next_election || "—"}</td>
               </tr>
             ))}
           </tbody>
         </table>
-        <p class="muted" style="font-size:0.85rem; margin:0.5rem 0 0;">Source: <a href="https://opencouncildata.co.uk/productsAndDownloads.php" target="_blank" rel="noopener noreferrer">Open Council Data UK</a> (2021–2026).</p>
+        <p class="muted" style="font-size:0.8rem; margin:0.65rem 0 0;">Source: <a href="https://opencouncildata.co.uk/productsAndDownloads.php" target="_blank" rel="noopener noreferrer">Open Council Data UK</a> (2021–2026).</p>
       </section>
     )}
 
     {candidates.length > 0 && (
-      <section class="card">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Democracy Club</strong>
-        <h2 style="margin-top:0;">Latest Local Candidates ({candidates[0].election_date})</h2>
-        <table>
-          <thead><tr><th>Name</th><th>Party</th></tr></thead>
+      <section class="card" style="padding:1.25rem;">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Democracy Club</strong>
+        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">Latest Local Candidates ({candidates[0].election_date})</h2>
+        <table style="width:100%;">
+          <thead><tr><th style="text-align:left;">Name</th><th style="text-align:left;">Party</th></tr></thead>
           <tbody>
             {candidates.map((c: any) => (
               <tr>
@@ -223,7 +237,7 @@ const topText = partyText(topParty);
             ))}
           </tbody>
         </table>
-        <p class="muted" style="font-size:0.85rem; margin:0.5rem 0 0;">Source: Democracy Club candidate records (local election export does not flag winners yet).</p>
+        <p class="muted" style="font-size:0.8rem; margin:0.65rem 0 0;">Source: Democracy Club candidate records (local election export does not flag winners yet).</p>
       </section>
     )}
   </main>
