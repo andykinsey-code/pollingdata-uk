@@ -21,6 +21,7 @@ const demo = ward.demographics || null;
 const councillors = ward.councillors || [];
 const candidates = ward.candidates || [];
 const isNI = Boolean(ward.borough_code?.startsWith("N09"));
+const may5Shares = Object.entries(ward.may5_projection?.shares || {}).sort((a: any, b: any) => b[1] - a[1]);
 
 const partyMetaMap = Object.fromEntries(site.parties.map((p: any) => [p.code.toUpperCase(), p]));
 const normParty = (raw: string) => {
@@ -142,6 +143,30 @@ const topText = partyText(topParty);
         )}
       </section>
     </div>
+
+    
+    {may5Shares.length > 0 && (
+      <section class="card" style="margin-bottom:1.25rem; border-left:4px solid var(--accent, #2563eb);">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">National Polling Projection · ~5 May</strong>
+        <h2 style="margin-top:0;">Estimated 5 May Ward Share</h2>
+        <p class="muted" style="margin-top:0; font-size:0.88rem;">
+          Illustrative projection <strong>based on national polling</strong> (COMBO model swing applied to this ward's 2024 MRP baseline and dampened toward 5 May). Not a local ward poll.
+        </p>
+        <div style="display:grid; gap:0.6rem;">
+          {may5Shares.map(([party, pct]: any) => (
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; margin-bottom:0.2rem;">
+                <span><PartyBadge site={site} code={normParty(party)} /> <strong>{partyName(party)}</strong></span>
+                <span class="mono"><strong>{pct}%</strong></span>
+              </div>
+              <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
+                <div style={`height:100%; width:${Math.min(100, Number(pct) * 1.4)}%; background:${partyColor(party)}; border-radius:999px;`}></div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
 
     <section class="card" style="margin-bottom:1.25rem;">
       <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Boundaries</strong>
