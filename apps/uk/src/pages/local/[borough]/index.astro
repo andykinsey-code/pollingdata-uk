@@ -17,24 +17,25 @@ const { borough, wards } = Astro.props;
 const history = borough.council_history || [];
 const currentControl = history[0] || null;
 const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any) => b[1] - a[1]);
-const isNI = Boolean(borough.borough_code?.startsWith("N09"));
 const may5Shares = Object.entries(borough.may5_projection?.shares || {}).sort((a: any, b: any) => b[1] - a[1]);
+const nextElectionLabel = borough.may5_projection?.date || wards[0]?.may5_projection?.date || "6 May 2027";
 
 const partyMetaMap = Object.fromEntries(site.parties.map((p: any) => [p.code.toUpperCase(), p]));
 const normParty = (raw: string) => {
   const k = (raw || "").trim().toUpperCase();
-  if (k === "LAB" || k === "LABOUR") return "LAB";
-  if (k === "CON" || k === "CONSERVATIVE") return "CON";
-  if (k === "LD" || k === "LIB DEM" || k === "LIBERAL DEMOCRATS") return "LD";
-  if (k === "GRN" || k === "GREEN") return "GRN";
-  if (k === "REF" || k === "REFORM" || k === "REFORM UK") return "REF";
-  if (k === "SNP") return "SNP";
-  if (k === "PC" || k === "PLAID CYMRU") return "PC";
+  if (k.includes("LABOUR") || k === "LAB") return "LAB";
+  if (k.includes("CONSERVATIVE") || k === "CON") return "CON";
+  if (k.includes("LIBERAL DEM") || k === "LD" || k === "LIB DEM") return "LD";
+  if (k.includes("GREEN") || k === "GRN") return "GRN";
+  if (k.includes("REFORM") || k === "REF") return "REF";
+  if (k.includes("SCOTTISH NATIONAL") || k === "SNP") return "SNP";
+  if (k.includes("PLAID") || k === "PC") return "PC";
   if (k === "UKIP") return "UKIP";
   return "OTH";
 };
 const partyColor = (raw: string) => partyMetaMap[normParty(raw)]?.color || "#64748b";
 const partyText = (raw: string) => partyMetaMap[normParty(raw)]?.textColor || "#ffffff";
+const partyName = (raw: string) => partyMetaMap[normParty(raw)]?.name || raw;
 
 const seatParts = currentControl
   ? [
@@ -52,9 +53,40 @@ const seatParts = currentControl
       .sort((a: any, b: any) => b[2] - a[2])
   : [];
 
-const controlKey = currentControl?.majority ? currentControl.majority.split(" ")[0] : "OTH";
+const controlKey = currentControl?.majority ? currentControl.majority.split(" ")[0] : (may5Shares[0]?.[0] || "OTH");
 const controlColor = partyColor(controlKey);
 const controlText = partyText(controlKey);
+
+// Unique Westminster constituencies overlapping this borough
+const constituencies = Array.from(
+  new Map(
+    wards
+      .filter((w: any) => w.constituency_name)
+      .map((w: any) => [w.constituency_slug || w.constituency_name, { name: w.constituency_name, slug: w.constituency_slug }])
+  ).values()
+);
+
+// Build lightweight ward lookup for interactive OpenFreeMap coloring & click-through
+const wardSummaries = [...wards]
+  .sort((a: any, b: any) => (a.ward_name || "").localeCompare(b.ward_name || ""))
+  .map((w: any) => {
+    const wMay5 = Object.entries(w.may5_projection?.shares || {}).sort((a: any, b: any) => b[1] - a[1]);
+    const wGe = Object.entries(w.ge_2024_estimate?.details || {}).sort((a: any, b: any) => b[1].share_pct - a[1].share_pct);
+    const topCode = wMay5[0]?.[0] || wGe[0]?.[0] || "OTH";
+    const topPct = wMay5[0]?.[1] ?? wGe[0]?.[1]?.share_pct ?? null;
+    return {
+      ward_code: w.ward_code || "",
+      ward_name: w.ward_name,
+      ward_slug: w.ward_slug,
+      lead_code: normParty(topCode),
+      lead_name: partyName(topCode),
+      lead_pct: topPct,
+      lead_color: partyColor(topCode),
+      next_election: w.may5_projection?.date || nextElectionLabel,
+    };
+  });
+
+const wardMapDataJson = JSON.stringify(wardSummaries).replace(/</g, "\\u003c");
 ---
 <Layout
   site={site}
@@ -63,9 +95,9 @@ const controlText = partyText(controlKey);
   description={`Council composition, Census 2021 population, overlapping Westminster constituencies, and ward-by-ward estimates for ${borough.borough_name}.`}
   canonicalPath={`/local/${borough.borough_slug}`}
 >
-  <main id="main-content" class="container">
+  <main id="main-content" class="container" style="padding-bottom:3rem;">
     <nav aria-label="Breadcrumb" style="margin:1rem 0 0.75rem;">
-      <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.9rem;">
+      <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.88rem;">
         <li><a href="/local">Local</a></li>
         <li class="muted">&rsaquo;</li>
         {borough.region && (
@@ -79,32 +111,43 @@ const controlText = partyText(controlKey);
     </nav>
 
     <article class="hero-split-card" style={`border-top:4px solid ${controlColor}; margin-bottom:1.25rem;`}>
-      <div class="hero-summary-pane" style="grid-column:1 / -1;">
-        <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">Council &amp; Ward Breakdown</span>
+      <div class="hero-summary-pane" style="grid-column:1 / -1; padding:1.5rem;">
+        <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">
+          Council &amp; Ward Breakdown{borough.region ? ` · ${borough.region}` : ""}
+        </span>
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:1rem;">
           <div>
-            <h1 style="margin:0 0 0.35rem;">{borough.borough_name}</h1>
-            <small class="muted" style="display:block;">
+            <h1 style="margin:0 0 0.35rem; font-size:clamp(1.6rem, 3vw, 2.2rem); line-height:1.15;">{borough.borough_name}</h1>
+            <small class="muted" style="display:block; font-size:0.9rem;">
               {wards.length} ward{wards.length === 1 ? "" : "s"}
-              {borough.region ? ` · ${borough.region}` : ""}
-              {borough.population > 0 ? ` · Pop: ${borough.population.toLocaleString()}` : ""}
-              {borough.total_voters > 0 ? ` · Est. ${borough.total_voters.toLocaleString()} voters` : ""}
+              {borough.population > 0 ? ` · Pop: ${borough.population.toLocaleString("en-GB")}` : ""}
+              {borough.total_voters > 0 ? ` · Est. ${borough.total_voters.toLocaleString("en-GB")} voters` : ""}
+              {borough.borough_code ? ` · ${borough.borough_code}` : ""}
             </small>
           </div>
           {currentControl && (
-            <span
-              class="party-badge"
-              style={`background-color:${controlColor};color:${controlText};padding:0.3rem 0.75rem;border-radius:999px;font-size:0.85rem;font-weight:700;`}
-            >
-              {currentControl.majority || "NOC"} ({currentControl.year})
-            </span>
+            <div style="text-align:right;">
+              <span
+                class="party-badge"
+                style={`background-color:${controlColor};color:${controlText};padding:0.35rem 0.85rem;border-radius:999px;font-size:0.88rem;font-weight:700;display:inline-block;`}
+              >
+                {currentControl.majority || "NOC"} ({currentControl.year})
+              </span>
+              {currentControl.total > 0 && (
+                <small class="muted" style="display:block; margin-top:0.3rem; font-size:0.78rem;">
+                  {currentControl.total} council seats
+                </small>
+              )}
+            </div>
           )}
         </div>
 
         {currentControl && seatParts.length > 0 && currentControl.total > 0 && (
-          <div style="margin-top:1rem;">
-            <strong class="eyebrow" style="display:block; margin-bottom:0.4rem;">Council Composition ({currentControl.year} · {currentControl.total} seats)</strong>
-            <div style="display:flex; height:14px; width:100%; border-radius:999px; overflow:hidden; margin-bottom:0.75rem; background:#e2e8f0;">
+          <div style="margin-top:1.1rem;">
+            <strong class="eyebrow" style="display:block; margin-bottom:0.4rem;">
+              Council Composition ({currentControl.year} · {currentControl.total} seats)
+            </strong>
+            <div style="display:flex; height:14px; width:100%; border-radius:999px; overflow:hidden; margin-bottom:0.65rem; background:#e2e8f0;">
               {seatParts.map(([code, label, n]: any) => (
                 <div
                   title={`${label}: ${n}`}
@@ -112,13 +155,13 @@ const controlText = partyText(controlKey);
                 />
               ))}
             </div>
-            <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+            <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
               {seatParts.map(([code, label, n]: any) => (
                 <span
                   class="party-badge"
                   style={`background-color:${partyColor(code)};color:${partyText(code)};padding:0.2rem 0.6rem;border-radius:999px;font-size:0.8rem;font-weight:700;`}
                 >
-                  {label}: {n}
+                  {label} {n}
                 </span>
               ))}
             </div>
@@ -127,153 +170,341 @@ const controlText = partyText(controlKey);
       </div>
     </article>
 
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:1rem; margin-bottom:1.25rem;">
-      <section class="card">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Westminster Overlap</strong>
-        <h2 style="margin-top:0;">Constituencies in {borough.borough_name}</h2>
-        {borough.constituencies?.length ? (
-          <ul style="margin:0; padding-left:1.2rem;">
-            {borough.constituencies.map((c: any) => (
-              <li style="margin-bottom:0.4rem;">
-                <a href={`/constituency/${c.slug}`}><strong>{c.name}</strong></a>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p class="muted">No overlapping constituencies recorded.</p>
+    <!-- ROW 1: Borough Overview (Left) + Tabbed Projections & History (Right) -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
+      <section class="card" style="padding:1.25rem; display:flex; flex-direction:column; gap:0.75rem;">
+        <div>
+          <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">About This Council</strong>
+          <h2 style="margin:0; font-size:1.15rem;">{borough.borough_name} Overview</h2>
+        </div>
+        <p style="margin:0; line-height:1.6; font-size:0.95rem;">
+          {borough.borough_name} is a local authority{borough.region ? ` in the ${borough.region} region` : ""} comprising <strong>{wards.length}</strong> ward{wards.length === 1 ? "" : "s"}
+          {borough.population > 0 ? ` and an estimated population of ${borough.population.toLocaleString("en-GB")}` : ""}.
+          {currentControl ? ` Following the ${currentControl.year} council records, control stands at ${currentControl.majority || "No Overall Control"}.` : ""}
+        </p>
+
+        {constituencies.length > 0 && (
+          <div style="margin-top:auto; padding-top:0.75rem; border-top:1px solid var(--border, #e2e8f0);">
+            <strong style="display:block; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:0.4rem;" class="muted">
+              Overlapping Westminster Constituencies
+            </strong>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+              {constituencies.map((c: any) =>
+                c.slug ? (
+                  <a
+                    href={`/constituency/${c.slug}`}
+                    style="font-size:0.82rem; padding:0.22rem 0.6rem; border-radius:999px; border:1px solid var(--border, #cbd5e1); text-decoration:none;"
+                  >
+                    {c.name}
+                  </a>
+                ) : (
+                  <span style="font-size:0.82rem; padding:0.22rem 0.6rem; border-radius:999px; border:1px solid var(--border, #cbd5e1);">
+                    {c.name}
+                  </span>
+                )
+              )}
+            </div>
+          </div>
         )}
       </section>
 
-      <section class="card">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">2024 General Election</strong>
-        <h2 style="margin-top:0;">Est. Share (Borough)</h2>
-        {shares.length ? (
-          <div style="display:grid; gap:0.6rem;">
-            {shares.map(([party, pct]: any) => {
-              const color = partyColor(party);
-              return (
-                <div>
-                  <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; margin-bottom:0.2rem;">
-                    <span><PartyBadge site={site} code={normParty(party)} /></span>
-                    <span class="mono">
-                      <strong>{pct}%</strong>
-                      <span class="muted" style="font-size:0.8rem;"> ({Math.round(borough.ge_2024_votes?.[party] || 0).toLocaleString()})</span>
-                    </span>
+      <section class="card" style="padding:1.25rem;">
+        <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:1rem; border-bottom:1px solid var(--border, #e2e8f0); padding-bottom:0.65rem;" role="tablist" aria-label="Borough projection views">
+          <button type="button" class="ward-tab-btn active" data-tab="btab-proj" role="tab" aria-selected="true">{nextElectionLabel} Forecast</button>
+          <button type="button" class="ward-tab-btn" data-tab="btab-2024" role="tab" aria-selected="false">2024 GE Baseline</button>
+          {history.length > 0 && (
+            <button type="button" class="ward-tab-btn" data-tab="btab-hist" role="tab" aria-selected="false">Council History</button>
+          )}
+        </div>
+
+        <div id="btab-proj" class="ward-tab-panel" role="tabpanel">
+          {may5Shares.length > 0 ? (
+            <div style="display:flex; flex-direction:column; gap:0.55rem;">
+              {may5Shares.map(([code, pct]: any) => (
+                <div style="display:grid; grid-template-columns:125px 1fr 48px; align-items:center; gap:0.5rem;">
+                  <PartyBadge site={site} code={normParty(code)} />
+                  <div style="height:8px; border-radius:999px; background:var(--surface-2, #f1f5f9); overflow:hidden;">
+                    <div style={`height:100%; width:${Math.min(100, Number(pct))}%; background:${partyColor(code)};`}></div>
                   </div>
-                  <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
-                    <div style={`height:100%; width:${Math.min(100, Number(pct) * 1.4)}%; background:${color}; border-radius:999px;`}></div>
-                  </div>
+                  <strong class="mono" style="text-align:right; font-size:0.88rem;">{pct}%</strong>
                 </div>
-              );
-            })}
+              ))}
+              <p class="muted" style="font-size:0.78rem; margin:0.5rem 0 0;">Aggregated ward-level forecast based on national polling swing and 2024 MRP baseline.</p>
+            </div>
+          ) : (
+            <p class="muted" style="margin:0;">No borough-wide forecast available yet.</p>
+          )}
+        </div>
+
+        <div id="btab-2024" class="ward-tab-panel hidden" role="tabpanel">
+          {shares.length > 0 ? (
+            <div style="display:flex; flex-direction:column; gap:0.55rem;">
+              {shares.map(([code, pct]: any) => (
+                <div style="display:grid; grid-template-columns:125px 1fr 48px; align-items:center; gap:0.5rem;">
+                  <PartyBadge site={site} code={normParty(code)} />
+                  <div style="height:8px; border-radius:999px; background:var(--surface-2, #f1f5f9); overflow:hidden;">
+                    <div style={`height:100%; width:${Math.min(100, Number(pct))}%; background:${partyColor(code)};`}></div>
+                  </div>
+                  <strong class="mono" style="text-align:right; font-size:0.88rem;">{pct}%</strong>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <p class="muted" style="margin:0;">No 2024 GE baseline shares available.</p>
+          )}
+        </div>
+
+        {history.length > 0 && (
+          <div id="btab-hist" class="ward-tab-panel hidden" role="tabpanel">
+            <div style="max-height:240px; overflow-y:auto;">
+              <table style="width:100%; font-size:0.86rem;">
+                <thead>
+                  <tr>
+                    <th style="text-align:left;">Year</th>
+                    <th style="text-align:left;">Control</th>
+                    <th style="text-align:right;">Seats</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {history.map((h: any) => (
+                    <tr>
+                      <td class="mono"><strong>{h.year}</strong></td>
+                      <td>{h.majority || "NOC"}</td>
+                      <td class="mono" style="text-align:right;">{h.total ?? "—"}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
-        ) : (
-          <p class="muted">
-            {isNI
-              ? "GE 2024 ward MRP estimates cover Great Britain only (Northern Ireland is not included in jackobailey/ward_mrp)."
-              : "No 2024 GE estimate data available for this borough."}
-          </p>
         )}
       </section>
     </div>
 
-    
-    {may5Shares.length > 0 && (
-      <section class="card" style="margin-bottom:1.25rem; border-left:4px solid var(--accent, #2563eb);">
-        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">National Polling Projection · ~5 May</strong>
-        <h2 style="margin-top:0;">Estimated 5 May Local Election Share</h2>
-        <p class="muted" style="margin-top:0; font-size:0.88rem;">
-          Illustrative projection <strong>based on national polling</strong> (COMBO model swing applied to 2024 ward MRP baselines and dampened toward 5 May). Local elections are heavily influenced by local candidates, incumbency, and turnout.
-        </p>
-        <div style="display:grid; gap:0.6rem;">
-          {may5Shares.map(([party, pct]: any) => (
-            <div>
-              <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; margin-bottom:0.2rem;">
-                <span><PartyBadge site={site} code={normParty(party)} /></span>
-                <span class="mono"><strong>{pct}%</strong></span>
-              </div>
-              <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
-                <div style={`height:100%; width:${Math.min(100, Number(pct) * 1.4)}%; background:${partyColor(party)}; border-radius:999px;`}></div>
-              </div>
-            </div>
-          ))}
+    <!-- ROW 2: Interactive OpenFreeMap (Left) + Scrollable Ward Directory (Right) -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem;">
+      <section class="card" style="padding:1.25rem; display:flex; flex-direction:column;">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Interactive Ward Map</strong>
+        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">{borough.borough_name} Wards</h2>
+        <div
+          id="borough-map-slot"
+          data-borough-slug={borough.borough_slug}
+          style="flex:1; min-height:320px; border-radius:8px; border:1px dashed var(--border, #cbd5e1); background:var(--surface-2, #f8fafc); display:flex; align-items:center; justify-content:center; text-align:center; padding:1rem; position:relative;"
+        >
+          <div>
+            <p style="margin:0 0 0.25rem; font-weight:600; font-size:0.92rem;">Boundary Map Loading</p>
+            <p class="muted" style="margin:0; font-size:0.82rem;">Click any ward once loaded to view its full profile.</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:0.78rem; margin:0.5rem 0 0;">Coloured by projected leading party. Click a ward polygon to open its profile.</p>
+      </section>
+
+      <section class="card" style="padding:1.25rem; display:flex; flex-direction:column;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+          <div>
+            <strong class="eyebrow" style="display:block; margin-bottom:0.15rem;">Ward Directory</strong>
+            <h2 style="margin:0; font-size:1.15rem;">{wards.length} Wards</h2>
+          </div>
+          <input
+            id="wardFilterInput"
+            type="search"
+            placeholder="Filter wards..."
+            aria-label="Filter wards"
+            style="padding:0.35rem 0.65rem; font-size:0.85rem; border-radius:6px; border:1px solid var(--border, #cbd5e1); max-width:180px;"
+          />
+        </div>
+        <div style="max-height:340px; overflow-y:auto; padding-right:0.25rem;">
+          <table style="width:100%; font-size:0.88rem;" id="boroughWardTable">
+            <thead>
+              <tr>
+                <th style="text-align:left;">Ward</th>
+                <th style="text-align:left;">Projected Lead</th>
+                <th style="text-align:right;">Share</th>
+              </tr>
+            </thead>
+            <tbody>
+              {wardSummaries.map((w: any) => (
+                <tr data-ward-name={w.ward_name.toLowerCase()}>
+                  <td>
+                    <a href={`/local/${borough.borough_slug}/${w.ward_slug}`} style="font-weight:600;">
+                      {w.ward_name}
+                    </a>
+                  </td>
+                  <td><PartyBadge site={site} code={w.lead_code} /></td>
+                  <td class="mono" style="text-align:right;">{w.lead_pct != null ? `${w.lead_pct}%` : "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
-    )}
-
-    {currentControl && history.length > 1 && (
-      <section class="card" style="margin-bottom:1.25rem;">
-        <details>
-          <summary style="cursor:pointer; font-weight:600;">View seat history ({history[history.length - 1].year}–{history[0].year})</summary>
-          <div style="overflow-x:auto; margin-top:0.75rem;">
-            <table>
-              <thead>
-                <tr><th>Year</th><th>Control</th><th>Total</th><th>Con</th><th>Lab</th><th>LD</th><th>Green</th><th>Ref</th><th>SNP</th><th>PC</th><th>Other</th></tr>
-              </thead>
-              <tbody>
-                {history.map((h: any) => (
-                  <tr>
-                    <td class="mono"><strong>{h.year}</strong></td>
-                    <td>{h.majority || "—"}</td>
-                    <td class="mono">{h.total}</td>
-                    <td class="mono">{h.con || "—"}</td>
-                    <td class="mono">{h.lab || "—"}</td>
-                    <td class="mono">{h.ld || "—"}</td>
-                    <td class="mono">{h.green || "—"}</td>
-                    <td class="mono">{h.ref || "—"}</td>
-                    <td class="mono">{h.snp || "—"}</td>
-                    <td class="mono">{h.pc || "—"}</td>
-                    <td class="mono">{h.other || "—"}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </details>
-        <p class="muted" style="font-size:0.85rem; margin:0.75rem 0 0;">Source: Open Council Data UK.</p>
-      </section>
-    )}
-
-    <section class="card" style="overflow-x:auto;">
-      <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Ward Directory</strong>
-      <h2 style="margin-top:0;">Wards in {borough.borough_name}</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Ward</th>
-            <th>Constituency</th>
-            <th>Pop.</th>
-            <th>Top Party (2024 Est.)</th>
-          </tr>
-        </thead>
-        <tbody>
-          {wards.map((w: any) => {
-            const top = Object.entries(w.ge_2024_estimate?.shares || {}).sort((a: any, b: any) => b[1] - a[1])[0] as any;
-            return (
-              <tr>
-                <td><a href={`/local/${borough.borough_slug}/${w.ward_slug}`}><strong>{w.ward_name}</strong></a></td>
-                <td>
-                  {(w.constituencies || []).map((c: any, idx: number) => (
-                    <>
-                      {idx > 0 && ", "}
-                      <a href={`/constituency/${c.slug}`}>{c.name}</a>
-                    </>
-                  ))}
-                </td>
-                <td class="mono">{w.demographics?.population ? w.demographics.population.toLocaleString() : "—"}</td>
-                <td class="mono">
-                  {top ? (
-                    <span style="display:inline-flex; align-items:center; gap:0.4rem;">
-                      <PartyBadge site={site} code={normParty(top[0])} />
-                      <span>{top[1]}%</span>
-                    </span>
-                  ) : "—"}
-                </td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
-    </section>
+    </div>
   </main>
+
+  <style>
+    .ward-tab-btn {
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid var(--border, #cbd5e1);
+      background: #f1f5f9;
+      color: #0f172a;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ward-tab-btn:hover { background: #e2e8f0; }
+    .ward-tab-btn.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    .hidden { display: none !important; }
+  </style>
+
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" is:inline></script>
+
+  <script id="boroughWardData" type="application/json" set:html={wardMapDataJson}></script>
+  <script is:inline>
+    (function () {
+      // Tabs
+      const btns = document.querySelectorAll(".ward-tab-btn");
+      const panels = document.querySelectorAll(".ward-tab-panel");
+      btns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-tab");
+          btns.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("active", active);
+            b.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          panels.forEach((p) => p.classList.toggle("hidden", p.id !== targetId));
+        });
+      });
+
+      // Ward filter input
+      const filterInput = document.getElementById("wardFilterInput");
+      const rows = document.querySelectorAll("#boroughWardTable tbody tr");
+      filterInput?.addEventListener("input", () => {
+        const q = (filterInput.value || "").trim().toLowerCase();
+        rows.forEach((row) => {
+          const name = row.getAttribute("data-ward-name") || "";
+          row.classList.toggle("hidden", Boolean(q && !name.includes(q)));
+        });
+      });
+
+      // OpenFreeMap (MapLibre GL JS) borough wards map
+      const dataEl = document.getElementById("boroughWardData");
+      const wardList = dataEl ? JSON.parse(dataEl.textContent || "[]") : [];
+      const wardByCode = Object.fromEntries(wardList.filter((w) => w.ward_code).map((w) => [w.ward_code, w]));
+
+      function computeGeoBounds(geo) {
+        let minLng = Infinity, minLat = Infinity, maxLng = -Infinity, maxLat = -Infinity;
+        const scan = (c) => {
+          if (typeof c[0] === "number") {
+            if (c[0] < minLng) minLng = c[0];
+            if (c[0] > maxLng) maxLng = c[0];
+            if (c[1] < minLat) minLat = c[1];
+            if (c[1] > maxLat) maxLat = c[1];
+          } else {
+            c.forEach(scan);
+          }
+        };
+        const features = geo.features || [geo];
+        features.forEach((f) => {
+          const g = f.geometry || f;
+          if (g?.coordinates) scan(g.coordinates);
+        });
+        return minLng < Infinity ? [[minLng, minLat], [maxLng, maxLat]] : null;
+      }
+
+      const mapSlot = document.getElementById("borough-map-slot");
+      if (mapSlot) {
+        const bSlug = mapSlot.getAttribute("data-borough-slug");
+        const initBoroughMap = () => {
+          if (!window.maplibregl || !bSlug) return;
+          fetch(`/data/local/geo/${encodeURIComponent(bSlug)}.geojson`)
+            .then((r) => (r.ok ? r.json() : null))
+            .then((geo) => {
+              if (!geo || !Array.isArray(geo.features) || !geo.features.length) return;
+              // Enrich each feature with leading party colour & slug for click-through
+              geo.features.forEach((f) => {
+                const info = wardByCode[f.properties?.WD24CD] || null;
+                f.properties = {
+                  ...f.properties,
+                  lead_color: info?.lead_color || "#64748b",
+                  lead_name: info?.lead_name || "Unknown",
+                  lead_pct: info?.lead_pct != null ? `${info.lead_pct}%` : "",
+                  ward_slug: info?.ward_slug || "",
+                };
+              });
+
+              mapSlot.style.padding = "0";
+              mapSlot.style.borderStyle = "solid";
+              mapSlot.style.overflow = "hidden";
+              mapSlot.innerHTML = `<div id="boroughMap" style="height:330px; width:100%; border-radius:0.45rem; z-index:1;"></div>`;
+
+              const map = new maplibregl.Map({
+                preserveDrawingBuffer: true,
+                container: "boroughMap",
+                style: "https://tiles.openfreemap.org/styles/positron",
+                center: [-2.5, 54.5],
+                zoom: 5,
+                scrollZoom: false,
+              });
+              map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+
+              const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false });
+
+              map.on("load", () => {
+                map.addSource("borough-wards", { type: "geojson", data: geo });
+                map.addLayer({
+                  id: "borough-wards-fill",
+                  type: "fill",
+                  source: "borough-wards",
+                  paint: {
+                    "fill-color": ["get", "lead_color"],
+                    "fill-opacity": 0.42,
+                  },
+                });
+                map.addLayer({
+                  id: "borough-wards-outline",
+                  type: "line",
+                  source: "borough-wards",
+                  paint: { "line-color": "#1e293b", "line-width": 1.1, "line-opacity": 0.7 },
+                });
+
+                map.on("mousemove", "borough-wards-fill", (e) => {
+                  map.getCanvas().style.cursor = "pointer";
+                  const p = e.features?.[0]?.properties;
+                  if (!p) return;
+                  popup
+                    .setLngLat(e.lngLat)
+                    .setHTML(`<strong>${p.WD24NM || ""}</strong><br/><small>${p.lead_name}${p.lead_pct ? ` (${p.lead_pct})` : ""}</small>`)
+                    .addTo(map);
+                });
+                map.on("mouseleave", "borough-wards-fill", () => {
+                  map.getCanvas().style.cursor = "";
+                  popup.remove();
+                });
+                map.on("click", "borough-wards-fill", (e) => {
+                  const slug = e.features?.[0]?.properties?.ward_slug;
+                  if (slug) window.location.href = `/local/${encodeURIComponent(bSlug)}/${encodeURIComponent(slug)}`;
+                });
+
+                const bounds = computeGeoBounds(geo);
+                if (bounds) map.fitBounds(bounds, { padding: 24, duration: 0 });
+              });
+            })
+            .catch(() => {});
+        };
+
+        if (window.maplibregl) {
+          initBoroughMap();
+        } else {
+          window.addEventListener("load", initBoroughMap, { once: true });
+        }
+      }
+    })();
+  </script>
 </Layout>
