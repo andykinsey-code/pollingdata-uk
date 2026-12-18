@@ -214,6 +214,56 @@ if (fs.existsSync(byPath)) {
   }
 }
 
+// 3b. Merge ONS Census 2021 Ward Demographics (if present in data/input/census/)
+const CENSUS_DIR = "data/input/census";
+const ts001Path = path.join(CENSUS_DIR, "ts001-ward.csv");
+if (fs.existsSync(ts001Path)) {
+  const rows = parseCsv(fs.readFileSync(ts001Path, "utf8"));
+  const popByCode = new Map();
+  for (const r of rows) {
+    const code = r["geography code"];
+    const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all usual residents"));
+    if (code && totalKey) popByCode.set(code, Number(r[totalKey]) || 0);
+  }
+  for (const w of wardsMap.values()) {
+    const pop = popByCode.get(w.ward_code);
+    if (pop) {
+      w.demographics = { ...(w.demographics || {}), population: pop };
+    }
+  }
+  console.log(`Merged Census 2021 population for ${popByCode.size} wards`);
+}
+
+// 3c. Merge Democracy Club elected councillors (if present)
+const dcPath = path.join(INPUT_DIR, "dc_candidates.csv");
+if (fs.existsSync(dcPath)) {
+  const rows = parseCsv(fs.readFileSync(dcPath, "utf8"));
+  let matched = 0;
+  const byWardName = new Map();
+  for (const w of wardsMap.values()) {
+    byWardName.set(slugify(w.ward_name), w);
+  }
+  for (const r of rows) {
+    const isElected = String(r.elected || "").toLowerCase() === "true";
+    if (!isElected) continue;
+    const postLabel = r.post_label || "";
+    const w = byWardName.get(slugify(postLabel));
+    if (!w) continue;
+    if (!w.councillors) w.councillors = [];
+    const name = r.name || r.person_name || "";
+    const date = r.election_date || "";
+    if (name && !w.councillors.some((c) => c.name === name && c.election_date === date)) {
+      w.councillors.push({
+        name,
+        party: r.party_name || "",
+        election_date: date,
+      });
+      matched++;
+    }
+  }
+  console.log(`Merged ${matched} elected councillor records from Democracy Club`);
+}
+
 // 4. Aggregate into boroughs with constituencies list and vote-weighted GE 2024 totals
 const boroughsMap = new Map();
 for (const w of wardsMap.values()) {
