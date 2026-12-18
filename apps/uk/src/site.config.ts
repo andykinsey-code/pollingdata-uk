@@ -10,7 +10,7 @@ export const ukSiteConfig: SiteConfig = {
   brandTld: ".uk",
   tagline: "Next UK General & Local Election Projections • All 650 Constituencies & 1964–Present Archive",
   description:
-    "Independent projections for the next UK General Election (assuming an election were held today) across all 650 Westminster seats, demographic crosstabs, MP activity, and General Election results (1964–present).",
+    "Independent projections for the next UK General and Local Elections across all 650 Westminster seats, council wards, demographic crosstabs, MP activity, and General Election results (1964–present).",
   licenseName: "CC BY 4.0",
   licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
   accreditationBody: "British Polling Council (BPC)",
