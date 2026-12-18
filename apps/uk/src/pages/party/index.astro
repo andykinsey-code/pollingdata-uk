@@ -5,7 +5,6 @@ import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import { ukSiteConfig as site } from "../../site.config";
 import { loadFullSeats, loadNational } from "../../lib/data";
 import { classifyPartySeats, PARTY_SLUGS } from "../../lib/party";
-import { getPartyLogoUrl } from "../../lib/logos";
 
 const national = loadNational();
 const seats = loadFullSeats();
@@ -15,7 +14,6 @@ const summaries = site.parties
   .map((party) => {
     const stats = classifyPartySeats(seats, party.code, "COMBO");
     return {
-      logoUrl: getPartyLogoUrl(PARTY_SLUGS[party.code] ?? party.code.toLowerCase()),
       party,
       slug: PARTY_SLUGS[party.code] ?? party.code.toLowerCase(),
       stats,
@@ -45,7 +43,7 @@ const description =
     </header>
 
     <div class="party-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1rem;">
-      {summaries.map(({ party, slug, stats, pollingAvg, logoUrl }) => (
+      {summaries.map(({ party, slug, stats, pollingAvg }) => (
         <a
           href={`/party/${slug}`}
           class="card"
@@ -53,7 +51,6 @@ const description =
         >
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
             <div style="display:flex; align-items:center; gap:0.5rem;">
-              {logoUrl && <img src={logoUrl} alt={party.name + " logo"} width="24" height="24" style="width:24px;height:24px;object-fit:contain;border-radius:3px;background:#fff;padding:1px;" loading="lazy" />}
               <PartyBadge site={site} code={party.code} />
               <h2 style="margin:0; font-size:1.2rem;">{party.name}</h2>
             </div>
