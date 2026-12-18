@@ -18,13 +18,14 @@ export function getStaticPaths() {
 const { borough, wards } = Astro.props;
 const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any) => b[1] - a[1]);
 ---
-<Layout title={`${borough.borough_name} Local & Ward Breakdown | PollingData.uk`} description={`Borough breakdown, overlapping Westminster constituencies, and ward-by-ward 2024 General Election estimates for ${borough.borough_name}.`} site={site}>
+<Layout title={`${borough.borough_name} Local & Ward Breakdown | PollingData.uk`} description={`Borough breakdown, Census 2021 population, overlapping Westminster constituencies, and ward-by-ward estimates for ${borough.borough_name}.`} site={site}>
   <main class="container" style="padding:2rem 0;">
     <p><a href="/local">&larr; Back to local search</a></p>
     <h1>{borough.borough_name}</h1>
     <p class="muted">
       {wards.length} ward{wards.length === 1 ? "" : "s"}
       {borough.region ? ` · ${borough.region}` : ""}
+      {borough.population > 0 ? ` · Census 2021 Pop: ${borough.population.toLocaleString()}` : ""}
       {borough.total_voters > 0 ? ` · Est. ${borough.total_voters.toLocaleString()} voters` : ""}
     </p>
 
@@ -60,7 +61,7 @@ const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any
             </tbody>
           </table>
         ) : (
-          <p class="muted">No 2024 GE estimate data available.</p>
+          <p class="muted">No 2024 GE estimate data available for this borough.</p>
         )}
       </section>
     </div>
@@ -72,8 +73,8 @@ const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any
           <tr>
             <th>Ward</th>
             <th>Constituency</th>
+            <th>Census Pop.</th>
             <th>Top Party (2024 Est.)</th>
-            <th>Est. Voters</th>
           </tr>
         </thead>
         <tbody>
@@ -90,8 +91,8 @@ const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any
                     </>
                   ))}
                 </td>
+                <td class="mono">{w.demographics?.population ? w.demographics.population.toLocaleString() : "—"}</td>
                 <td class="mono">{top ? `${top[0]} (${top[1]}%)` : "—"}</td>
-                <td class="mono">{w.ge_2024_estimate?.voters ? w.ge_2024_estimate.voters.toLocaleString() : "—"}</td>
               </tr>
             );
           })}

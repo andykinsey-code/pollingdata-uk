@@ -16,9 +16,10 @@ const details = ward.ge_2024_estimate?.details || null;
 const sortedDetails = details
   ? Object.entries(details).sort((a: any, b: any) => b[1].share_pct - a[1].share_pct)
   : [];
-const le = ward.latest_local_election || null;
+const demo = ward.demographics || null;
+const candidates = ward.candidates || [];
 ---
-<Layout title={`${ward.ward_name}, ${ward.borough_name} | PollingData.uk`} description={`2024 General Election ward estimate, overlapping constituencies, and local election details for ${ward.ward_name} in ${ward.borough_name}.`} site={site}>
+<Layout title={`${ward.ward_name}, ${ward.borough_name} | PollingData.uk`} description={`Census 2021 demographics, 2024 General Election estimate, and local election details for ${ward.ward_name} in ${ward.borough_name}.`} site={site}>
   <main class="container" style="padding:2rem 0;">
     <p>
       <a href="/local">Local</a> &rsaquo; <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a>
@@ -28,21 +29,36 @@ const le = ward.latest_local_election || null;
       {ward.borough_name}
       {ward.region ? ` · ${ward.region}` : ""}
       · Ward code: <span class="mono">{ward.ward_code || "—"}</span>
-      {ward.ge_2024_estimate?.voters ? ` · Est. ${ward.ge_2024_estimate.voters.toLocaleString()} voters` : ""}
     </p>
 
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1rem; margin-top:1.5rem;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1rem; margin-top:1.5rem;">
+      <section class="card">
+        <h2 style="margin-top:0;">Census 2021 Demographics</h2>
+        {demo ? (
+          <table>
+            <tbody>
+              {demo.population != null && (
+                <tr><td>Usual residents</td><td class="mono"><strong>{demo.population.toLocaleString()}</strong></td></tr>
+              )}
+              {demo.owner_occupied_pct != null && (
+                <tr><td>Owner-occupied households</td><td class="mono">{demo.owner_occupied_pct}%</td></tr>
+              )}
+              {demo.degree_pct != null && (
+                <tr><td>Degree / Level 4+ qualified</td><td class="mono">{demo.degree_pct}%</td></tr>
+              )}
+            </tbody>
+          </table>
+        ) : (
+          <p class="muted">No Census 2021 ward data matched for this ward code.</p>
+        )}
+      </section>
+
       <section class="card">
         <h2 style="margin-top:0;">2024 GE Ward Estimate (MRP)</h2>
         {sortedDetails.length ? (
           <table>
             <thead>
-              <tr>
-                <th>Party</th>
-                <th>Est. Share</th>
-                <th>95% CI</th>
-                <th>Est. Votes</th>
-              </tr>
+              <tr><th>Party</th><th>Share</th><th>95% CI</th><th>Est. Votes</th></tr>
             </thead>
             <tbody>
               {sortedDetails.map(([party, d]: any) => (
@@ -59,48 +75,39 @@ const le = ward.latest_local_election || null;
           <p class="muted">No 2024 GE MRP estimate available for this ward.</p>
         )}
       </section>
-
-      <section class="card">
-        <h2 style="margin-top:0;">Constituency &amp; Local Details</h2>
-        <p><strong>Borough:</strong> <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></p>
-        <p>
-          <strong>Constituency:</strong>{" "}
-          {(ward.constituencies || []).length ? (
-            (ward.constituencies || []).map((c: any, idx: number) => (
-              <>
-                {idx > 0 && ", "}
-                <a href={`/constituency/${c.slug}`}>{c.name}</a>
-              </>
-            ))
-          ) : "—"}
-        </p>
-        {le && (
-          <div style="margin-top:1rem; padding-top:1rem; border-top:1px solid var(--border, #e2e8f0);">
-            <h3 style="margin-top:0;">Latest Local Election</h3>
-            <p class="mono">{le.date} · Winner: <strong>{le.winner}</strong> {le.gain_hold ? `(${le.gain_hold})` : ""}</p>
-            {le.turnout_pct != null && <p class="muted">Turnout: {le.turnout_pct}%</p>}
-            {le.source_url && <p><a href={le.source_url} target="_blank" rel="noopener noreferrer">Source &nearr;</a></p>}
-          </div>
-        )}
-      </section>
     </div>
 
-    {ward.byelections?.length > 0 && (
+    <section class="card" style="margin-top:1rem;">
+      <h2 style="margin-top:0;">Constituency &amp; Borough</h2>
+      <p><strong>Borough:</strong> <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></p>
+      <p>
+        <strong>Constituency:</strong>{" "}
+        {(ward.constituencies || []).length ? (
+          (ward.constituencies || []).map((c: any, idx: number) => (
+            <>
+              {idx > 0 && ", "}
+              <a href={`/constituency/${c.slug}`}>{c.name}</a>
+            </>
+          ))
+        ) : "—"}
+      </p>
+    </section>
+
+    {candidates.length > 0 && (
       <section class="card" style="margin-top:1rem;">
-        <h2 style="margin-top:0;">By-elections</h2>
+        <h2 style="margin-top:0;">Latest Local Candidates ({candidates[0].election_date})</h2>
         <table>
-          <thead><tr><th>Date</th><th>Winner</th><th>Result</th><th>Source</th></tr></thead>
+          <thead><tr><th>Name</th><th>Party</th></tr></thead>
           <tbody>
-            {ward.byelections.map((b: any) => (
+            {candidates.map((c: any) => (
               <tr>
-                <td class="mono">{b.date}</td>
-                <td><strong>{b.winner}</strong></td>
-                <td>{b.gain_hold || "—"}</td>
-                <td>{b.source_url ? <a href={b.source_url} target="_blank" rel="noopener noreferrer">Source &nearr;</a> : "—"}</td>
+                <td><strong>{c.name}</strong></td>
+                <td>{c.party || "—"}</td>
               </tr>
             ))}
           </tbody>
         </table>
+        <p class="muted" style="font-size:0.85rem; margin-top:0.5rem;">Source: Democracy Club candidate records (local election export does not flag winners yet).</p>
       </section>
     )}
   </main>

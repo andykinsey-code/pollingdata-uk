@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const INPUT_DIR = "data/input/local";
+const CENSUS_DIR = "data/input/census";
 const OUT_DIR = "data/output/local";
 const LOOKUP_PATH = "data/raw/ons_ward_pcon_lad_2024.csv";
 fs.mkdirSync(OUT_DIR, { recursive: true });
@@ -43,8 +44,42 @@ function parseCsv(text) {
   });
 }
 
-// 1. Load ONS Ward -> Constituency -> LAD (Borough) lookup
+// 1. Load ONS Ward -> Constituency -> LAD (Borough) lookup (SOURCE OF TRUTH for all boroughs & wards)
 const lookupByWard = new Map();
+const wardsMap = new Map();
+
+function ensureWard({ ward_code, ward_name, borough_code, borough_name, constituencies }) {
+  const bName = borough_name || "";
+  const wName = ward_name || "";
+  if (!bName || !wName) return null;
+
+  const bSlug = slugify(bName);
+  const wSlug = slugify(wName);
+  const key = `${bSlug}/${wSlug}`;
+
+  if (!wardsMap.has(key)) {
+    const pcons = constituencies || [];
+    wardsMap.set(key, {
+      borough_code: borough_code || "",
+      borough_name: bName,
+      borough_slug: bSlug,
+      ward_code: ward_code || "",
+      ward_name: wName,
+      ward_slug: wSlug,
+      region: "",
+      constituencies: pcons,
+      constituency_name: pcons[0]?.name || "",
+      constituency_slug: pcons[0]?.slug || "",
+      demographics: null,
+      latest_local_election: null,
+      byelections: [],
+      candidates: [],
+      ge_2024_estimate: null,
+    });
+  }
+  return wardsMap.get(key);
+}
+
 if (fs.existsSync(LOOKUP_PATH)) {
   const rows = parseCsv(fs.readFileSync(LOOKUP_PATH, "utf8"));
   for (const r of rows) {
@@ -68,203 +103,168 @@ if (fs.existsSync(LOOKUP_PATH)) {
       });
     }
   }
-  console.log(`Loaded ONS lookup for ${lookupByWard.size} wards`);
-} else {
-  console.warn(`Warning: ${LOOKUP_PATH} not found.`);
+  for (const entry of lookupByWard.values()) {
+    ensureWard({
+      ward_code: entry.ward_code,
+      ward_name: entry.ward_name,
+      borough_code: entry.lad_code,
+      borough_name: entry.lad_name,
+      constituencies: entry.constituencies,
+    });
+  }
+  console.log(`Seeded ${wardsMap.size} wards from ONS lookup (${lookupByWard.size} unique ward codes)`);
 }
 
-// 2. Load 2024 GE ward MRP estimates (jackobailey/ward_mrp)
+// Fast lookup by ward_code
+const wardByCode = new Map();
+const wardsBySlug = new Map();
+for (const w of wardsMap.values()) {
+  if (w.ward_code) wardByCode.set(w.ward_code, w);
+  if (!wardsBySlug.has(w.ward_slug)) wardsBySlug.set(w.ward_slug, []);
+  wardsBySlug.get(w.ward_slug).push(w);
+}
+
+// 2. Merge 2024 GE ward MRP estimates (jackobailey/ward_mrp)
 const mrpPath = path.join(INPUT_DIR, "ward_mrp.csv");
-const mrpByWard = new Map();
 if (fs.existsSync(mrpPath)) {
   const rows = parseCsv(fs.readFileSync(mrpPath, "utf8"));
+  let mrpCount = 0;
+  const mrpSeen = new Set();
   for (const r of rows) {
     const code = r.ward;
-    if (!code) continue;
-    if (!mrpByWard.has(code)) {
-      mrpByWard.set(code, {
-        ward_code: code,
-        ward_name: r.ward_name,
-        pcon_code: r.pcon,
-        pcon_name: r.pcon_name,
-        region: r.region,
-        voters: Number(r.voters) || 0,
+    const w = wardByCode.get(code);
+    if (!w) continue;
+    if (!w.ge_2024_estimate) {
+      w.ge_2024_estimate = {
+        source: "jackobailey/ward_mrp",
+        voters: Math.round(Number(r.voters) || 0),
         shares: {},
         details: {},
-      });
+      };
+      mrpSeen.add(code);
+      mrpCount++;
     }
-    const entry = mrpByWard.get(code);
+    if (!w.region && r.region) w.region = r.region;
     const party = String(r.party || "").toUpperCase();
     const est = Number(r.est);
     const lci = Number(r.lci);
     const uci = Number(r.uci);
     const votes = Number(r.votes);
     if (party && Number.isFinite(est)) {
-      entry.shares[party] = Number((est * 100).toFixed(1));
-      entry.details[party] = {
+      w.ge_2024_estimate.shares[party] = Number((est * 100).toFixed(1));
+      w.ge_2024_estimate.details[party] = {
         share_pct: Number((est * 100).toFixed(1)),
         lci_pct: Number.isFinite(lci) ? Number((lci * 100).toFixed(1)) : null,
         uci_pct: Number.isFinite(uci) ? Number((uci * 100).toFixed(1)) : null,
         votes: Number.isFinite(votes) ? Math.round(votes) : 0,
       };
     }
-    if (!entry.voters && Number(r.voters) > 0) entry.voters = Number(r.voters);
   }
-  console.log(`Loaded GE 2024 MRP estimates for ${mrpByWard.size} wards`);
+  console.log(`Merged GE 2024 MRP estimates for ${mrpCount} wards`);
 }
 
-// 3. Build unified ward records keyed by real Borough (LAD) slug / Ward slug
-const wardsMap = new Map();
-
-function ensureWard({ ward_code, ward_name, borough_code, borough_name, constituencies }) {
-  const lookup = lookupByWard.get(ward_code);
-  const mrp = mrpByWard.get(ward_code);
-
-  const bName = borough_name || lookup?.lad_name || "";
-  const bCode = borough_code || lookup?.lad_code || "";
-  const wName = ward_name || lookup?.ward_name || mrp?.ward_name || "";
-
-  if (!bName || !wName) return null;
-
-  const bSlug = slugify(bName);
-  const wSlug = slugify(wName);
-  const key = `${bSlug}/${wSlug}`;
-
-  if (!wardsMap.has(key)) {
-    const pcons =
-      constituencies?.length
-        ? constituencies
-        : lookup?.constituencies?.length
-          ? lookup.constituencies
-          : mrp?.pcon_name
-            ? [{ code: mrp.pcon_code || "", name: mrp.pcon_name, slug: slugify(mrp.pcon_name) }]
-            : [];
-
-    wardsMap.set(key, {
-      borough_code: bCode,
-      borough_name: bName,
-      borough_slug: bSlug,
-      ward_code: ward_code || "",
-      ward_name: wName,
-      ward_slug: wSlug,
-      region: mrp?.region || "",
-      constituencies: pcons,
-      constituency_name: pcons[0]?.name || "",
-      constituency_slug: pcons[0]?.slug || "",
-      latest_local_election: null,
-      byelections: [],
-      ge_2024_estimate: mrp
-        ? {
-            source: "jackobailey/ward_mrp",
-            voters: Math.round(mrp.voters),
-            shares: mrp.shares,
-            details: mrp.details,
-          }
-        : null,
-    });
-  }
-  return wardsMap.get(key);
-}
-
-// Emit all wards from ward_mrp.csv joined to their real ONS borough
-for (const mrp of mrpByWard.values()) {
-  ensureWard({ ward_code: mrp.ward_code, ward_name: mrp.ward_name });
-}
-
-// Merge local_elections.csv if present
-const localPath = path.join(INPUT_DIR, "local_elections.csv");
-if (fs.existsSync(localPath)) {
-  const rows = parseCsv(fs.readFileSync(localPath, "utf8"));
-  for (const r of rows) {
-    const w = ensureWard({
-      ward_code: r.ward_code,
-      ward_name: r.ward_name,
-      borough_code: r.borough_code,
-      borough_name: r.borough_name,
-    });
-    if (!w) continue;
-    w.latest_local_election = {
-      date: r.date || "",
-      turnout_pct: r.turnout_pct ? Number(r.turnout_pct) : null,
-      winner: r.winner || "",
-      gain_hold: r.gain_hold || "",
-      source_url: r.source_url || "",
-    };
-  }
-}
-
-// Merge byelections.csv if present
-const byPath = path.join(INPUT_DIR, "byelections.csv");
-if (fs.existsSync(byPath)) {
-  const rows = parseCsv(fs.readFileSync(byPath, "utf8"));
-  for (const r of rows) {
-    const w = ensureWard({
-      ward_code: r.ward_code,
-      ward_name: r.ward_name,
-      borough_code: r.borough_code,
-      borough_name: r.borough_name,
-    });
-    if (!w) continue;
-    w.byelections.push({
-      date: r.date || "",
-      winner: r.winner || "",
-      gain_hold: r.gain_hold || "",
-      source_url: r.source_url || "",
-    });
-  }
-}
-
-// 3b. Merge ONS Census 2021 Ward Demographics (if present in data/input/census/)
-const CENSUS_DIR = "data/input/census";
+// 3. Merge ONS Census 2021 Ward Demographics (TS001, TS054, TS067)
 const ts001Path = path.join(CENSUS_DIR, "ts001-ward.csv");
 if (fs.existsSync(ts001Path)) {
   const rows = parseCsv(fs.readFileSync(ts001Path, "utf8"));
-  const popByCode = new Map();
+  let merged = 0;
   for (const r of rows) {
-    const code = r["geography code"];
+    const w = wardByCode.get(r["geography code"]);
+    if (!w) continue;
     const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all usual residents"));
-    if (code && totalKey) popByCode.set(code, Number(r[totalKey]) || 0);
-  }
-  for (const w of wardsMap.values()) {
-    const pop = popByCode.get(w.ward_code);
-    if (pop) {
+    const pop = totalKey ? Number(r[totalKey]) || 0 : 0;
+    if (pop > 0) {
       w.demographics = { ...(w.demographics || {}), population: pop };
+      merged++;
     }
   }
-  console.log(`Merged Census 2021 population for ${popByCode.size} wards`);
+  console.log(`Merged Census 2021 population for ${merged} wards`);
 }
 
-// 3c. Merge Democracy Club elected councillors (if present)
+const ts054Path = path.join(CENSUS_DIR, "ts054-ward.csv");
+if (fs.existsSync(ts054Path)) {
+  const rows = parseCsv(fs.readFileSync(ts054Path, "utf8"));
+  let merged = 0;
+  for (const r of rows) {
+    const w = wardByCode.get(r["geography code"]);
+    if (!w) continue;
+    const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all households"));
+    const ownedKey = Object.keys(r).find((k) => k.toLowerCase().endsWith("tenure of household: owned"));
+    const total = totalKey ? Number(r[totalKey]) || 0 : 0;
+    const owned = ownedKey ? Number(r[ownedKey]) || 0 : 0;
+    if (total > 0) {
+      w.demographics = {
+        ...(w.demographics || {}),
+        owner_occupied_pct: Number(((owned / total) * 100).toFixed(1)),
+      };
+      merged++;
+    }
+  }
+  console.log(`Merged Census 2021 housing tenure for ${merged} wards`);
+}
+
+const ts067Path = path.join(CENSUS_DIR, "ts067-ward.csv");
+if (fs.existsSync(ts067Path)) {
+  const rows = parseCsv(fs.readFileSync(ts067Path, "utf8"));
+  let merged = 0;
+  for (const r of rows) {
+    const w = wardByCode.get(r["geography code"]);
+    if (!w) continue;
+    const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all usual residents aged 16"));
+    const l4Key = Object.keys(r).find((k) => k.toLowerCase().includes("level 4 qualifications"));
+    const total = totalKey ? Number(r[totalKey]) || 0 : 0;
+    const l4 = l4Key ? Number(r[l4Key]) || 0 : 0;
+    if (total > 0) {
+      w.demographics = {
+        ...(w.demographics || {}),
+        degree_pct: Number(((l4 / total) * 100).toFixed(1)),
+      };
+      merged++;
+    }
+  }
+  console.log(`Merged Census 2021 qualifications for ${merged} wards`);
+}
+
+// 4. Merge Democracy Club recent local candidates (2022+ local.* ballots)
 const dcPath = path.join(INPUT_DIR, "dc_candidates.csv");
 if (fs.existsSync(dcPath)) {
   const rows = parseCsv(fs.readFileSync(dcPath, "utf8"));
   let matched = 0;
-  const byWardName = new Map();
-  for (const w of wardsMap.values()) {
-    byWardName.set(slugify(w.ward_name), w);
-  }
   for (const r of rows) {
-    const isElected = String(r.elected || "").toLowerCase() === "true";
-    if (!isElected) continue;
-    const postLabel = r.post_label || "";
-    const w = byWardName.get(slugify(postLabel));
-    if (!w) continue;
-    if (!w.councillors) w.councillors = [];
-    const name = r.name || r.person_name || "";
-    const date = r.election_date || "";
-    if (name && !w.councillors.some((c) => c.name === name && c.election_date === date)) {
-      w.councillors.push({
-        name,
-        party: r.party_name || "",
-        election_date: date,
-      });
-      matched++;
+    const eid = String(r.election_id || "");
+    const date = String(r.election_date || "");
+    if (!eid.startsWith("local.") || date < "2022-01-01") continue;
+    const postSlug = slugify(r.post_label || "");
+    const matches = wardsBySlug.get(postSlug);
+    if (!matches?.length) continue;
+    const ballot = String(r.ballot_paper_id || "").toLowerCase();
+    const target =
+      matches.length === 1
+        ? matches[0]
+        : matches.find((w) => ballot.includes(w.borough_slug)) || null;
+    if (!target) continue;
+    const name = r.person_name || "";
+    if (!name) continue;
+    target.candidates.push({
+      name,
+      party: r.party_name || "",
+      election_date: date,
+    });
+    matched++;
+  }
+  // Keep only the latest election date's candidates per ward to keep JSON lean
+  for (const w of wardsMap.values()) {
+    if (w.candidates.length) {
+      const latestDate = w.candidates.reduce((m, c) => (c.election_date > m ? c.election_date : m), "");
+      w.candidates = w.candidates
+        .filter((c) => c.election_date === latestDate)
+        .sort((a, b) => a.name.localeCompare(b.name));
     }
   }
-  console.log(`Merged ${matched} elected councillor records from Democracy Club`);
+  console.log(`Matched ${matched} local candidate rows (2022+) from Democracy Club`);
 }
 
-// 4. Aggregate into boroughs with constituencies list and vote-weighted GE 2024 totals
+// 5. Aggregate into boroughs
 const boroughsMap = new Map();
 for (const w of wardsMap.values()) {
   if (!boroughsMap.has(w.borough_slug)) {
@@ -276,6 +276,7 @@ for (const w of wardsMap.values()) {
       ward_count: 0,
       byelection_count: 0,
       total_voters: 0,
+      population: 0,
       constituencies: [],
       ge_2024_votes: {},
       ge_2024_shares: {},
@@ -283,6 +284,8 @@ for (const w of wardsMap.values()) {
   }
   const b = boroughsMap.get(w.borough_slug);
   b.ward_count++;
+  if (!b.region && w.region) b.region = w.region;
+  if (w.demographics?.population) b.population += w.demographics.population;
   b.byelection_count += w.byelections.length;
 
   for (const c of w.constituencies || []) {
