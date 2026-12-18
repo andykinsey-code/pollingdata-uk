@@ -16,6 +16,8 @@ export function getStaticPaths() {
 }
 
 const { borough, wards } = Astro.props;
+const history = borough.council_history || [];
+const currentControl = history[0] || null;
 const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any) => b[1] - a[1]);
 const isNI = Boolean(borough.borough_code?.startsWith("N09"));
 ---
@@ -70,6 +72,55 @@ const isNI = Boolean(borough.borough_code?.startsWith("N09"));
         )}
       </section>
     </div>
+
+    {currentControl && (
+      <section class="card" style="margin-top:1.5rem;">
+        <h2 style="margin-top:0;">Council Composition ({currentControl.year})</h2>
+        <p class="muted" style="margin-top:0;">
+          Control: <strong>{currentControl.majority || "—"}</strong> · Total seats: <strong>{currentControl.total}</strong>
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem;">
+          {[["Lab", currentControl.lab], ["Con", currentControl.con], ["LD", currentControl.ld], ["Green", currentControl.green], ["Ref", currentControl.ref], ["SNP", currentControl.snp], ["PC", currentControl.pc], ["UKIP", currentControl.ukip], ["Other", currentControl.other]]
+            .filter(([, n]: any) => n > 0)
+            .sort((a: any, b: any) => b[1] - a[1])
+            .map(([label, n]: any) => (
+              <span class="mono" style="padding:0.25rem 0.6rem; border:1px solid var(--border, #ddd); border-radius:6px;">
+                <strong>{label}</strong>: {n}
+              </span>
+            ))}
+        </div>
+        {history.length > 1 && (
+          <details>
+            <summary style="cursor:pointer; font-weight:600;">View seat history ({history[history.length - 1].year}–{history[0].year})</summary>
+            <div style="overflow-x:auto; margin-top:0.75rem;">
+              <table>
+                <thead>
+                  <tr><th>Year</th><th>Control</th><th>Total</th><th>Con</th><th>Lab</th><th>LD</th><th>Green</th><th>Ref</th><th>SNP</th><th>PC</th><th>Other</th></tr>
+                </thead>
+                <tbody>
+                  {history.map((h: any) => (
+                    <tr>
+                      <td class="mono"><strong>{h.year}</strong></td>
+                      <td>{h.majority || "—"}</td>
+                      <td class="mono">{h.total}</td>
+                      <td class="mono">{h.con || "—"}</td>
+                      <td class="mono">{h.lab || "—"}</td>
+                      <td class="mono">{h.ld || "—"}</td>
+                      <td class="mono">{h.green || "—"}</td>
+                      <td class="mono">{h.ref || "—"}</td>
+                      <td class="mono">{h.snp || "—"}</td>
+                      <td class="mono">{h.pc || "—"}</td>
+                      <td class="mono">{h.other || "—"}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        )}
+        <p class="muted" style="font-size:0.85rem; margin-top:0.75rem;">Source: Open Council Data UK.</p>
+      </section>
+    )}
 
     <div class="card" style="overflow-x:auto; margin-top:1.5rem;">
       <h2 style="margin-top:0;">Wards in {borough.borough_name}</h2>

@@ -354,6 +354,35 @@ if (fs.existsSync(cllrPath)) {
   console.log(`Merged ${matched} sitting councillors into wards`);
 }
 
+// 4c. Merge council seat composition history (1973-2026) from Open Council Data UK
+const histBySlug = new Map();
+for (const fname of ["council_history_1973_2015.csv", "council_history_2016_2026.csv"]) {
+  const p = path.join(INPUT_DIR, fname);
+  if (!fs.existsSync(p)) continue;
+  const rows = parseCsv(fs.readFileSync(p, "utf8"));
+  for (const r of rows) {
+    const auth = (r.authority || "").trim();
+    const year = Number(r.year) || 0;
+    if (!auth || !year) continue;
+    const key = slugify(auth);
+    if (!histBySlug.has(key)) histBySlug.set(key, []);
+    histBySlug.get(key).push({
+      year,
+      total: Number(r.total) || 0,
+      con: Number(r.con) || 0,
+      lab: Number(r.lab) || 0,
+      ld: Number(r.ld) || 0,
+      green: Number(r.green) || 0,
+      ukip: Number(r.ukip) || 0,
+      ref: Number(r.ref) || 0,
+      pc: Number(r.pc) || 0,
+      snp: Number(r.snp) || 0,
+      other: Number(r.other) || 0,
+      majority: (r.majority || "").trim(),
+    });
+  }
+}
+
 // 5. Aggregate into boroughs
 const boroughsMap = new Map();
 for (const w of wardsMap.values()) {
@@ -370,6 +399,7 @@ for (const w of wardsMap.values()) {
       constituencies: [],
       ge_2024_votes: {},
       ge_2024_shares: {},
+      council_history: [],
     });
   }
   const b = boroughsMap.get(w.borough_slug);
@@ -396,6 +426,13 @@ for (const b of boroughsMap.values()) {
   b.constituencies.sort((a, c) => a.name.localeCompare(c.name));
   if (!b.population && ltlaPopByCode.has(b.borough_code)) {
     b.population = ltlaPopByCode.get(b.borough_code);
+  }
+  const hList = histBySlug.get(b.borough_slug) || [];
+  if (hList.length) {
+    // Deduplicate by year and sort newest first
+    const byYr = new Map();
+    for (const h of hList) byYr.set(h.year, h);
+    b.council_history = [...byYr.values()].sort((a, c) => c.year - a.year);
   }
   const totalVotes = Object.values(b.ge_2024_votes).reduce((a, c) => a + c, 0);
   if (totalVotes > 0) {
