@@ -12,7 +12,7 @@ const searchIndex = [
   ...boroughs.map((b: any) => ({
     type: "Borough",
     name: b.borough_name,
-    sub: `${b.ward_count} ward${b.ward_count === 1 ? "" : "s"}`,
+    sub: `${b.ward_count} ward${b.ward_count === 1 ? "" : "s"}${b.region ? ` · ${b.region}` : ""}`,
     url: `/local/${b.borough_slug}`,
   })),
   ...wards.map((w: any) => ({
@@ -23,36 +23,68 @@ const searchIndex = [
   })),
 ];
 ---
-<Layout title="Local Election Results by Borough & Ward | PollingData.uk" description="Search UK boroughs and wards for local election results, by-elections, and 2024 General Election estimates." site={site}>
-  <main class="container" style="padding:2rem 0; max-width:900px;">
-    <h1>Local Elections: Borough &amp; Ward Search</h1>
-    <p class="muted">Search by <strong>borough</strong> or <strong>ward</strong> name to view local breakdowns, overlapping Westminster constituencies, and 2024 General Election MRP estimates.</p>
+<Layout
+  site={site}
+  activeNav="local"
+  title="Local Election Results by Borough & Ward | PollingData.uk"
+  description="Search UK boroughs and wards for local election results, council seat histories, Census 2021 profiles, and 2024 General Election MRP estimates."
+  canonicalPath="/local"
+>
+  <div class="header-controls" slot="header-controls">
+    <div class="search-wrap">
+      <label for="local-search">Jump to Borough or Ward</label>
+      <div class="search-anchor-wrap">
+        <input
+          id="local-search"
+          type="search"
+          autocomplete="off"
+          placeholder="Search councils &amp; wards..."
+        />
+      </div>
+    </div>
+  </div>
 
-    <div class="card" style="margin-top:1.25rem; padding:1.25rem;">
-      <label for="local-search" style="display:block; font-weight:600; margin-bottom:0.5rem;">Find a borough or ward</label>
+  <main class="container" style="padding:1.5rem 0 3rem; max-width:980px;">
+    <section class="card" style="margin-bottom:1.25rem; border-top:3px solid var(--accent, #2563eb);">
+      <h1 style="margin:0 0 0.4rem;">Local Elections: Borough &amp; Ward Explorer</h1>
+      <p class="muted" style="margin:0 0 1rem;">
+        Explore council seat compositions (1973–2026), Census 2021 / devolved population profiles, overlapping Westminster constituencies, and 2024 General Election MRP estimates across the UK.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
+        <span class="mono" style="padding:0.3rem 0.7rem; border-radius:6px; background:var(--surface-2, #f1f5f9); font-size:0.85rem;">
+          <strong>{boroughs.length.toLocaleString()}</strong> councils
+        </span>
+        <span class="mono" style="padding:0.3rem 0.7rem; border-radius:6px; background:var(--surface-2, #f1f5f9); font-size:0.85rem;">
+          <strong>{wards.length.toLocaleString()}</strong> wards
+        </span>
+        <span class="mono" style="padding:0.3rem 0.7rem; border-radius:6px; background:var(--surface-2, #f1f5f9); font-size:0.85rem;">
+          England · Wales · Scotland · NI
+        </span>
+      </div>
+    </section>
+
+    <section class="card">
+      <label for="local-search-main" style="display:block; font-weight:600; margin-bottom:0.5rem;">Find a borough or ward</label>
       <input
-        id="local-search"
+        id="local-search-main"
         type="search"
         placeholder="e.g. Tameside, Hyde Werneth, Bolton, Astley Bridge..."
         autocomplete="off"
-        style="width:100%; padding:0.75rem 1rem; font-size:1rem; border-radius:8px; border:1px solid var(--border, #cbd5e1);"
+        style="width:100%; padding:0.75rem 1rem; font-size:1rem; border-radius:8px; border:1px solid var(--border, #cbd5e1); background:var(--bg, #fff); color:inherit;"
       />
-      <div id="local-results" style="margin-top:0.75rem; display:grid; gap:0.5rem;"></div>
-    </div>
-
-    <p class="muted" style="margin-top:1rem; font-size:0.9rem;">
-      {boroughs.length} boroughs/councils &middot; {wards.length} wards indexed.
-    </p>
+      <div id="local-results" style="margin-top:0.85rem; display:grid; gap:0.5rem;"></div>
+    </section>
   </main>
 
   <script define:vars={{ searchIndex }}>
-    const input = document.getElementById("local-search");
+    const headerInput = document.getElementById("local-search");
+    const mainInput = document.getElementById("local-search-main");
     const resultsEl = document.getElementById("local-results");
 
     function render(q) {
       const term = (q || "").trim().toLowerCase();
       if (!term) {
-        resultsEl.innerHTML = '<p class="muted" style="margin:0.25rem 0;">Start typing a borough or ward name to see matches.</p>';
+        resultsEl.innerHTML = '<p class="muted" style="margin:0.25rem 0;">Start typing a council or ward name above to filter all matches.</p>';
         return;
       }
       const matches = searchIndex
@@ -67,15 +99,21 @@ const searchIndex = [
       resultsEl.innerHTML = matches
         .map(
           (m) => `
-          <a href="${m.url}" style="display:flex; justify-content:space-between; align-items:center; padding:0.6rem 0.75rem; border-radius:6px; border:1px solid var(--border, #e2e8f0); text-decoration:none; color:inherit;">
+          <a href="${m.url}" style="display:flex; justify-content:space-between; align-items:center; padding:0.65rem 0.85rem; border-radius:8px; border:1px solid var(--border, #e2e8f0); text-decoration:none; color:inherit; background:var(--surface, #fff);">
             <span><strong>${m.name}</strong> <span class="muted" style="font-size:0.85rem;">· ${m.sub}</span></span>
-            <span class="mono" style="font-size:0.75rem; opacity:0.8;">${m.type}</span>
+            <span class="mono" style="font-size:0.72rem; padding:0.15rem 0.45rem; border-radius:4px; background:var(--surface-2, #f1f5f9); font-weight:600;">${m.type.toUpperCase()}</span>
           </a>`
         )
         .join("");
     }
 
-    input.addEventListener("input", (e) => render(e.target.value));
+    const sync = (source, target) => {
+      if (target) target.value = source.value;
+      render(source.value);
+    };
+
+    headerInput?.addEventListener("input", () => sync(headerInput, mainInput));
+    mainInput?.addEventListener("input", () => sync(mainInput, headerInput));
     render("");
   </script>
 </Layout>
