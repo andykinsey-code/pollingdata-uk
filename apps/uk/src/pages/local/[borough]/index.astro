@@ -6,14 +6,11 @@ import { ukSiteConfig as site } from "../../../site.config";
 
 export function getStaticPaths() {
   const bData = JSON.parse(fs.readFileSync("../../data/output/local/boroughs.json", "utf8"));
-  const wData = JSON.parse(fs.readFileSync("../../data/output/local/wards.json", "utf8"));
-  return (bData.boroughs || []).map((borough: any) => ({
-    params: { borough: borough.borough_slug },
-    props: {
-      borough,
-      wards: (wData.wards || []).filter((w: any) => w.borough_slug === borough.borough_slug),
-    },
-  }));
+  return (bData.boroughs || []).map((borough: any) => {
+    const wf = `../../data/output/local/by-borough/${borough.borough_slug}.json`;
+    const wards = fs.existsSync(wf) ? JSON.parse(fs.readFileSync(wf, "utf8")).wards || [] : [];
+    return { params: { borough: borough.borough_slug }, props: { borough, wards } };
+  });
 }
 
 const { borough, wards } = Astro.props;

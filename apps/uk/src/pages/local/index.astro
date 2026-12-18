@@ -4,24 +4,9 @@ import Layout from "@pollingdata/ui/Layout.astro";
 import { ukSiteConfig as site } from "../../site.config";
 
 const bData = JSON.parse(fs.readFileSync("../../data/output/local/boroughs.json", "utf8"));
-const wData = JSON.parse(fs.readFileSync("../../data/output/local/wards.json", "utf8"));
 const boroughs = bData.boroughs || [];
-const wards = wData.wards || [];
-
-const searchIndex = [
-  ...boroughs.map((b: any) => ({
-    type: "Borough",
-    name: b.borough_name,
-    sub: `${b.ward_count} ward${b.ward_count === 1 ? "" : "s"}${b.region ? ` · ${b.region}` : ""}`,
-    url: `/local/${b.borough_slug}`,
-  })),
-  ...wards.map((w: any) => ({
-    type: "Ward",
-    name: w.ward_name,
-    sub: w.borough_name,
-    url: `/local/${w.borough_slug}/${w.ward_slug}`,
-  })),
-];
+const searchIndex = JSON.parse(fs.readFileSync("../../data/output/local/search-index.json", "utf8"));
+const wards = searchIndex.filter((x: any) => x.type === "Ward");
 ---
 <Layout
   site={site}

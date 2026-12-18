@@ -5,11 +5,15 @@ import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import { ukSiteConfig as site } from "../../../site.config";
 
 export function getStaticPaths() {
-  const wData = JSON.parse(fs.readFileSync("../../data/output/local/wards.json", "utf8"));
-  return (wData.wards || []).map((ward: any) => ({
-    params: { borough: ward.borough_slug, ward: ward.ward_slug },
-    props: { ward },
-  }));
+  const dir = "../../data/output/local/by-borough";
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
+  return files.flatMap((file) => {
+    const { wards = [] } = JSON.parse(fs.readFileSync(`${dir}/${file}`, "utf8"));
+    return wards.map((ward: any) => ({
+      params: { borough: ward.borough_slug, ward: ward.ward_slug },
+      props: { ward },
+    }));
+  });
 }
 
 const { ward } = Astro.props;
