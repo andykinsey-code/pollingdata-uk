@@ -120,6 +120,20 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
 
     headerInput?.addEventListener("input", () => sync(headerInput, mainInput));
     mainInput?.addEventListener("input", () => sync(mainInput, headerInput));
+    (function () {
+      const a = [...searchIndex];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      const b = a.filter(x => x.type === "Borough").slice(0, 2).map(x => x.name);
+      const w = a.filter(x => x.type === "Ward").slice(0, 1).map(x => x.name);
+      const examples = [...b, ...w].join(", ");
+      const ph = `Search boroughs or wards (e.g. ${examples})...`;
+      if (headerInput) headerInput.placeholder = ph;
+      if (mainInput) mainInput.placeholder = ph;
+    })();
+
     render("");
   </script>
 </Layout>

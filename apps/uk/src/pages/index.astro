@@ -464,6 +464,17 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
         renderSeatsTable();
       });
 
+      ensureSeatsIndex().then(rows => {
+        if (!searchInput || !Array.isArray(rows) || rows.length < 3) return;
+        const a = [...rows];
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        const examples = a.slice(0, 3).map(s => s.name || s.slug).join(", ");
+        searchInput.placeholder = `Type a constituency or region (e.g. ${examples})...`;
+      });
+
       function shuffleSeats(arr) {
         const a = [...arr];
         for (let i = a.length - 1; i > 0; i--) {
