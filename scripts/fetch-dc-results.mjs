@@ -135,6 +135,14 @@ function norm(s) {
     .replace(/^-+|-+$/g, "");
 }
 
+function normLoose(s) {
+  return String(s || "")
+    .toLowerCase()
+    .replace(/&|\band\b/g, " ")
+    .replace(/\b(borough|district|city|metropolitan|county|council|of|the|ward|division)\b/g, " ")
+    .replace(/[^a-z0-9]+/g, "");
+}
+
 function normPartyKey(k) {
   const u = String(k || "").trim().toUpperCase();
   if (u.includes("LABOUR") || u === "LAB") return "LAB";
@@ -150,6 +158,7 @@ function normPartyKey(k) {
 const results = await fetchAllResults();
 
 const latestByWard = new Map();
+const latestByWardLoose = new Map();
 for (const r of results) {
   const parts = r.ballot_paper_id.split(".");
   if (parts.length < 4) continue;
@@ -158,6 +167,11 @@ for (const r of results) {
   if (!prev || (r.election_date || "") > (prev.election_date || "")) {
     latestByWard.set(key, r);
   }
+  const lkey = `${normLoose(parts[1])}||${normLoose(parts[2])}`;
+  const prevL = latestByWardLoose.get(lkey);
+  if (!prevL || (r.election_date || "") > (prevL.election_date || "")) {
+    latestByWardLoose.set(lkey, r);
+  }
 }
 
 const wData = JSON.parse(fs.readFileSync(WARDS_PATH, "utf8"));
@@ -165,7 +179,8 @@ let matched = 0;
 
 for (const w of wData.wards || []) {
   const key = `${norm(w.borough_slug)}||${norm(w.ward_slug)}`;
-  const res = latestByWard.get(key);
+  const lkey = `${normLoose(w.borough_slug)}||${normLoose(w.ward_slug)}`;
+  const res = latestByWard.get(key) || latestByWardLoose.get(lkey);
   if (!res) continue;
 
   const partyVotes = {};
