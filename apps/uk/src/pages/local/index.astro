@@ -69,7 +69,28 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
     function render(q) {
       const term = (q || "").trim().toLowerCase();
       if (!term) {
-        resultsEl.innerHTML = '<p class="muted" style="margin:0.25rem 0;">Start typing a council or ward name above to filter all matches.</p>';
+        const shuffle = (arr) => {
+          const a = [...arr];
+          for (let i = a.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [a[i], a[j]] = [a[j], a[i]];
+          }
+          return a;
+        };
+        const sampleBoroughs = shuffle(searchIndex.filter((x) => x.type === "Borough")).slice(0, 4);
+        const sampleWards = shuffle(searchIndex.filter((x) => x.type === "Ward")).slice(0, 4);
+        const picks = [...sampleBoroughs, ...sampleWards];
+        resultsEl.innerHTML =
+          '<p class="muted" style="margin:0.25rem 0 0.5rem; font-size:0.85rem;">Featured random councils &amp; wards — or start typing above to filter all matches.</p>' +
+          picks
+            .map(
+              (m) => `
+          <a href="${m.url}" style="display:flex; justify-content:space-between; align-items:center; padding:0.65rem 0.85rem; border-radius:8px; border:1px solid var(--border, #e2e8f0); text-decoration:none; color:inherit; background:var(--surface, #fff);">
+            <span><strong>${m.name}</strong> <span class="muted" style="font-size:0.85rem;">· ${m.sub}</span></span>
+            <span class="mono" style="font-size:0.72rem; padding:0.15rem 0.45rem; border-radius:4px; background:var(--surface-2, #f1f5f9); font-weight:600;">${m.type.toUpperCase()}</span>
+          </a>`
+            )
+            .join("");
         return;
       }
       const matches = searchIndex

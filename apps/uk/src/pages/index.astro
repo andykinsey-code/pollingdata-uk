@@ -464,11 +464,32 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
         renderSeatsTable();
       });
 
+      function shuffleSeats(arr) {
+        const a = [...arr];
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+      }
+
       function updatePredictiveDropdown() {
         const q = searchInput.value.toLowerCase().trim();
         const year = document.getElementById("yearSelect").value;
         if (!q) {
-          predDropdown.classList.add("hidden");
+          if (!seatsData.length) {
+            predDropdown.classList.add("hidden");
+            return;
+          }
+          const picks = shuffleSeats(seatsData).slice(0, 6);
+          predDropdown.innerHTML =
+            '<div class="muted" style="padding:0.4rem 0.75rem; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.04em; border-bottom:1px solid var(--border, #e2e8f0);">Random Constituencies</div>' +
+            picks
+              .map(
+                (s) => `<a href="/constituency/${encodeURIComponent(s.slug)}" class="predictive-item" style="display:flex; justify-content:space-between; align-items:center; padding:0.5rem 0.75rem; text-decoration:none; color:inherit;"><span><strong>${s.name || s.slug}</strong></span><span class="muted" style="font-size:0.8rem;">${s.region || ""}</span></a>`
+              )
+              .join("");
+          predDropdown.classList.remove("hidden");
           return;
         }
         const qFold = foldAscii(q);
@@ -565,9 +586,9 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
           const tossupOnly = document.getElementById("tossupOnly").checked;
           let displaySeats = [];
           if (!query && !tossupOnly) {
-            displaySeats = SPOTLIGHT_SLUGS.map(sl => seatsData.find(s => s.slug === sl)).filter(Boolean);
-            document.getElementById("seatsSectionTitle").textContent = "Most-Watched & Key Battleground Constituencies (Top 10)";
-            document.getElementById("seatsSubNote").textContent = "Showing 10 key seats • Use search above to filter or jump to all 650 seats";
+            displaySeats = shuffleSeats(seatsData).slice(0, 10);
+            document.getElementById("seatsSectionTitle").textContent = "Explore Random Constituencies (10 of 650)";
+            document.getElementById("seatsSubNote").textContent = "Showing 10 randomly selected seats • Refresh for new picks or search above to filter all 650";
           } else {
             const qFold = foldAscii(query);
             const matched = seatsData.filter(s => {
