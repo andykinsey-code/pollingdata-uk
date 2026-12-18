@@ -1,0 +1,25 @@
+---
+import fs from "node:fs";
+import Layout from "@pollingdata/ui/Layout.astro";
+import { ukSiteConfig as site } from "../../site.config";
+
+const data = JSON.parse(fs.readFileSync("../../data/output/local/boroughs.json", "utf8"));
+const boroughs = data.boroughs || [];
+---
+<Layout title="Local Election Results by Borough | PollingData.uk" description="Explore UK local council election results, by-elections, and ward-level 2024 General Election estimates by borough." site={site}>
+  <main class="container" style="padding:2rem 0;">
+    <h1>Local Elections by Borough</h1>
+    <p class="muted">Annual House of Commons Library local election results, weekly by-election updates, and 2024 General Election ward-level MRP estimates.</p>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1rem; margin-top:1.5rem;">
+      {boroughs.map((b: any) => (
+        <a href={`/local/${b.borough_slug}`} class="card" style="text-decoration:none; color:inherit;">
+          <h2 style="margin:0 0 0.25rem;">{b.borough_name}</h2>
+          <p class="muted" style="margin:0; font-size:0.9rem;">
+            {b.ward_count} ward{b.ward_count === 1 ? "" : "s"} tracked
+            {b.byelection_count > 0 ? ` · ${b.byelection_count} by-election${b.byelection_count === 1 ? "" : "s"}` : ""}
+          </p>
+        </a>
+      ))}
+    </div>
+  </main>
+</Layout>

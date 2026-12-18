@@ -1,0 +1,79 @@
+---
+import fs from "node:fs";
+import Layout from "@pollingdata/ui/Layout.astro";
+import { ukSiteConfig as site } from "../../../site.config";
+
+export function getStaticPaths() {
+  const wData = JSON.parse(fs.readFileSync("../../data/output/local/wards.json", "utf8"));
+  return (wData.wards || []).map((ward: any) => ({
+    params: { borough: ward.borough_slug, ward: ward.ward_slug },
+    props: { ward },
+  }));
+}
+
+const { ward } = Astro.props;
+const ge = ward.ge_2024_estimate?.shares || null;
+const le = ward.latest_local_election || null;
+---
+<Layout title={`${ward.ward_name}, ${ward.borough_name} Election Results | PollingData.uk`} description={`Local election results, by-elections, and 2024 General Election vote share estimates for ${ward.ward_name} ward in ${ward.borough_name}.`} site={site}>
+  <main class="container" style="padding:2rem 0;">
+    <p>
+      <a href="/local">Local</a> &rsaquo; <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a>
+      {ward.constituency_slug && (
+        <> · Constituency: <a href={`/constituency/${ward.constituency_slug}`}>{ward.constituency_name}</a></>
+      )}
+    </p>
+    <h1>{ward.ward_name}</h1>
+    <p class="muted">{ward.borough_name} · Ward code: <span class="mono">{ward.ward_code || "—"}</span></p>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1rem; margin-top:1.5rem;">
+      <section class="card">
+        <h2 style="margin-top:0;">Latest Local Election</h2>
+        {le ? (
+          <>
+            <p class="mono">{le.date} · Winner: <strong>{le.winner}</strong> {le.gain_hold ? `(${le.gain_hold})` : ""}</p>
+            {le.turnout_pct != null && <p class="muted">Turnout: {le.turnout_pct}%</p>}
+            {le.source_url && <p><a href={le.source_url} target="_blank" rel="noopener noreferrer">Source &nearr;</a></p>}
+          </>
+        ) : (
+          <p class="muted">No local election result loaded yet for this ward.</p>
+        )}
+      </section>
+
+      <section class="card">
+        <h2 style="margin-top:0;">2024 GE Ward Estimate (MRP)</h2>
+        {ge ? (
+          <table>
+            <thead><tr><th>Party</th><th>Est. Share</th></tr></thead>
+            <tbody>
+              {Object.entries(ge).sort((a: any, b: any) => b[1] - a[1]).map(([party, share]: any) => (
+                <tr><td>{party}</td><td class="mono">{share}%</td></tr>
+              ))}
+            </tbody>
+          </table>
+        ) : (
+          <p class="muted">Add <code>data/input/local/ward_mrp.csv</code> to display 2024 General Election estimates.</p>
+        )}
+      </section>
+    </div>
+
+    {ward.byelections?.length > 0 && (
+      <section class="card" style="margin-top:1rem;">
+        <h2 style="margin-top:0;">By-elections</h2>
+        <table>
+          <thead><tr><th>Date</th><th>Winner</th><th>Result</th><th>Source</th></tr></thead>
+          <tbody>
+            {ward.byelections.map((b: any) => (
+              <tr>
+                <td class="mono">{b.date}</td>
+                <td><strong>{b.winner}</strong></td>
+                <td>{b.gain_hold || "—"}</td>
+                <td>{b.source_url ? <a href={b.source_url} target="_blank" rel="noopener noreferrer">Source &nearr;</a> : "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    )}
+  </main>
+</Layout>

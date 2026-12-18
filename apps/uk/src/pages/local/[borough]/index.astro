@@ -1,0 +1,55 @@
+---
+import fs from "node:fs";
+import Layout from "@pollingdata/ui/Layout.astro";
+import { ukSiteConfig as site } from "../../../site.config";
+
+export function getStaticPaths() {
+  const bData = JSON.parse(fs.readFileSync("../../data/output/local/boroughs.json", "utf8"));
+  const wData = JSON.parse(fs.readFileSync("../../data/output/local/wards.json", "utf8"));
+  return (bData.boroughs || []).map((borough: any) => ({
+    params: { borough: borough.borough_slug },
+    props: {
+      borough,
+      wards: (wData.wards || []).filter((w: any) => w.borough_slug === borough.borough_slug),
+    },
+  }));
+}
+
+const { borough, wards } = Astro.props;
+---
+<Layout title={`${borough.borough_name} Local Election Results | PollingData.uk`} description={`Ward-by-ward local election results, by-elections, and 2024 General Election estimates for ${borough.borough_name}.`} site={site}>
+  <main class="container" style="padding:2rem 0;">
+    <p><a href="/local">&larr; All boroughs</a></p>
+    <h1>{borough.borough_name}</h1>
+    <p class="muted">{wards.length} ward{wards.length === 1 ? "" : "s"} tracked in {borough.borough_name}.</p>
+
+    <div class="card" style="overflow-x:auto; margin-top:1.5rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Ward</th>
+            <th>Constituency</th>
+            <th>Latest Local Winner</th>
+            <th>Date</th>
+            <th>By-elections</th>
+          </tr>
+        </thead>
+        <tbody>
+          {wards.map((w: any) => (
+            <tr>
+              <td><a href={`/local/${borough.borough_slug}/${w.ward_slug}`}><strong>{w.ward_name}</strong></a></td>
+              <td>
+                {w.constituency_slug ? (
+                  <a href={`/constituency/${w.constituency_slug}`}>{w.constituency_name}</a>
+                ) : "—"}
+              </td>
+              <td>{w.latest_local_election?.winner || "—"}</td>
+              <td class="mono">{w.latest_local_election?.date || "—"}</td>
+              <td class="mono">{w.byelections?.length || 0}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </main>
+</Layout>
