@@ -1,12 +1,5060 @@
 {
-  "updated_at": "2026-12-18T11:52:52.287Z",
-  "total_boroughs": 1,
+  "updated_at": "2026-12-18T11:54:04.024Z",
+  "total_boroughs": 632,
   "boroughs": [
     {
-      "borough_code": "E08000008",
-      "borough_name": "Tameside",
-      "borough_slug": "tameside",
-      "ward_count": 1,
+      "borough_code": "W07000081",
+      "borough_name": "Aberafan Maesteg",
+      "borough_slug": "aberafan-maesteg",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000060",
+      "borough_name": "Aberdeen North",
+      "borough_slug": "aberdeen-north",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000061",
+      "borough_name": "Aberdeen South",
+      "borough_slug": "aberdeen-south",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000062",
+      "borough_name": "Aberdeenshire North and Moray East",
+      "borough_slug": "aberdeenshire-north-and-moray-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000063",
+      "borough_name": "Airdrie and Shotts",
+      "borough_slug": "airdrie-and-shotts",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001063",
+      "borough_name": "Aldershot",
+      "borough_slug": "aldershot",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001064",
+      "borough_name": "Aldridge-Brownhills",
+      "borough_slug": "aldridge-brownhills",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000064",
+      "borough_name": "Alloa and Grangemouth",
+      "borough_slug": "alloa-and-grangemouth",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001065",
+      "borough_name": "Altrincham and Sale West",
+      "borough_slug": "altrincham-and-sale-west",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000082",
+      "borough_name": "Alyn and Deeside",
+      "borough_slug": "alyn-and-deeside",
+      "ward_count": 27,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001066",
+      "borough_name": "Amber Valley",
+      "borough_slug": "amber-valley",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000065",
+      "borough_name": "Angus and Perthshire Glens",
+      "borough_slug": "angus-and-perthshire-glens",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000066",
+      "borough_name": "Arbroath and Broughty Ferry",
+      "borough_slug": "arbroath-and-broughty-ferry",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000067",
+      "borough_name": "Argyll, Bute and South Lochaber",
+      "borough_slug": "argyll-bute-and-south-lochaber",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001067",
+      "borough_name": "Arundel and South Downs",
+      "borough_slug": "arundel-and-south-downs",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001068",
+      "borough_name": "Ashfield",
+      "borough_slug": "ashfield",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001069",
+      "borough_name": "Ashford",
+      "borough_slug": "ashford",
+      "ward_count": 26,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001070",
+      "borough_name": "Ashton-under-Lyne",
+      "borough_slug": "ashton-under-lyne",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001071",
+      "borough_name": "Aylesbury",
+      "borough_slug": "aylesbury",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000107",
+      "borough_name": "Ayr, Carrick and Cumnock",
+      "borough_slug": "ayr-carrick-and-cumnock",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001072",
+      "borough_name": "Banbury",
+      "borough_slug": "banbury",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000083",
+      "borough_name": "Bangor Aberconwy",
+      "borough_slug": "bangor-aberconwy",
+      "ward_count": 31,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001073",
+      "borough_name": "Barking",
+      "borough_slug": "barking",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001074",
+      "borough_name": "Barnsley North",
+      "borough_slug": "barnsley-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001075",
+      "borough_name": "Barnsley South",
+      "borough_slug": "barnsley-south",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001076",
+      "borough_name": "Barrow and Furness",
+      "borough_slug": "barrow-and-furness",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001077",
+      "borough_name": "Basildon and Billericay",
+      "borough_slug": "basildon-and-billericay",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001078",
+      "borough_name": "Basingstoke",
+      "borough_slug": "basingstoke",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001079",
+      "borough_name": "Bassetlaw",
+      "borough_slug": "bassetlaw",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001080",
+      "borough_name": "Bath",
+      "borough_slug": "bath",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000068",
+      "borough_name": "Bathgate and Linlithgow",
+      "borough_slug": "bathgate-and-linlithgow",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001081",
+      "borough_name": "Battersea",
+      "borough_slug": "battersea",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001082",
+      "borough_name": "Beaconsfield",
+      "borough_slug": "beaconsfield",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001083",
+      "borough_name": "Beckenham and Penge",
+      "borough_slug": "beckenham-and-penge",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001084",
+      "borough_name": "Bedford",
+      "borough_slug": "bedford",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001085",
+      "borough_name": "Bermondsey and Old Southwark",
+      "borough_slug": "bermondsey-and-old-southwark",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000108",
+      "borough_name": "Berwickshire, Roxburgh and Selkirk",
+      "borough_slug": "berwickshire-roxburgh-and-selkirk",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001086",
+      "borough_name": "Bethnal Green and Stepney",
+      "borough_slug": "bethnal-green-and-stepney",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001087",
+      "borough_name": "Beverley and Holderness",
+      "borough_slug": "beverley-and-holderness",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001088",
+      "borough_name": "Bexhill and Battle",
+      "borough_slug": "bexhill-and-battle",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001089",
+      "borough_name": "Bexleyheath and Crayford",
+      "borough_slug": "bexleyheath-and-crayford",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001090",
+      "borough_name": "Bicester and Woodstock",
+      "borough_slug": "bicester-and-woodstock",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001091",
+      "borough_name": "Birkenhead",
+      "borough_slug": "birkenhead",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001092",
+      "borough_name": "Birmingham Edgbaston",
+      "borough_slug": "birmingham-edgbaston",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001093",
+      "borough_name": "Birmingham Erdington",
+      "borough_slug": "birmingham-erdington",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001094",
+      "borough_name": "Birmingham Hall Green and Moseley",
+      "borough_slug": "birmingham-hall-green-and-moseley",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001095",
+      "borough_name": "Birmingham Hodge Hill and Solihull North",
+      "borough_slug": "birmingham-hodge-hill-and-solihull-north",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001096",
+      "borough_name": "Birmingham Ladywood",
+      "borough_slug": "birmingham-ladywood",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001097",
+      "borough_name": "Birmingham Northfield",
+      "borough_slug": "birmingham-northfield",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001098",
+      "borough_name": "Birmingham Perry Barr",
+      "borough_slug": "birmingham-perry-barr",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001099",
+      "borough_name": "Birmingham Selly Oak",
+      "borough_slug": "birmingham-selly-oak",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001100",
+      "borough_name": "Birmingham Yardley",
+      "borough_slug": "birmingham-yardley",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001101",
+      "borough_name": "Bishop Auckland",
+      "borough_slug": "bishop-auckland",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001102",
+      "borough_name": "Blackburn",
+      "borough_slug": "blackburn",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001103",
+      "borough_name": "Blackley and Middleton South",
+      "borough_slug": "blackley-and-middleton-south",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001104",
+      "borough_name": "Blackpool North and Fleetwood",
+      "borough_slug": "blackpool-north-and-fleetwood",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001105",
+      "borough_name": "Blackpool South",
+      "borough_slug": "blackpool-south",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000084",
+      "borough_name": "Blaenau Gwent and Rhymney",
+      "borough_slug": "blaenau-gwent-and-rhymney",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001106",
+      "borough_name": "Blaydon and Consett",
+      "borough_slug": "blaydon-and-consett",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001107",
+      "borough_name": "Blyth and Ashington",
+      "borough_slug": "blyth-and-ashington",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001108",
+      "borough_name": "Bognor Regis and Littlehampton",
+      "borough_slug": "bognor-regis-and-littlehampton",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001109",
+      "borough_name": "Bolsover",
+      "borough_slug": "bolsover",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001110",
+      "borough_name": "Bolton North East",
+      "borough_slug": "bolton-north-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001111",
+      "borough_name": "Bolton South and Walkden",
+      "borough_slug": "bolton-south-and-walkden",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001112",
+      "borough_name": "Bolton West",
+      "borough_slug": "bolton-west",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001113",
+      "borough_name": "Bootle",
+      "borough_slug": "bootle",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001114",
+      "borough_name": "Boston and Skegness",
+      "borough_slug": "boston-and-skegness",
+      "ward_count": 26,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001115",
+      "borough_name": "Bournemouth East",
+      "borough_slug": "bournemouth-east",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001116",
+      "borough_name": "Bournemouth West",
+      "borough_slug": "bournemouth-west",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001117",
+      "borough_name": "Bracknell",
+      "borough_slug": "bracknell",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001118",
+      "borough_name": "Bradford East",
+      "borough_slug": "bradford-east",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001119",
+      "borough_name": "Bradford South",
+      "borough_slug": "bradford-south",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001120",
+      "borough_name": "Bradford West",
+      "borough_slug": "bradford-west",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001121",
+      "borough_name": "Braintree",
+      "borough_slug": "braintree",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000085",
+      "borough_name": "Brecon, Radnor and Cwm Tawe",
+      "borough_slug": "brecon-radnor-and-cwm-tawe",
+      "ward_count": 38,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001122",
+      "borough_name": "Brent East",
+      "borough_slug": "brent-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001123",
+      "borough_name": "Brent West",
+      "borough_slug": "brent-west",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001124",
+      "borough_name": "Brentford and Isleworth",
+      "borough_slug": "brentford-and-isleworth",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001125",
+      "borough_name": "Brentwood and Ongar",
+      "borough_slug": "brentwood-and-ongar",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000086",
+      "borough_name": "Bridgend",
+      "borough_slug": "bridgend",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001126",
+      "borough_name": "Bridgwater",
+      "borough_slug": "bridgwater",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001127",
+      "borough_name": "Bridlington and The Wolds",
+      "borough_slug": "bridlington-and-the-wolds",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001128",
+      "borough_name": "Brigg and Immingham",
+      "borough_slug": "brigg-and-immingham",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001129",
+      "borough_name": "Brighton Kemptown and Peacehaven",
+      "borough_slug": "brighton-kemptown-and-peacehaven",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001130",
+      "borough_name": "Brighton Pavilion",
+      "borough_slug": "brighton-pavilion",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001131",
+      "borough_name": "Bristol Central",
+      "borough_slug": "bristol-central",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001132",
+      "borough_name": "Bristol East",
+      "borough_slug": "bristol-east",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001133",
+      "borough_name": "Bristol North East",
+      "borough_slug": "bristol-north-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001134",
+      "borough_name": "Bristol North West",
+      "borough_slug": "bristol-north-west",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001135",
+      "borough_name": "Bristol South",
+      "borough_slug": "bristol-south",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001136",
+      "borough_name": "Broadland and Fakenham",
+      "borough_slug": "broadland-and-fakenham",
+      "ward_count": 23,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001137",
+      "borough_name": "Bromley and Biggin Hill",
+      "borough_slug": "bromley-and-biggin-hill",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001138",
+      "borough_name": "Bromsgrove",
+      "borough_slug": "bromsgrove",
+      "ward_count": 30,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001139",
+      "borough_name": "Broxbourne",
+      "borough_slug": "broxbourne",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001140",
+      "borough_name": "Broxtowe",
+      "borough_slug": "broxtowe",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001141",
+      "borough_name": "Buckingham and Bletchley",
+      "borough_slug": "buckingham-and-bletchley",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001142",
+      "borough_name": "Burnley",
+      "borough_slug": "burnley",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001143",
+      "borough_name": "Burton and Uttoxeter",
+      "borough_slug": "burton-and-uttoxeter",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001144",
+      "borough_name": "Bury North",
+      "borough_slug": "bury-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001145",
+      "borough_name": "Bury South",
+      "borough_slug": "bury-south",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001146",
+      "borough_name": "Bury St Edmunds and Stowmarket",
+      "borough_slug": "bury-st-edmunds-and-stowmarket",
+      "ward_count": 23,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000087",
+      "borough_name": "Caerfyrddin",
+      "borough_slug": "caerfyrddin",
+      "ward_count": 29,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000088",
+      "borough_name": "Caerphilly",
+      "borough_slug": "caerphilly",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000069",
+      "borough_name": "Caithness, Sutherland and Easter Ross",
+      "borough_slug": "caithness-sutherland-and-easter-ross",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001147",
+      "borough_name": "Calder Valley",
+      "borough_slug": "calder-valley",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001148",
+      "borough_name": "Camborne and Redruth",
+      "borough_slug": "camborne-and-redruth",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001149",
+      "borough_name": "Cambridge",
+      "borough_slug": "cambridge",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001150",
+      "borough_name": "Cannock Chase",
+      "borough_slug": "cannock-chase",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001151",
+      "borough_name": "Canterbury",
+      "borough_slug": "canterbury",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000089",
+      "borough_name": "Cardiff East",
+      "borough_slug": "cardiff-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000090",
+      "borough_name": "Cardiff North",
+      "borough_slug": "cardiff-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000091",
+      "borough_name": "Cardiff South and Penarth",
+      "borough_slug": "cardiff-south-and-penarth",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000092",
+      "borough_name": "Cardiff West",
+      "borough_slug": "cardiff-west",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001152",
+      "borough_name": "Carlisle",
+      "borough_slug": "carlisle",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001153",
+      "borough_name": "Carshalton and Wallington",
+      "borough_slug": "carshalton-and-wallington",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001154",
+      "borough_name": "Castle Point",
+      "borough_slug": "castle-point",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000109",
+      "borough_name": "Central Ayrshire",
+      "borough_slug": "central-ayrshire",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001155",
+      "borough_name": "Central Devon",
+      "borough_slug": "central-devon",
+      "ward_count": 26,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001156",
+      "borough_name": "Central Suffolk and North Ipswich",
+      "borough_slug": "central-suffolk-and-north-ipswich",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000093",
+      "borough_name": "Ceredigion Preseli",
+      "borough_slug": "ceredigion-preseli",
+      "ward_count": 45,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001157",
+      "borough_name": "Chatham and Aylesford",
+      "borough_slug": "chatham-and-aylesford",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001158",
+      "borough_name": "Cheadle",
+      "borough_slug": "cheadle",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001159",
+      "borough_name": "Chelmsford",
+      "borough_slug": "chelmsford",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001160",
+      "borough_name": "Chelsea and Fulham",
+      "borough_slug": "chelsea-and-fulham",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001161",
+      "borough_name": "Cheltenham",
+      "borough_slug": "cheltenham",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001162",
+      "borough_name": "Chesham and Amersham",
+      "borough_slug": "chesham-and-amersham",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001163",
+      "borough_name": "Chester North and Neston",
+      "borough_slug": "chester-north-and-neston",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001164",
+      "borough_name": "Chester South and Eddisbury",
+      "borough_slug": "chester-south-and-eddisbury",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001165",
+      "borough_name": "Chesterfield",
+      "borough_slug": "chesterfield",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001166",
+      "borough_name": "Chichester",
+      "borough_slug": "chichester",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001167",
+      "borough_name": "Chingford and Woodford Green",
+      "borough_slug": "chingford-and-woodford-green",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001168",
+      "borough_name": "Chippenham",
+      "borough_slug": "chippenham",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001169",
+      "borough_name": "Chipping Barnet",
+      "borough_slug": "chipping-barnet",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001170",
+      "borough_name": "Chorley",
+      "borough_slug": "chorley",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001171",
+      "borough_name": "Christchurch",
+      "borough_slug": "christchurch",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001172",
+      "borough_name": "Cities of London and Westminster",
+      "borough_slug": "cities-of-london-and-westminster",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001173",
+      "borough_name": "City of Durham",
+      "borough_slug": "city-of-durham",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001174",
+      "borough_name": "Clacton",
+      "borough_slug": "clacton",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001175",
+      "borough_name": "Clapham and Brixton Hill",
+      "borough_slug": "clapham-and-brixton-hill",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000094",
+      "borough_name": "Clwyd East",
+      "borough_slug": "clwyd-east",
+      "ward_count": 32,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000095",
+      "borough_name": "Clwyd North",
+      "borough_slug": "clwyd-north",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000070",
+      "borough_name": "Coatbridge and Bellshill",
+      "borough_slug": "coatbridge-and-bellshill",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001176",
+      "borough_name": "Colchester",
+      "borough_slug": "colchester",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001177",
+      "borough_name": "Colne Valley",
+      "borough_slug": "colne-valley",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001178",
+      "borough_name": "Congleton",
+      "borough_slug": "congleton",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001179",
+      "borough_name": "Corby and East Northamptonshire",
+      "borough_slug": "corby-and-east-northamptonshire",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001180",
+      "borough_name": "Coventry East",
+      "borough_slug": "coventry-east",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001181",
+      "borough_name": "Coventry North West",
+      "borough_slug": "coventry-north-west",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001182",
+      "borough_name": "Coventry South",
+      "borough_slug": "coventry-south",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000071",
+      "borough_name": "Cowdenbeath and Kirkcaldy",
+      "borough_slug": "cowdenbeath-and-kirkcaldy",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001183",
+      "borough_name": "Cramlington and Killingworth",
+      "borough_slug": "cramlington-and-killingworth",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001184",
+      "borough_name": "Crawley",
+      "borough_slug": "crawley",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001185",
+      "borough_name": "Crewe and Nantwich",
+      "borough_slug": "crewe-and-nantwich",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001186",
+      "borough_name": "Croydon East",
+      "borough_slug": "croydon-east",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001187",
+      "borough_name": "Croydon South",
+      "borough_slug": "croydon-south",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001188",
+      "borough_name": "Croydon West",
+      "borough_slug": "croydon-west",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000072",
+      "borough_name": "Cumbernauld and Kirkintilloch",
+      "borough_slug": "cumbernauld-and-kirkintilloch",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001189",
+      "borough_name": "Dagenham and Rainham",
+      "borough_slug": "dagenham-and-rainham",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001190",
+      "borough_name": "Darlington",
+      "borough_slug": "darlington",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001191",
+      "borough_name": "Dartford",
+      "borough_slug": "dartford",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001192",
+      "borough_name": "Daventry",
+      "borough_slug": "daventry",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001193",
+      "borough_name": "Derby North",
+      "borough_slug": "derby-north",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001194",
+      "borough_name": "Derby South",
+      "borough_slug": "derby-south",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001195",
+      "borough_name": "Derbyshire Dales",
+      "borough_slug": "derbyshire-dales",
+      "ward_count": 29,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001196",
+      "borough_name": "Dewsbury and Batley",
+      "borough_slug": "dewsbury-and-batley",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001197",
+      "borough_name": "Didcot and Wantage",
+      "borough_slug": "didcot-and-wantage",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001198",
+      "borough_name": "Doncaster Central",
+      "borough_slug": "doncaster-central",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001199",
+      "borough_name": "Doncaster East and the Isle of Axholme",
+      "borough_slug": "doncaster-east-and-the-isle-of-axholme",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001200",
+      "borough_name": "Doncaster North",
+      "borough_slug": "doncaster-north",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001201",
+      "borough_name": "Dorking and Horley",
+      "borough_slug": "dorking-and-horley",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001202",
+      "borough_name": "Dover and Deal",
+      "borough_slug": "dover-and-deal",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001203",
+      "borough_name": "Droitwich and Evesham",
+      "borough_slug": "droitwich-and-evesham",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001204",
+      "borough_name": "Dudley",
+      "borough_slug": "dudley",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001205",
+      "borough_name": "Dulwich and West Norwood",
+      "borough_slug": "dulwich-and-west-norwood",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000073",
+      "borough_name": "Dumfries and Galloway",
+      "borough_slug": "dumfries-and-galloway",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000074",
+      "borough_name": "Dumfriesshire, Clydesdale and Tweeddale",
+      "borough_slug": "dumfriesshire-clydesdale-and-tweeddale",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000075",
+      "borough_name": "Dundee Central",
+      "borough_slug": "dundee-central",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000076",
+      "borough_name": "Dunfermline and Dollar",
+      "borough_slug": "dunfermline-and-dollar",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001206",
+      "borough_name": "Dunstable and Leighton Buzzard",
+      "borough_slug": "dunstable-and-leighton-buzzard",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000096",
+      "borough_name": "Dwyfor Meirionnydd",
+      "borough_slug": "dwyfor-meirionnydd",
+      "ward_count": 56,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001207",
+      "borough_name": "Ealing Central and Acton",
+      "borough_slug": "ealing-central-and-acton",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001208",
+      "borough_name": "Ealing North",
+      "borough_slug": "ealing-north",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001209",
+      "borough_name": "Ealing Southall",
+      "borough_slug": "ealing-southall",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001210",
+      "borough_name": "Earley and Woodley",
+      "borough_slug": "earley-and-woodley",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001211",
+      "borough_name": "Easington",
+      "borough_slug": "easington",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001212",
+      "borough_name": "East Grinstead and Uckfield",
+      "borough_slug": "east-grinstead-and-uckfield",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001213",
+      "borough_name": "East Ham",
+      "borough_slug": "east-ham",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001214",
+      "borough_name": "East Hampshire",
+      "borough_slug": "east-hampshire",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000077",
+      "borough_name": "East Kilbride and Strathaven",
+      "borough_slug": "east-kilbride-and-strathaven",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000021",
+      "borough_name": "East Renfrewshire",
+      "borough_slug": "east-renfrewshire",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001215",
+      "borough_name": "East Surrey",
+      "borough_slug": "east-surrey",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001216",
+      "borough_name": "East Thanet",
+      "borough_slug": "east-thanet",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001217",
+      "borough_name": "East Wiltshire",
+      "borough_slug": "east-wiltshire",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001218",
+      "borough_name": "East Worthing and Shoreham",
+      "borough_slug": "east-worthing-and-shoreham",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001219",
+      "borough_name": "Eastbourne",
+      "borough_slug": "eastbourne",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001220",
+      "borough_name": "Eastleigh",
+      "borough_slug": "eastleigh",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000078",
+      "borough_name": "Edinburgh East and Musselburgh",
+      "borough_slug": "edinburgh-east-and-musselburgh",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000079",
+      "borough_name": "Edinburgh North and Leith",
+      "borough_slug": "edinburgh-north-and-leith",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000080",
+      "borough_name": "Edinburgh South",
+      "borough_slug": "edinburgh-south",
+      "ward_count": 3,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000081",
+      "borough_name": "Edinburgh South West",
+      "borough_slug": "edinburgh-south-west",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000082",
+      "borough_name": "Edinburgh West",
+      "borough_slug": "edinburgh-west",
+      "ward_count": 3,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001221",
+      "borough_name": "Edmonton and Winchmore Hill",
+      "borough_slug": "edmonton-and-winchmore-hill",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001222",
+      "borough_name": "Ellesmere Port and Bromborough",
+      "borough_slug": "ellesmere-port-and-bromborough",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001223",
+      "borough_name": "Eltham and Chislehurst",
+      "borough_slug": "eltham-and-chislehurst",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001224",
+      "borough_name": "Ely and East Cambridgeshire",
+      "borough_slug": "ely-and-east-cambridgeshire",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001225",
+      "borough_name": "Enfield North",
+      "borough_slug": "enfield-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001226",
+      "borough_name": "Epping Forest",
+      "borough_slug": "epping-forest",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001227",
+      "borough_name": "Epsom and Ewell",
+      "borough_slug": "epsom-and-ewell",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001228",
+      "borough_name": "Erewash",
+      "borough_slug": "erewash",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001229",
+      "borough_name": "Erith and Thamesmead",
+      "borough_slug": "erith-and-thamesmead",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001230",
+      "borough_name": "Esher and Walton",
+      "borough_slug": "esher-and-walton",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001231",
+      "borough_name": "Exeter",
+      "borough_slug": "exeter",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001232",
+      "borough_name": "Exmouth and Exeter East",
+      "borough_slug": "exmouth-and-exeter-east",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000083",
+      "borough_name": "Falkirk",
+      "borough_slug": "falkirk",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001233",
+      "borough_name": "Fareham and Waterlooville",
+      "borough_slug": "fareham-and-waterlooville",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001234",
+      "borough_name": "Farnham and Bordon",
+      "borough_slug": "farnham-and-bordon",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001235",
+      "borough_name": "Faversham and Mid Kent",
+      "borough_slug": "faversham-and-mid-kent",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001236",
+      "borough_name": "Feltham and Heston",
+      "borough_slug": "feltham-and-heston",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001237",
+      "borough_name": "Filton and Bradley Stoke",
+      "borough_slug": "filton-and-bradley-stoke",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001238",
+      "borough_name": "Finchley and Golders Green",
+      "borough_slug": "finchley-and-golders-green",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001239",
+      "borough_name": "Folkestone and Hythe",
+      "borough_slug": "folkestone-and-hythe",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001240",
+      "borough_name": "Forest of Dean",
+      "borough_slug": "forest-of-dean",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001241",
+      "borough_name": "Frome and East Somerset",
+      "borough_slug": "frome-and-east-somerset",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001242",
+      "borough_name": "Fylde",
+      "borough_slug": "fylde",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001243",
+      "borough_name": "Gainsborough",
+      "borough_slug": "gainsborough",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001244",
+      "borough_name": "Gateshead Central and Whickham",
+      "borough_slug": "gateshead-central-and-whickham",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001245",
+      "borough_name": "Gedling",
+      "borough_slug": "gedling",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001246",
+      "borough_name": "Gillingham and Rainham",
+      "borough_slug": "gillingham-and-rainham",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000084",
+      "borough_name": "Glasgow East",
+      "borough_slug": "glasgow-east",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000085",
+      "borough_name": "Glasgow North",
+      "borough_slug": "glasgow-north",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000086",
+      "borough_name": "Glasgow North East",
+      "borough_slug": "glasgow-north-east",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000087",
+      "borough_name": "Glasgow South",
+      "borough_slug": "glasgow-south",
+      "ward_count": 3,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000088",
+      "borough_name": "Glasgow South West",
+      "borough_slug": "glasgow-south-west",
+      "ward_count": 3,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000089",
+      "borough_name": "Glasgow West",
+      "borough_slug": "glasgow-west",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001247",
+      "borough_name": "Glastonbury and Somerton",
+      "borough_slug": "glastonbury-and-somerton",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000090",
+      "borough_name": "Glenrothes and Mid Fife",
+      "borough_slug": "glenrothes-and-mid-fife",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001248",
+      "borough_name": "Gloucester",
+      "borough_slug": "gloucester",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001249",
+      "borough_name": "Godalming and Ash",
+      "borough_slug": "godalming-and-ash",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001250",
+      "borough_name": "Goole and Pocklington",
+      "borough_slug": "goole-and-pocklington",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000091",
+      "borough_name": "Gordon and Buchan",
+      "borough_slug": "gordon-and-buchan",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001251",
+      "borough_name": "Gorton and Denton",
+      "borough_slug": "gorton-and-denton",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001252",
+      "borough_name": "Gosport",
+      "borough_slug": "gosport",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000097",
+      "borough_name": "Gower",
+      "borough_slug": "gower",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001253",
+      "borough_name": "Grantham and Bourne",
+      "borough_slug": "grantham-and-bourne",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001254",
+      "borough_name": "Gravesham",
+      "borough_slug": "gravesham",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001255",
+      "borough_name": "Great Grimsby and Cleethorpes",
+      "borough_slug": "great-grimsby-and-cleethorpes",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001256",
+      "borough_name": "Great Yarmouth",
+      "borough_slug": "great-yarmouth",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001257",
+      "borough_name": "Greenwich and Woolwich",
+      "borough_slug": "greenwich-and-woolwich",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001258",
+      "borough_name": "Guildford",
+      "borough_slug": "guildford",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001259",
+      "borough_name": "Hackney North and Stoke Newington",
+      "borough_slug": "hackney-north-and-stoke-newington",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001260",
+      "borough_name": "Hackney South and Shoreditch",
+      "borough_slug": "hackney-south-and-shoreditch",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001261",
+      "borough_name": "Halesowen",
+      "borough_slug": "halesowen",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001262",
+      "borough_name": "Halifax",
+      "borough_slug": "halifax",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001263",
+      "borough_name": "Hamble Valley",
+      "borough_slug": "hamble-valley",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000092",
+      "borough_name": "Hamilton and Clyde Valley",
+      "borough_slug": "hamilton-and-clyde-valley",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001264",
+      "borough_name": "Hammersmith and Chiswick",
+      "borough_slug": "hammersmith-and-chiswick",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001265",
+      "borough_name": "Hampstead and Highgate",
+      "borough_slug": "hampstead-and-highgate",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001266",
+      "borough_name": "Harborough, Oadby and Wigston",
+      "borough_slug": "harborough-oadby-and-wigston",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001267",
+      "borough_name": "Harlow",
+      "borough_slug": "harlow",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001268",
+      "borough_name": "Harpenden and Berkhamsted",
+      "borough_slug": "harpenden-and-berkhamsted",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001269",
+      "borough_name": "Harrogate and Knaresborough",
+      "borough_slug": "harrogate-and-knaresborough",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001270",
+      "borough_name": "Harrow East",
+      "borough_slug": "harrow-east",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001271",
+      "borough_name": "Harrow West",
+      "borough_slug": "harrow-west",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001272",
+      "borough_name": "Hartlepool",
+      "borough_slug": "hartlepool",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001273",
+      "borough_name": "Harwich and North Essex",
+      "borough_slug": "harwich-and-north-essex",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001274",
+      "borough_name": "Hastings and Rye",
+      "borough_slug": "hastings-and-rye",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001275",
+      "borough_name": "Havant",
+      "borough_slug": "havant",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001276",
+      "borough_name": "Hayes and Harlington",
+      "borough_slug": "hayes-and-harlington",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001277",
+      "borough_name": "Hazel Grove",
+      "borough_slug": "hazel-grove",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001278",
+      "borough_name": "Hemel Hempstead",
+      "borough_slug": "hemel-hempstead",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001279",
+      "borough_name": "Hendon",
+      "borough_slug": "hendon",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001280",
+      "borough_name": "Henley and Thame",
+      "borough_slug": "henley-and-thame",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001281",
+      "borough_name": "Hereford and South Herefordshire",
+      "borough_slug": "hereford-and-south-herefordshire",
+      "ward_count": 27,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001282",
+      "borough_name": "Herne Bay and Sandwich",
+      "borough_slug": "herne-bay-and-sandwich",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001283",
+      "borough_name": "Hertford and Stortford",
+      "borough_slug": "hertford-and-stortford",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001284",
+      "borough_name": "Hertsmere",
+      "borough_slug": "hertsmere",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001285",
+      "borough_name": "Hexham",
+      "borough_slug": "hexham",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001286",
+      "borough_name": "Heywood and Middleton North",
+      "borough_slug": "heywood-and-middleton-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001287",
+      "borough_name": "High Peak",
+      "borough_slug": "high-peak",
+      "ward_count": 28,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001288",
+      "borough_name": "Hinckley and Bosworth",
+      "borough_slug": "hinckley-and-bosworth",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001289",
+      "borough_name": "Hitchin",
+      "borough_slug": "hitchin",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001290",
+      "borough_name": "Holborn and St Pancras",
+      "borough_slug": "holborn-and-st-pancras",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001291",
+      "borough_name": "Honiton and Sidmouth",
+      "borough_slug": "honiton-and-sidmouth",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001292",
+      "borough_name": "Hornchurch and Upminster",
+      "borough_slug": "hornchurch-and-upminster",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001293",
+      "borough_name": "Hornsey and Friern Barnet",
+      "borough_slug": "hornsey-and-friern-barnet",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001294",
+      "borough_name": "Horsham",
+      "borough_slug": "horsham",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001295",
+      "borough_name": "Houghton and Sunderland South",
+      "borough_slug": "houghton-and-sunderland-south",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001296",
+      "borough_name": "Hove and Portslade",
+      "borough_slug": "hove-and-portslade",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001297",
+      "borough_name": "Huddersfield",
+      "borough_slug": "huddersfield",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001298",
+      "borough_name": "Huntingdon",
+      "borough_slug": "huntingdon",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001299",
+      "borough_name": "Hyndburn",
+      "borough_slug": "hyndburn",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001300",
+      "borough_name": "Ilford North",
+      "borough_slug": "ilford-north",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001301",
+      "borough_name": "Ilford South",
+      "borough_slug": "ilford-south",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000093",
+      "borough_name": "Inverclyde and Renfrewshire West",
+      "borough_slug": "inverclyde-and-renfrewshire-west",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000094",
+      "borough_name": "Inverness, Skye and West Ross-shire",
+      "borough_slug": "inverness-skye-and-west-ross-shire",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001302",
+      "borough_name": "Ipswich",
+      "borough_slug": "ipswich",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001303",
+      "borough_name": "Isle of Wight East",
+      "borough_slug": "isle-of-wight-east",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001304",
+      "borough_name": "Isle of Wight West",
+      "borough_slug": "isle-of-wight-west",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001305",
+      "borough_name": "Islington North",
+      "borough_slug": "islington-north",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001306",
+      "borough_name": "Islington South and Finsbury",
+      "borough_slug": "islington-south-and-finsbury",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001307",
+      "borough_name": "Jarrow and Gateshead East",
+      "borough_slug": "jarrow-and-gateshead-east",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001308",
+      "borough_name": "Keighley and Ilkley",
+      "borough_slug": "keighley-and-ilkley",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001309",
+      "borough_name": "Kenilworth and Southam",
+      "borough_slug": "kenilworth-and-southam",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001310",
+      "borough_name": "Kensington and Bayswater",
+      "borough_slug": "kensington-and-bayswater",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001311",
+      "borough_name": "Kettering",
+      "borough_slug": "kettering",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000110",
+      "borough_name": "Kilmarnock and Loudoun",
+      "borough_slug": "kilmarnock-and-loudoun",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001312",
+      "borough_name": "Kingston and Surbiton",
+      "borough_slug": "kingston-and-surbiton",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001313",
+      "borough_name": "Kingston upon Hull East",
+      "borough_slug": "kingston-upon-hull-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001314",
+      "borough_name": "Kingston upon Hull North and Cottingham",
+      "borough_slug": "kingston-upon-hull-north-and-cottingham",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001315",
+      "borough_name": "Kingston upon Hull West and Haltemprice",
+      "borough_slug": "kingston-upon-hull-west-and-haltemprice",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001316",
+      "borough_name": "Kingswinford and South Staffordshire",
+      "borough_slug": "kingswinford-and-south-staffordshire",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001317",
+      "borough_name": "Knowsley",
+      "borough_slug": "knowsley",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001318",
+      "borough_name": "Lancaster and Wyre",
+      "borough_slug": "lancaster-and-wyre",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001319",
+      "borough_name": "Leeds Central and Headingley",
+      "borough_slug": "leeds-central-and-headingley",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001320",
+      "borough_name": "Leeds East",
+      "borough_slug": "leeds-east",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001321",
+      "borough_name": "Leeds North East",
+      "borough_slug": "leeds-north-east",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001322",
+      "borough_name": "Leeds North West",
+      "borough_slug": "leeds-north-west",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001323",
+      "borough_name": "Leeds South",
+      "borough_slug": "leeds-south",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001324",
+      "borough_name": "Leeds South West and Morley",
+      "borough_slug": "leeds-south-west-and-morley",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001325",
+      "borough_name": "Leeds West and Pudsey",
+      "borough_slug": "leeds-west-and-pudsey",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001326",
+      "borough_name": "Leicester East",
+      "borough_slug": "leicester-east",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001327",
+      "borough_name": "Leicester South",
+      "borough_slug": "leicester-south",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001328",
+      "borough_name": "Leicester West",
+      "borough_slug": "leicester-west",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001329",
+      "borough_name": "Leigh and Atherton",
+      "borough_slug": "leigh-and-atherton",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001330",
+      "borough_name": "Lewes",
+      "borough_slug": "lewes",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001331",
+      "borough_name": "Lewisham East",
+      "borough_slug": "lewisham-east",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001332",
+      "borough_name": "Lewisham North",
+      "borough_slug": "lewisham-north",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001333",
+      "borough_name": "Lewisham West and East Dulwich",
+      "borough_slug": "lewisham-west-and-east-dulwich",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001334",
+      "borough_name": "Leyton and Wanstead",
+      "borough_slug": "leyton-and-wanstead",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001335",
+      "borough_name": "Lichfield",
+      "borough_slug": "lichfield",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001336",
+      "borough_name": "Lincoln",
+      "borough_slug": "lincoln",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001337",
+      "borough_name": "Liverpool Garston",
+      "borough_slug": "liverpool-garston",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001338",
+      "borough_name": "Liverpool Riverside",
+      "borough_slug": "liverpool-riverside",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001339",
+      "borough_name": "Liverpool Walton",
+      "borough_slug": "liverpool-walton",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001340",
+      "borough_name": "Liverpool Wavertree",
+      "borough_slug": "liverpool-wavertree",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001341",
+      "borough_name": "Liverpool West Derby",
+      "borough_slug": "liverpool-west-derby",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000095",
+      "borough_name": "Livingston",
+      "borough_slug": "livingston",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000098",
+      "borough_name": "Llanelli",
+      "borough_slug": "llanelli",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000096",
+      "borough_name": "Lothian East",
+      "borough_slug": "lothian-east",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001342",
+      "borough_name": "Loughborough",
+      "borough_slug": "loughborough",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001343",
+      "borough_name": "Louth and Horncastle",
+      "borough_slug": "louth-and-horncastle",
+      "ward_count": 26,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001344",
+      "borough_name": "Lowestoft",
+      "borough_slug": "lowestoft",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001345",
+      "borough_name": "Luton North",
+      "borough_slug": "luton-north",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001346",
+      "borough_name": "Luton South and South Bedfordshire",
+      "borough_slug": "luton-south-and-south-bedfordshire",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001347",
+      "borough_name": "Macclesfield",
+      "borough_slug": "macclesfield",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001348",
+      "borough_name": "Maidenhead",
+      "borough_slug": "maidenhead",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001349",
+      "borough_name": "Maidstone and Malling",
+      "borough_slug": "maidstone-and-malling",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001350",
+      "borough_name": "Makerfield",
+      "borough_slug": "makerfield",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001351",
+      "borough_name": "Maldon",
+      "borough_slug": "maldon",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001352",
+      "borough_name": "Manchester Central",
+      "borough_slug": "manchester-central",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001353",
+      "borough_name": "Manchester Rusholme",
+      "borough_slug": "manchester-rusholme",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001354",
+      "borough_name": "Manchester Withington",
+      "borough_slug": "manchester-withington",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001355",
+      "borough_name": "Mansfield",
+      "borough_slug": "mansfield",
+      "ward_count": 35,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001356",
+      "borough_name": "Melksham and Devizes",
+      "borough_slug": "melksham-and-devizes",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001357",
+      "borough_name": "Melton and Syston",
+      "borough_slug": "melton-and-syston",
+      "ward_count": 23,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001358",
+      "borough_name": "Meriden and Solihull East",
+      "borough_slug": "meriden-and-solihull-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000099",
+      "borough_name": "Merthyr Tydfil and Aberdare",
+      "borough_slug": "merthyr-tydfil-and-aberdare",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000100",
+      "borough_name": "Mid and South Pembrokeshire",
+      "borough_slug": "mid-and-south-pembrokeshire",
+      "ward_count": 48,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001359",
+      "borough_name": "Mid Bedfordshire",
+      "borough_slug": "mid-bedfordshire",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001360",
+      "borough_name": "Mid Buckinghamshire",
+      "borough_slug": "mid-buckinghamshire",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001361",
+      "borough_name": "Mid Cheshire",
+      "borough_slug": "mid-cheshire",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001362",
+      "borough_name": "Mid Derbyshire",
+      "borough_slug": "mid-derbyshire",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001363",
+      "borough_name": "Mid Dorset and North Poole",
+      "borough_slug": "mid-dorset-and-north-poole",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000097",
+      "borough_name": "Mid Dunbartonshire",
+      "borough_slug": "mid-dunbartonshire",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001364",
+      "borough_name": "Mid Leicestershire",
+      "borough_slug": "mid-leicestershire",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001365",
+      "borough_name": "Mid Norfolk",
+      "borough_slug": "mid-norfolk",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001366",
+      "borough_name": "Mid Sussex",
+      "borough_slug": "mid-sussex",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001367",
+      "borough_name": "Middlesbrough and Thornaby East",
+      "borough_slug": "middlesbrough-and-thornaby-east",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001368",
+      "borough_name": "Middlesbrough South and East Cleveland",
+      "borough_slug": "middlesbrough-south-and-east-cleveland",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000045",
+      "borough_name": "Midlothian",
+      "borough_slug": "midlothian",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001369",
+      "borough_name": "Milton Keynes Central",
+      "borough_slug": "milton-keynes-central",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001370",
+      "borough_name": "Milton Keynes North",
+      "borough_slug": "milton-keynes-north",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001371",
+      "borough_name": "Mitcham and Morden",
+      "borough_slug": "mitcham-and-morden",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000101",
+      "borough_name": "Monmouthshire",
+      "borough_slug": "monmouthshire",
+      "ward_count": 39,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000102",
+      "borough_name": "Montgomeryshire and Glyndŵr",
+      "borough_slug": "montgomeryshire-and-glynd-r",
+      "ward_count": 42,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000098",
+      "borough_name": "Moray West, Nairn and Strathspey",
+      "borough_slug": "moray-west-nairn-and-strathspey",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001372",
+      "borough_name": "Morecambe and Lunesdale",
+      "borough_slug": "morecambe-and-lunesdale",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000099",
+      "borough_name": "Motherwell, Wishaw and Carluke",
+      "borough_slug": "motherwell-wishaw-and-carluke",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000027",
+      "borough_name": "Na h-Eileanan an Iar",
+      "borough_slug": "na-h-eileanan-an-iar",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000103",
+      "borough_name": "Neath and Swansea East",
+      "borough_slug": "neath-and-swansea-east",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001373",
+      "borough_name": "New Forest East",
+      "borough_slug": "new-forest-east",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001374",
+      "borough_name": "New Forest West",
+      "borough_slug": "new-forest-west",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001375",
+      "borough_name": "Newark",
+      "borough_slug": "newark",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001376",
+      "borough_name": "Newbury",
+      "borough_slug": "newbury",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001380",
+      "borough_name": "Newcastle-under-Lyme",
+      "borough_slug": "newcastle-under-lyme",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001377",
+      "borough_name": "Newcastle upon Tyne Central and West",
+      "borough_slug": "newcastle-upon-tyne-central-and-west",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001378",
+      "borough_name": "Newcastle upon Tyne East and Wallsend",
+      "borough_slug": "newcastle-upon-tyne-east-and-wallsend",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001379",
+      "borough_name": "Newcastle upon Tyne North",
+      "borough_slug": "newcastle-upon-tyne-north",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000104",
+      "borough_name": "Newport East",
+      "borough_slug": "newport-east",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000105",
+      "borough_name": "Newport West and Islwyn",
+      "borough_slug": "newport-west-and-islwyn",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001381",
+      "borough_name": "Newton Abbot",
+      "borough_slug": "newton-abbot",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001382",
+      "borough_name": "Newton Aycliffe and Spennymoor",
+      "borough_slug": "newton-aycliffe-and-spennymoor",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001383",
+      "borough_name": "Normanton and Hemsworth",
+      "borough_slug": "normanton-and-hemsworth",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000048",
+      "borough_name": "North Ayrshire and Arran",
+      "borough_slug": "north-ayrshire-and-arran",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001384",
+      "borough_name": "North Bedfordshire",
+      "borough_slug": "north-bedfordshire",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001385",
+      "borough_name": "North Cornwall",
+      "borough_slug": "north-cornwall",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001386",
+      "borough_name": "North Cotswolds",
+      "borough_slug": "north-cotswolds",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001387",
+      "borough_name": "North Devon",
+      "borough_slug": "north-devon",
+      "ward_count": 25,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001388",
+      "borough_name": "North Dorset",
+      "borough_slug": "north-dorset",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001389",
+      "borough_name": "North Durham",
+      "borough_slug": "north-durham",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001390",
+      "borough_name": "North East Cambridgeshire",
+      "borough_slug": "north-east-cambridgeshire",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001391",
+      "borough_name": "North East Derbyshire",
+      "borough_slug": "north-east-derbyshire",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000100",
+      "borough_name": "North East Fife",
+      "borough_slug": "north-east-fife",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001392",
+      "borough_name": "North East Hampshire",
+      "borough_slug": "north-east-hampshire",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001393",
+      "borough_name": "North East Hertfordshire",
+      "borough_slug": "north-east-hertfordshire",
+      "ward_count": 23,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001394",
+      "borough_name": "North East Somerset and Hanham",
+      "borough_slug": "north-east-somerset-and-hanham",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001395",
+      "borough_name": "North Herefordshire",
+      "borough_slug": "north-herefordshire",
+      "ward_count": 26,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001396",
+      "borough_name": "North Norfolk",
+      "borough_slug": "north-norfolk",
+      "ward_count": 27,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001397",
+      "borough_name": "North Northumberland",
+      "borough_slug": "north-northumberland",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001398",
+      "borough_name": "North Shropshire",
+      "borough_slug": "north-shropshire",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001399",
+      "borough_name": "North Somerset",
+      "borough_slug": "north-somerset",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001400",
+      "borough_name": "North Warwickshire and Bedworth",
+      "borough_slug": "north-warwickshire-and-bedworth",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001401",
+      "borough_name": "North West Cambridgeshire",
+      "borough_slug": "north-west-cambridgeshire",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001402",
+      "borough_name": "North West Essex",
+      "borough_slug": "north-west-essex",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001403",
+      "borough_name": "North West Hampshire",
+      "borough_slug": "north-west-hampshire",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001404",
+      "borough_name": "North West Leicestershire",
+      "borough_slug": "north-west-leicestershire",
+      "ward_count": 36,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001405",
+      "borough_name": "North West Norfolk",
+      "borough_slug": "north-west-norfolk",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001406",
+      "borough_name": "Northampton North",
+      "borough_slug": "northampton-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001407",
+      "borough_name": "Northampton South",
+      "borough_slug": "northampton-south",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001408",
+      "borough_name": "Norwich North",
+      "borough_slug": "norwich-north",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001409",
+      "borough_name": "Norwich South",
+      "borough_slug": "norwich-south",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001410",
+      "borough_name": "Nottingham East",
+      "borough_slug": "nottingham-east",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001411",
+      "borough_name": "Nottingham North and Kimberley",
+      "borough_slug": "nottingham-north-and-kimberley",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001412",
+      "borough_name": "Nottingham South",
+      "borough_slug": "nottingham-south",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001413",
+      "borough_name": "Nuneaton",
+      "borough_slug": "nuneaton",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001414",
+      "borough_name": "Old Bexley and Sidcup",
+      "borough_slug": "old-bexley-and-sidcup",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001415",
+      "borough_name": "Oldham East and Saddleworth",
+      "borough_slug": "oldham-east-and-saddleworth",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001416",
+      "borough_name": "Oldham West, Chadderton and Royton",
+      "borough_slug": "oldham-west-chadderton-and-royton",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000051",
+      "borough_name": "Orkney and Shetland",
+      "borough_slug": "orkney-and-shetland",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001417",
+      "borough_name": "Orpington",
+      "borough_slug": "orpington",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001418",
+      "borough_name": "Ossett and Denby Dale",
+      "borough_slug": "ossett-and-denby-dale",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001419",
+      "borough_name": "Oxford East",
+      "borough_slug": "oxford-east",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001420",
+      "borough_name": "Oxford West and Abingdon",
+      "borough_slug": "oxford-west-and-abingdon",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000101",
+      "borough_name": "Paisley and Renfrewshire North",
+      "borough_slug": "paisley-and-renfrewshire-north",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000102",
+      "borough_name": "Paisley and Renfrewshire South",
+      "borough_slug": "paisley-and-renfrewshire-south",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001421",
+      "borough_name": "Peckham",
+      "borough_slug": "peckham",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001422",
+      "borough_name": "Pendle and Clitheroe",
+      "borough_slug": "pendle-and-clitheroe",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001423",
+      "borough_name": "Penistone and Stocksbridge",
+      "borough_slug": "penistone-and-stocksbridge",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001424",
+      "borough_name": "Penrith and Solway",
+      "borough_slug": "penrith-and-solway",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000103",
+      "borough_name": "Perth and Kinross-shire",
+      "borough_slug": "perth-and-kinross-shire",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001425",
+      "borough_name": "Peterborough",
+      "borough_slug": "peterborough",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001426",
+      "borough_name": "Plymouth Moor View",
+      "borough_slug": "plymouth-moor-view",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001427",
+      "borough_name": "Plymouth Sutton and Devonport",
+      "borough_slug": "plymouth-sutton-and-devonport",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001428",
+      "borough_name": "Pontefract, Castleford and Knottingley",
+      "borough_slug": "pontefract-castleford-and-knottingley",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000106",
+      "borough_name": "Pontypridd",
+      "borough_slug": "pontypridd",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001429",
+      "borough_name": "Poole",
+      "borough_slug": "poole",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001430",
+      "borough_name": "Poplar and Limehouse",
+      "borough_slug": "poplar-and-limehouse",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001431",
+      "borough_name": "Portsmouth North",
+      "borough_slug": "portsmouth-north",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001432",
+      "borough_name": "Portsmouth South",
+      "borough_slug": "portsmouth-south",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001433",
+      "borough_name": "Preston",
+      "borough_slug": "preston",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001434",
+      "borough_name": "Putney",
+      "borough_slug": "putney",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001435",
+      "borough_name": "Queen's Park and Maida Vale",
+      "borough_slug": "queen-s-park-and-maida-vale",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001436",
+      "borough_name": "Rawmarsh and Conisbrough",
+      "borough_slug": "rawmarsh-and-conisbrough",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001437",
+      "borough_name": "Rayleigh and Wickford",
+      "borough_slug": "rayleigh-and-wickford",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001438",
+      "borough_name": "Reading Central",
+      "borough_slug": "reading-central",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001439",
+      "borough_name": "Reading West and Mid Berkshire",
+      "borough_slug": "reading-west-and-mid-berkshire",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001440",
+      "borough_name": "Redcar",
+      "borough_slug": "redcar",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001441",
+      "borough_name": "Redditch",
+      "borough_slug": "redditch",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001442",
+      "borough_name": "Reigate",
+      "borough_slug": "reigate",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000107",
+      "borough_name": "Rhondda and Ogmore",
+      "borough_slug": "rhondda-and-ogmore",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001443",
+      "borough_name": "Ribble Valley",
+      "borough_slug": "ribble-valley",
+      "ward_count": 27,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001444",
+      "borough_name": "Richmond and Northallerton",
+      "borough_slug": "richmond-and-northallerton",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001445",
+      "borough_name": "Richmond Park",
+      "borough_slug": "richmond-park",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001446",
+      "borough_name": "Rochdale",
+      "borough_slug": "rochdale",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001447",
+      "borough_name": "Rochester and Strood",
+      "borough_slug": "rochester-and-strood",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001448",
+      "borough_name": "Romford",
+      "borough_slug": "romford",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001449",
+      "borough_name": "Romsey and Southampton North",
+      "borough_slug": "romsey-and-southampton-north",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001450",
+      "borough_name": "Rossendale and Darwen",
+      "borough_slug": "rossendale-and-darwen",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001451",
+      "borough_name": "Rother Valley",
+      "borough_slug": "rother-valley",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001452",
+      "borough_name": "Rotherham",
+      "borough_slug": "rotherham",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001453",
+      "borough_name": "Rugby",
+      "borough_slug": "rugby",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001454",
+      "borough_name": "Ruislip, Northwood and Pinner",
+      "borough_slug": "ruislip-northwood-and-pinner",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001455",
+      "borough_name": "Runcorn and Helsby",
+      "borough_slug": "runcorn-and-helsby",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001456",
+      "borough_name": "Runnymede and Weybridge",
+      "borough_slug": "runnymede-and-weybridge",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001457",
+      "borough_name": "Rushcliffe",
+      "borough_slug": "rushcliffe",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000104",
+      "borough_name": "Rutherglen",
+      "borough_slug": "rutherglen",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001458",
+      "borough_name": "Rutland and Stamford",
+      "borough_slug": "rutland-and-stamford",
+      "ward_count": 27,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001459",
+      "borough_name": "Salford",
+      "borough_slug": "salford",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001460",
+      "borough_name": "Salisbury",
+      "borough_slug": "salisbury",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001461",
+      "borough_name": "Scarborough and Whitby",
+      "borough_slug": "scarborough-and-whitby",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001462",
+      "borough_name": "Scunthorpe",
+      "borough_slug": "scunthorpe",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001463",
+      "borough_name": "Sefton Central",
+      "borough_slug": "sefton-central",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001464",
+      "borough_name": "Selby",
+      "borough_slug": "selby",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001465",
+      "borough_name": "Sevenoaks",
+      "borough_slug": "sevenoaks",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001466",
+      "borough_name": "Sheffield Brightside and Hillsborough",
+      "borough_slug": "sheffield-brightside-and-hillsborough",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001467",
+      "borough_name": "Sheffield Central",
+      "borough_slug": "sheffield-central",
+      "ward_count": 4,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001468",
+      "borough_name": "Sheffield Hallam",
+      "borough_slug": "sheffield-hallam",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001469",
+      "borough_name": "Sheffield Heeley",
+      "borough_slug": "sheffield-heeley",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001470",
+      "borough_name": "Sheffield South East",
+      "borough_slug": "sheffield-south-east",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001471",
+      "borough_name": "Sherwood Forest",
+      "borough_slug": "sherwood-forest",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001472",
+      "borough_name": "Shipley",
+      "borough_slug": "shipley",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001473",
+      "borough_name": "Shrewsbury",
+      "borough_slug": "shrewsbury",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001474",
+      "borough_name": "Sittingbourne and Sheppey",
+      "borough_slug": "sittingbourne-and-sheppey",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001475",
+      "borough_name": "Skipton and Ripon",
+      "borough_slug": "skipton-and-ripon",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001476",
+      "borough_name": "Sleaford and North Hykeham",
+      "borough_slug": "sleaford-and-north-hykeham",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001477",
+      "borough_name": "Slough",
+      "borough_slug": "slough",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001478",
+      "borough_name": "Smethwick",
+      "borough_slug": "smethwick",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001479",
+      "borough_name": "Solihull West and Shirley",
+      "borough_slug": "solihull-west-and-shirley",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001480",
+      "borough_name": "South Basildon and East Thurrock",
+      "borough_slug": "south-basildon-and-east-thurrock",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001481",
+      "borough_name": "South Cambridgeshire",
+      "borough_slug": "south-cambridgeshire",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001482",
+      "borough_name": "South Cotswolds",
+      "borough_slug": "south-cotswolds",
+      "ward_count": 27,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001483",
+      "borough_name": "South Derbyshire",
+      "borough_slug": "south-derbyshire",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001484",
+      "borough_name": "South Devon",
+      "borough_slug": "south-devon",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001485",
+      "borough_name": "South Dorset",
+      "borough_slug": "south-dorset",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001486",
+      "borough_name": "South East Cornwall",
+      "borough_slug": "south-east-cornwall",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001487",
+      "borough_name": "South Holland and The Deepings",
+      "borough_slug": "south-holland-and-the-deepings",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001488",
+      "borough_name": "South Leicestershire",
+      "borough_slug": "south-leicestershire",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001489",
+      "borough_name": "South Norfolk",
+      "borough_slug": "south-norfolk",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001490",
+      "borough_name": "South Northamptonshire",
+      "borough_slug": "south-northamptonshire",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001491",
+      "borough_name": "South Ribble",
+      "borough_slug": "south-ribble",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001492",
+      "borough_name": "South Shields",
+      "borough_slug": "south-shields",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001493",
+      "borough_name": "South Shropshire",
+      "borough_slug": "south-shropshire",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001494",
+      "borough_name": "South Suffolk",
+      "borough_slug": "south-suffolk",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001495",
+      "borough_name": "South West Devon",
+      "borough_slug": "south-west-devon",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001496",
+      "borough_name": "South West Hertfordshire",
+      "borough_slug": "south-west-hertfordshire",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001497",
+      "borough_name": "South West Norfolk",
+      "borough_slug": "south-west-norfolk",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001498",
+      "borough_name": "South West Wiltshire",
+      "borough_slug": "south-west-wiltshire",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001499",
+      "borough_name": "Southampton Itchen",
+      "borough_slug": "southampton-itchen",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001500",
+      "borough_name": "Southampton Test",
+      "borough_slug": "southampton-test",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001501",
+      "borough_name": "Southend East and Rochford",
+      "borough_slug": "southend-east-and-rochford",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001502",
+      "borough_name": "Southend West and Leigh",
+      "borough_slug": "southend-west-and-leigh",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001503",
+      "borough_name": "Southgate and Wood Green",
+      "borough_slug": "southgate-and-wood-green",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001504",
+      "borough_name": "Southport",
+      "borough_slug": "southport",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001505",
+      "borough_name": "Spelthorne",
+      "borough_slug": "spelthorne",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001506",
+      "borough_name": "Spen Valley",
+      "borough_slug": "spen-valley",
+      "ward_count": 5,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001507",
+      "borough_name": "St Albans",
+      "borough_slug": "st-albans",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001508",
+      "borough_name": "St Austell and Newquay",
+      "borough_slug": "st-austell-and-newquay",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001509",
+      "borough_name": "St Helens North",
+      "borough_slug": "st-helens-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001510",
+      "borough_name": "St Helens South and Whiston",
+      "borough_slug": "st-helens-south-and-whiston",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001511",
+      "borough_name": "St Ives",
+      "borough_slug": "st-ives",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001512",
+      "borough_name": "St Neots and Mid Cambridgeshire",
+      "borough_slug": "st-neots-and-mid-cambridgeshire",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001513",
+      "borough_name": "Stafford",
+      "borough_slug": "stafford",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001514",
+      "borough_name": "Staffordshire Moorlands",
+      "borough_slug": "staffordshire-moorlands",
+      "ward_count": 25,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001515",
+      "borough_name": "Stalybridge and Hyde",
+      "borough_slug": "stalybridge-and-hyde",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001516",
+      "borough_name": "Stevenage",
+      "borough_slug": "stevenage",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000105",
+      "borough_name": "Stirling and Strathallan",
+      "borough_slug": "stirling-and-strathallan",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001517",
+      "borough_name": "Stockport",
+      "borough_slug": "stockport",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001518",
+      "borough_name": "Stockton North",
+      "borough_slug": "stockton-north",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001519",
+      "borough_name": "Stockton West",
+      "borough_slug": "stockton-west",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001520",
+      "borough_name": "Stoke-on-Trent Central",
+      "borough_slug": "stoke-on-trent-central",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001521",
+      "borough_name": "Stoke-on-Trent North",
+      "borough_slug": "stoke-on-trent-north",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001522",
+      "borough_name": "Stoke-on-Trent South",
+      "borough_slug": "stoke-on-trent-south",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001523",
+      "borough_name": "Stone, Great Wyrley and Penkridge",
+      "borough_slug": "stone-great-wyrley-and-penkridge",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001524",
+      "borough_name": "Stourbridge",
+      "borough_slug": "stourbridge",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001525",
+      "borough_name": "Stratford and Bow",
+      "borough_slug": "stratford-and-bow",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001526",
+      "borough_name": "Stratford-on-Avon",
+      "borough_slug": "stratford-on-avon",
+      "ward_count": 26,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001527",
+      "borough_name": "Streatham and Croydon North",
+      "borough_slug": "streatham-and-croydon-north",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001528",
+      "borough_name": "Stretford and Urmston",
+      "borough_slug": "stretford-and-urmston",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001529",
+      "borough_name": "Stroud",
+      "borough_slug": "stroud",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001530",
+      "borough_name": "Suffolk Coastal",
+      "borough_slug": "suffolk-coastal",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001531",
+      "borough_name": "Sunderland Central",
+      "borough_slug": "sunderland-central",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001532",
+      "borough_name": "Surrey Heath",
+      "borough_slug": "surrey-heath",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001533",
+      "borough_name": "Sussex Weald",
+      "borough_slug": "sussex-weald",
+      "ward_count": 23,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001534",
+      "borough_name": "Sutton and Cheam",
+      "borough_slug": "sutton-and-cheam",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001535",
+      "borough_name": "Sutton Coldfield",
+      "borough_slug": "sutton-coldfield",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000108",
+      "borough_name": "Swansea West",
+      "borough_slug": "swansea-west",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001536",
+      "borough_name": "Swindon North",
+      "borough_slug": "swindon-north",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001537",
+      "borough_name": "Swindon South",
+      "borough_slug": "swindon-south",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001538",
+      "borough_name": "Tamworth",
+      "borough_slug": "tamworth",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001539",
+      "borough_name": "Tatton",
+      "borough_slug": "tatton",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001540",
+      "borough_name": "Taunton and Wellington",
+      "borough_slug": "taunton-and-wellington",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001541",
+      "borough_name": "Telford",
+      "borough_slug": "telford",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001542",
+      "borough_name": "Tewkesbury",
+      "borough_slug": "tewkesbury",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001543",
+      "borough_name": "The Wrekin",
+      "borough_slug": "the-wrekin",
+      "ward_count": 22,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001544",
+      "borough_name": "Thirsk and Malton",
+      "borough_slug": "thirsk-and-malton",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001545",
+      "borough_name": "Thornbury and Yate",
+      "borough_slug": "thornbury-and-yate",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001546",
+      "borough_name": "Thurrock",
+      "borough_slug": "thurrock",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001547",
+      "borough_name": "Tipton and Wednesbury",
+      "borough_slug": "tipton-and-wednesbury",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001548",
+      "borough_name": "Tiverton and Minehead",
+      "borough_slug": "tiverton-and-minehead",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001549",
+      "borough_name": "Tonbridge",
+      "borough_slug": "tonbridge",
+      "ward_count": 20,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001550",
+      "borough_name": "Tooting",
+      "borough_slug": "tooting",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001551",
+      "borough_name": "Torbay",
+      "borough_slug": "torbay",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000109",
+      "borough_name": "Torfaen",
+      "borough_slug": "torfaen",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001552",
+      "borough_name": "Torridge and Tavistock",
+      "borough_slug": "torridge-and-tavistock",
+      "ward_count": 25,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001553",
+      "borough_name": "Tottenham",
+      "borough_slug": "tottenham",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001554",
+      "borough_name": "Truro and Falmouth",
+      "borough_slug": "truro-and-falmouth",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001555",
+      "borough_name": "Tunbridge Wells",
+      "borough_slug": "tunbridge-wells",
+      "ward_count": 18,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001556",
+      "borough_name": "Twickenham",
+      "borough_slug": "twickenham",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001557",
+      "borough_name": "Tynemouth",
+      "borough_slug": "tynemouth",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001558",
+      "borough_name": "Uxbridge and South Ruislip",
+      "borough_slug": "uxbridge-and-south-ruislip",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000110",
+      "borough_name": "Vale of Glamorgan",
+      "borough_slug": "vale-of-glamorgan",
+      "ward_count": 17,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001559",
+      "borough_name": "Vauxhall and Camberwell Green",
+      "borough_slug": "vauxhall-and-camberwell-green",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001560",
+      "borough_name": "Wakefield and Rothwell",
+      "borough_slug": "wakefield-and-rothwell",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001561",
+      "borough_name": "Wallasey",
+      "borough_slug": "wallasey",
+      "ward_count": 7,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001562",
+      "borough_name": "Walsall and Bloxwich",
+      "borough_slug": "walsall-and-bloxwich",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001563",
+      "borough_name": "Walthamstow",
+      "borough_slug": "walthamstow",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001564",
+      "borough_name": "Warrington North",
+      "borough_slug": "warrington-north",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001565",
+      "borough_name": "Warrington South",
+      "borough_slug": "warrington-south",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001566",
+      "borough_name": "Warwick and Leamington",
+      "borough_slug": "warwick-and-leamington",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001567",
+      "borough_name": "Washington and Gateshead South",
+      "borough_slug": "washington-and-gateshead-south",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001568",
+      "borough_name": "Watford",
+      "borough_slug": "watford",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001569",
+      "borough_name": "Waveney Valley",
+      "borough_slug": "waveney-valley",
+      "ward_count": 19,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001570",
+      "borough_name": "Weald of Kent",
+      "borough_slug": "weald-of-kent",
+      "ward_count": 24,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001571",
+      "borough_name": "Wellingborough and Rushden",
+      "borough_slug": "wellingborough-and-rushden",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001572",
+      "borough_name": "Wells and Mendip Hills",
+      "borough_slug": "wells-and-mendip-hills",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001573",
+      "borough_name": "Welwyn Hatfield",
+      "borough_slug": "welwyn-hatfield",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000111",
+      "borough_name": "West Aberdeenshire and Kincardine",
+      "borough_slug": "west-aberdeenshire-and-kincardine",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001574",
+      "borough_name": "West Bromwich",
+      "borough_slug": "west-bromwich",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001575",
+      "borough_name": "West Dorset",
+      "borough_slug": "west-dorset",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "S14000106",
+      "borough_name": "West Dunbartonshire",
+      "borough_slug": "west-dunbartonshire",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001576",
+      "borough_name": "West Ham and Beckton",
+      "borough_slug": "west-ham-and-beckton",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001577",
+      "borough_name": "West Lancashire",
+      "borough_slug": "west-lancashire",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001578",
+      "borough_name": "West Suffolk",
+      "borough_slug": "west-suffolk",
+      "ward_count": 28,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001579",
+      "borough_name": "West Worcestershire",
+      "borough_slug": "west-worcestershire",
+      "ward_count": 27,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001580",
+      "borough_name": "Westmorland and Lonsdale",
+      "borough_slug": "westmorland-and-lonsdale",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001581",
+      "borough_name": "Weston-super-Mare",
+      "borough_slug": "weston-super-mare",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001582",
+      "borough_name": "Wetherby and Easingwold",
+      "borough_slug": "wetherby-and-easingwold",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001583",
+      "borough_name": "Whitehaven and Workington",
+      "borough_slug": "whitehaven-and-workington",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001584",
+      "borough_name": "Widnes and Halewood",
+      "borough_slug": "widnes-and-halewood",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001585",
+      "borough_name": "Wigan",
+      "borough_slug": "wigan",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001586",
+      "borough_name": "Wimbledon",
+      "borough_slug": "wimbledon",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001587",
+      "borough_name": "Winchester",
+      "borough_slug": "winchester",
+      "ward_count": 13,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001588",
+      "borough_name": "Windsor",
+      "borough_slug": "windsor",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001589",
+      "borough_name": "Wirral West",
+      "borough_slug": "wirral-west",
+      "ward_count": 6,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001590",
+      "borough_name": "Witham",
+      "borough_slug": "witham",
+      "ward_count": 16,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001591",
+      "borough_name": "Witney",
+      "borough_slug": "witney",
+      "ward_count": 21,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001592",
+      "borough_name": "Woking",
+      "borough_slug": "woking",
+      "ward_count": 10,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001593",
+      "borough_name": "Wokingham",
+      "borough_slug": "wokingham",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001594",
+      "borough_name": "Wolverhampton North East",
+      "borough_slug": "wolverhampton-north-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001595",
+      "borough_name": "Wolverhampton South East",
+      "borough_slug": "wolverhampton-south-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001596",
+      "borough_name": "Wolverhampton West",
+      "borough_slug": "wolverhampton-west",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001597",
+      "borough_name": "Worcester",
+      "borough_slug": "worcester",
+      "ward_count": 15,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001598",
+      "borough_name": "Worsley and Eccles",
+      "borough_slug": "worsley-and-eccles",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001599",
+      "borough_name": "Worthing West",
+      "borough_slug": "worthing-west",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000111",
+      "borough_name": "Wrexham",
+      "borough_slug": "wrexham",
+      "ward_count": 35,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001600",
+      "borough_name": "Wycombe",
+      "borough_slug": "wycombe",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001601",
+      "borough_name": "Wyre Forest",
+      "borough_slug": "wyre-forest",
+      "ward_count": 12,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001602",
+      "borough_name": "Wythenshawe and Sale East",
+      "borough_slug": "wythenshawe-and-sale-east",
+      "ward_count": 8,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001603",
+      "borough_name": "Yeovil",
+      "borough_slug": "yeovil",
+      "ward_count": 11,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "W07000112",
+      "borough_name": "Ynys Môn",
+      "borough_slug": "ynys-m-n",
+      "ward_count": 14,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001604",
+      "borough_name": "York Central",
+      "borough_slug": "york-central",
+      "ward_count": 9,
+      "byelection_count": 0,
+      "party_wins": {}
+    },
+    {
+      "borough_code": "E14001605",
+      "borough_name": "York Outer",
+      "borough_slug": "york-outer",
+      "ward_count": 12,
       "byelection_count": 0,
       "party_wins": {}
     }

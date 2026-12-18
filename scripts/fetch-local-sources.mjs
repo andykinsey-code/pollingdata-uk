@@ -9,7 +9,7 @@ const forceRefresh = process.argv.includes("--refresh");
 const SOURCES = [
   {
     name: "ward_mrp.csv",
-    url: "https://raw.githubusercontent.com/jackobailey/ward_mrp/main/_output/ward_estimates.csv",
+    url: "https://github.com/jackobailey/ward_mrp/releases/download/v1.0.0/ward_ge2024_results.csv",
     onlyIfMissing: true, // Static 2024 GE estimate; no need to re-download weekly
   },
   // Add direct CSV URLs below when available:
