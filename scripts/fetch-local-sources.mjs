@@ -122,3 +122,23 @@ if (forceRefresh || !fs.existsSync(cllrOut)) {
 } else {
   console.log("Skipping councillors.json (already exists)");
 }
+
+// 6. Council seat composition history (1973-2026) from Open Council Data UK
+for (const [remote, local] of [
+  ["https://opencouncildata.co.uk/history1973-2015.csv", "council_history_1973_2015.csv"],
+  ["https://opencouncildata.co.uk/history2016-26.csv", "council_history_2016_2026.csv"],
+]) {
+  const dest = path.join(INPUT_DIR, local);
+  if (forceRefresh || !fs.existsSync(dest)) {
+    try {
+      const res = await fetch(remote);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      fs.writeFileSync(dest, await res.text());
+      console.log(`Updated ${dest}`);
+    } catch (err) {
+      console.warn(`Warning: Could not fetch ${local}:`, err.message);
+    }
+  } else {
+    console.log(`Skipping ${local} (already exists)`);
+  }
+}
