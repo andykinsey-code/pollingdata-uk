@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-12-18T11:52:52.279Z",
+  "total_wards": 1,
+  "wards": [
+    {
+      "borough_code": "E08000008",
+      "borough_name": "Tameside",
+      "borough_slug": "tameside",
+      "ward_code": "E05014174",
+      "ward_name": "Hyde Werneth",
+      "ward_slug": "hyde-werneth",
+      "constituency_name": "Stalybridge and Hyde",
+      "constituency_slug": "stalybridge-and-hyde",
+      "latest_local_election": null,
+      "byelections": [],
+      "ge_2024_estimate": null
+    }
+  ]
+}

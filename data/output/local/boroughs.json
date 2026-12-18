@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-18T11:52:52.287Z",
+  "total_boroughs": 1,
+  "boroughs": [
+    {
+      "borough_code": "E08000008",
+      "borough_name": "Tameside",
+      "borough_slug": "tameside",
+      "ward_count": 1,
+      "byelection_count": 0,
+      "party_wins": {}
+    }
+  ]
+}
