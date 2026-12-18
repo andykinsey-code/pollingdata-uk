@@ -254,6 +254,7 @@ const overviewText = ward.summary || fallbackSummary;
           id="ward-map-slot"
           data-borough-slug={ward.borough_slug}
           data-ward-code={ward.ward_code || ""}
+          data-color={topColor}
           style="flex:1; min-height:280px; border-radius:8px; border:1px dashed var(--border, #cbd5e1); background:var(--surface-2, #f8fafc); display:flex; align-items:center; justify-content:center; text-align:center; padding:1rem;"
         >
           <div>
@@ -348,7 +349,7 @@ const overviewText = ward.summary || fallbackSummary;
                 data-photo={photoUrl}
                 data-ward={ward.ward_name}
                 data-borough={ward.borough_name}
-                style="display:flex; align-items:center; gap:0.75rem; text-align:left; padding:0.85rem; border-radius:10px; border:1px solid var(--border, #e2e8f0); background:var(--surface, #fff); cursor:pointer; width:100%;"
+                style="display:flex; align-items:center; gap:0.75rem; text-align:left; padding:0.85rem; border-radius:10px; border:1px solid var(--border, #e2e8f0); background:var(--surface, #ffffff); color:#0f172a; cursor:pointer; width:100%;"
               >
                 <img
                   src={photoUrl}
@@ -400,16 +401,23 @@ const overviewText = ward.summary || fallbackSummary;
     .ward-tab-btn {
       padding: 0.35rem 0.7rem;
       border-radius: 6px;
-      border: 1px solid var(--border, #e2e8f0);
-      background: var(--surface-2, #f8fafc);
+      border: 1px solid var(--border, #cbd5e1);
+      background: #f1f5f9;
+      color: #0f172a;
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
     }
+    .ward-tab-btn:hover {
+      background: #e2e8f0;
+    }
     .ward-tab-btn.active {
       background: #0f172a;
-      color: #fff;
+      color: #ffffff;
       border-color: #0f172a;
+    }
+    .cllr-card {
+      color: #0f172a;
     }
     .hidden { display: none !important; }
     .cllr-card:hover { border-color: #94a3b8 !important; }
@@ -489,6 +497,102 @@ const overviewText = ward.summary || fallbackSummary;
         a.click();
         URL.revokeObjectURL(url);
       });
+
+      // OpenFreeMap (MapLibre GL JS) ward-in-borough boundary map
+      function computeGeoBounds(geo) {
+        let minLng = Infinity, minLat = Infinity, maxLng = -Infinity, maxLat = -Infinity;
+        const scan = (c) => {
+          if (typeof c[0] === "number") {
+            if (c[0] < minLng) minLng = c[0];
+            if (c[0] > maxLng) maxLng = c[0];
+            if (c[1] < minLat) minLat = c[1];
+            if (c[1] > maxLat) maxLat = c[1];
+          } else {
+            c.forEach(scan);
+          }
+        };
+        const features = geo.features || [geo];
+        features.forEach((f) => {
+          const g = f.geometry || f;
+          if (g?.coordinates) scan(g.coordinates);
+        });
+        return minLng < Infinity ? [[minLng, minLat], [maxLng, maxLat]] : null;
+      }
+
+      const mapSlot = document.getElementById("ward-map-slot");
+      if (mapSlot) {
+        const bSlug = mapSlot.getAttribute("data-borough-slug");
+        const wCode = mapSlot.getAttribute("data-ward-code");
+        const fillColor = mapSlot.getAttribute("data-color") || "#0284c7";
+        const initWardMap = () => {
+          if (!window.maplibregl || !bSlug) return;
+          fetch(`/data/local/geo/${encodeURIComponent(bSlug)}.geojson`)
+            .then((r) => (r.ok ? r.json() : null))
+            .then((geo) => {
+              if (!geo || !Array.isArray(geo.features) || !geo.features.length) return;
+              const activeFeatures = geo.features.filter((f) => (f.properties?.WD24CD || "") === wCode);
+              const activeGeo = { type: "FeatureCollection", features: activeFeatures };
+
+              mapSlot.style.padding = "0";
+              mapSlot.style.borderStyle = "solid";
+              mapSlot.style.overflow = "hidden";
+              mapSlot.innerHTML = `<div id="wardMap" style="height:290px; width:100%; border-radius:0.45rem; z-index:1;"></div>`;
+
+              const map = new maplibregl.Map({
+                preserveDrawingBuffer: true,
+                container: "wardMap",
+                style: "https://tiles.openfreemap.org/styles/positron",
+                center: [-2.5, 54.5],
+                zoom: 5,
+                scrollZoom: false,
+              });
+              map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+              map.on("load", () => {
+                map.addSource("borough-wards", { type: "geojson", data: geo });
+                map.addLayer({
+                  id: "borough-wards-fill",
+                  type: "fill",
+                  source: "borough-wards",
+                  paint: { "fill-color": "#64748b", "fill-opacity": 0.08 },
+                });
+                map.addLayer({
+                  id: "borough-wards-outline",
+                  type: "line",
+                  source: "borough-wards",
+                  paint: { "line-color": "#475569", "line-width": 1.0, "line-opacity": 0.6 },
+                });
+
+                if (activeFeatures.length) {
+                  map.addSource("active-ward", { type: "geojson", data: activeGeo });
+                  map.addLayer({
+                    id: "active-ward-fill",
+                    type: "fill",
+                    source: "active-ward",
+                    paint: { "fill-color": fillColor, "fill-opacity": 0.28 },
+                  });
+                  map.addLayer({
+                    id: "active-ward-outline",
+                    type: "line",
+                    source: "active-ward",
+                    paint: { "line-color": fillColor, "line-width": 2.5 },
+                  });
+                }
+
+                const bounds = computeGeoBounds(geo);
+                if (bounds) map.fitBounds(bounds, { padding: 24, duration: 0 });
+              });
+            })
+            .catch(() => {});
+        };
+
+        if (window.maplibregl) {
+          initWardMap();
+        } else {
+          window.addEventListener("load", initWardMap, { once: true });
+        }
+      }
     })();
   </script>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" is:inline></script>
 </Layout>
