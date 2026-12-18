@@ -8,7 +8,7 @@ export const ukSiteConfig: SiteConfig = {
   siteUrl: "https://pollingdata.uk",
   brandPrefix: "PollingData",
   brandTld: ".uk",
-  tagline: "Next UK General Election Projections (If Held Today) • All 650 Constituencies & 1964–Present Archive",
+  tagline: "Next UK General & Local Election Projections • All 650 Constituencies & 1964–Present Archive",
   description:
     "Independent projections for the next UK General Election (assuming an election were held today) across all 650 Westminster seats, demographic crosstabs, MP activity, and General Election results (1964–present).",
   licenseName: "CC BY 4.0",
