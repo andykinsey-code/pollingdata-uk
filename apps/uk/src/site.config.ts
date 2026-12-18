@@ -43,11 +43,11 @@ export const ukSiteConfig: SiteConfig = {
     { key: "COMBO", label: "Combo Consensus (All Models)", shortLabel: "Combo Consensus", description: "Blends UNS, RPS, and DEM with min–max confidence ranges." }
   ],
   nav: [
-    { key: "party", label: "Parties", href: "/party" },
     { key: "home", href: "/", label: "National Overview" },
     { key: "simulator", href: "/simulator", label: "Seat Simulator" },
     { key: "maps", href: "/maps", label: "Interactive Maps" },
     { key: "voter-breakdown", href: "/voter-breakdown", label: "Voter Breakdown" },
+    { key: "party", href: "/party", label: "Parties" },
   ],
   pollsters: [
     { name: "YouGov", query: "YouGov", logo: "/images/pollsters/yougov.svg" },

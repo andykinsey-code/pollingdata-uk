@@ -1,7 +1,5 @@
 ---
 import Layout from "@pollingdata/ui/Layout.astro";
-import SiteHeader from "@pollingdata/ui/SiteHeader.astro";
-import SiteFooter from "@pollingdata/ui/SiteFooter.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import { ukSiteConfig as site } from "../../site.config";
@@ -28,9 +26,7 @@ const description =
   "Projected UK General Election seat breakdowns by party: safe, competitive, unsafe, and borderline (≤0.1 pts / ~50 votes) seats plus top target seats.";
 ---
 
-<Layout site={site} title={title} description={description} canonical={`${site.siteUrl}/party`}>
-  <SiteHeader site={site} activeNav="party" />
-
+<Layout site={site} title={title} description={description} canonicalPath="/party" activeNav="party">
   <main class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
     <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
       <a href="/">Home</a> <span>/</span> <span>Parties</span>
@@ -96,6 +92,4 @@ const description =
       ))}
     </div>
   </main>
-
-  <SiteFooter site={site} />
 </Layout>

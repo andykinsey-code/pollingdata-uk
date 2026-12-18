@@ -1,13 +1,16 @@
 ---
 import Layout from "@pollingdata/ui/Layout.astro";
-import SiteHeader from "@pollingdata/ui/SiteHeader.astro";
-import SiteFooter from "@pollingdata/ui/SiteFooter.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import { ukSiteConfig as site } from "../../site.config";
 import { loadFullSeats, loadNational } from "../../lib/data";
-import { classifyPartySeats, PARTY_SLUGS, type ClassifiedSeat } from "../../lib/party";
+import {
+  BORDERLINE_MARGIN_PTS,
+  classifyPartySeats,
+  PARTY_SLUGS,
+  type ClassifiedSeat,
+} from "../../lib/party";
 
 export function getStaticPaths() {
   return site.parties
@@ -25,50 +28,100 @@ const seats = loadFullSeats();
 const stats = classifyPartySeats(seats, party.code, "COMBO");
 
 const title = `${party.name} Seats: Safe, OK, Unsafe, Borderline & Targets | ${site.brandPrefix}${site.brandTld}`;
-const description = `Projected seat breakdown for ${party.name} under the Combo Consensus model: ${stats.safe.length} safe, ${stats.ok.length} OK, ${stats.unsafe.length} unsafe, ${stats.borderline.length} borderline (≤0.1 pts / ~50 votes), and ${stats.targets.length} target seats.`;
+const description = `Projected seat breakdown for ${party.name} under the Combo Consensus model: ${stats.safe.length} safe, ${stats.ok.length} OK, ${stats.unsafe.length} unsafe, ${stats.borderline.length} borderline (≤${BORDERLINE_MARGIN_PTS} pts / ~50 votes), and ${stats.targets.length} target seats.`;
 
-const sections: { id: string; heading: string; blurb: string; rows: ClassifiedSeat[]; emptyText: string }[] = [
+const seatRowsPayload = seats
+  .map((seat) => {
+    const model = seat.models?.COMBO;
+    if (!model) return null;
+    const shares = model.shares || {};
+    const ranked = Object.entries(shares).sort((a, b) => b[1] - a[1]);
+    if (ranked.length < 2) return null;
+    const [leaderCode, leaderShare] = ranked[0];
+    const [secondCode, secondShare] = ranked[1];
+    const partyShare = shares[party.code] ?? 0;
+    const isProjWinner = model.winner === party.code;
+    const isRunnerUp = secondCode === party.code;
+    const margin = isProjWinner
+      ? Number((leaderShare - secondShare).toFixed(1))
+      : Number((partyShare - leaderShare).toFixed(1));
+    return {
+      slug: seat.slug,
+      name: seat.name,
+      region: seat.region,
+      winner2024: seat.winner_2024,
+      projWinner: model.winner,
+      partyShare: Number(partyShare.toFixed(1)),
+      rival: isProjWinner ? secondCode : leaderCode,
+      rivalShare: Number((isProjWinner ? secondShare : leaderShare).toFixed(1)),
+      margin,
+      isProjWinner,
+      isRunnerUp,
+    };
+  })
+  .filter(Boolean);
+
+const partyMetaPayload = {
+  code: party.code,
+  slug,
+  name: party.name,
+  baselineCount: stats.baselineCount,
+  defaultBorderline: BORDERLINE_MARGIN_PTS,
+  parties: Object.fromEntries(site.parties.map((p) => [p.code, p])),
+};
+
+const sections: {
+  id: "borderline" | "targets" | "unsafe" | "ok" | "safe";
+  heading: string;
+  blurb: string;
+  rivalLabel: string;
+  rows: ClassifiedSeat[];
+  emptyText: string;
+}[] = [
   {
     id: "borderline",
-    heading: `Borderline / Hung Seats (${stats.borderline.length})`,
-    blurb: `Ultra-tight seats where ${party.name} is 1st or 2nd with a margin of 0.1 pts or less (~50 votes or fewer on typical turnout)—too close to call as a Hold, Gain, or Loss.`,
+    heading: "Borderline / Hung Seats",
+    blurb: `Ultra-tight seats where ${party.name} is 1st or 2nd within the selected borderline margin—too close to call as a Hold, Gain, or Loss.`,
+    rivalLabel: "Rival",
     rows: stats.borderline,
-    emptyText: "No seats currently within ~50 votes (0.1 pts).",
+    emptyText: "No seats currently within the borderline threshold.",
   },
   {
     id: "targets",
-    heading: `Likely Target Seats (${stats.targets.length})`,
-    blurb: `Seats ${party.name} is trailing by between 0.2 and 10.0 points (sorted closest to flipping first).`,
+    heading: "Likely Target Seats",
+    blurb: `Seats ${party.name} is trailing by more than the borderline margin and up to 10.0 points (sorted closest to flipping first).`,
+    rivalLabel: "Current Leader",
     rows: stats.targets,
-    emptyText: "No seats currently in the 0.2–10.0 pt target band.",
+    emptyText: "No seats currently in the target band.",
   },
   {
     id: "unsafe",
-    heading: `Unsafe / Vulnerable Seats (${stats.unsafe.length})`,
-    blurb: `Projected ${party.name} seats held by a margin between 0.2 and 4.9 points.`,
+    heading: "Unsafe / Vulnerable Seats",
+    blurb: `Projected ${party.name} seats held by more than the borderline margin and under 5.0 points.`,
+    rivalLabel: "Rival",
     rows: stats.unsafe,
-    emptyText: "No seats currently held by 0.2–4.9 points.",
+    emptyText: "No seats currently in the unsafe band.",
   },
   {
     id: "ok",
-    heading: `OK / Competitive Seats (${stats.ok.length})`,
+    heading: "OK / Competitive Seats",
     blurb: `Projected ${party.name} seats with a lead between 5.0 and 9.9 points.`,
+    rivalLabel: "Rival",
     rows: stats.ok,
     emptyText: "No seats currently in the 5.0–9.9 pt band.",
   },
   {
     id: "safe",
-    heading: `Safe Seats (${stats.safe.length})`,
+    heading: "Safe Seats",
     blurb: `Projected ${party.name} seats with a lead of 10.0 points or more.`,
+    rivalLabel: "Rival",
     rows: stats.safe,
     emptyText: "No seats currently held by 10+ points.",
   },
 ];
 ---
 
-<Layout site={site} title={title} description={description} canonical={`${site.siteUrl}/party/${slug}`}>
-  <SiteHeader site={site} activeNav="party" />
-
+<Layout site={site} title={title} description={description} canonicalPath={`/party/${slug}`} activeNav="party">
   <main class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
     <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
       <a href="/">Home</a> <span>/</span> <a href="/party">Parties</a> <span>/</span> <span>{party.name}</span>
@@ -90,43 +143,94 @@ const sections: { id: string; heading: string; blurb: string; rows: ClassifiedSe
       </div>
     </header>
 
+    <section
+      class="card"
+      style="padding:1rem; margin-bottom:1.5rem; display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:1rem;"
+    >
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.75rem;">
+        <label for="borderlineInput" style="font-size:0.9rem; font-weight:600; margin:0;">
+          Borderline threshold (pts):
+        </label>
+        <input
+          id="borderlineInput"
+          type="number"
+          min="0"
+          max="4.9"
+          step="0.1"
+          value={BORDERLINE_MARGIN_PTS}
+          style="width:90px; margin:0; padding:0.35rem 0.5rem;"
+        />
+        <button
+          id="borderlineReset"
+          type="button"
+          class="secondary outline"
+          style="width:auto; margin:0; padding:0.35rem 0.75rem; font-size:0.85rem;"
+        >
+          Reset (0.1)
+        </button>
+        <span id="borderlineHint" class="muted" style="font-size:0.82rem;">
+          ~50 votes on typical turnout
+        </span>
+      </div>
+
+      <button
+        id="downloadAllCsv"
+        type="button"
+        style="width:auto; margin:0; padding:0.45rem 0.9rem; font-size:0.88rem;"
+      >
+        Download Party Tables CSV
+      </button>
+    </section>
+
     <section style="display:grid; grid-template-columns:repeat(auto-fit, minmax(135px, 1fr)); gap:0.75rem; margin-bottom:2rem;">
       <div class="card" style="padding:1rem; text-align:center;">
         <div class="muted" style="font-size:0.8rem;">Clear Projected</div>
-        <div style="font-size:1.75rem; font-weight:700;">{stats.projectedCount}</div>
-        <div class="muted" style="font-size:0.8rem;">{stats.netChange >= 0 ? `+${stats.netChange}` : stats.netChange} vs 2024</div>
+        <div id="stat-projected" style="font-size:1.75rem; font-weight:700;">{stats.projectedCount}</div>
+        <div id="stat-net" class="muted" style="font-size:0.8rem;">{stats.netChange >= 0 ? `+${stats.netChange}` : stats.netChange} vs 2024</div>
       </div>
       <a href="#borderline" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
-        <div class="muted" style="font-size:0.8rem;">Borderline (≤0.1)</div>
-        <div style="font-size:1.75rem; font-weight:700; color:#7c3aed;">{stats.borderline.length}</div>
+        <div id="label-borderline" class="muted" style="font-size:0.8rem;">Borderline (≤{BORDERLINE_MARGIN_PTS})</div>
+        <div id="stat-borderline" style="font-size:1.75rem; font-weight:700; color:#7c3aed;">{stats.borderline.length}</div>
       </a>
       <a href="#safe" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
         <div class="muted" style="font-size:0.8rem;">Safe (10+ pts)</div>
-        <div style="font-size:1.75rem; font-weight:700; color:#15803d;">{stats.safe.length}</div>
+        <div id="stat-safe" style="font-size:1.75rem; font-weight:700; color:#15803d;">{stats.safe.length}</div>
       </a>
       <a href="#ok" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
         <div class="muted" style="font-size:0.8rem;">OK (5–9.9 pts)</div>
-        <div style="font-size:1.75rem; font-weight:700; color:#b45309;">{stats.ok.length}</div>
+        <div id="stat-ok" style="font-size:1.75rem; font-weight:700; color:#b45309;">{stats.ok.length}</div>
       </a>
       <a href="#unsafe" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
-        <div class="muted" style="font-size:0.8rem;">Unsafe (0.2–4.9)</div>
-        <div style="font-size:1.75rem; font-weight:700; color:#b91c1c;">{stats.unsafe.length}</div>
+        <div id="label-unsafe" class="muted" style="font-size:0.8rem;">Unsafe (&gt;{BORDERLINE_MARGIN_PTS}–4.9)</div>
+        <div id="stat-unsafe" style="font-size:1.75rem; font-weight:700; color:#b91c1c;">{stats.unsafe.length}</div>
       </a>
       <a href="#targets" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
         <div class="muted" style="font-size:0.8rem;">Target Seats</div>
-        <div style="font-size:1.75rem; font-weight:700; color:#1d4ed8;">{stats.targets.length}</div>
+        <div id="stat-targets" style="font-size:1.75rem; font-weight:700; color:#1d4ed8;">{stats.targets.length}</div>
       </a>
     </section>
 
     {sections.map((section) => (
       <section id={section.id} style="margin-bottom:2.5rem;">
-        <h2>{section.heading}</h2>
-        <p class="muted" style="margin-top:0;">{section.blurb}</p>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem;">
+          <h2 style="margin:0;">
+            {section.heading} (<span id={`count-${section.id}`}>{section.rows.length}</span>)
+          </h2>
+          <button
+            type="button"
+            class="outline secondary"
+            data-download-bucket={section.id}
+            style="width:auto; margin:0; padding:0.3rem 0.7rem; font-size:0.82rem;"
+          >
+            Download CSV
+          </button>
+        </div>
+        <p class="muted" style="margin-top:0.35rem;">{section.blurb}</p>
 
-        {section.rows.length === 0 ? (
-          <p class="muted"><em>{section.emptyText}</em></p>
-        ) : (
-          <div style="overflow-x:auto;">
+        <div id={`wrap-${section.id}`} style="overflow-x:auto;">
+          {section.rows.length === 0 ? (
+            <p class="muted"><em>{section.emptyText}</em></p>
+          ) : (
             <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
               <thead>
                 <tr style="border-bottom:2px solid #e2e8f0; text-align:left;">
@@ -134,7 +238,7 @@ const sections: { id: string; heading: string; blurb: string; rows: ClassifiedSe
                   <th style="padding:0.5rem;">Region</th>
                   <th style="padding:0.5rem;">2024 Winner</th>
                   <th style="padding:0.5rem;">{party.code} %</th>
-                  <th style="padding:0.5rem;">{section.id === "targets" ? "Current Leader" : "Rival"}</th>
+                  <th style="padding:0.5rem;">{section.rivalLabel}</th>
                   <th style="padding:0.5rem; text-align:right;">Margin (pts)</th>
                 </tr>
               </thead>
@@ -159,13 +263,210 @@ const sections: { id: string; heading: string; blurb: string; rows: ClassifiedSe
                 ))}
               </tbody>
             </table>
-          </div>
-        )}
+          )}
+        </div>
       </section>
     ))}
 
     <CiteBox site={site} title={title} url={`${site.siteUrl}/party/${slug}`} />
   </main>
 
-  <SiteFooter site={site} />
+  <script is:inline define:vars={{ seatRowsPayload, partyMetaPayload }}>
+    (function () {
+      const input = document.getElementById("borderlineInput");
+      const resetBtn = document.getElementById("borderlineReset");
+      const allCsvBtn = document.getElementById("downloadAllCsv");
+      const hint = document.getElementById("borderlineHint");
+
+      const EMPTY_TEXT = {
+        borderline: "No seats currently within the borderline threshold.",
+        targets: "No seats currently in the target band.",
+        unsafe: "No seats currently in the unsafe band.",
+        ok: "No seats currently in the 5.0–9.9 pt band.",
+        safe: "No seats currently held by 10+ points."
+      };
+
+      const RIVAL_LABEL = {
+        borderline: "Rival",
+        targets: "Current Leader",
+        unsafe: "Rival",
+        ok: "Rival",
+        safe: "Rival"
+      };
+
+      function esc(v) {
+        return String(v ?? "").replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+
+      function badgeHtml(code) {
+        const p = partyMetaPayload.parties[code] || { code: code || "OTH", color: "#64748b", textColor: "#ffffff" };
+        return '<span class="party-badge" style="background-color:' + p.color + ";color:" + (p.textColor || "#ffffff") + ';">' + esc(p.code) + "</span>";
+      }
+
+      function classify(threshold) {
+        const buckets = { borderline: [], targets: [], unsafe: [], ok: [], safe: [] };
+        const all = [];
+
+        for (const r of seatRowsPayload) {
+          const isBorderline = (r.isProjWinner || r.isRunnerUp) && Math.abs(r.margin) <= threshold;
+          let bucket = "out-of-reach";
+          let status = "hold";
+
+          if (isBorderline) {
+            bucket = "borderline";
+            status = "borderline";
+          } else if (r.isProjWinner) {
+            status = r.winner2024 === partyMetaPayload.code ? "hold" : "gain";
+            if (r.margin >= 10) bucket = "safe";
+            else if (r.margin >= 5) bucket = "ok";
+            else bucket = "unsafe";
+          } else {
+            status = r.winner2024 === partyMetaPayload.code ? "loss" : "other";
+            if (Math.abs(r.margin) <= 10) bucket = "targets";
+          }
+
+          const enriched = Object.assign({}, r, { bucket: bucket, status: status });
+          all.push(enriched);
+          if (buckets[bucket]) buckets[bucket].push(enriched);
+        }
+
+        buckets.borderline.sort(function (a, b) { return Math.abs(a.margin) - Math.abs(b.margin); });
+        buckets.safe.sort(function (a, b) { return b.margin - a.margin; });
+        buckets.ok.sort(function (a, b) { return a.margin - b.margin; });
+        buckets.unsafe.sort(function (a, b) { return a.margin - b.margin; });
+        buckets.targets.sort(function (a, b) { return b.margin - a.margin; });
+        return { buckets: buckets, all: all };
+      }
+
+      function getThreshold() {
+        const val = parseFloat(input.value);
+        if (Number.isNaN(val) || val < 0) return partyMetaPayload.defaultBorderline;
+        return Math.min(4.9, Number(val.toFixed(1)));
+      }
+
+      function render(threshold) {
+        const res = classify(threshold);
+        const b = res.buckets;
+        const proj = b.safe.length + b.ok.length + b.unsafe.length;
+        const net = proj - partyMetaPayload.baselineCount;
+        const approxVotes = Math.round(threshold * 475);
+
+        hint.textContent = "~" + approxVotes + " votes on typical turnout";
+        document.getElementById("stat-projected").textContent = String(proj);
+        document.getElementById("stat-net").textContent = (net >= 0 ? "+" + net : String(net)) + " vs 2024";
+        document.getElementById("label-borderline").textContent = "Borderline (≤" + threshold.toFixed(1) + ")";
+        document.getElementById("label-unsafe").textContent = "Unsafe (>" + threshold.toFixed(1) + "–4.9)";
+
+        ["borderline", "safe", "ok", "unsafe", "targets"].forEach(function (key) {
+          document.getElementById("stat-" + key).textContent = String(b[key].length);
+          document.getElementById("count-" + key).textContent = String(b[key].length);
+          const wrap = document.getElementById("wrap-" + key);
+          const rows = b[key];
+
+          if (rows.length === 0) {
+            wrap.innerHTML = '<p class="muted"><em>' + esc(EMPTY_TEXT[key]) + "</em></p>";
+            return;
+          }
+
+          let html =
+            '<table style="width:100%; border-collapse:collapse; font-size:0.92rem;">' +
+            '<thead><tr style="border-bottom:2px solid #e2e8f0; text-align:left;">' +
+            '<th style="padding:0.5rem;">Constituency</th>' +
+            '<th style="padding:0.5rem;">Region</th>' +
+            '<th style="padding:0.5rem;">2024 Winner</th>' +
+            '<th style="padding:0.5rem;">' + esc(partyMetaPayload.code) + " %</th>" +
+            '<th style="padding:0.5rem;">' + esc(RIVAL_LABEL[key]) + "</th>" +
+            '<th style="padding:0.5rem; text-align:right;">Margin (pts)</th>' +
+            "</tr></thead><tbody>";
+
+          for (const row of rows) {
+            const mText = (row.margin >= 0 ? "+" : "") + row.margin.toFixed(1);
+            html +=
+              '<tr style="border-bottom:1px solid #f1f5f9;">' +
+              '<td style="padding:0.5rem;"><a href="/constituency/' + esc(row.slug) + '">' + esc(row.name) + "</a></td>" +
+              '<td style="padding:0.5rem;" class="muted">' + esc(row.region) + "</td>" +
+              '<td style="padding:0.5rem;">' + badgeHtml(row.winner2024) + "</td>" +
+              '<td style="padding:0.5rem;">' + row.partyShare.toFixed(1) + "%</td>" +
+              '<td style="padding:0.5rem;">' + badgeHtml(row.rival) + " " + row.rivalShare.toFixed(1) + "%</td>" +
+              '<td style="padding:0.5rem; text-align:right; font-weight:600;">' +
+              (row.status === "borderline" ? "~" + mText : mText) +
+              "</td></tr>";
+          }
+
+          html += "</tbody></table>";
+          wrap.innerHTML = html;
+        });
+      }
+
+      function csvCell(v) {
+        const s = String(v ?? "");
+        if (/[",\n]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+        return s;
+      }
+
+      function downloadCsv(filename, rows, threshold) {
+        const headers = [
+          "constituency",
+          "slug",
+          "region",
+          "bucket",
+          "status",
+          "winner_2024",
+          "projected_winner",
+          partyMetaPayload.code.toLowerCase() + "_share_pct",
+          "rival_party",
+          "rival_share_pct",
+          "margin_pts",
+          "borderline_threshold_pts"
+        ];
+        const lines = [headers.join(",")];
+        for (const r of rows) {
+          lines.push([
+            r.name, r.slug, r.region, r.bucket, r.status,
+            r.winner2024, r.projWinner, r.partyShare.toFixed(1),
+            r.rival, r.rivalShare.toFixed(1), r.margin.toFixed(1),
+            threshold.toFixed(1)
+          ].map(csvCell).join(","));
+        }
+        const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      input.addEventListener("input", function () { render(getThreshold()); });
+      resetBtn.addEventListener("click", function () {
+        input.value = String(partyMetaPayload.defaultBorderline);
+        render(getThreshold());
+      });
+
+      allCsvBtn.addEventListener("click", function () {
+        const t = getThreshold();
+        const res = classify(t);
+        const combined = []
+          .concat(res.buckets.borderline)
+          .concat(res.buckets.targets)
+          .concat(res.buckets.unsafe)
+          .concat(res.buckets.ok)
+          .concat(res.buckets.safe);
+        downloadCsv(partyMetaPayload.slug + "-tables-borderline-" + t.toFixed(1) + "pts.csv", combined, t);
+      });
+
+      document.querySelectorAll("[data-download-bucket]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const key = btn.getAttribute("data-download-bucket");
+          const t = getThreshold();
+          const res = classify(t);
+          downloadCsv(partyMetaPayload.slug + "-" + key + "-borderline-" + t.toFixed(1) + "pts.csv", res.buckets[key] || [], t);
+        });
+      });
+    })();
+  </script>
 </Layout>
