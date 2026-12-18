@@ -1,0 +1,171 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import SiteHeader from "@pollingdata/ui/SiteHeader.astro";
+import SiteFooter from "@pollingdata/ui/SiteFooter.astro";
+import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
+import { ukSiteConfig as site } from "../../site.config";
+import { loadFullSeats, loadNational } from "../../lib/data";
+import { classifyPartySeats, PARTY_SLUGS, type ClassifiedSeat } from "../../lib/party";
+
+export function getStaticPaths() {
+  return site.parties
+    .filter((p) => p.code !== "OTH")
+    .map((party) => ({
+      params: { party: PARTY_SLUGS[party.code] ?? party.code.toLowerCase() },
+      props: { party },
+    }));
+}
+
+const { party } = Astro.props;
+const slug = PARTY_SLUGS[party.code] ?? party.code.toLowerCase();
+const national = loadNational();
+const seats = loadFullSeats();
+const stats = classifyPartySeats(seats, party.code, "COMBO");
+
+const title = `${party.name} Seats: Safe, OK, Unsafe, Borderline & Targets | ${site.brandPrefix}${site.brandTld}`;
+const description = `Projected seat breakdown for ${party.name} under the Combo Consensus model: ${stats.safe.length} safe, ${stats.ok.length} OK, ${stats.unsafe.length} unsafe, ${stats.borderline.length} borderline (≤0.1 pts / ~50 votes), and ${stats.targets.length} target seats.`;
+
+const sections: { id: string; heading: string; blurb: string; rows: ClassifiedSeat[]; emptyText: string }[] = [
+  {
+    id: "borderline",
+    heading: `Borderline / Hung Seats (${stats.borderline.length})`,
+    blurb: `Ultra-tight seats where ${party.name} is 1st or 2nd with a margin of 0.1 pts or less (~50 votes or fewer on typical turnout)—too close to call as a Hold, Gain, or Loss.`,
+    rows: stats.borderline,
+    emptyText: "No seats currently within ~50 votes (0.1 pts).",
+  },
+  {
+    id: "targets",
+    heading: `Likely Target Seats (${stats.targets.length})`,
+    blurb: `Seats ${party.name} is trailing by between 0.2 and 10.0 points (sorted closest to flipping first).`,
+    rows: stats.targets,
+    emptyText: "No seats currently in the 0.2–10.0 pt target band.",
+  },
+  {
+    id: "unsafe",
+    heading: `Unsafe / Vulnerable Seats (${stats.unsafe.length})`,
+    blurb: `Projected ${party.name} seats held by a margin between 0.2 and 4.9 points.`,
+    rows: stats.unsafe,
+    emptyText: "No seats currently held by 0.2–4.9 points.",
+  },
+  {
+    id: "ok",
+    heading: `OK / Competitive Seats (${stats.ok.length})`,
+    blurb: `Projected ${party.name} seats with a lead between 5.0 and 9.9 points.`,
+    rows: stats.ok,
+    emptyText: "No seats currently in the 5.0–9.9 pt band.",
+  },
+  {
+    id: "safe",
+    heading: `Safe Seats (${stats.safe.length})`,
+    blurb: `Projected ${party.name} seats with a lead of 10.0 points or more.`,
+    rows: stats.safe,
+    emptyText: "No seats currently held by 10+ points.",
+  },
+];
+---
+
+<Layout site={site} title={title} description={description} canonical={`${site.siteUrl}/party/${slug}`}>
+  <SiteHeader site={site} activeNav="party" />
+
+  <main class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
+    <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span> <a href="/party">Parties</a> <span>/</span> <span>{party.name}</span>
+    </nav>
+
+    <header style={`border-left:5px solid ${party.color}; padding-left:1rem; margin-bottom:1.5rem;`}>
+      <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+        <PartyBadge site={site} code={party.code} />
+        <h1 style="margin:0;">{party.name} Seat Breakdown</h1>
+      </div>
+      <p class="subtitle">{description}</p>
+      <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:0.5rem;">
+        <ProvenanceBadge
+          status="Live"
+          updatedAt={national.updated_at?.slice?.(0, 10) ?? ""}
+          modelVersion="COMBO"
+        />
+        <a href={`/polls/${slug}`} style="font-size:0.9rem;">View {party.name} polling average &rarr;</a>
+      </div>
+    </header>
+
+    <section style="display:grid; grid-template-columns:repeat(auto-fit, minmax(135px, 1fr)); gap:0.75rem; margin-bottom:2rem;">
+      <div class="card" style="padding:1rem; text-align:center;">
+        <div class="muted" style="font-size:0.8rem;">Clear Projected</div>
+        <div style="font-size:1.75rem; font-weight:700;">{stats.projectedCount}</div>
+        <div class="muted" style="font-size:0.8rem;">{stats.netChange >= 0 ? `+${stats.netChange}` : stats.netChange} vs 2024</div>
+      </div>
+      <a href="#borderline" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
+        <div class="muted" style="font-size:0.8rem;">Borderline (≤0.1)</div>
+        <div style="font-size:1.75rem; font-weight:700; color:#7c3aed;">{stats.borderline.length}</div>
+      </a>
+      <a href="#safe" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
+        <div class="muted" style="font-size:0.8rem;">Safe (10+ pts)</div>
+        <div style="font-size:1.75rem; font-weight:700; color:#15803d;">{stats.safe.length}</div>
+      </a>
+      <a href="#ok" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
+        <div class="muted" style="font-size:0.8rem;">OK (5–9.9 pts)</div>
+        <div style="font-size:1.75rem; font-weight:700; color:#b45309;">{stats.ok.length}</div>
+      </a>
+      <a href="#unsafe" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
+        <div class="muted" style="font-size:0.8rem;">Unsafe (0.2–4.9)</div>
+        <div style="font-size:1.75rem; font-weight:700; color:#b91c1c;">{stats.unsafe.length}</div>
+      </a>
+      <a href="#targets" class="card" style="padding:1rem; text-align:center; text-decoration:none; color:inherit;">
+        <div class="muted" style="font-size:0.8rem;">Target Seats</div>
+        <div style="font-size:1.75rem; font-weight:700; color:#1d4ed8;">{stats.targets.length}</div>
+      </a>
+    </section>
+
+    {sections.map((section) => (
+      <section id={section.id} style="margin-bottom:2.5rem;">
+        <h2>{section.heading}</h2>
+        <p class="muted" style="margin-top:0;">{section.blurb}</p>
+
+        {section.rows.length === 0 ? (
+          <p class="muted"><em>{section.emptyText}</em></p>
+        ) : (
+          <div style="overflow-x:auto;">
+            <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
+              <thead>
+                <tr style="border-bottom:2px solid #e2e8f0; text-align:left;">
+                  <th style="padding:0.5rem;">Constituency</th>
+                  <th style="padding:0.5rem;">Region</th>
+                  <th style="padding:0.5rem;">2024 Winner</th>
+                  <th style="padding:0.5rem;">{party.code} %</th>
+                  <th style="padding:0.5rem;">{section.id === "targets" ? "Current Leader" : "Rival"}</th>
+                  <th style="padding:0.5rem; text-align:right;">Margin (pts)</th>
+                </tr>
+              </thead>
+              <tbody>
+                {section.rows.map((row) => (
+                  <tr style="border-bottom:1px solid #f1f5f9;">
+                    <td style="padding:0.5rem;">
+                      <a href={`/constituency/${row.seat.slug}`}>{row.seat.name}</a>
+                    </td>
+                    <td style="padding:0.5rem;" class="muted">{row.seat.region}</td>
+                    <td style="padding:0.5rem;"><PartyBadge site={site} code={row.winner2024} /></td>
+                    <td style="padding:0.5rem;">{row.partyShare.toFixed(1)}%</td>
+                    <td style="padding:0.5rem;">
+                      <PartyBadge site={site} code={row.runnerUp} /> {row.runnerUpShare.toFixed(1)}%
+                    </td>
+                    <td style="padding:0.5rem; text-align:right; font-weight:600;">
+                      {row.status === "borderline"
+                        ? `~${row.margin >= 0 ? `+${row.margin.toFixed(1)}` : row.margin.toFixed(1)}`
+                        : row.margin >= 0 ? `+${row.margin.toFixed(1)}` : row.margin.toFixed(1)}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
+    ))}
+
+    <CiteBox site={site} title={title} url={`${site.siteUrl}/party/${slug}`} />
+  </main>
+
+  <SiteFooter site={site} />
+</Layout>

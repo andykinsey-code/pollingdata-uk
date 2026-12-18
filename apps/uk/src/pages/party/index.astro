@@ -1,0 +1,101 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import SiteHeader from "@pollingdata/ui/SiteHeader.astro";
+import SiteFooter from "@pollingdata/ui/SiteFooter.astro";
+import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import { ukSiteConfig as site } from "../../site.config";
+import { loadFullSeats, loadNational } from "../../lib/data";
+import { classifyPartySeats, PARTY_SLUGS } from "../../lib/party";
+
+const national = loadNational();
+const seats = loadFullSeats();
+
+const summaries = site.parties
+  .filter((p) => p.code !== "OTH")
+  .map((party) => {
+    const stats = classifyPartySeats(seats, party.code, "COMBO");
+    return {
+      party,
+      slug: PARTY_SLUGS[party.code] ?? party.code.toLowerCase(),
+      stats,
+      pollingAvg: national.polling_average?.[party.code] ?? null,
+    };
+  });
+
+const title = `Party Seat Breakdown & Target Seats | ${site.brandPrefix}${site.brandTld}`;
+const description =
+  "Projected UK General Election seat breakdowns by party: safe, competitive, unsafe, and borderline (≤0.1 pts / ~50 votes) seats plus top target seats.";
+---
+
+<Layout site={site} title={title} description={description} canonical={`${site.siteUrl}/party`}>
+  <SiteHeader site={site} activeNav="party" />
+
+  <main class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
+    <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span> <span>Parties</span>
+    </nav>
+
+    <header style="margin-bottom:1.5rem;">
+      <h1>Party-by-Party Seat Breakdown</h1>
+      <p class="subtitle">{description}</p>
+      <ProvenanceBadge
+        status="Live"
+        updatedAt={national.updated_at?.slice?.(0, 10) ?? ""}
+        modelVersion="COMBO"
+      />
+    </header>
+
+    <div class="party-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1rem;">
+      {summaries.map(({ party, slug, stats, pollingAvg }) => (
+        <a
+          href={`/party/${slug}`}
+          class="card"
+          style={`display:block; text-decoration:none; color:inherit; border-top:4px solid ${party.color}; padding:1.25rem; border-radius:8px; background:var(--surface, #fff); box-shadow:0 1px 3px rgba(0,0,0,0.08);`}
+        >
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <div style="display:flex; align-items:center; gap:0.5rem;">
+              <PartyBadge site={site} code={party.code} />
+              <h2 style="margin:0; font-size:1.2rem;">{party.name}</h2>
+            </div>
+            {pollingAvg !== null && (
+              <span class="muted" style="font-size:0.9rem;">{pollingAvg.toFixed(1)}% poll avg</span>
+            )}
+          </div>
+
+          <div style="display:flex; align-items:baseline; gap:0.75rem; margin-bottom:1rem;">
+            <strong style="font-size:2rem;">{stats.projectedCount}</strong>
+            <span class="muted">
+              clear projected ({stats.netChange >= 0 ? `+${stats.netChange}` : stats.netChange} vs 2024)
+            </span>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(5, 1fr); gap:0.35rem; font-size:0.8rem; text-align:center;">
+            <div>
+              <div style="font-weight:700; color:#15803d;">{stats.safe.length}</div>
+              <div class="muted">Safe</div>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#b45309;">{stats.ok.length}</div>
+              <div class="muted">OK</div>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#b91c1c;">{stats.unsafe.length}</div>
+              <div class="muted">Unsafe</div>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#7c3aed;">{stats.borderline.length}</div>
+              <div class="muted">Borderline</div>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#1d4ed8;">{stats.targets.length}</div>
+              <div class="muted">Targets</div>
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </main>
+
+  <SiteFooter site={site} />
+</Layout>
