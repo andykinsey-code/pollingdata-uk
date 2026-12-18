@@ -3,23 +3,79 @@ import fs from "node:fs";
 import Layout from "@pollingdata/ui/Layout.astro";
 import { ukSiteConfig as site } from "../../site.config";
 
-const data = JSON.parse(fs.readFileSync("../../data/output/local/boroughs.json", "utf8"));
-const boroughs = data.boroughs || [];
+const bData = JSON.parse(fs.readFileSync("../../data/output/local/boroughs.json", "utf8"));
+const wData = JSON.parse(fs.readFileSync("../../data/output/local/wards.json", "utf8"));
+const boroughs = bData.boroughs || [];
+const wards = wData.wards || [];
+
+const searchIndex = [
+  ...boroughs.map((b: any) => ({
+    type: "Borough",
+    name: b.borough_name,
+    sub: `${b.ward_count} ward${b.ward_count === 1 ? "" : "s"}`,
+    url: `/local/${b.borough_slug}`,
+  })),
+  ...wards.map((w: any) => ({
+    type: "Ward",
+    name: w.ward_name,
+    sub: w.borough_name,
+    url: `/local/${w.borough_slug}/${w.ward_slug}`,
+  })),
+];
 ---
-<Layout title="Local Election Results by Borough | PollingData.uk" description="Explore UK local council election results, by-elections, and ward-level 2024 General Election estimates by borough." site={site}>
-  <main class="container" style="padding:2rem 0;">
-    <h1>Local Elections by Borough</h1>
-    <p class="muted">Annual House of Commons Library local election results, weekly by-election updates, and 2024 General Election ward-level MRP estimates.</p>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1rem; margin-top:1.5rem;">
-      {boroughs.map((b: any) => (
-        <a href={`/local/${b.borough_slug}`} class="card" style="text-decoration:none; color:inherit;">
-          <h2 style="margin:0 0 0.25rem;">{b.borough_name}</h2>
-          <p class="muted" style="margin:0; font-size:0.9rem;">
-            {b.ward_count} ward{b.ward_count === 1 ? "" : "s"} tracked
-            {b.byelection_count > 0 ? ` · ${b.byelection_count} by-election${b.byelection_count === 1 ? "" : "s"}` : ""}
-          </p>
-        </a>
-      ))}
+<Layout title="Local Election Results by Borough & Ward | PollingData.uk" description="Search UK boroughs and wards for local election results, by-elections, and 2024 General Election estimates." site={site}>
+  <main class="container" style="padding:2rem 0; max-width:900px;">
+    <h1>Local Elections: Borough &amp; Ward Search</h1>
+    <p class="muted">Search by <strong>borough</strong> or <strong>ward</strong> name to view local breakdowns, overlapping Westminster constituencies, and 2024 General Election MRP estimates.</p>
+
+    <div class="card" style="margin-top:1.25rem; padding:1.25rem;">
+      <label for="local-search" style="display:block; font-weight:600; margin-bottom:0.5rem;">Find a borough or ward</label>
+      <input
+        id="local-search"
+        type="search"
+        placeholder="e.g. Tameside, Hyde Werneth, Bolton, Astley Bridge..."
+        autocomplete="off"
+        style="width:100%; padding:0.75rem 1rem; font-size:1rem; border-radius:8px; border:1px solid var(--border, #cbd5e1);"
+      />
+      <div id="local-results" style="margin-top:0.75rem; display:grid; gap:0.5rem;"></div>
     </div>
+
+    <p class="muted" style="margin-top:1rem; font-size:0.9rem;">
+      {boroughs.length} boroughs/councils &middot; {wards.length} wards indexed.
+    </p>
   </main>
+
+  <script define:vars={{ searchIndex }}>
+    const input = document.getElementById("local-search");
+    const resultsEl = document.getElementById("local-results");
+
+    function render(q) {
+      const term = (q || "").trim().toLowerCase();
+      if (!term) {
+        resultsEl.innerHTML = '<p class="muted" style="margin:0.25rem 0;">Start typing a borough or ward name to see matches.</p>';
+        return;
+      }
+      const matches = searchIndex
+        .filter((item) => item.name.toLowerCase().includes(term) || (item.type === "Ward" && item.sub.toLowerCase().includes(term)))
+        .slice(0, 30);
+
+      if (!matches.length) {
+        resultsEl.innerHTML = '<p class="muted" style="margin:0.25rem 0;">No boroughs or wards match that search.</p>';
+        return;
+      }
+
+      resultsEl.innerHTML = matches
+        .map(
+          (m) => `
+          <a href="${m.url}" style="display:flex; justify-content:space-between; align-items:center; padding:0.6rem 0.75rem; border-radius:6px; border:1px solid var(--border, #e2e8f0); text-decoration:none; color:inherit;">
+            <span><strong>${m.name}</strong> <span class="muted" style="font-size:0.85rem;">· ${m.sub}</span></span>
+            <span class="mono" style="font-size:0.75rem; opacity:0.8;">${m.type}</span>
+          </a>`
+        )
+        .join("");
+    }
+
+    input.addEventListener("input", (e) => render(e.target.value));
+    render("");
+  </script>
 </Layout>

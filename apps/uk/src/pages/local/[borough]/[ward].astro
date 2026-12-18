@@ -12,47 +12,75 @@ export function getStaticPaths() {
 }
 
 const { ward } = Astro.props;
-const ge = ward.ge_2024_estimate?.shares || null;
+const details = ward.ge_2024_estimate?.details || null;
+const sortedDetails = details
+  ? Object.entries(details).sort((a: any, b: any) => b[1].share_pct - a[1].share_pct)
+  : [];
 const le = ward.latest_local_election || null;
 ---
-<Layout title={`${ward.ward_name}, ${ward.borough_name} Election Results | PollingData.uk`} description={`Local election results, by-elections, and 2024 General Election vote share estimates for ${ward.ward_name} ward in ${ward.borough_name}.`} site={site}>
+<Layout title={`${ward.ward_name}, ${ward.borough_name} | PollingData.uk`} description={`2024 General Election ward estimate, overlapping constituencies, and local election details for ${ward.ward_name} in ${ward.borough_name}.`} site={site}>
   <main class="container" style="padding:2rem 0;">
     <p>
       <a href="/local">Local</a> &rsaquo; <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a>
-      {ward.constituency_slug && (
-        <> · Constituency: <a href={`/constituency/${ward.constituency_slug}`}>{ward.constituency_name}</a></>
-      )}
     </p>
     <h1>{ward.ward_name}</h1>
-    <p class="muted">{ward.borough_name} · Ward code: <span class="mono">{ward.ward_code || "—"}</span></p>
+    <p class="muted">
+      {ward.borough_name}
+      {ward.region ? ` · ${ward.region}` : ""}
+      · Ward code: <span class="mono">{ward.ward_code || "—"}</span>
+      {ward.ge_2024_estimate?.voters ? ` · Est. ${ward.ge_2024_estimate.voters.toLocaleString()} voters` : ""}
+    </p>
 
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1rem; margin-top:1.5rem;">
       <section class="card">
-        <h2 style="margin-top:0;">Latest Local Election</h2>
-        {le ? (
-          <>
-            <p class="mono">{le.date} · Winner: <strong>{le.winner}</strong> {le.gain_hold ? `(${le.gain_hold})` : ""}</p>
-            {le.turnout_pct != null && <p class="muted">Turnout: {le.turnout_pct}%</p>}
-            {le.source_url && <p><a href={le.source_url} target="_blank" rel="noopener noreferrer">Source &nearr;</a></p>}
-          </>
-        ) : (
-          <p class="muted">No local election result loaded yet for this ward.</p>
-        )}
-      </section>
-
-      <section class="card">
         <h2 style="margin-top:0;">2024 GE Ward Estimate (MRP)</h2>
-        {ge ? (
+        {sortedDetails.length ? (
           <table>
-            <thead><tr><th>Party</th><th>Est. Share</th></tr></thead>
+            <thead>
+              <tr>
+                <th>Party</th>
+                <th>Est. Share</th>
+                <th>95% CI</th>
+                <th>Est. Votes</th>
+              </tr>
+            </thead>
             <tbody>
-              {Object.entries(ge).sort((a: any, b: any) => b[1] - a[1]).map(([party, share]: any) => (
-                <tr><td>{party}</td><td class="mono">{share}%</td></tr>
+              {sortedDetails.map(([party, d]: any) => (
+                <tr>
+                  <td><strong>{party}</strong></td>
+                  <td class="mono">{d.share_pct}%</td>
+                  <td class="mono muted">{d.lci_pct != null && d.uci_pct != null ? `${d.lci_pct}–${d.uci_pct}%` : "—"}</td>
+                  <td class="mono">{d.votes.toLocaleString()}</td>
+                </tr>
               ))}
             </tbody>
           </table>
         ) : (
-          <p class="muted">Add <code>data/input/local/ward_mrp.csv</code> to display 2024 General Election estimates.</p>
+          <p class="muted">No 2024 GE MRP estimate available for this ward.</p>
+        )}
+      </section>
+
+      <section class="card">
+        <h2 style="margin-top:0;">Constituency &amp; Local Details</h2>
+        <p><strong>Borough:</strong> <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></p>
+        <p>
+          <strong>Constituency:</strong>{" "}
+          {(ward.constituencies || []).length ? (
+            (ward.constituencies || []).map((c: any, idx: number) => (
+              <>
+                {idx > 0 && ", "}
+                <a href={`/constituency/${c.slug}`}>{c.name}</a>
+              </>
+            ))
+          ) : "—"}
+        </p>
+        {le && (
+          <div style="margin-top:1rem; padding-top:1rem; border-top:1px solid var(--border, #e2e8f0);">
+            <h3 style="margin-top:0;">Latest Local Election</h3>
+            <p class="mono">{le.date} · Winner: <strong>{le.winner}</strong> {le.gain_hold ? `(${le.gain_hold})` : ""}</p>
+            {le.turnout_pct != null && <p class="muted">Turnout: {le.turnout_pct}%</p>}
+            {le.source_url && <p><a href={le.source_url} target="_blank" rel="noopener noreferrer">Source &nearr;</a></p>}
+          </div>
         )}
       </section>
     </div>
