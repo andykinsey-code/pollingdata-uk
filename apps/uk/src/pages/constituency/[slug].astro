@@ -66,6 +66,54 @@ const regionalPeers = loadSeatIndex()
   .filter((r) => r.region === seat.region && r.slug !== seat.slug)
   .slice(0, 6);
 
+const wardDir = "../../data/output/local/by-borough";
+const constituencyWards: any[] = [];
+if (fs.existsSync(wardDir)) {
+  const norm = (s: string) => (s || "").trim().toLowerCase();
+  for (const file of fs.readdirSync(wardDir).filter((f) => f.endsWith(".json"))) {
+    const { wards = [] } = JSON.parse(fs.readFileSync(`${wardDir}/${file}`, "utf8"));
+    for (const w of wards) {
+      if (
+        (w.constituency_slug && w.constituency_slug === seat.slug) ||
+        (w.constituency_name && norm(w.constituency_name) === norm(seat.name))
+      ) {
+        constituencyWards.push({
+          ward_name: w.ward_name,
+          ward_slug: w.ward_slug,
+          borough_name: w.borough_name,
+          borough_slug: w.borough_slug,
+        });
+      }
+    }
+  }
+}
+constituencyWards.sort((a, b) => (a.ward_name || "").localeCompare(b.ward_name || ""));
+const multiBorough = new Set(constituencyWards.map((w) => w.borough_slug)).size > 1;
+
+const wardDir = "../../data/output/local/by-borough";
+const constituencyWards: any[] = [];
+if (fs.existsSync(wardDir)) {
+  const norm = (s: string) => (s || "").trim().toLowerCase();
+  for (const file of fs.readdirSync(wardDir).filter((f) => f.endsWith(".json"))) {
+    const { wards = [] } = JSON.parse(fs.readFileSync(`${wardDir}/${file}`, "utf8"));
+    for (const w of wards) {
+      if (
+        (w.constituency_slug && w.constituency_slug === seat.slug) ||
+        (w.constituency_name && norm(w.constituency_name) === norm(seat.name))
+      ) {
+        constituencyWards.push({
+          ward_name: w.ward_name,
+          ward_slug: w.ward_slug,
+          borough_name: w.borough_name,
+          borough_slug: w.borough_slug,
+        });
+      }
+    }
+  }
+}
+constituencyWards.sort((a, b) => (a.ward_name || "").localeCompare(b.ward_name || ""));
+const multiBorough = new Set(constituencyWards.map((w) => w.borough_slug)).size > 1;
+
 import fs from "node:fs";
 import path from "node:path";
 
@@ -494,6 +542,46 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
         </div>
       )}
     </article>
+
+    {constituencyWards.length > 0 && (
+      <article style="margin-top:1.25rem;">
+        <header style="margin-bottom:0.5rem;">
+          <h3 style="margin:0; font-size:1.05rem;">Council Wards in {seat.name}</h3>
+          <small class="muted">Explore local election forecasts, councillors, and ward boundaries</small>
+        </header>
+        <div class="filter-pills">
+          {constituencyWards.map((w) => (
+            <a
+              href={`/local/${encodeURIComponent(w.borough_slug)}/${encodeURIComponent(w.ward_slug)}`}
+              class="filter-pill-btn"
+              style="text-decoration:none;"
+            >
+              {w.ward_name}{multiBorough ? ` (${w.borough_name})` : ""}
+            </a>
+          ))}
+        </div>
+      </article>
+    )}
+
+    {constituencyWards.length > 0 && (
+      <article style="margin-top:1.25rem;">
+        <header style="margin-bottom:0.5rem;">
+          <h3 style="margin:0; font-size:1.05rem;">Council Wards in {seat.name}</h3>
+          <small class="muted">Explore local election forecasts, councillors, and ward boundaries</small>
+        </header>
+        <div class="filter-pills">
+          {constituencyWards.map((w) => (
+            <a
+              href={`/local/${encodeURIComponent(w.borough_slug)}/${encodeURIComponent(w.ward_slug)}`}
+              class="filter-pill-btn"
+              style="text-decoration:none;"
+            >
+              {w.ward_name}{multiBorough ? ` (${w.borough_name})` : ""}
+            </a>
+          ))}
+        </div>
+      </article>
+    )}
 
     {regionalPeers.length > 0 && (
       <article style="margin-top:1.25rem;">
