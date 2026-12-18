@@ -3,33 +3,82 @@ import path from "node:path";
 
 const TOKEN = process.env.DC_API_TOKEN;
 const CACHE_PATH = "data/input/local/dc_results_cache.json";
+const STATE_PATH = "data/input/local/dc_results_state.json";
 const WARDS_PATH = "data/output/local/wards.json";
+const MIN_DATE = process.env.DC_MIN_DATE || "2022-01-01"; // Stop once we have recent cycles
+const DELAY_MS = Number(process.env.DC_DELAY_MS || 1500);
+
+async function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}
+
+async function fetchWithRetry(url, headers, retries = 5) {
+  for (let i = 0; i < retries; i++) {
+    try {
+      const res = await fetch(url, { headers });
+      if (res.ok) return await res.json();
+      if ([403, 429, 500, 502, 503, 504].includes(res.status) && i < retries - 1) {
+        const wait = 5000 * Math.pow(2, i);
+        console.warn(`HTTP ${res.status} — cooling off for ${wait / 1000}s...`);
+        await sleep(wait);
+        continue;
+      }
+      throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    } catch (err) {
+      if (i === retries - 1) throw err;
+      const wait = 5000 * Math.pow(2, i);
+      console.warn(`Error (${err.message.slice(0, 120)}) — retrying in ${wait / 1000}s...`);
+      await sleep(wait);
+    }
+  }
+}
 
 async function fetchAllResults() {
+  let all = [];
+  let url = "https://candidates.democracyclub.org.uk/api/next/results/?page_size=200";
+  let page = 1;
+  let done = false;
+
+  if (fs.existsSync(STATE_PATH)) {
+    const state = JSON.parse(fs.readFileSync(STATE_PATH, "utf8"));
+    url = state.next_url;
+    page = state.next_page || 1;
+    done = Boolean(state.done);
+  }
   if (fs.existsSync(CACHE_PATH)) {
-    console.log(`Using cached results from ${CACHE_PATH}`);
-    return JSON.parse(fs.readFileSync(CACHE_PATH, "utf8"));
+    all = JSON.parse(fs.readFileSync(CACHE_PATH, "utf8"));
+  }
+  if (done) {
+    console.log(`Using completed cache from ${CACHE_PATH} (${all.length} results)`);
+    return all;
   }
   if (!TOKEN) {
-    throw new Error("DC_API_TOKEN is not set and no cache file exists.");
+    throw new Error("DC_API_TOKEN is not set and fetch is not finished.");
   }
 
-  const all = [];
-  let url = "https://candidates.democracyclub.org.uk/api/next/results/?limit=200";
-  let page = 1;
+  const seen = new Set(all.map((r) => r.ballot_paper_id));
+  const headers = {
+    Authorization: `Token ${TOKEN}`,
+    "User-Agent": "pollingdata-uk-local-pipeline/1.0",
+  };
+
+  fs.mkdirSync(path.dirname(CACHE_PATH), { recursive: true });
 
   while (url) {
-    const res = await fetch(url, {
-      headers: { Authorization: `Token ${TOKEN}` },
-    });
-    if (!res.ok) {
-      throw new Error(`HTTP ${res.status} on page ${page}: ${await res.text()}`);
-    }
-    const data = await res.json();
+    const data = await fetchWithRetry(url, headers);
     const rows = data.results || [];
+    let oldestInPage = null;
+
     for (const r of rows) {
       const ballotId = r.ballot?.ballot_paper_id || "";
-      if (!ballotId.startsWith("local.")) continue;
+      if (!ballotId.startsWith("local.") || seen.has(ballotId)) continue;
+      seen.add(ballotId);
+
+      const electionDate = (ballotId.match(/\d{4}-\d{2}-\d{2}$/) || [""])[0];
+      if (electionDate && (!oldestInPage || electionDate < oldestInPage)) {
+        oldestInPage = electionDate;
+      }
+
       const candResults = (r.candidate_results || []).map((cr) => ({
         person_id: cr.person?.id ?? null,
         name: cr.person?.name || "",
@@ -41,7 +90,7 @@ async function fetchAllResults() {
       const totalVotes = candResults.reduce((acc, c) => acc + Number(c.num_ballots || 0), 0);
       all.push({
         ballot_paper_id: ballotId,
-        election_date: (ballotId.match(/\d{4}-\d{2}-\d{2}$/) || [""])[0],
+        election_date: electionDate,
         turnout_percentage: r.turnout_percentage ? Number(r.turnout_percentage) : null,
         source: r.source || null,
         total_votes: totalVotes,
@@ -54,15 +103,25 @@ async function fetchAllResults() {
         })),
       });
     }
-    if (page % 10 === 0 || !data.next) {
-      console.log(`Fetched page ${page} (${all.length} local results collected)...`);
-    }
-    url = data.next;
+
+    const reachedCutoff = oldestInPage && oldestInPage < MIN_DATE;
+    const nextUrl = reachedCutoff ? null : data.next;
+
+    fs.writeFileSync(CACHE_PATH, JSON.stringify(all));
+    fs.writeFileSync(
+      STATE_PATH,
+      JSON.stringify({ next_url: nextUrl, next_page: page + 1, done: !nextUrl })
+    );
+
+    console.log(
+      `Page ${page} (batch: ${rows.length}, oldest: ${oldestInPage || "?"}, total local: ${all.length})`
+    );
+
+    url = nextUrl;
     page++;
+    if (url) await sleep(DELAY_MS);
   }
 
-  fs.mkdirSync(path.dirname(CACHE_PATH), { recursive: true });
-  fs.writeFileSync(CACHE_PATH, JSON.stringify(all));
   console.log(`Saved ${all.length} local election results to ${CACHE_PATH}`);
   return all;
 }
@@ -90,15 +149,11 @@ function normPartyKey(k) {
 
 const results = await fetchAllResults();
 
-// Keep the latest local result per (borough_slug, ward_slug)
 const latestByWard = new Map();
 for (const r of results) {
-  // ballot_paper_id format: local.<council>.<ward>[.by].<YYYY-MM-DD>
   const parts = r.ballot_paper_id.split(".");
   if (parts.length < 4) continue;
-  const councilSlug = norm(parts[1]);
-  const wardSlug = norm(parts[2]);
-  const key = `${councilSlug}||${wardSlug}`;
+  const key = `${norm(parts[1])}||${norm(parts[2])}`;
   const prev = latestByWard.get(key);
   if (!prev || (r.election_date || "") > (prev.election_date || "")) {
     latestByWard.set(key, r);
@@ -138,7 +193,6 @@ for (const w of wData.wards || []) {
     shares,
   };
 
-  // Update ward.candidates with exact votes, share %, and elected flag
   w.candidates = res.candidate_results
     .slice()
     .sort((a, b) => Number(b.num_ballots || 0) - Number(a.num_ballots || 0))
