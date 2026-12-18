@@ -4,6 +4,7 @@ import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import { ukSiteConfig as site } from "../../site.config";
+import { getPartyLogoUrl } from "../../lib/logos";
 import { loadFullSeats, loadNational } from "../../lib/data";
 import {
   BORDERLINE_MARGIN_PTS,
@@ -26,6 +27,7 @@ const slug = PARTY_SLUGS[party.code] ?? party.code.toLowerCase();
 const national = loadNational();
 const seats = loadFullSeats();
 const stats = classifyPartySeats(seats, party.code, "COMBO");
+const partyLogoUrl = getPartyLogoUrl(slug);
 
 const title = `${party.name} Seats: Safe, OK, Unsafe, Borderline & Targets | ${site.brandPrefix}${site.brandTld}`;
 const description = `Projected seat breakdown for ${party.name} under the Combo Consensus model: ${stats.safe.length} safe, ${stats.ok.length} OK, ${stats.unsafe.length} unsafe, ${stats.borderline.length} borderline (≤${BORDERLINE_MARGIN_PTS} pts / ~50 votes), and ${stats.targets.length} target seats.`;
@@ -129,6 +131,7 @@ const sections: {
 
     <header style={`border-left:5px solid ${party.color}; padding-left:1rem; margin-bottom:1.5rem;`}>
       <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+        {partyLogoUrl && <img src={partyLogoUrl} alt={party.name + " logo"} width="32" height="32" style="width:32px;height:32px;object-fit:contain;border-radius:4px;background:#fff;padding:2px;" />}
         <PartyBadge site={site} code={party.code} />
         <h1 style="margin:0;">{party.name} Seat Breakdown</h1>
       </div>
