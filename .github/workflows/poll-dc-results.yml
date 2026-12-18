@@ -1,0 +1,48 @@
+name: Poll Democracy Club Results
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Restore Democracy Club results cache
+        uses: actions/cache@v4
+        with:
+          path: data/input/local/dc_results_cache.json
+          key: dc-results-cache-${{ github.run_id }}
+          restore-keys: |
+            dc-results-cache-
+
+      - name: Poll new local results and rebuild ward data
+        env:
+          DC_API_TOKEN: ${{ secrets.DC_API_TOKEN }}
+        run: |
+          node scripts/poll-dc-results.mjs
+          node scripts/fetch-dc-results.mjs
+          node scripts/project-local-may5.mjs
+          node scripts/split-local-wards.mjs
+
+      - name: Commit updated local JSONs if changed
+        run: |
+          if [ -n "$(git status --porcelain data/output/local/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/output/local/by-borough/ data/output/local/boroughs.json data/output/local/search-index.json
+            git commit -m "chore(local): daily Democracy Club results update"
+            git push
+          else
+            echo "No changes to commit."
+          fi
