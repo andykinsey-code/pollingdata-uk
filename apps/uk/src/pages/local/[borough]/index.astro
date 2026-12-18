@@ -1,6 +1,7 @@
 ---
 import fs from "node:fs";
 import Layout from "@pollingdata/ui/Layout.astro";
+import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import { ukSiteConfig as site } from "../../../site.config";
 
 export function getStaticPaths() {
@@ -20,26 +21,123 @@ const history = borough.council_history || [];
 const currentControl = history[0] || null;
 const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any) => b[1] - a[1]);
 const isNI = Boolean(borough.borough_code?.startsWith("N09"));
----
-<Layout title={`${borough.borough_name} Local & Ward Breakdown | PollingData.uk`} description={`Borough breakdown, Census 2021 population, overlapping Westminster constituencies, and ward-by-ward estimates for ${borough.borough_name}.`} site={site}>
-  <main class="container" style="padding:2rem 0;">
-    <p><a href="/local">&larr; Back to local search</a></p>
-    <h1>{borough.borough_name}</h1>
-    <p class="muted">
-      {wards.length} ward{wards.length === 1 ? "" : "s"}
-      {borough.region ? ` · ${borough.region}` : ""}
-      {borough.population > 0 ? ` · Census 2021 Pop: ${borough.population.toLocaleString()}` : ""}
-      {borough.total_voters > 0 ? ` · Est. ${borough.total_voters.toLocaleString()} voters` : ""}
-    </p>
 
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1rem; margin-top:1.5rem;">
+const partyMetaMap = Object.fromEntries(site.parties.map((p: any) => [p.code.toUpperCase(), p]));
+const normParty = (raw: string) => {
+  const k = (raw || "").trim().toUpperCase();
+  if (k === "LAB" || k === "LABOUR") return "LAB";
+  if (k === "CON" || k === "CONSERVATIVE") return "CON";
+  if (k === "LD" || k === "LIB DEM" || k === "LIBERAL DEMOCRATS") return "LD";
+  if (k === "GRN" || k === "GREEN") return "GRN";
+  if (k === "REF" || k === "REFORM" || k === "REFORM UK") return "REF";
+  if (k === "SNP") return "SNP";
+  if (k === "PC" || k === "PLAID CYMRU") return "PC";
+  if (k === "UKIP") return "UKIP";
+  return "OTH";
+};
+const partyColor = (raw: string) => partyMetaMap[normParty(raw)]?.color || "#64748b";
+const partyText = (raw: string) => partyMetaMap[normParty(raw)]?.textColor || "#ffffff";
+
+const seatParts = currentControl
+  ? [
+      ["LAB", "Lab", currentControl.lab],
+      ["CON", "Con", currentControl.con],
+      ["LD", "LD", currentControl.ld],
+      ["GRN", "Green", currentControl.green],
+      ["REF", "Ref", currentControl.ref],
+      ["SNP", "SNP", currentControl.snp],
+      ["PC", "PC", currentControl.pc],
+      ["UKIP", "UKIP", currentControl.ukip],
+      ["OTH", "Other", currentControl.other],
+    ]
+      .filter(([, , n]: any) => n > 0)
+      .sort((a: any, b: any) => b[2] - a[2])
+  : [];
+
+const controlKey = currentControl?.majority ? currentControl.majority.split(" ")[0] : "OTH";
+const controlColor = partyColor(controlKey);
+const controlText = partyText(controlKey);
+---
+<Layout
+  site={site}
+  activeNav="local"
+  title={`${borough.borough_name} Local & Ward Breakdown | PollingData.uk`}
+  description={`Council composition, Census 2021 population, overlapping Westminster constituencies, and ward-by-ward estimates for ${borough.borough_name}.`}
+  canonicalPath={`/local/${borough.borough_slug}`}
+>
+  <main id="main-content" class="container">
+    <nav aria-label="Breadcrumb" style="margin:1rem 0 0.75rem;">
+      <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.9rem;">
+        <li><a href="/local">Local</a></li>
+        <li class="muted">&rsaquo;</li>
+        {borough.region && (
+          <>
+            <li class="muted">{borough.region}</li>
+            <li class="muted">&rsaquo;</li>
+          </>
+        )}
+        <li class="muted">{borough.borough_name}</li>
+      </ol>
+    </nav>
+
+    <article class="hero-split-card" style={`border-top:4px solid ${controlColor}; margin-bottom:1.25rem;`}>
+      <div class="hero-summary-pane" style="grid-column:1 / -1;">
+        <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">Council &amp; Ward Breakdown</span>
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:1rem;">
+          <div>
+            <h1 style="margin:0 0 0.35rem;">{borough.borough_name}</h1>
+            <small class="muted" style="display:block;">
+              {wards.length} ward{wards.length === 1 ? "" : "s"}
+              {borough.region ? ` · ${borough.region}` : ""}
+              {borough.population > 0 ? ` · Pop: ${borough.population.toLocaleString()}` : ""}
+              {borough.total_voters > 0 ? ` · Est. ${borough.total_voters.toLocaleString()} voters` : ""}
+            </small>
+          </div>
+          {currentControl && (
+            <span
+              class="party-badge"
+              style={`background-color:${controlColor};color:${controlText};padding:0.3rem 0.75rem;border-radius:999px;font-size:0.85rem;font-weight:700;`}
+            >
+              {currentControl.majority || "NOC"} ({currentControl.year})
+            </span>
+          )}
+        </div>
+
+        {currentControl && seatParts.length > 0 && currentControl.total > 0 && (
+          <div style="margin-top:1rem;">
+            <strong class="eyebrow" style="display:block; margin-bottom:0.4rem;">Council Composition ({currentControl.year} · {currentControl.total} seats)</strong>
+            <div style="display:flex; height:14px; width:100%; border-radius:999px; overflow:hidden; margin-bottom:0.75rem; background:#e2e8f0;">
+              {seatParts.map(([code, label, n]: any) => (
+                <div
+                  title={`${label}: ${n}`}
+                  style={`width:${(n / currentControl.total) * 100}%; background:${partyColor(code)};`}
+                />
+              ))}
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+              {seatParts.map(([code, label, n]: any) => (
+                <span
+                  class="party-badge"
+                  style={`background-color:${partyColor(code)};color:${partyText(code)};padding:0.2rem 0.6rem;border-radius:999px;font-size:0.8rem;font-weight:700;`}
+                >
+                  {label}: {n}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </article>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:1rem; margin-bottom:1.25rem;">
       <section class="card">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Westminster Overlap</strong>
         <h2 style="margin-top:0;">Constituencies in {borough.borough_name}</h2>
         {borough.constituencies?.length ? (
           <ul style="margin:0; padding-left:1.2rem;">
             {borough.constituencies.map((c: any) => (
-              <li style="margin-bottom:0.35rem;">
-                <a href={`/constituency/${c.slug}`}>{c.name}</a>
+              <li style="margin-bottom:0.4rem;">
+                <a href={`/constituency/${c.slug}`}><strong>{c.name}</strong></a>
               </li>
             ))}
           </ul>
@@ -49,20 +147,28 @@ const isNI = Boolean(borough.borough_code?.startsWith("N09"));
       </section>
 
       <section class="card">
-        <h2 style="margin-top:0;">2024 GE Est. Share (Borough)</h2>
+        <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">2024 General Election</strong>
+        <h2 style="margin-top:0;">Est. Share (Borough)</h2>
         {shares.length ? (
-          <table>
-            <thead><tr><th>Party</th><th>Est. Share</th><th>Est. Votes</th></tr></thead>
-            <tbody>
-              {shares.map(([party, pct]: any) => (
-                <tr>
-                  <td><strong>{party}</strong></td>
-                  <td class="mono">{pct}%</td>
-                  <td class="mono">{Math.round(borough.ge_2024_votes?.[party] || 0).toLocaleString()}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <div style="display:grid; gap:0.6rem;">
+            {shares.map(([party, pct]: any) => {
+              const color = partyColor(party);
+              return (
+                <div>
+                  <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; margin-bottom:0.2rem;">
+                    <span><PartyBadge site={site} code={normParty(party)} /></span>
+                    <span class="mono">
+                      <strong>{pct}%</strong>
+                      <span class="muted" style="font-size:0.8rem;"> ({Math.round(borough.ge_2024_votes?.[party] || 0).toLocaleString()})</span>
+                    </span>
+                  </div>
+                  <div style="height:8px; width:100%; border-radius:999px; background:#e2e8f0; overflow:hidden;">
+                    <div style={`height:100%; width:${Math.min(100, Number(pct) * 1.4)}%; background:${color}; border-radius:999px;`}></div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         ) : (
           <p class="muted">
             {isNI
@@ -73,63 +179,48 @@ const isNI = Boolean(borough.borough_code?.startsWith("N09"));
       </section>
     </div>
 
-    {currentControl && (
-      <section class="card" style="margin-top:1.5rem;">
-        <h2 style="margin-top:0;">Council Composition ({currentControl.year})</h2>
-        <p class="muted" style="margin-top:0;">
-          Control: <strong>{currentControl.majority || "—"}</strong> · Total seats: <strong>{currentControl.total}</strong>
-        </p>
-        <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem;">
-          {[["Lab", currentControl.lab], ["Con", currentControl.con], ["LD", currentControl.ld], ["Green", currentControl.green], ["Ref", currentControl.ref], ["SNP", currentControl.snp], ["PC", currentControl.pc], ["UKIP", currentControl.ukip], ["Other", currentControl.other]]
-            .filter(([, n]: any) => n > 0)
-            .sort((a: any, b: any) => b[1] - a[1])
-            .map(([label, n]: any) => (
-              <span class="mono" style="padding:0.25rem 0.6rem; border:1px solid var(--border, #ddd); border-radius:6px;">
-                <strong>{label}</strong>: {n}
-              </span>
-            ))}
-        </div>
-        {history.length > 1 && (
-          <details>
-            <summary style="cursor:pointer; font-weight:600;">View seat history ({history[history.length - 1].year}–{history[0].year})</summary>
-            <div style="overflow-x:auto; margin-top:0.75rem;">
-              <table>
-                <thead>
-                  <tr><th>Year</th><th>Control</th><th>Total</th><th>Con</th><th>Lab</th><th>LD</th><th>Green</th><th>Ref</th><th>SNP</th><th>PC</th><th>Other</th></tr>
-                </thead>
-                <tbody>
-                  {history.map((h: any) => (
-                    <tr>
-                      <td class="mono"><strong>{h.year}</strong></td>
-                      <td>{h.majority || "—"}</td>
-                      <td class="mono">{h.total}</td>
-                      <td class="mono">{h.con || "—"}</td>
-                      <td class="mono">{h.lab || "—"}</td>
-                      <td class="mono">{h.ld || "—"}</td>
-                      <td class="mono">{h.green || "—"}</td>
-                      <td class="mono">{h.ref || "—"}</td>
-                      <td class="mono">{h.snp || "—"}</td>
-                      <td class="mono">{h.pc || "—"}</td>
-                      <td class="mono">{h.other || "—"}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </details>
-        )}
-        <p class="muted" style="font-size:0.85rem; margin-top:0.75rem;">Source: Open Council Data UK.</p>
+    {currentControl && history.length > 1 && (
+      <section class="card" style="margin-bottom:1.25rem;">
+        <details>
+          <summary style="cursor:pointer; font-weight:600;">View seat history ({history[history.length - 1].year}–{history[0].year})</summary>
+          <div style="overflow-x:auto; margin-top:0.75rem;">
+            <table>
+              <thead>
+                <tr><th>Year</th><th>Control</th><th>Total</th><th>Con</th><th>Lab</th><th>LD</th><th>Green</th><th>Ref</th><th>SNP</th><th>PC</th><th>Other</th></tr>
+              </thead>
+              <tbody>
+                {history.map((h: any) => (
+                  <tr>
+                    <td class="mono"><strong>{h.year}</strong></td>
+                    <td>{h.majority || "—"}</td>
+                    <td class="mono">{h.total}</td>
+                    <td class="mono">{h.con || "—"}</td>
+                    <td class="mono">{h.lab || "—"}</td>
+                    <td class="mono">{h.ld || "—"}</td>
+                    <td class="mono">{h.green || "—"}</td>
+                    <td class="mono">{h.ref || "—"}</td>
+                    <td class="mono">{h.snp || "—"}</td>
+                    <td class="mono">{h.pc || "—"}</td>
+                    <td class="mono">{h.other || "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <p class="muted" style="font-size:0.85rem; margin:0.75rem 0 0;">Source: Open Council Data UK.</p>
       </section>
     )}
 
-    <div class="card" style="overflow-x:auto; margin-top:1.5rem;">
+    <section class="card" style="overflow-x:auto;">
+      <strong class="eyebrow" style="display:block; margin-bottom:0.35rem;">Ward Directory</strong>
       <h2 style="margin-top:0;">Wards in {borough.borough_name}</h2>
       <table>
         <thead>
           <tr>
             <th>Ward</th>
             <th>Constituency</th>
-            <th>Census Pop.</th>
+            <th>Pop.</th>
             <th>Top Party (2024 Est.)</th>
           </tr>
         </thead>
@@ -148,12 +239,19 @@ const isNI = Boolean(borough.borough_code?.startsWith("N09"));
                   ))}
                 </td>
                 <td class="mono">{w.demographics?.population ? w.demographics.population.toLocaleString() : "—"}</td>
-                <td class="mono">{top ? `${top[0]} (${top[1]}%)` : "—"}</td>
+                <td class="mono">
+                  {top ? (
+                    <span style="display:inline-flex; align-items:center; gap:0.4rem;">
+                      <PartyBadge site={site} code={normParty(top[0])} />
+                      <span>{top[1]}%</span>
+                    </span>
+                  ) : "—"}
+                </td>
               </tr>
             );
           })}
         </tbody>
       </table>
-    </div>
+    </section>
   </main>
 </Layout>
