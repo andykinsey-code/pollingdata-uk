@@ -17,7 +17,9 @@ const { site } = Astro.props;
       <div>
         <strong class="footer-heading">Explore</strong>
         <ul class="footer-links">
-          {site.nav.map((item) => (
+          {site.nav.flatMap((item) =>
+            item.children?.length ? item.children : [item]
+          ).map((item) => (
             <li><a href={item.href}>{item.label}</a></li>
           ))}
           <li><a href="/poll-archive">Poll Archive</a></li>
