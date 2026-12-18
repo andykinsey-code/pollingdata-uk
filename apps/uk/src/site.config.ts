@@ -50,18 +50,18 @@ export const ukSiteConfig: SiteConfig = {
     { key: "party", href: "/party", label: "Parties" },
   ],
   pollsters: [
-    { name: "YouGov", query: "YouGov", logo: "/images/pollsters/yougov.svg" },
-    { name: "Opinium", query: "Opinium", logo: "/images/pollsters/opinium.svg" },
+    { name: "YouGov", query: "YouGov", logo: "/images/pollsters/yougov.png" },
+    { name: "Opinium", query: "Opinium", logo: "/images/pollsters/opinium.png" },
     { name: "More in Common", query: "More in Common", logo: "/images/pollsters/more-in-common.svg" },
-    { name: "Savanta", query: "Savanta", logo: "/images/pollsters/savanta.svg" },
-    { name: "Survation", query: "Survation", logo: "/images/pollsters/survation.svg" },
+    { name: "Savanta", query: "Savanta", logo: "/images/pollsters/savanta.png" },
+    { name: "Survation", query: "Survation", logo: "/images/pollsters/survation.png" },
     { name: "Ipsos UK", query: "Ipsos", logo: "/images/pollsters/ipsos.svg" },
-    { name: "BMG Research", query: "BMG", logo: "/images/pollsters/bmg.svg" },
-    { name: "Focaldata", query: "Focaldata", logo: "/images/pollsters/focaldata.svg" },
-    { name: "Techne UK", query: "Techne", logo: "/images/pollsters/techne.svg" },
-    { name: "Find Out Now", query: "Find Out Now", logo: "/images/pollsters/find-out-now.svg" },
-    { name: "Deltapoll", query: "Deltapoll", logo: "/images/pollsters/deltapoll.svg" },
-    { name: "JL Partners", query: "JL Partners", logo: "/images/pollsters/jl-partners.svg" }
+    { name: "BMG Research", query: "BMG", logo: "/images/pollsters/bmg.png" },
+    { name: "Focaldata", query: "Focaldata", logo: "/images/pollsters/focaldata.png" },
+    { name: "Techne UK", query: "Techne", logo: "/images/pollsters/techne.png" },
+    { name: "Find Out Now", query: "Find Out Now", logo: "/images/pollsters/find-out-now.png" },
+    { name: "Deltapoll", query: "Deltapoll", logo: "/images/pollsters/deltapoll.png" },
+    { name: "JL Partners", query: "JL Partners", logo: "/images/pollsters/jl-partners.png" }
   ],
   spotlightSlugs: [
     "clacton", "holborn-and-st-pancras", "richmond-and-northallerton",

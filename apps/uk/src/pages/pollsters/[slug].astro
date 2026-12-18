@@ -29,7 +29,7 @@ const { slug } = Astro.params;
 const { pollster } = Astro.props;
 const recent = pollster.polls.slice(0, 25);
 const pollsterLogoUrl = getPollsterLogoUrl(slug);
-const brand = `${site.brandPrefix}${site.brandTld}`;
+const brand = "PollingData.uk";
 const pageTitle = `${pollster.name} UK Polls & Archive | ${brand}`;
 const pageDesc = `Recent UK Westminster voting intention polls conducted by ${pollster.name}.`;
 ---

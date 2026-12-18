@@ -121,8 +121,33 @@ const sections: {
     emptyText: "No seats currently held by 10+ points.",
   },
 ];
+
+const partyFaqJsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: `What are ${party.name}'s top target seats?`,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `Under the current COMBO projection, ${party.name} has ${stats.targets.length} target seats where a modest swing could flip the constituency.`
+      }
+    },
+    {
+      "@type": "Question",
+      name: `How many safe seats does ${party.name} currently hold?`,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `${party.name} is currently projected to hold ${stats.safe.length} safe seats and ${stats.borderline.length} borderline or marginal seats.`
+      }
+    }
+  ]
+}).replace(/</g, "\\u003c");
+
 ---
 
+<script type="application/ld+json" set:html={partyFaqJsonLd} />
 <Layout site={site} title={title} description={description} canonicalPath={`/party/${slug}`} activeNav="party">
   <main class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
     <nav class="pd-breadcrumbs" aria-label="Breadcrumb" style="display:flex; justify-content:flex-start; align-items:center; gap:0.45rem; margin-bottom:0.75rem; font-size:0.88rem;">

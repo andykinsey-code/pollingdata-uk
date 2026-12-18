@@ -29,9 +29,9 @@ const { slug } = Astro.params;
 const { pollster } = Astro.props;
 const recent = pollster.polls.slice(0, 50);
 const pollsterLogoUrl = getPollsterLogoUrl(slug);
-const brand = `${site.brandPrefix}${site.brandTld}`;
-const pageTitle = `${pollster.name} UK Polls & Archive | ${brand}`;
-const pageDesc = `UK Westminster voting intention polls conducted by ${pollster.name}, including recent fieldwork dates, sample sizes, and party shares.`;
+const brand = "PollingData.uk";
+const pageTitle = `${pollster.name} Polls & Voting Intention Archive (UK 2026) | ${brand}`;
+const pageDesc = `Track all ${pollster.polls.length} recorded UK Westminster polls conducted by ${pollster.name}, including latest fieldwork dates, sample sizes, and headline party vote shares.`;
 ---
 <Layout site={site} title={pageTitle} description={pageDesc} canonicalPath={`/poll-archive/${slug}`}>
   <main class="container" style="padding-top:1.5rem; padding-bottom:2.5rem;">
