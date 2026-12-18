@@ -73,6 +73,7 @@ function ensureWard({ ward_code, ward_name, borough_code, borough_name, constitu
       demographics: null,
       latest_local_election: null,
       byelections: [],
+      councillors: [],
       candidates: [],
       ge_2024_estimate: null,
     });
@@ -124,6 +125,22 @@ for (const w of wardsMap.values()) {
   wardsBySlug.get(w.ward_slug).push(w);
 }
 
+
+function resolveWard(code, name, pconName) {
+  if (code && wardByCode.has(code)) return wardByCode.get(code);
+  const wSlug = slugify(name || "");
+  if (!wSlug) return null;
+  const matches = wardsBySlug.get(wSlug);
+  if (!matches?.length) return null;
+  if (matches.length === 1) return matches[0];
+  if (pconName) {
+    const pSlug = slugify(pconName);
+    const byPcon = matches.find((w) => (w.constituencies || []).some((c) => c.slug === pSlug));
+    if (byPcon) return byPcon;
+  }
+  return null;
+}
+
 // 2. Merge 2024 GE ward MRP estimates (jackobailey/ward_mrp)
 const mrpPath = path.join(INPUT_DIR, "ward_mrp.csv");
 if (fs.existsSync(mrpPath)) {
@@ -132,7 +149,7 @@ if (fs.existsSync(mrpPath)) {
   const mrpSeen = new Set();
   for (const r of rows) {
     const code = r.ward;
-    const w = wardByCode.get(code);
+    const w = resolveWard(code, r.ward_name, r.pcon_name);
     if (!w) continue;
     if (!w.ge_2024_estimate) {
       w.ge_2024_estimate = {
@@ -169,7 +186,7 @@ if (fs.existsSync(ts001Path)) {
   const rows = parseCsv(fs.readFileSync(ts001Path, "utf8"));
   let merged = 0;
   for (const r of rows) {
-    const w = wardByCode.get(r["geography code"]);
+    const w = resolveWard(r["geography code"], r["geography"], "");
     if (!w) continue;
     const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all usual residents"));
     const pop = totalKey ? Number(r[totalKey]) || 0 : 0;
@@ -186,7 +203,7 @@ if (fs.existsSync(ts054Path)) {
   const rows = parseCsv(fs.readFileSync(ts054Path, "utf8"));
   let merged = 0;
   for (const r of rows) {
-    const w = wardByCode.get(r["geography code"]);
+    const w = resolveWard(r["geography code"], r["geography"], "");
     if (!w) continue;
     const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all households"));
     const ownedKey = Object.keys(r).find((k) => k.toLowerCase().endsWith("tenure of household: owned"));
@@ -208,7 +225,7 @@ if (fs.existsSync(ts067Path)) {
   const rows = parseCsv(fs.readFileSync(ts067Path, "utf8"));
   let merged = 0;
   for (const r of rows) {
-    const w = wardByCode.get(r["geography code"]);
+    const w = resolveWard(r["geography code"], r["geography"], "");
     if (!w) continue;
     const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all usual residents aged 16"));
     const l4Key = Object.keys(r).find((k) => k.toLowerCase().includes("level 4 qualifications"));
@@ -223,6 +240,19 @@ if (fs.existsSync(ts067Path)) {
     }
   }
   console.log(`Merged Census 2021 qualifications for ${merged} wards`);
+}
+
+
+// 3b. Optional Census 2021 Local Authority (ltla) population fallback
+const ts001LtlaPath = path.join(CENSUS_DIR, "ts001-ltla.csv");
+const ltlaPopByCode = new Map();
+if (fs.existsSync(ts001LtlaPath)) {
+  const rows = parseCsv(fs.readFileSync(ts001LtlaPath, "utf8"));
+  for (const r of rows) {
+    const code = r["geography code"];
+    const totalKey = Object.keys(r).find((k) => k.toLowerCase().includes("total: all usual residents"));
+    if (code && totalKey) ltlaPopByCode.set(code, Number(r[totalKey]) || 0);
+  }
 }
 
 // 4. Merge Democracy Club recent local candidates (2022+ local.* ballots)
@@ -262,6 +292,39 @@ if (fs.existsSync(dcPath)) {
     }
   }
   console.log(`Matched ${matched} local candidate rows (2022+) from Democracy Club`);
+}
+
+// 4b. Merge sitting councillors from data/input/local/councillors.json
+const cllrPath = path.join(INPUT_DIR, "councillors.json");
+if (fs.existsSync(cllrPath)) {
+  const rows = JSON.parse(fs.readFileSync(cllrPath, "utf8"));
+  let matched = 0;
+  for (const r of rows) {
+    const wardRaw = r.ward || r.ward_name || "";
+    const councilRaw = r.council || r.council_name || r.council_key || "";
+    const name = r.name || r.full_name || "";
+    if (!wardRaw || !name) continue;
+    const wSlug = slugify(wardRaw);
+    const cSlug = slugify(councilRaw);
+    const matches = wardsBySlug.get(wSlug);
+    if (!matches?.length) continue;
+    const target =
+      matches.length === 1
+        ? matches[0]
+        : matches.find((w) => cSlug && (w.borough_slug.includes(cSlug) || cSlug.includes(w.borough_slug))) || null;
+    if (!target) continue;
+    if (!target.councillors.some((c) => c.name === name)) {
+      target.councillors.push({
+        name,
+        party: r.party || r.party_name || "",
+      });
+      matched++;
+    }
+  }
+  for (const w of wardsMap.values()) {
+    w.councillors.sort((a, b) => a.name.localeCompare(b.name));
+  }
+  console.log(`Merged ${matched} sitting councillors into wards`);
 }
 
 // 5. Aggregate into boroughs
@@ -304,6 +367,9 @@ for (const w of wardsMap.values()) {
 
 for (const b of boroughsMap.values()) {
   b.constituencies.sort((a, c) => a.name.localeCompare(c.name));
+  if (!b.population && ltlaPopByCode.has(b.borough_code)) {
+    b.population = ltlaPopByCode.get(b.borough_code);
+  }
   const totalVotes = Object.values(b.ge_2024_votes).reduce((a, c) => a + c, 0);
   if (totalVotes > 0) {
     for (const [party, votes] of Object.entries(b.ge_2024_votes)) {

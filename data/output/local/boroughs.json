@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:08:19.936Z",
+  "updated_at": "2026-12-18T13:09:14.900Z",
   "total_boroughs": 361,
   "boroughs": [
     {
@@ -124,11 +124,11 @@
       "borough_code": "E07000032",
       "borough_name": "Amber Valley",
       "borough_slug": "amber-valley",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 18,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 32754,
+      "population": 67795,
       "constituencies": [
         {
           "code": "E14001066",
@@ -146,8 +146,22 @@
           "slug": "mid-derbyshire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 12097,
+        "REF": 8601,
+        "CON": 8701,
+        "GRN": 1956,
+        "LD": 1312,
+        "OTH": 84
+      },
+      "ge_2024_shares": {
+        "LAB": 36.9,
+        "REF": 26.3,
+        "CON": 26.6,
+        "GRN": 6,
+        "LD": 4,
+        "OTH": 0.3
+      }
     },
     {
       "borough_code": "S12000041",
@@ -220,11 +234,11 @@
       "borough_code": "N09000011",
       "borough_name": "Ards and North Down",
       "borough_slug": "ards-and-north-down",
-      "region": "",
+      "region": "North West",
       "ward_count": 40,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 3099,
+      "population": 7724,
       "constituencies": [
         {
           "code": "N05000013",
@@ -237,8 +251,20 @@
           "slug": "strangford"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 1347,
+        "CON": 715,
+        "REF": 577,
+        "LD": 297,
+        "GRN": 163
+      },
+      "ge_2024_shares": {
+        "LAB": 43.5,
+        "CON": 23.1,
+        "REF": 18.6,
+        "LD": 9.6,
+        "GRN": 5.3
+      }
     },
     {
       "borough_code": "S12000035",
@@ -410,8 +436,8 @@
       "region": "South East",
       "ward_count": 39,
       "byelection_count": 0,
-      "total_voters": 59760,
-      "population": 127219,
+      "total_voters": 62484,
+      "population": 132752,
       "constituencies": [
         {
           "code": "E14001069",
@@ -425,19 +451,19 @@
         }
       ],
       "ge_2024_votes": {
-        "LAB": 17284,
-        "CON": 19723,
-        "REF": 12537,
-        "GRN": 5517,
-        "LD": 3671,
-        "OTH": 1030
+        "LAB": 18034,
+        "CON": 20690,
+        "REF": 13075,
+        "GRN": 5762,
+        "LD": 3861,
+        "OTH": 1064
       },
       "ge_2024_shares": {
         "LAB": 28.9,
-        "CON": 33,
-        "REF": 21,
+        "CON": 33.1,
+        "REF": 20.9,
         "GRN": 9.2,
-        "LD": 6.1,
+        "LD": 6.2,
         "OTH": 1.7
       }
     },
@@ -610,11 +636,11 @@
       "borough_code": "E07000066",
       "borough_name": "Basildon",
       "borough_slug": "basildon",
-      "region": "",
+      "region": "East of England",
       "ward_count": 14,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 60540,
+      "population": 150567,
       "constituencies": [
         {
           "code": "E14001077",
@@ -637,8 +663,22 @@
           "slug": "south-basildon-and-east-thurrock"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 18226,
+        "LAB": 18086,
+        "REF": 16698,
+        "LD": 3163,
+        "GRN": 2898,
+        "OTH": 1466
+      },
+      "ge_2024_shares": {
+        "CON": 30.1,
+        "LAB": 29.9,
+        "REF": 27.6,
+        "LD": 5.2,
+        "GRN": 4.8,
+        "OTH": 2.4
+      }
     },
     {
       "borough_code": "E07000084",
@@ -695,8 +735,8 @@
       "region": "East Midlands",
       "ward_count": 25,
       "byelection_count": 0,
-      "total_voters": 46742,
-      "population": 106019,
+      "total_voters": 49628,
+      "population": 112138,
       "constituencies": [
         {
           "code": "E14001079",
@@ -710,16 +750,16 @@
         }
       ],
       "ge_2024_votes": {
-        "LAB": 18529,
-        "CON": 14113,
-        "REF": 9750,
-        "LD": 2160,
-        "GRN": 2005,
+        "LAB": 19644,
+        "CON": 15016,
+        "REF": 10381,
+        "LD": 2285,
+        "GRN": 2116,
         "OTH": 190
       },
       "ge_2024_shares": {
         "LAB": 39.6,
-        "CON": 30.2,
+        "CON": 30.3,
         "REF": 20.9,
         "LD": 4.6,
         "GRN": 4.3,
@@ -773,11 +813,11 @@
       "borough_code": "E06000055",
       "borough_name": "Bedford",
       "borough_slug": "bedford",
-      "region": "",
+      "region": "East of England",
       "ward_count": 28,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 43899,
+      "population": 106668,
       "constituencies": [
         {
           "code": "E14001084",
@@ -795,18 +835,32 @@
           "slug": "north-bedfordshire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 17201,
+        "CON": 12399,
+        "REF": 5710,
+        "LD": 4430,
+        "OTH": 1742,
+        "GRN": 2416
+      },
+      "ge_2024_shares": {
+        "LAB": 39.2,
+        "CON": 28.2,
+        "REF": 13,
+        "LD": 10.1,
+        "OTH": 4,
+        "GRN": 5.5
+      }
     },
     {
       "borough_code": "N09000003",
       "borough_name": "Belfast",
       "borough_slug": "belfast",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 60,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 1144,
+      "population": 3639,
       "constituencies": [
         {
           "code": "N05000001",
@@ -834,8 +888,22 @@
           "slug": "north-down"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 472,
+        "CON": 299,
+        "REF": 277,
+        "GRN": 43,
+        "OTH": 31,
+        "LD": 22
+      },
+      "ge_2024_shares": {
+        "LAB": 41.3,
+        "CON": 26.1,
+        "REF": 24.2,
+        "GRN": 3.8,
+        "OTH": 2.7,
+        "LD": 1.9
+      }
     },
     {
       "borough_code": "E09000004",
@@ -962,11 +1030,11 @@
       "borough_code": "E07000129",
       "borough_name": "Blaby",
       "borough_slug": "blaby",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 17,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 9307,
+      "population": 18629,
       "constituencies": [
         {
           "code": "E14001364",
@@ -979,8 +1047,20 @@
           "slug": "south-leicestershire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 3231,
+        "LAB": 2382,
+        "REF": 1863,
+        "LD": 1382,
+        "GRN": 449
+      },
+      "ge_2024_shares": {
+        "CON": 34.7,
+        "LAB": 25.6,
+        "REF": 20,
+        "LD": 14.8,
+        "GRN": 4.8
+      }
     },
     {
       "borough_code": "E06000008",
@@ -1024,11 +1104,11 @@
       "borough_code": "E06000009",
       "borough_name": "Blackpool",
       "borough_slug": "blackpool",
-      "region": "",
+      "region": "North West",
       "ward_count": 21,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 26436,
+      "population": 65276,
       "constituencies": [
         {
           "code": "E14001104",
@@ -1041,8 +1121,22 @@
           "slug": "blackpool-south"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 11779,
+        "CON": 5625,
+        "REF": 7020,
+        "LD": 814,
+        "GRN": 876,
+        "OTH": 326
+      },
+      "ge_2024_shares": {
+        "LAB": 44.5,
+        "CON": 21.3,
+        "REF": 26.6,
+        "LD": 3.1,
+        "GRN": 3.3,
+        "OTH": 1.2
+      }
     },
     {
       "borough_code": "W06000019",
@@ -1112,11 +1206,11 @@
       "borough_code": "E08000001",
       "borough_name": "Bolton",
       "borough_slug": "bolton",
-      "region": "",
+      "region": "North West",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 70439,
+      "population": 190312,
       "constituencies": [
         {
           "code": "E14001110",
@@ -1134,8 +1228,22 @@
           "slug": "bolton-west"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 26718,
+        "CON": 14981,
+        "REF": 14835,
+        "GRN": 6925,
+        "OTH": 4345,
+        "LD": 2636
+      },
+      "ge_2024_shares": {
+        "LAB": 37.9,
+        "CON": 21.3,
+        "REF": 21.1,
+        "GRN": 9.8,
+        "OTH": 6.2,
+        "LD": 3.7
+      }
     },
     {
       "borough_code": "E07000136",
@@ -1227,11 +1335,11 @@
       "borough_code": "E06000036",
       "borough_name": "Bracknell Forest",
       "borough_slug": "bracknell-forest",
-      "region": "",
+      "region": "South East",
       "ward_count": 15,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 13756,
+      "population": 32556,
       "constituencies": [
         {
           "code": "E14001117",
@@ -1244,8 +1352,22 @@
           "slug": "maidenhead"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 4695,
+        "CON": 4310,
+        "REF": 2456,
+        "LD": 1367,
+        "GRN": 708,
+        "OTH": 223
+      },
+      "ge_2024_shares": {
+        "LAB": 34.1,
+        "CON": 31.3,
+        "REF": 17.9,
+        "LD": 9.9,
+        "GRN": 5.1,
+        "OTH": 1.6
+      }
     },
     {
       "borough_code": "E08000032",
@@ -1428,11 +1550,11 @@
       "borough_code": "E07000068",
       "borough_name": "Brentwood",
       "borough_slug": "brentwood",
-      "region": "",
+      "region": "East of England",
       "ward_count": 13,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 26494,
+      "population": 54690,
       "constituencies": [
         {
           "code": "E14001125",
@@ -1440,8 +1562,22 @@
           "slug": "brentwood-and-ongar"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 9503,
+        "LAB": 6301,
+        "REF": 6271,
+        "LD": 3276,
+        "GRN": 1037,
+        "OTH": 107
+      },
+      "ge_2024_shares": {
+        "CON": 35.9,
+        "LAB": 23.8,
+        "REF": 23.7,
+        "LD": 12.4,
+        "GRN": 3.9,
+        "OTH": 0.4
+      }
     },
     {
       "borough_code": "W06000013",
@@ -1492,11 +1628,11 @@
       "borough_code": "E06000043",
       "borough_name": "Brighton and Hove",
       "borough_slug": "brighton-and-hove",
-      "region": "",
+      "region": "South East",
       "ward_count": 23,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 72651,
+      "population": 148305,
       "constituencies": [
         {
           "code": "E14001129",
@@ -1514,8 +1650,22 @@
           "slug": "hove-and-portslade"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "GRN": 20290,
+        "LAB": 32061,
+        "CON": 8282,
+        "REF": 4586,
+        "LD": 4084,
+        "OTH": 3350
+      },
+      "ge_2024_shares": {
+        "GRN": 27.9,
+        "LAB": 44.1,
+        "CON": 11.4,
+        "REF": 6.3,
+        "LD": 5.6,
+        "OTH": 4.6
+      }
     },
     {
       "borough_code": "E06000023",
@@ -1577,8 +1727,8 @@
       "region": "East of England",
       "ward_count": 27,
       "byelection_count": 0,
-      "total_voters": 64600,
-      "population": 123569,
+      "total_voters": 69005,
+      "population": 131711,
       "constituencies": [
         {
           "code": "E14001136",
@@ -1592,19 +1742,19 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 19023,
-        "LAB": 23535,
-        "REF": 11599,
-        "LD": 5449,
-        "GRN": 4779,
+        "CON": 20508,
+        "LAB": 24864,
+        "REF": 12422,
+        "LD": 5930,
+        "GRN": 5065,
         "OTH": 212
       },
       "ge_2024_shares": {
-        "CON": 29.4,
-        "LAB": 36.4,
+        "CON": 29.7,
+        "LAB": 36,
         "REF": 18,
-        "LD": 8.4,
-        "GRN": 7.4,
+        "LD": 8.6,
+        "GRN": 7.3,
         "OTH": 0.3
       }
     },
@@ -1729,8 +1879,8 @@
       "region": "East Midlands",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 34667,
-      "population": 70306,
+      "total_voters": 54875,
+      "population": 110940,
       "constituencies": [
         {
           "code": "E14001140",
@@ -1744,20 +1894,20 @@
         }
       ],
       "ge_2024_votes": {
-        "LAB": 14493,
-        "CON": 7718,
-        "REF": 6094,
-        "GRN": 2668,
-        "LD": 2716,
-        "OTH": 981
+        "LAB": 22608,
+        "CON": 12815,
+        "REF": 9907,
+        "GRN": 4022,
+        "LD": 4105,
+        "OTH": 1423
       },
       "ge_2024_shares": {
-        "LAB": 41.8,
-        "CON": 22.3,
-        "REF": 17.6,
-        "GRN": 7.7,
-        "LD": 7.8,
-        "OTH": 2.8
+        "LAB": 41.2,
+        "CON": 23.4,
+        "REF": 18.1,
+        "GRN": 7.3,
+        "LD": 7.5,
+        "OTH": 2.6
       }
     },
     {
@@ -2052,11 +2202,11 @@
       "borough_code": "E07000192",
       "borough_name": "Cannock Chase",
       "borough_slug": "cannock-chase",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 12,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 15494,
+      "population": 35625,
       "constituencies": [
         {
           "code": "E14001150",
@@ -2064,8 +2214,20 @@
           "slug": "cannock-chase"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 5606,
+        "CON": 4589,
+        "REF": 4145,
+        "GRN": 780,
+        "LD": 372
+      },
+      "ge_2024_shares": {
+        "LAB": 36.2,
+        "CON": 29.6,
+        "REF": 26.8,
+        "GRN": 5,
+        "LD": 2.4
+      }
     },
     {
       "borough_code": "E07000106",
@@ -2199,11 +2361,11 @@
       "borough_code": "E07000069",
       "borough_name": "Castle Point",
       "borough_slug": "castle-point",
-      "region": "",
+      "region": "East of England",
       "ward_count": 13,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 14322,
+      "population": 33448,
       "constituencies": [
         {
           "code": "E14001154",
@@ -2211,8 +2373,20 @@
           "slug": "castle-point"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 5358,
+        "REF": 4570,
+        "LAB": 3199,
+        "GRN": 746,
+        "LD": 450
+      },
+      "ge_2024_shares": {
+        "CON": 37.4,
+        "REF": 31.9,
+        "LAB": 22.3,
+        "GRN": 5.2,
+        "LD": 3.1
+      }
     },
     {
       "borough_code": "N09000004",
@@ -2247,11 +2421,11 @@
       "borough_code": "E06000056",
       "borough_name": "Central Bedfordshire",
       "borough_slug": "central-bedfordshire",
-      "region": "",
+      "region": "East of England",
       "ward_count": 31,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 65016,
+      "population": 130691,
       "constituencies": [
         {
           "code": "E14001206",
@@ -2279,8 +2453,22 @@
           "slug": "north-bedfordshire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 21862,
+        "LAB": 20742,
+        "REF": 11091,
+        "LD": 5892,
+        "GRN": 3312,
+        "OTH": 2110
+      },
+      "ge_2024_shares": {
+        "CON": 33.6,
+        "LAB": 31.9,
+        "REF": 17.1,
+        "LD": 9.1,
+        "GRN": 5.1,
+        "OTH": 3.2
+      }
     },
     {
       "borough_code": "W06000008",
@@ -2321,11 +2509,11 @@
       "borough_code": "E07000130",
       "borough_name": "Charnwood",
       "borough_slug": "charnwood",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 35490,
+      "population": 80115,
       "constituencies": [
         {
           "code": "E14001342",
@@ -2343,8 +2531,22 @@
           "slug": "mid-leicestershire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 13287,
+        "CON": 11059,
+        "REF": 6238,
+        "GRN": 2690,
+        "LD": 2095,
+        "OTH": 124
+      },
+      "ge_2024_shares": {
+        "LAB": 37.4,
+        "CON": 31.2,
+        "REF": 17.6,
+        "GRN": 7.6,
+        "LD": 5.9,
+        "OTH": 0.3
+      }
     },
     {
       "borough_code": "E07000070",
@@ -2353,8 +2555,8 @@
       "region": "East of England",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 71903,
-      "population": 147259,
+      "total_voters": 88559,
+      "population": 181525,
       "constituencies": [
         {
           "code": "E14001159",
@@ -2373,19 +2575,19 @@
         }
       ],
       "ge_2024_votes": {
-        "LD": 17948,
-        "CON": 24896,
-        "REF": 12342,
-        "LAB": 13000,
-        "GRN": 2873,
-        "OTH": 839
+        "LD": 24625,
+        "CON": 29985,
+        "REF": 14546,
+        "LAB": 14987,
+        "GRN": 3381,
+        "OTH": 1029
       },
       "ge_2024_shares": {
-        "LD": 25,
-        "CON": 34.6,
-        "REF": 17.2,
-        "LAB": 18.1,
-        "GRN": 4,
+        "LD": 27.8,
+        "CON": 33.9,
+        "REF": 16.4,
+        "LAB": 16.9,
+        "GRN": 3.8,
         "OTH": 1.2
       }
     },
@@ -2393,11 +2595,11 @@
       "borough_code": "E07000078",
       "borough_name": "Cheltenham",
       "borough_slug": "cheltenham",
-      "region": "",
+      "region": "South West",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 32068,
+      "population": 59026,
       "constituencies": [
         {
           "code": "E14001161",
@@ -2410,8 +2612,22 @@
           "slug": "tewkesbury"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LD": 15551,
+        "CON": 11545,
+        "GRN": 1934,
+        "LAB": 1892,
+        "OTH": 425,
+        "REF": 724
+      },
+      "ge_2024_shares": {
+        "LD": 48.5,
+        "CON": 36,
+        "GRN": 6,
+        "LAB": 5.9,
+        "OTH": 1.3,
+        "REF": 2.3
+      }
     },
     {
       "borough_code": "E07000177",
@@ -2571,11 +2787,11 @@
       "borough_code": "E07000034",
       "borough_name": "Chesterfield",
       "borough_slug": "chesterfield",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 16,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 15889,
+      "population": 35947,
       "constituencies": [
         {
           "code": "E14001165",
@@ -2588,8 +2804,22 @@
           "slug": "north-east-derbyshire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 7330,
+        "REF": 3093,
+        "CON": 3236,
+        "GRN": 1038,
+        "LD": 963,
+        "OTH": 228
+      },
+      "ge_2024_shares": {
+        "LAB": 46.1,
+        "REF": 19.5,
+        "CON": 20.4,
+        "GRN": 6.5,
+        "LD": 6.1,
+        "OTH": 1.4
+      }
     },
     {
       "borough_code": "E07000225",
@@ -2929,8 +3159,8 @@
       "region": "South West",
       "ward_count": 32,
       "byelection_count": 0,
-      "total_voters": 44482,
-      "population": 80578,
+      "total_voters": 48930,
+      "population": 88269,
       "constituencies": [
         {
           "code": "E14001386",
@@ -2944,19 +3174,19 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 15547,
-        "LD": 16373,
-        "LAB": 5086,
-        "REF": 5082,
-        "GRN": 1894,
-        "OTH": 503
+        "CON": 17091,
+        "LD": 17670,
+        "LAB": 5840,
+        "REF": 5619,
+        "GRN": 2170,
+        "OTH": 542
       },
       "ge_2024_shares": {
         "CON": 34.9,
-        "LD": 36.8,
-        "LAB": 11.4,
-        "REF": 11.4,
-        "GRN": 4.3,
+        "LD": 36.1,
+        "LAB": 11.9,
+        "REF": 11.5,
+        "GRN": 4.4,
         "OTH": 1.1
       }
     },
@@ -3278,8 +3508,8 @@
       "region": "South East",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 44224,
-      "population": 104961,
+      "total_voters": 48516,
+      "population": 116752,
       "constituencies": [
         {
           "code": "E14001191",
@@ -3293,19 +3523,19 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 14584,
-        "LAB": 14281,
-        "REF": 9452,
-        "GRN": 2935,
-        "LD": 2929,
+        "CON": 15719,
+        "LAB": 15914,
+        "REF": 10358,
+        "GRN": 3338,
+        "LD": 3142,
         "OTH": 38
       },
       "ge_2024_shares": {
-        "CON": 33,
-        "LAB": 32.3,
+        "CON": 32.4,
+        "LAB": 32.8,
         "REF": 21.4,
-        "GRN": 6.6,
-        "LD": 6.6,
+        "GRN": 6.9,
+        "LD": 6.5,
         "OTH": 0.1
       }
     },
@@ -3363,11 +3593,11 @@
       "borough_code": "E06000015",
       "borough_name": "Derby",
       "borough_slug": "derby",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 18,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 39558,
+      "population": 84519,
       "constituencies": [
         {
           "code": "E14001193",
@@ -3385,18 +3615,32 @@
           "slug": "mid-derbyshire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 16255,
+        "CON": 10908,
+        "REF": 6874,
+        "GRN": 2769,
+        "LD": 1876,
+        "OTH": 875
+      },
+      "ge_2024_shares": {
+        "LAB": 41.1,
+        "CON": 27.6,
+        "REF": 17.4,
+        "GRN": 7,
+        "LD": 4.7,
+        "OTH": 2.2
+      }
     },
     {
       "borough_code": "E07000035",
       "borough_name": "Derbyshire Dales",
       "borough_slug": "derbyshire-dales",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 21,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 22188,
+      "population": 38590,
       "constituencies": [
         {
           "code": "E14001195",
@@ -3404,8 +3648,22 @@
           "slug": "derbyshire-dales"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 7568,
+        "CON": 7679,
+        "REF": 3397,
+        "LD": 2053,
+        "GRN": 1187,
+        "OTH": 299
+      },
+      "ge_2024_shares": {
+        "LAB": 34.1,
+        "CON": 34.6,
+        "REF": 15.3,
+        "LD": 9.3,
+        "GRN": 5.4,
+        "OTH": 1.3
+      }
     },
     {
       "borough_code": "N09000005",
@@ -3491,8 +3749,8 @@
       "region": "South West",
       "ward_count": 52,
       "byelection_count": 0,
-      "total_voters": 185904,
-      "population": 351151,
+      "total_voters": 202306,
+      "population": 379579,
       "constituencies": [
         {
           "code": "E14001171",
@@ -3521,18 +3779,18 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 65752,
+        "CON": 71887,
         "REF": 20121,
-        "LD": 60389,
-        "LAB": 28249,
-        "OTH": 3311,
-        "GRN": 8076
+        "LD": 68732,
+        "LAB": 29186,
+        "OTH": 3618,
+        "GRN": 8754
       },
       "ge_2024_shares": {
-        "CON": 35.4,
-        "REF": 10.8,
-        "LD": 32.5,
-        "LAB": 15.2,
+        "CON": 35.5,
+        "REF": 9.9,
+        "LD": 34,
+        "LAB": 14.4,
         "OTH": 1.8,
         "GRN": 4.3
       }
@@ -3579,11 +3837,11 @@
       "borough_code": "E08000027",
       "borough_name": "Dudley",
       "borough_slug": "dudley",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 78921,
+      "population": 185559,
       "constituencies": [
         {
           "code": "E14001204",
@@ -3611,8 +3869,22 @@
           "slug": "tipton-and-wednesbury"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 27371,
+        "REF": 18095,
+        "CON": 24924,
+        "OTH": 1737,
+        "GRN": 3327,
+        "LD": 3466
+      },
+      "ge_2024_shares": {
+        "LAB": 34.7,
+        "REF": 22.9,
+        "CON": 31.6,
+        "OTH": 2.2,
+        "GRN": 4.2,
+        "LD": 4.4
+      }
     },
     {
       "borough_code": "S12000006",
@@ -3782,8 +4054,8 @@
       "region": "East of England",
       "ward_count": 14,
       "byelection_count": 0,
-      "total_voters": 36800,
-      "population": 75285,
+      "total_voters": 43331,
+      "population": 87764,
       "constituencies": [
         {
           "code": "E14001224",
@@ -3792,18 +4064,18 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 11646,
-        "LD": 11959,
-        "LAB": 6432,
-        "REF": 4664,
-        "GRN": 1653,
-        "OTH": 448
+        "CON": 13808,
+        "LD": 14057,
+        "LAB": 7538,
+        "REF": 5465,
+        "GRN": 1936,
+        "OTH": 530
       },
       "ge_2024_shares": {
-        "CON": 31.6,
-        "LD": 32.5,
-        "LAB": 17.5,
-        "REF": 12.7,
+        "CON": 31.9,
+        "LD": 32.4,
+        "LAB": 17.4,
+        "REF": 12.6,
         "GRN": 4.5,
         "OTH": 1.2
       }
@@ -3928,11 +4200,11 @@
       "borough_code": "E07000242",
       "borough_name": "East Hertfordshire",
       "borough_slug": "east-hertfordshire",
-      "region": "",
+      "region": "East of England",
       "ward_count": 26,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 47690,
+      "population": 93812,
       "constituencies": [
         {
           "code": "E14001139",
@@ -3955,8 +4227,22 @@
           "slug": "stevenage"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 17972,
+        "CON": 14372,
+        "REF": 7444,
+        "LD": 3821,
+        "GRN": 3863,
+        "OTH": 215
+      },
+      "ge_2024_shares": {
+        "LAB": 37.7,
+        "CON": 30.1,
+        "REF": 15.6,
+        "LD": 8,
+        "GRN": 8.1,
+        "OTH": 0.5
+      }
     },
     {
       "borough_code": "E07000137",
@@ -4078,8 +4364,8 @@
       "region": "Yorkshire and The Humber",
       "ward_count": 26,
       "byelection_count": 0,
-      "total_voters": 144843,
-      "population": 306398,
+      "total_voters": 162180,
+      "population": 342211,
       "constituencies": [
         {
           "code": "E14001087",
@@ -4108,19 +4394,19 @@
         }
       ],
       "ge_2024_votes": {
-        "LAB": 48223,
-        "CON": 47854,
-        "REF": 29698,
-        "LD": 10514,
-        "GRN": 5932,
-        "OTH": 2625
+        "LAB": 53538,
+        "CON": 54173,
+        "REF": 32992,
+        "LD": 11782,
+        "GRN": 6759,
+        "OTH": 2938
       },
       "ge_2024_shares": {
-        "LAB": 33.3,
-        "CON": 33,
-        "REF": 20.5,
+        "LAB": 33,
+        "CON": 33.4,
+        "REF": 20.3,
         "LD": 7.3,
-        "GRN": 4.1,
+        "GRN": 4.2,
         "OTH": 1.8
       }
     },
@@ -4128,11 +4414,11 @@
       "borough_code": "E07000193",
       "borough_name": "East Staffordshire",
       "borough_slug": "east-staffordshire",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 16,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 17183,
+      "population": 41579,
       "constituencies": [
         {
           "code": "E14001143",
@@ -4145,8 +4431,22 @@
           "slug": "lichfield"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 5327,
+        "LAB": 5986,
+        "REF": 3727,
+        "LD": 619,
+        "GRN": 768,
+        "OTH": 759
+      },
+      "ge_2024_shares": {
+        "CON": 31,
+        "LAB": 34.8,
+        "REF": 21.7,
+        "LD": 3.6,
+        "GRN": 4.5,
+        "OTH": 4.4
+      }
     },
     {
       "borough_code": "E07000244",
@@ -4155,8 +4455,8 @@
       "region": "East of England",
       "ward_count": 29,
       "byelection_count": 0,
-      "total_voters": 97123,
-      "population": 199816,
+      "total_voters": 121952,
+      "population": 246052,
       "constituencies": [
         {
           "code": "E14001156",
@@ -4180,20 +4480,20 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 29636,
-        "LAB": 28109,
-        "REF": 19817,
-        "LD": 7719,
-        "GRN": 11562,
+        "CON": 36960,
+        "LAB": 36012,
+        "REF": 23676,
+        "LD": 11219,
+        "GRN": 13805,
         "OTH": 279
       },
       "ge_2024_shares": {
-        "CON": 30.5,
-        "LAB": 28.9,
-        "REF": 20.4,
-        "LD": 7.9,
-        "GRN": 11.9,
-        "OTH": 0.3
+        "CON": 30.3,
+        "LAB": 29.5,
+        "REF": 19.4,
+        "LD": 9.2,
+        "GRN": 11.3,
+        "OTH": 0.2
       }
     },
     {
@@ -4352,11 +4652,11 @@
       "borough_code": "E07000072",
       "borough_name": "Epping Forest",
       "borough_slug": "epping-forest",
-      "region": "",
+      "region": "East of England",
       "ward_count": 18,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 16244,
+      "population": 37627,
       "constituencies": [
         {
           "code": "E14001125",
@@ -4374,18 +4674,32 @@
           "slug": "harlow"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 6821,
+        "REF": 618,
+        "LAB": 4592,
+        "LD": 2024,
+        "GRN": 900,
+        "OTH": 1288
+      },
+      "ge_2024_shares": {
+        "CON": 42,
+        "REF": 3.8,
+        "LAB": 28.3,
+        "LD": 12.5,
+        "GRN": 5.5,
+        "OTH": 7.9
+      }
     },
     {
       "borough_code": "E07000208",
       "borough_name": "Epsom and Ewell",
       "borough_slug": "epsom-and-ewell",
-      "region": "",
+      "region": "South East",
       "ward_count": 14,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 24257,
+      "population": 46956,
       "constituencies": [
         {
           "code": "E14001227",
@@ -4393,8 +4707,22 @@
           "slug": "epsom-and-ewell"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LD": 9087,
+        "CON": 7811,
+        "LAB": 3594,
+        "REF": 2553,
+        "GRN": 748,
+        "OTH": 463
+      },
+      "ge_2024_shares": {
+        "LD": 37.5,
+        "CON": 32.2,
+        "LAB": 14.8,
+        "REF": 10.5,
+        "GRN": 3.1,
+        "OTH": 1.9
+      }
     },
     {
       "borough_code": "E07000036",
@@ -4521,11 +4849,11 @@
       "borough_code": "E07000087",
       "borough_name": "Fareham",
       "borough_slug": "fareham",
-      "region": "",
+      "region": "South East",
       "ward_count": 16,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 25106,
+      "population": 45768,
       "constituencies": [
         {
           "code": "E14001233",
@@ -4543,18 +4871,32 @@
           "slug": "hamble-valley"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 9880,
+        "LD": 5387,
+        "LAB": 4679,
+        "REF": 3954,
+        "GRN": 1022,
+        "OTH": 186
+      },
+      "ge_2024_shares": {
+        "CON": 39.4,
+        "LD": 21.5,
+        "LAB": 18.6,
+        "REF": 15.7,
+        "GRN": 4.1,
+        "OTH": 0.7
+      }
     },
     {
       "borough_code": "E07000010",
       "borough_name": "Fenland",
       "borough_slug": "fenland",
-      "region": "",
+      "region": "East of England",
       "ward_count": 18,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 12093,
+      "population": 30740,
       "constituencies": [
         {
           "code": "E14001390",
@@ -4562,8 +4904,22 @@
           "slug": "north-east-cambridgeshire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 4988,
+        "REF": 2776,
+        "LAB": 2531,
+        "LD": 841,
+        "GRN": 606,
+        "OTH": 352
+      },
+      "ge_2024_shares": {
+        "CON": 41.2,
+        "REF": 23,
+        "LAB": 20.9,
+        "LD": 7,
+        "GRN": 5,
+        "OTH": 2.9
+      }
     },
     {
       "borough_code": "N09000006",
@@ -4754,11 +5110,11 @@
       "borough_code": "E07000119",
       "borough_name": "Fylde",
       "borough_slug": "fylde",
-      "region": "",
+      "region": "North West",
       "ward_count": 17,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 6398,
+      "population": 13713,
       "constituencies": [
         {
           "code": "E14001242",
@@ -4766,8 +5122,22 @@
           "slug": "fylde"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 2075,
+        "LAB": 2040,
+        "REF": 1150,
+        "OTH": 643,
+        "LD": 281,
+        "GRN": 210
+      },
+      "ge_2024_shares": {
+        "CON": 32.4,
+        "LAB": 31.9,
+        "REF": 18,
+        "OTH": 10,
+        "LD": 4.4,
+        "GRN": 3.3
+      }
     },
     {
       "borough_code": "E08000037",
@@ -5000,11 +5370,11 @@
       "borough_code": "E07000109",
       "borough_name": "Gravesham",
       "borough_slug": "gravesham",
-      "region": "",
+      "region": "South East",
       "ward_count": 17,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 16573,
+      "population": 40068,
       "constituencies": [
         {
           "code": "E14001254",
@@ -5012,8 +5382,20 @@
           "slug": "gravesham"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 5337,
+        "LAB": 6291,
+        "REF": 3505,
+        "GRN": 861,
+        "LD": 581
+      },
+      "ge_2024_shares": {
+        "CON": 32.2,
+        "LAB": 38,
+        "REF": 21.1,
+        "GRN": 5.2,
+        "LD": 3.5
+      }
     },
     {
       "borough_code": "E07000145",
@@ -5095,11 +5477,11 @@
       "borough_code": "E07000209",
       "borough_name": "Guildford",
       "borough_slug": "guildford",
-      "region": "",
+      "region": "South East",
       "ward_count": 21,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 37257,
+      "population": 70544,
       "constituencies": [
         {
           "code": "E14001249",
@@ -5117,8 +5499,22 @@
           "slug": "surrey-heath"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 13421,
+        "LD": 16539,
+        "REF": 3295,
+        "LAB": 2489,
+        "GRN": 1346,
+        "OTH": 170
+      },
+      "ge_2024_shares": {
+        "CON": 36,
+        "LD": 44.4,
+        "REF": 8.8,
+        "LAB": 6.7,
+        "GRN": 3.6,
+        "OTH": 0.5
+      }
     },
     {
       "borough_code": "W06000002",
@@ -5384,11 +5780,11 @@
       "borough_code": "E07000073",
       "borough_name": "Harlow",
       "borough_slug": "harlow",
-      "region": "",
+      "region": "East of England",
       "ward_count": 11,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 18794,
+      "population": 49917,
       "constituencies": [
         {
           "code": "E14001267",
@@ -5396,8 +5792,22 @@
           "slug": "harlow"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 7238,
+        "CON": 5728,
+        "REF": 4179,
+        "GRN": 1000,
+        "LD": 577,
+        "OTH": 69
+      },
+      "ge_2024_shares": {
+        "LAB": 38.5,
+        "CON": 30.5,
+        "REF": 22.2,
+        "GRN": 5.3,
+        "LD": 3.1,
+        "OTH": 0.4
+      }
     },
     {
       "borough_code": "E09000015",
@@ -5550,11 +5960,11 @@
       "borough_code": "E07000090",
       "borough_name": "Havant",
       "borough_slug": "havant",
-      "region": "",
+      "region": "South East",
       "ward_count": 12,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 37338,
+      "population": 75853,
       "constituencies": [
         {
           "code": "E14001233",
@@ -5567,8 +5977,22 @@
           "slug": "havant"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 12507,
+        "LAB": 10359,
+        "REF": 8236,
+        "LD": 3934,
+        "GRN": 2082,
+        "OTH": 220
+      },
+      "ge_2024_shares": {
+        "CON": 33.5,
+        "LAB": 27.7,
+        "REF": 22.1,
+        "LD": 10.5,
+        "GRN": 5.6,
+        "OTH": 0.6
+      }
     },
     {
       "borough_code": "E09000016",
@@ -6524,11 +6948,11 @@
       "borough_code": "E07000121",
       "borough_name": "Lancaster",
       "borough_slug": "lancaster",
-      "region": "",
+      "region": "North West",
       "ward_count": 27,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 43406,
+      "population": 91661,
       "constituencies": [
         {
           "code": "E14001318",
@@ -6541,8 +6965,20 @@
           "slug": "morecambe-and-lunesdale"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 18838,
+        "CON": 11163,
+        "GRN": 3403,
+        "REF": 6743,
+        "LD": 3264
+      },
+      "ge_2024_shares": {
+        "LAB": 43.4,
+        "CON": 25.7,
+        "GRN": 7.8,
+        "REF": 15.5,
+        "LD": 7.5
+      }
     },
     {
       "borough_code": "E08000035",
@@ -6865,11 +7301,11 @@
       "borough_code": "E08000012",
       "borough_name": "Liverpool",
       "borough_slug": "liverpool",
-      "region": "",
+      "region": "North West",
       "ward_count": 64,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 42341,
+      "population": 120836,
       "constituencies": [
         {
           "code": "E14001337",
@@ -6897,18 +7333,32 @@
           "slug": "liverpool-west-derby"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 27038,
+        "GRN": 4300,
+        "REF": 5652,
+        "LD": 1941,
+        "OTH": 1450,
+        "CON": 1960
+      },
+      "ge_2024_shares": {
+        "LAB": 63.9,
+        "GRN": 10.2,
+        "REF": 13.3,
+        "LD": 4.6,
+        "OTH": 3.4,
+        "CON": 4.6
+      }
     },
     {
       "borough_code": "E06000032",
       "borough_name": "Luton",
       "borough_slug": "luton",
-      "region": "",
+      "region": "East of England",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 53824,
+      "population": 174331,
       "constituencies": [
         {
           "code": "E14001345",
@@ -6921,18 +7371,32 @@
           "slug": "luton-south-and-south-bedfordshire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 19738,
+        "CON": 9141,
+        "OTH": 12683,
+        "REF": 6277,
+        "LD": 2884,
+        "GRN": 3105
+      },
+      "ge_2024_shares": {
+        "LAB": 36.7,
+        "CON": 17,
+        "OTH": 23.6,
+        "REF": 11.7,
+        "LD": 5.4,
+        "GRN": 5.8
+      }
     },
     {
       "borough_code": "E07000110",
       "borough_name": "Maidstone",
       "borough_slug": "maidstone",
-      "region": "",
+      "region": "South East",
       "ward_count": 22,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 10154,
+      "population": 19097,
       "constituencies": [
         {
           "code": "E14001235",
@@ -6950,8 +7414,20 @@
           "slug": "weald-of-kent"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 3813,
+        "LAB": 2460,
+        "REF": 2090,
+        "GRN": 978,
+        "LD": 814
+      },
+      "ge_2024_shares": {
+        "CON": 37.5,
+        "LAB": 24.2,
+        "REF": 20.6,
+        "GRN": 9.6,
+        "LD": 8
+      }
     },
     {
       "borough_code": "E07000074",
@@ -6995,11 +7471,11 @@
       "borough_code": "E07000235",
       "borough_name": "Malvern Hills",
       "borough_slug": "malvern-hills",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 18,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 14756,
+      "population": 28215,
       "constituencies": [
         {
           "code": "E14001579",
@@ -7007,8 +7483,22 @@
           "slug": "west-worcestershire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 5222,
+        "LD": 3493,
+        "REF": 2294,
+        "LAB": 2264,
+        "GRN": 1386,
+        "OTH": 98
+      },
+      "ge_2024_shares": {
+        "CON": 35.4,
+        "LD": 23.7,
+        "REF": 15.5,
+        "LAB": 15.3,
+        "GRN": 9.4,
+        "OTH": 0.7
+      }
     },
     {
       "borough_code": "E08000003",
@@ -7072,11 +7562,11 @@
       "borough_code": "E07000174",
       "borough_name": "Mansfield",
       "borough_slug": "mansfield",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 36,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 21699,
+      "population": 54015,
       "constituencies": [
         {
           "code": "E14001109",
@@ -7089,18 +7579,32 @@
           "slug": "mansfield"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 6661,
+        "LAB": 8443,
+        "REF": 4818,
+        "GRN": 709,
+        "OTH": 509,
+        "LD": 556
+      },
+      "ge_2024_shares": {
+        "CON": 30.7,
+        "LAB": 38.9,
+        "REF": 22.2,
+        "GRN": 3.3,
+        "OTH": 2.3,
+        "LD": 2.6
+      }
     },
     {
       "borough_code": "E06000035",
       "borough_name": "Medway",
       "borough_slug": "medway",
-      "region": "",
+      "region": "South East",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 32322,
+      "population": 82833,
       "constituencies": [
         {
           "code": "E14001157",
@@ -7118,8 +7622,22 @@
           "slug": "rochester-and-strood"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 8954,
+        "LAB": 12263,
+        "REF": 7051,
+        "LD": 1686,
+        "GRN": 1886,
+        "OTH": 481
+      },
+      "ge_2024_shares": {
+        "CON": 27.7,
+        "LAB": 37.9,
+        "REF": 21.8,
+        "LD": 5.2,
+        "GRN": 5.8,
+        "OTH": 1.5
+      }
     },
     {
       "borough_code": "E07000133",
@@ -7255,11 +7773,11 @@
       "borough_code": "E07000042",
       "borough_name": "Mid Devon",
       "borough_slug": "mid-devon",
-      "region": "",
+      "region": "South West",
       "ward_count": 22,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 19589,
+      "population": 35671,
       "constituencies": [
         {
           "code": "E14001155",
@@ -7277,8 +7795,22 @@
           "slug": "tiverton-and-minehead"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 3841,
+        "CON": 6147,
+        "LD": 5493,
+        "REF": 2979,
+        "GRN": 1043,
+        "OTH": 85
+      },
+      "ge_2024_shares": {
+        "LAB": 19.6,
+        "CON": 31.4,
+        "LD": 28,
+        "REF": 15.2,
+        "GRN": 5.3,
+        "OTH": 0.4
+      }
     },
     {
       "borough_code": "E07000203",
@@ -7327,11 +7859,11 @@
       "borough_code": "E07000228",
       "borough_name": "Mid Sussex",
       "borough_slug": "mid-sussex",
-      "region": "",
+      "region": "South East",
       "ward_count": 27,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 46904,
+      "population": 87537,
       "constituencies": [
         {
           "code": "E14001212",
@@ -7344,8 +7876,22 @@
           "slug": "mid-sussex"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 14525,
+        "LD": 15570,
+        "LAB": 8744,
+        "GRN": 2952,
+        "OTH": 1677,
+        "REF": 3436
+      },
+      "ge_2024_shares": {
+        "CON": 31,
+        "LD": 33.2,
+        "LAB": 18.6,
+        "GRN": 6.3,
+        "OTH": 3.6,
+        "REF": 7.3
+      }
     },
     {
       "borough_code": "N09000009",
@@ -7383,8 +7929,8 @@
       "region": "North East",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 43650,
-      "population": 132513,
+      "total_voters": 48985,
+      "population": 143919,
       "constituencies": [
         {
           "code": "E14001367",
@@ -7398,20 +7944,20 @@
         }
       ],
       "ge_2024_votes": {
-        "LAB": 20293,
-        "CON": 11129,
-        "REF": 5835,
-        "OTH": 2819,
-        "GRN": 1921,
-        "LD": 1654
+        "LAB": 22608,
+        "CON": 13387,
+        "LD": 1955,
+        "OTH": 3092,
+        "GRN": 2108,
+        "REF": 5835
       },
       "ge_2024_shares": {
-        "LAB": 46.5,
-        "CON": 25.5,
-        "REF": 13.4,
-        "OTH": 6.5,
-        "GRN": 4.4,
-        "LD": 3.8
+        "LAB": 46.2,
+        "CON": 27.3,
+        "LD": 4,
+        "OTH": 6.3,
+        "GRN": 4.3,
+        "REF": 11.9
       }
     },
     {
@@ -7494,11 +8040,11 @@
       "borough_code": "E07000210",
       "borough_name": "Mole Valley",
       "borough_slug": "mole-valley",
-      "region": "",
+      "region": "South East",
       "ward_count": 13,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 14773,
+      "population": 28388,
       "constituencies": [
         {
           "code": "E14001201",
@@ -7511,8 +8057,22 @@
           "slug": "epsom-and-ewell"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LD": 5964,
+        "CON": 4377,
+        "REF": 1805,
+        "LAB": 1856,
+        "GRN": 624,
+        "OTH": 148
+      },
+      "ge_2024_shares": {
+        "LD": 40.4,
+        "CON": 29.6,
+        "REF": 12.2,
+        "LAB": 12.6,
+        "GRN": 4.2,
+        "OTH": 1
+      }
     },
     {
       "borough_code": "W06000021",
@@ -7671,11 +8231,11 @@
       "borough_code": "E07000091",
       "borough_name": "New Forest",
       "borough_slug": "new-forest",
-      "region": "",
+      "region": "South East",
       "ward_count": 26,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 14324,
+      "population": 30095,
       "constituencies": [
         {
           "code": "E14001373",
@@ -7688,8 +8248,22 @@
           "slug": "new-forest-west"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 4968,
+        "LAB": 3223,
+        "REF": 2472,
+        "LD": 2406,
+        "GRN": 1015,
+        "OTH": 240
+      },
+      "ge_2024_shares": {
+        "CON": 34.7,
+        "LAB": 22.5,
+        "REF": 17.3,
+        "LD": 16.8,
+        "GRN": 7.1,
+        "OTH": 1.7
+      }
     },
     {
       "borough_code": "E07000175",
@@ -8095,11 +8669,11 @@
       "borough_code": "E07000099",
       "borough_name": "North Hertfordshire",
       "borough_slug": "north-hertfordshire",
-      "region": "",
+      "region": "East of England",
       "ward_count": 25,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 49625,
+      "population": 95852,
       "constituencies": [
         {
           "code": "E14001289",
@@ -8117,18 +8691,32 @@
           "slug": "stevenage"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 19647,
+        "CON": 14617,
+        "REF": 7104,
+        "LD": 4969,
+        "GRN": 3205,
+        "OTH": 84
+      },
+      "ge_2024_shares": {
+        "LAB": 39.6,
+        "CON": 29.5,
+        "REF": 14.3,
+        "LD": 10,
+        "GRN": 6.5,
+        "OTH": 0.2
+      }
     },
     {
       "borough_code": "E07000139",
       "borough_name": "North Kesteven",
       "borough_slug": "north-kesteven",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 20345,
+      "population": 40697,
       "constituencies": [
         {
           "code": "E14001253",
@@ -8146,8 +8734,22 @@
           "slug": "sleaford-and-north-hykeham"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 7391,
+        "LAB": 5306,
+        "REF": 4454,
+        "OTH": 1297,
+        "GRN": 977,
+        "LD": 921
+      },
+      "ge_2024_shares": {
+        "CON": 36.3,
+        "LAB": 26.1,
+        "REF": 21.9,
+        "OTH": 6.4,
+        "GRN": 4.8,
+        "LD": 4.5
+      }
     },
     {
       "borough_code": "S12000050",
@@ -8203,11 +8805,11 @@
       "borough_code": "E06000013",
       "borough_name": "North Lincolnshire",
       "borough_slug": "north-lincolnshire",
-      "region": "",
+      "region": "Yorkshire and The Humber",
       "ward_count": 19,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 48156,
+      "population": 118368,
       "constituencies": [
         {
           "code": "E14001128",
@@ -8225,8 +8827,22 @@
           "slug": "scunthorpe"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 15866,
+        "LAB": 17768,
+        "REF": 10683,
+        "GRN": 1618,
+        "LD": 1314,
+        "OTH": 909
+      },
+      "ge_2024_shares": {
+        "CON": 32.9,
+        "LAB": 36.9,
+        "REF": 22.2,
+        "GRN": 3.4,
+        "LD": 2.7,
+        "OTH": 1.9
+      }
     },
     {
       "borough_code": "E07000147",
@@ -8364,11 +8980,11 @@
       "borough_code": "E08000022",
       "borough_name": "North Tyneside",
       "borough_slug": "north-tyneside",
-      "region": "",
+      "region": "North East",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 28743,
+      "population": 64560,
       "constituencies": [
         {
           "code": "E14001183",
@@ -8391,8 +9007,22 @@
           "slug": "tynemouth"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 13933,
+        "REF": 5904,
+        "CON": 4816,
+        "GRN": 1925,
+        "LD": 1498,
+        "OTH": 665
+      },
+      "ge_2024_shares": {
+        "LAB": 48.5,
+        "REF": 20.5,
+        "CON": 16.8,
+        "GRN": 6.7,
+        "LD": 5.2,
+        "OTH": 2.3
+      }
     },
     {
       "borough_code": "E07000218",
@@ -8666,11 +9296,11 @@
       "borough_code": "E07000219",
       "borough_name": "Nuneaton and Bedworth",
       "borough_slug": "nuneaton-and-bedworth",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 19,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 28068,
+      "population": 63543,
       "constituencies": [
         {
           "code": "E14001400",
@@ -8688,8 +9318,22 @@
           "slug": "rugby"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 10190,
+        "CON": 8629,
+        "REF": 6245,
+        "GRN": 1586,
+        "LD": 997,
+        "OTH": 421
+      },
+      "ge_2024_shares": {
+        "LAB": 36.3,
+        "CON": 30.7,
+        "REF": 22.2,
+        "GRN": 5.7,
+        "LD": 3.6,
+        "OTH": 1.5
+      }
     },
     {
       "borough_code": "E07000135",
@@ -8728,11 +9372,11 @@
       "borough_code": "E08000004",
       "borough_name": "Oldham",
       "borough_slug": "oldham",
-      "region": "",
+      "region": "North West",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 65723,
+      "population": 178188,
       "constituencies": [
         {
           "code": "E14001352",
@@ -8750,8 +9394,22 @@
           "slug": "oldham-west-chadderton-and-royton"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 23612,
+        "REF": 12188,
+        "CON": 8680,
+        "GRN": 3208,
+        "LD": 3615,
+        "OTH": 14416
+      },
+      "ge_2024_shares": {
+        "LAB": 35.9,
+        "REF": 18.5,
+        "CON": 13.2,
+        "GRN": 4.9,
+        "LD": 5.5,
+        "OTH": 21.9
+      }
     },
     {
       "borough_code": "S12000023",
@@ -8871,8 +9529,8 @@
       "region": "North West",
       "ward_count": 12,
       "byelection_count": 0,
-      "total_voters": 29453,
-      "population": 78396,
+      "total_voters": 37454,
+      "population": 95758,
       "constituencies": [
         {
           "code": "E14001142",
@@ -8886,20 +9544,20 @@
         }
       ],
       "ge_2024_votes": {
-        "LAB": 10096,
-        "LD": 2271,
-        "CON": 8486,
-        "REF": 4864,
-        "GRN": 1125,
-        "OTH": 2611
+        "LAB": 12878,
+        "LD": 2625,
+        "CON": 11164,
+        "REF": 6382,
+        "GRN": 1335,
+        "OTH": 3071
       },
       "ge_2024_shares": {
-        "LAB": 34.3,
-        "LD": 7.7,
-        "CON": 28.8,
-        "REF": 16.5,
-        "GRN": 3.8,
-        "OTH": 8.9
+        "LAB": 34.4,
+        "LD": 7,
+        "CON": 29.8,
+        "REF": 17,
+        "GRN": 3.6,
+        "OTH": 8.2
       }
     },
     {
@@ -9277,11 +9935,11 @@
       "borough_code": "E07000236",
       "borough_name": "Redditch",
       "borough_slug": "redditch",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 9,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 13893,
+      "population": 31995,
       "constituencies": [
         {
           "code": "E14001441",
@@ -9289,8 +9947,22 @@
           "slug": "redditch"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 4570,
+        "LAB": 4858,
+        "REF": 2850,
+        "LD": 708,
+        "GRN": 661,
+        "OTH": 245
+      },
+      "ge_2024_shares": {
+        "CON": 32.9,
+        "LAB": 35,
+        "REF": 20.5,
+        "LD": 5.1,
+        "GRN": 4.8,
+        "OTH": 1.8
+      }
     },
     {
       "borough_code": "E07000211",
@@ -9601,11 +10273,11 @@
       "borough_code": "E07000125",
       "borough_name": "Rossendale",
       "borough_slug": "rossendale",
-      "region": "",
+      "region": "North West",
       "ward_count": 10,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 5548,
+      "population": 12109,
       "constituencies": [
         {
           "code": "E14001299",
@@ -9618,8 +10290,22 @@
           "slug": "rossendale-and-darwen"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 2267,
+        "CON": 1594,
+        "REF": 1169,
+        "GRN": 299,
+        "LD": 157,
+        "OTH": 63
+      },
+      "ge_2024_shares": {
+        "LAB": 40.9,
+        "CON": 28.7,
+        "REF": 21.1,
+        "GRN": 5.4,
+        "LD": 2.8,
+        "OTH": 1.1
+      }
     },
     {
       "borough_code": "E07000064",
@@ -9782,11 +10468,11 @@
       "borough_code": "E07000176",
       "borough_name": "Rushcliffe",
       "borough_slug": "rushcliffe",
-      "region": "",
+      "region": "East Midlands",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 53694,
+      "population": 93547,
       "constituencies": [
         {
           "code": "E14001375",
@@ -9799,8 +10485,22 @@
           "slug": "rushcliffe"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 17029,
+        "LAB": 23010,
+        "REF": 6136,
+        "LD": 2900,
+        "GRN": 3885,
+        "OTH": 731
+      },
+      "ge_2024_shares": {
+        "CON": 31.7,
+        "LAB": 42.9,
+        "REF": 11.4,
+        "LD": 5.4,
+        "GRN": 7.2,
+        "OTH": 1.4
+      }
     },
     {
       "borough_code": "E07000092",
@@ -10233,11 +10933,11 @@
       "borough_code": "E06000039",
       "borough_name": "Slough",
       "borough_slug": "slough",
-      "region": "",
+      "region": "South East",
       "ward_count": 21,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 18204,
+      "population": 57461,
       "constituencies": [
         {
           "code": "E14001477",
@@ -10250,8 +10950,22 @@
           "slug": "windsor"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "OTH": 5865,
+        "LAB": 6079,
+        "CON": 3174,
+        "REF": 1428,
+        "GRN": 799,
+        "LD": 861
+      },
+      "ge_2024_shares": {
+        "OTH": 32.2,
+        "LAB": 33.4,
+        "CON": 17.4,
+        "REF": 7.8,
+        "GRN": 4.4,
+        "LD": 4.7
+      }
     },
     {
       "borough_code": "E08000029",
@@ -10752,8 +11466,8 @@
       "region": "South East",
       "ward_count": 21,
       "byelection_count": 0,
-      "total_voters": 68493,
-      "population": 127895,
+      "total_voters": 80488,
+      "population": 149084,
       "constituencies": [
         {
           "code": "E14001197",
@@ -10767,20 +11481,20 @@
         }
       ],
       "ge_2024_votes": {
-        "LD": 29443,
-        "CON": 21260,
-        "LAB": 6849,
-        "REF": 7270,
-        "GRN": 2920,
-        "OTH": 751
+        "LD": 34868,
+        "CON": 25217,
+        "LAB": 7668,
+        "REF": 8407,
+        "GRN": 3385,
+        "OTH": 944
       },
       "ge_2024_shares": {
-        "LD": 43,
-        "CON": 31,
-        "LAB": 10,
-        "REF": 10.6,
-        "GRN": 4.3,
-        "OTH": 1.1
+        "LD": 43.3,
+        "CON": 31.3,
+        "LAB": 9.5,
+        "REF": 10.4,
+        "GRN": 4.2,
+        "OTH": 1.2
       }
     },
     {
@@ -10825,11 +11539,11 @@
       "borough_code": "E07000196",
       "borough_name": "South Staffordshire",
       "borough_slug": "south-staffordshire",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 16424,
+      "population": 36218,
       "constituencies": [
         {
           "code": "E14001316",
@@ -10842,8 +11556,22 @@
           "slug": "stone-great-wyrley-and-penkridge"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 7078,
+        "LAB": 5111,
+        "REF": 1549,
+        "GRN": 891,
+        "LD": 942,
+        "OTH": 850
+      },
+      "ge_2024_shares": {
+        "CON": 43.1,
+        "LAB": 31.1,
+        "REF": 9.4,
+        "GRN": 5.4,
+        "LD": 5.7,
+        "OTH": 5.2
+      }
     },
     {
       "borough_code": "E08000023",
@@ -10887,11 +11615,11 @@
       "borough_code": "E06000045",
       "borough_name": "Southampton",
       "borough_slug": "southampton",
-      "region": "",
+      "region": "South East",
       "ward_count": 17,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 76979,
+      "population": 220208,
       "constituencies": [
         {
           "code": "E14001449",
@@ -10909,8 +11637,22 @@
           "slug": "southampton-test"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LD": 10307,
+        "CON": 17811,
+        "LAB": 29372,
+        "REF": 11485,
+        "GRN": 6603,
+        "OTH": 1402
+      },
+      "ge_2024_shares": {
+        "LD": 13.4,
+        "CON": 23.1,
+        "LAB": 38.2,
+        "REF": 14.9,
+        "GRN": 8.6,
+        "OTH": 1.8
+      }
     },
     {
       "borough_code": "E06000033",
@@ -11043,8 +11785,8 @@
       "region": "East of England",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 72288,
-      "population": 135692,
+      "total_voters": 79191,
+      "population": 148165,
       "constituencies": [
         {
           "code": "E14001268",
@@ -11058,18 +11800,18 @@
         }
       ],
       "ge_2024_votes": {
-        "LD": 39387,
-        "CON": 16256,
-        "LAB": 6638,
-        "REF": 5828,
-        "GRN": 3879,
-        "OTH": 296
+        "LD": 43188,
+        "CON": 17798,
+        "LAB": 7253,
+        "REF": 6373,
+        "GRN": 4253,
+        "OTH": 323
       },
       "ge_2024_shares": {
         "LD": 54.5,
         "CON": 22.5,
         "LAB": 9.2,
-        "REF": 8.1,
+        "REF": 8,
         "GRN": 5.4,
         "OTH": 0.4
       }
@@ -11197,11 +11939,11 @@
       "borough_code": "E07000243",
       "borough_name": "Stevenage",
       "borough_slug": "stevenage",
-      "region": "",
+      "region": "East of England",
       "ward_count": 13,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 24926,
+      "population": 52963,
       "constituencies": [
         {
           "code": "E14001516",
@@ -11209,8 +11951,22 @@
           "slug": "stevenage"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 10491,
+        "CON": 6230,
+        "REF": 4542,
+        "LD": 1982,
+        "GRN": 1591,
+        "OTH": 87
+      },
+      "ge_2024_shares": {
+        "LAB": 42.1,
+        "CON": 25,
+        "REF": 18.2,
+        "LD": 8,
+        "GRN": 6.4,
+        "OTH": 0.3
+      }
     },
     {
       "borough_code": "S12000030",
@@ -11249,11 +12005,11 @@
       "borough_code": "E08000007",
       "borough_name": "Stockport",
       "borough_slug": "stockport",
-      "region": "",
+      "region": "North West",
       "ward_count": 21,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 100189,
+      "population": 206195,
       "constituencies": [
         {
           "code": "E14001158",
@@ -11271,18 +12027,32 @@
           "slug": "stockport"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LD": 31318,
+        "CON": 18339,
+        "LAB": 29124,
+        "REF": 13476,
+        "GRN": 5968,
+        "OTH": 1968
+      },
+      "ge_2024_shares": {
+        "LD": 31.3,
+        "CON": 18.3,
+        "LAB": 29.1,
+        "REF": 13.5,
+        "GRN": 6,
+        "OTH": 2
+      }
     },
     {
       "borough_code": "E06000004",
       "borough_name": "Stockton-on-Tees",
       "borough_slug": "stockton-on-tees",
-      "region": "",
+      "region": "North East",
       "ward_count": 27,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 45915,
+      "population": 111348,
       "constituencies": [
         {
           "code": "E14001367",
@@ -11300,18 +12070,32 @@
           "slug": "stockton-west"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 19660,
+        "REF": 9569,
+        "CON": 13096,
+        "OTH": 459,
+        "GRN": 1865,
+        "LD": 1266
+      },
+      "ge_2024_shares": {
+        "LAB": 42.8,
+        "REF": 20.8,
+        "CON": 28.5,
+        "OTH": 1,
+        "GRN": 4.1,
+        "LD": 2.8
+      }
     },
     {
       "borough_code": "E06000021",
       "borough_name": "Stoke-on-Trent",
       "borough_slug": "stoke-on-trent",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 34,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 40244,
+      "population": 117009,
       "constituencies": [
         {
           "code": "E14001520",
@@ -11329,18 +12113,32 @@
           "slug": "stoke-on-trent-south"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 16102,
+        "REF": 9526,
+        "OTH": 1815,
+        "CON": 10146,
+        "GRN": 1495,
+        "LD": 1161
+      },
+      "ge_2024_shares": {
+        "LAB": 40,
+        "REF": 23.7,
+        "OTH": 4.5,
+        "CON": 25.2,
+        "GRN": 3.7,
+        "LD": 2.9
+      }
     },
     {
       "borough_code": "E07000221",
       "borough_name": "Stratford-on-Avon",
       "borough_slug": "stratford-on-avon",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 39,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 21739,
+      "population": 38729,
       "constituencies": [
         {
           "code": "E14001309",
@@ -11353,8 +12151,22 @@
           "slug": "stratford-on-avon"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 6953,
+        "LAB": 2339,
+        "LD": 8441,
+        "REF": 3134,
+        "GRN": 659,
+        "OTH": 213
+      },
+      "ge_2024_shares": {
+        "CON": 32,
+        "LAB": 10.8,
+        "LD": 38.8,
+        "REF": 14.4,
+        "GRN": 3,
+        "OTH": 1
+      }
     },
     {
       "borough_code": "E07000082",
@@ -11363,8 +12175,8 @@
       "region": "South West",
       "ward_count": 27,
       "byelection_count": 0,
-      "total_voters": 57127,
-      "population": 98908,
+      "total_voters": 65467,
+      "population": 114994,
       "constituencies": [
         {
           "code": "E14001386",
@@ -11383,19 +12195,19 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 15651,
-        "LD": 5479,
-        "LAB": 23496,
-        "REF": 6548,
-        "GRN": 5501,
-        "OTH": 458
+        "CON": 17982,
+        "LD": 6913,
+        "LAB": 26223,
+        "REF": 7601,
+        "GRN": 6228,
+        "OTH": 527
       },
       "ge_2024_shares": {
-        "CON": 27.4,
-        "LD": 9.6,
-        "LAB": 41.1,
-        "REF": 11.5,
-        "GRN": 9.6,
+        "CON": 27.5,
+        "LD": 10.6,
+        "LAB": 40.1,
+        "REF": 11.6,
+        "GRN": 9.5,
         "OTH": 0.8
       }
     },
@@ -11643,11 +12455,11 @@
       "borough_code": "E08000008",
       "borough_name": "Tameside",
       "borough_slug": "tameside",
-      "region": "",
+      "region": "North West",
       "ward_count": 19,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 82076,
+      "population": 204974,
       "constituencies": [
         {
           "code": "E14001070",
@@ -11665,8 +12477,22 @@
           "slug": "stalybridge-and-hyde"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 36677,
+        "REF": 18378,
+        "CON": 12320,
+        "OTH": 5633,
+        "GRN": 6159,
+        "LD": 2911
+      },
+      "ge_2024_shares": {
+        "LAB": 44.7,
+        "REF": 22.4,
+        "CON": 15,
+        "OTH": 6.9,
+        "GRN": 7.5,
+        "LD": 3.5
+      }
     },
     {
       "borough_code": "E07000199",
@@ -11705,11 +12531,11 @@
       "borough_code": "E07000215",
       "borough_name": "Tandridge",
       "borough_slug": "tandridge",
-      "region": "",
+      "region": "South East",
       "ward_count": 18,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 31311,
+      "population": 62630,
       "constituencies": [
         {
           "code": "E14001215",
@@ -11717,8 +12543,22 @@
           "slug": "east-surrey"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 11185,
+        "LAB": 6334,
+        "LD": 5644,
+        "REF": 5353,
+        "GRN": 1869,
+        "OTH": 927
+      },
+      "ge_2024_shares": {
+        "CON": 35.7,
+        "LAB": 20.2,
+        "LD": 18,
+        "REF": 17.1,
+        "GRN": 6,
+        "OTH": 3
+      }
     },
     {
       "borough_code": "E07000045",
@@ -11762,11 +12602,11 @@
       "borough_code": "E06000020",
       "borough_name": "Telford and Wrekin",
       "borough_slug": "telford-and-wrekin",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 32,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 46854,
+      "population": 113261,
       "constituencies": [
         {
           "code": "E14001541",
@@ -11779,8 +12619,22 @@
           "slug": "the-wrekin"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 18658,
+        "REF": 10804,
+        "CON": 11984,
+        "GRN": 2553,
+        "LD": 2677,
+        "OTH": 182
+      },
+      "ge_2024_shares": {
+        "LAB": 39.8,
+        "REF": 23.1,
+        "CON": 25.6,
+        "GRN": 5.4,
+        "LD": 5.7,
+        "OTH": 0.4
+      }
     },
     {
       "borough_code": "E07000076",
@@ -11870,8 +12724,8 @@
       "region": "South West",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 27539,
-      "population": 54776,
+      "total_voters": 48249,
+      "population": 94879,
       "constituencies": [
         {
           "code": "E14001240",
@@ -11890,19 +12744,19 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 8433,
-        "LAB": 3624,
-        "REF": 3651,
-        "GRN": 1796,
-        "LD": 9911,
-        "OTH": 125
+        "CON": 15000,
+        "LAB": 6181,
+        "REF": 6234,
+        "GRN": 3071,
+        "LD": 17520,
+        "OTH": 242
       },
       "ge_2024_shares": {
-        "CON": 30.6,
-        "LAB": 13.2,
-        "REF": 13.3,
-        "GRN": 6.5,
-        "LD": 36,
+        "CON": 31.1,
+        "LAB": 12.8,
+        "REF": 12.9,
+        "GRN": 6.4,
+        "LD": 36.3,
         "OTH": 0.5
       }
     },
@@ -12019,11 +12873,11 @@
       "borough_code": "E07000115",
       "borough_name": "Tonbridge and Malling",
       "borough_slug": "tonbridge-and-malling",
-      "region": "",
+      "region": "South East",
       "ward_count": 19,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 20015,
+      "population": 46373,
       "constituencies": [
         {
           "code": "E14001157",
@@ -12041,8 +12895,22 @@
           "slug": "tonbridge"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 5274,
+        "REF": 4081,
+        "CON": 6555,
+        "GRN": 2085,
+        "LD": 1670,
+        "OTH": 352
+      },
+      "ge_2024_shares": {
+        "LAB": 26.3,
+        "REF": 20.4,
+        "CON": 32.7,
+        "GRN": 10.4,
+        "LD": 8.3,
+        "OTH": 1.8
+      }
     },
     {
       "borough_code": "E06000027",
@@ -12197,11 +13065,11 @@
       "borough_code": "E08000009",
       "borough_name": "Trafford",
       "borough_slug": "trafford",
-      "region": "",
+      "region": "North West",
       "ward_count": 21,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 36368,
+      "population": 75179,
       "constituencies": [
         {
           "code": "E14001065",
@@ -12219,18 +13087,32 @@
           "slug": "wythenshawe-and-sale-east"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 16477,
+        "CON": 8421,
+        "LD": 2556,
+        "REF": 4353,
+        "GRN": 2973,
+        "OTH": 1587
+      },
+      "ge_2024_shares": {
+        "LAB": 45.3,
+        "CON": 23.2,
+        "LD": 7,
+        "REF": 12,
+        "GRN": 8.2,
+        "OTH": 4.4
+      }
     },
     {
       "borough_code": "E07000116",
       "borough_name": "Tunbridge Wells",
       "borough_slug": "tunbridge-wells",
-      "region": "",
+      "region": "South East",
       "ward_count": 14,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 4517,
+      "population": 8424,
       "constituencies": [
         {
           "code": "E14001555",
@@ -12243,8 +13125,22 @@
           "slug": "weald-of-kent"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LD": 2069,
+        "CON": 1132,
+        "LAB": 550,
+        "REF": 488,
+        "GRN": 224,
+        "OTH": 54
+      },
+      "ge_2024_shares": {
+        "LD": 45.8,
+        "CON": 25.1,
+        "LAB": 12.2,
+        "REF": 10.8,
+        "GRN": 5,
+        "OTH": 1.2
+      }
     },
     {
       "borough_code": "E07000077",
@@ -12253,8 +13149,8 @@
       "region": "East of England",
       "ward_count": 22,
       "byelection_count": 0,
-      "total_voters": 41965,
-      "population": 80949,
+      "total_voters": 47402,
+      "population": 91343,
       "constituencies": [
         {
           "code": "E14001121",
@@ -12273,19 +13169,19 @@
         }
       ],
       "ge_2024_votes": {
-        "CON": 14924,
-        "LAB": 13035,
-        "REF": 6355,
-        "LD": 4266,
-        "GRN": 2208,
-        "OTH": 1174
+        "CON": 16939,
+        "LAB": 14644,
+        "REF": 7159,
+        "LD": 4855,
+        "GRN": 2468,
+        "OTH": 1334
       },
       "ge_2024_shares": {
-        "CON": 35.6,
-        "LAB": 31.1,
+        "CON": 35.7,
+        "LAB": 30.9,
         "REF": 15.1,
         "LD": 10.2,
-        "GRN": 5.3,
+        "GRN": 5.2,
         "OTH": 2.8
       }
     },
@@ -12336,8 +13232,8 @@
       "region": "South East",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 60512,
-      "population": 124796,
+      "total_voters": 66738,
+      "population": 138916,
       "constituencies": [
         {
           "code": "E14001197",
@@ -12356,19 +13252,19 @@
         }
       ],
       "ge_2024_votes": {
-        "LD": 25819,
-        "CON": 16613,
-        "LAB": 7747,
-        "REF": 6958,
-        "GRN": 2834,
-        "OTH": 539
+        "LD": 28861,
+        "CON": 17986,
+        "LAB": 8496,
+        "REF": 7581,
+        "GRN": 3184,
+        "OTH": 629
       },
       "ge_2024_shares": {
-        "LD": 42.7,
-        "CON": 27.5,
-        "LAB": 12.8,
-        "REF": 11.5,
-        "GRN": 4.7,
+        "LD": 43.2,
+        "CON": 27,
+        "LAB": 12.7,
+        "REF": 11.4,
+        "GRN": 4.8,
         "OTH": 0.9
       }
     },
@@ -12672,11 +13568,11 @@
       "borough_code": "E07000216",
       "borough_name": "Waverley",
       "borough_slug": "waverley",
-      "region": "",
+      "region": "South East",
       "ward_count": 24,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 25173,
+      "population": 45905,
       "constituencies": [
         {
           "code": "E14001201",
@@ -12694,8 +13590,22 @@
           "slug": "godalming-and-ash"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 9735,
+        "LD": 9799,
+        "LAB": 2230,
+        "REF": 2393,
+        "GRN": 882,
+        "OTH": 139
+      },
+      "ge_2024_shares": {
+        "CON": 38.7,
+        "LD": 38.9,
+        "LAB": 8.9,
+        "REF": 9.5,
+        "GRN": 3.5,
+        "OTH": 0.6
+      }
     },
     {
       "borough_code": "E07000065",
@@ -12903,11 +13813,11 @@
       "borough_code": "E07000127",
       "borough_name": "West Lancashire",
       "borough_slug": "west-lancashire",
-      "region": "",
+      "region": "North West",
       "ward_count": 15,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 6870,
+      "population": 16674,
       "constituencies": [
         {
           "code": "E14001504",
@@ -12920,8 +13830,20 @@
           "slug": "west-lancashire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 3419,
+        "REF": 1366,
+        "CON": 1344,
+        "GRN": 446,
+        "LD": 294
+      },
+      "ge_2024_shares": {
+        "LAB": 49.8,
+        "REF": 19.9,
+        "CON": 19.6,
+        "GRN": 6.5,
+        "LD": 4.3
+      }
     },
     {
       "borough_code": "E07000142",
@@ -13094,8 +14016,8 @@
       "region": "East of England",
       "ward_count": 43,
       "byelection_count": 0,
-      "total_voters": 68566,
-      "population": 159887,
+      "total_voters": 75794,
+      "population": 177053,
       "constituencies": [
         {
           "code": "E14001146",
@@ -13109,19 +14031,19 @@
         }
       ],
       "ge_2024_votes": {
-        "LAB": 20035,
-        "CON": 22601,
-        "REF": 13326,
-        "GRN": 5500,
-        "LD": 5522,
-        "OTH": 1584
+        "LAB": 22498,
+        "CON": 24633,
+        "REF": 14560,
+        "GRN": 6259,
+        "LD": 6080,
+        "OTH": 1765
       },
       "ge_2024_shares": {
-        "LAB": 29.2,
-        "CON": 33,
-        "REF": 19.4,
-        "GRN": 8,
-        "LD": 8.1,
+        "LAB": 29.7,
+        "CON": 32.5,
+        "REF": 19.2,
+        "GRN": 8.3,
+        "LD": 8,
         "OTH": 2.3
       }
     },
@@ -13220,11 +14142,11 @@
       "borough_code": "E08000010",
       "borough_name": "Wigan",
       "borough_slug": "wigan",
-      "region": "",
+      "region": "North West",
       "ward_count": 25,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 76663,
+      "population": 202004,
       "constituencies": [
         {
           "code": "E14001329",
@@ -13247,8 +14169,22 @@
           "slug": "worsley-and-eccles"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 36463,
+        "REF": 20798,
+        "CON": 9117,
+        "GRN": 3152,
+        "LD": 3728,
+        "OTH": 3402
+      },
+      "ge_2024_shares": {
+        "LAB": 47.6,
+        "REF": 27.1,
+        "CON": 11.9,
+        "GRN": 4.1,
+        "LD": 4.9,
+        "OTH": 4.4
+      }
     },
     {
       "borough_code": "E06000054",
@@ -13474,11 +14410,11 @@
       "borough_code": "E06000041",
       "borough_name": "Wokingham",
       "borough_slug": "wokingham",
-      "region": "",
+      "region": "South East",
       "ward_count": 18,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 42925,
+      "population": 83299,
       "constituencies": [
         {
           "code": "E14001210",
@@ -13491,18 +14427,32 @@
           "slug": "wokingham"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 6661,
+        "CON": 14624,
+        "LD": 16496,
+        "GRN": 1976,
+        "OTH": 179,
+        "REF": 2986
+      },
+      "ge_2024_shares": {
+        "LAB": 15.5,
+        "CON": 34.1,
+        "LD": 38.4,
+        "GRN": 4.6,
+        "OTH": 0.4,
+        "REF": 7
+      }
     },
     {
       "borough_code": "E08000031",
       "borough_name": "Wolverhampton",
       "borough_slug": "wolverhampton",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 20,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 66945,
+      "population": 192228,
       "constituencies": [
         {
           "code": "E14001594",
@@ -13520,18 +14470,32 @@
           "slug": "wolverhampton-west"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 29702,
+        "CON": 17224,
+        "REF": 12401,
+        "GRN": 3238,
+        "LD": 2003,
+        "OTH": 2375
+      },
+      "ge_2024_shares": {
+        "LAB": 44.4,
+        "CON": 25.7,
+        "REF": 18.5,
+        "GRN": 4.8,
+        "LD": 3,
+        "OTH": 3.5
+      }
     },
     {
       "borough_code": "E07000237",
       "borough_name": "Worcester",
       "borough_slug": "worcester",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 16,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 20390,
+      "population": 34100,
       "constituencies": [
         {
           "code": "E14001597",
@@ -13539,8 +14503,22 @@
           "slug": "worcester"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "LAB": 8337,
+        "CON": 5116,
+        "REF": 2879,
+        "GRN": 2093,
+        "LD": 1775,
+        "OTH": 190
+      },
+      "ge_2024_shares": {
+        "LAB": 40.9,
+        "CON": 25.1,
+        "REF": 14.1,
+        "GRN": 10.3,
+        "LD": 8.7,
+        "OTH": 0.9
+      }
     },
     {
       "borough_code": "E07000229",
@@ -13629,11 +14607,11 @@
       "borough_code": "E07000238",
       "borough_name": "Wychavon",
       "borough_slug": "wychavon",
-      "region": "",
+      "region": "West Midlands",
       "ward_count": 27,
       "byelection_count": 0,
-      "total_voters": 0,
-      "population": 0,
+      "total_voters": 41725,
+      "population": 83507,
       "constituencies": [
         {
           "code": "E14001203",
@@ -13651,8 +14629,22 @@
           "slug": "west-worcestershire"
         }
       ],
-      "ge_2024_votes": {},
-      "ge_2024_shares": {}
+      "ge_2024_votes": {
+        "CON": 16454,
+        "LAB": 9290,
+        "REF": 7649,
+        "LD": 4995,
+        "GRN": 3056,
+        "OTH": 281
+      },
+      "ge_2024_shares": {
+        "CON": 39.4,
+        "LAB": 22.3,
+        "REF": 18.3,
+        "LD": 12,
+        "GRN": 7.3,
+        "OTH": 0.7
+      }
     },
     {
       "borough_code": "E07000128",
