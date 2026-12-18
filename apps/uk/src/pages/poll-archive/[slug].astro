@@ -62,7 +62,7 @@ const pageDesc = `Track all ${pollster.polls.length} recorded UK Westminster pol
     <article>
       <h2 style="font-size:1.25rem; margin-top:0;">All Recorded Readings ({pollster.polls.length})</h2>
       {recent.length === 0 ? (
-        <p class="muted" style="margin:0;">No recorded Westminster polls from {pollster.name} are currently in the active archive.</p>
+        <p class="muted" style="margin:0;">Not in current dataset — no recorded Westminster polls from {pollster.name} are included in the active archive window.</p>
       ) : (
       <div style="overflow-x:auto;">
         <table>
@@ -73,6 +73,8 @@ const pageDesc = `Track all ${pollster.polls.length} recorded UK Westminster pol
               {site.parties.filter((p) => p.code !== "OTH").map((p) => (
                 <th>{p.code}</th>
               ))}
+              <th>Model</th>
+              <th>Source</th>
             </tr>
           </thead>
           <tbody>
@@ -84,6 +86,8 @@ const pageDesc = `Track all ${pollster.polls.length} recorded UK Westminster pol
                   const val = p?.shares?.[party.code] ?? p?.[party.code] ?? "—";
                   return <td class="mono">{typeof val === "number" ? `${val.toFixed(1)}%` : val}</td>;
                 })}
+                <td>{p?.in_active_window === false ? <span class="muted">Not used in model</span> : <span>In model</span>}</td>
+                <td>{p?.source_url ? <a href={p.source_url} target="_blank" rel="noopener noreferrer">Source</a> : "—"}</td>
               </tr>
             ))}
           </tbody>
