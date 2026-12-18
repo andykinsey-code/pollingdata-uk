@@ -3,37 +3,35 @@ import Layout from "@pollingdata/ui/Layout.astro";
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import { ukSiteConfig as site } from "../../site.config";
-import fs from "node:fs";
-import path from "node:path";
+import { loadArchive, loadNational } from "../../lib/data";
 
 export function getStaticPaths() {
   const parties = [
-    { slug: "labour", code: "LAB", name: "Labour", color: "#DC241F" },
-    { slug: "conservative", code: "CON", name: "Conservative", color: "#0087DC" },
-    { slug: "reform-uk", code: "REF", name: "Reform UK", color: "#12B6CF" },
-    { slug: "liberal-democrats", code: "LD", name: "Liberal Democrats", color: "#FAA61A" },
-    { slug: "green", code: "GRN", name: "Green", color: "#02A95B" },
-    { slug: "snp", code: "SNP", name: "SNP", color: "#FDF38E" },
+    { slug: "labour", code: "LAB", name: "Labour", color: "#dc2626" },
+    { slug: "conservative", code: "CON", name: "Conservative", color: "#1d4ed8" },
+    { slug: "reform-uk", code: "REF", name: "Reform UK", color: "#06b6d4" },
+    { slug: "liberal-democrats", code: "LD", name: "Liberal Democrats", color: "#f59e0b" },
+    { slug: "green", code: "GRN", name: "Green", color: "#059669" },
+    { slug: "snp", code: "SNP", name: "SNP", color: "#eab308" },
+    { slug: "plaid-cymru", code: "PC", name: "Plaid Cymru", color: "#15803d" },
   ];
   return parties.map((p) => ({ params: { party: p.slug }, props: { party: p } }));
 }
 
 const { party } = Astro.props;
-const outDir = path.resolve("apps/uk/public/data/output");
-const natPath = path.join(outDir, "national.json");
-const archPath = path.join(outDir, "archive.json");
-const nat = fs.existsSync(natPath) ? JSON.parse(fs.readFileSync(natPath, "utf8")) : {};
-const archive = fs.existsSync(archPath) ? JSON.parse(fs.readFileSync(archPath, "utf8")) : [];
+const nat = loadNational();
+const archive = loadArchive();
 const polls = Array.isArray(archive) ? archive : (archive.polls || []);
 
 const avg = nat?.polling_average?.[party.code] ?? null;
 const recentPolls = polls.slice(0, 20);
-const pageTitle = `${party.name} Polling Average & Trends | ${site.siteName}`;
+const brand = `${site.brandPrefix}${site.brandTld}`;
+const pageTitle = `${party.name} Polling Average & Trends | ${brand}`;
 const pageDesc = `Latest UK Westminster voting intention polling average, recent pollster readings, and projected seat share for ${party.name}.`;
 ---
-<Layout site={site} title={pageTitle} description={pageDesc} canonical={`${site.siteUrl}/polls/${party.slug}/`}>
+<Layout site={site} title={pageTitle} description={pageDesc} canonicalPath={`/polls/${party.slug}`} activeNav="party">
   <main class="container" style="padding-top:1.5rem; padding-bottom:2.5rem;">
-    <nav class="pd-breadcrumbs" aria-label="Breadcrumb">
+    <nav class="pd-breadcrumbs" aria-label="Breadcrumb" style="display:flex; justify-content:flex-start; align-items:center; gap:0.45rem; margin-bottom:0.75rem; font-size:0.88rem;">
       <a href="/">Home</a> <span>/</span> <a href="/poll-archive">Polls</a> <span>/</span> <span>{party.name}</span>
     </nav>
 
@@ -41,7 +39,10 @@ const pageDesc = `Latest UK Westminster voting intention polling average, recent
       <span style={`display:inline-block; width:14px; height:14px; border-radius:3px; background:${party.color}; margin-right:0.5rem;`}></span>
       <h1 style="display:inline; vertical-align:middle;">{party.name} Polling</h1>
       <p class="muted" style="margin-top:0.5rem;">{pageDesc}</p>
-      <ProvenanceBadge status="Live" updatedAt={nat?.updated_at?.slice?.(0, 10) || "2026-12-17"} modelVersion="v1.3" />
+      <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:0.5rem;">
+        <ProvenanceBadge status="Live" updatedAt={nat?.updated_at?.slice?.(0, 10) || ""} modelVersion="COMBO" />
+        <a href={`/party/${party.slug}`} style="font-size:0.9rem;">View {party.name} seat breakdown &rarr;</a>
+      </div>
     </header>
 
     <article style="margin-bottom:1.5rem;">
@@ -71,7 +72,7 @@ const pageDesc = `Latest UK Westminster voting intention polling average, recent
               const pSlug = String(pName).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
               return (
                 <tr>
-                  <td><a href={`/pollsters/${pSlug}/`}>{pName}</a></td>
+                  <td><a href={`/pollsters/${pSlug}`}>{pName}</a></td>
                   <td class="mono">{p?.date || p?.end_date || p?.fieldwork || "—"}</td>
                   <td class="mono">{p?.sample_size || p?.sample || "—"}</td>
                   <td class="mono" style="font-weight:700;">{typeof val === "number" ? `${val.toFixed(1)}%` : val}</td>
@@ -83,6 +84,6 @@ const pageDesc = `Latest UK Westminster voting intention polling average, recent
       </div>
     </article>
 
-    <CiteBox site={site} title={`${party.name} Polling — ${site.siteName}`} url={`${site.siteUrl}/polls/${party.slug}/`} />
+    <CiteBox site={site} title={`${party.name} Polling — ${brand}`} url={`${site.siteUrl}/polls/${party.slug}`} />
   </main>
 </Layout>
