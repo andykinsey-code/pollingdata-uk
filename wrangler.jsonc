@@ -29,7 +29,7 @@
   "r2_buckets": [
     {
       "binding": "EMBEDS_BUCKET",
-      "bucket_name": "pollingdata-embeds"
+      "bucket_name": "r2pduk"
     }
   ]
 }
