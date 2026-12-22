@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/brentwood</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Brentwood (13 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/brentwood.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Brentwood Council: LD/LAB (39 Seats)</title>
       <link>https://pollingdata.uk/local/brentwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Brentwood Council status: LD/LAB. Composition (39 total seats): Labour: 2, Conservative: 12, Lib Dem: 16, Reform UK: 8, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Brentwood Council (East of England)</strong></p><p><strong>Political Control:</strong> LD/LAB</p><p><strong>Seat Distribution (39 seats):</strong> Labour: 2, Conservative: 12, Lib Dem: 16, Reform UK: 8, Other: 1</p><p><a href='https://pollingdata.uk/local/brentwood'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Blackmore &amp; Doddinghurst Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/blackmore-and-doddinghurst</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/blackmore-and-doddinghurst#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Blackmore &amp; Doddinghurst</category>
       <description>Blackmore &amp; Doddinghurst ward projected shares: REF 51.5%, CON 32.6%, LD 7.9%, GRN 4.4%.</description>
       <content:encoded><![CDATA[<p><strong>Blackmore &amp; Doddinghurst Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>51.5%</td></tr><tr><td>CON</td><td>32.6%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LAB</td><td>3.6%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/blackmore-and-doddinghurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,34 +28,34 @@
       <title>Brentwood North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/brentwood-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/brentwood-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brentwood North</category>
-      <description>Brentwood North ward projected shares: LD 32.4%, REF 23.4%, CON 22.8%, LAB 16.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Brentwood North Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.4%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>CON</td><td>22.8%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/brentwood-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brentwood North ward projected shares: REF 31.3%, CON 30.4%, LAB 21.6%, LD 9.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Brentwood North Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.3%</td></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>LAB</td><td>21.6%</td></tr><tr><td>LD</td><td>9.8%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/brentwood-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brentwood South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/brentwood-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/brentwood-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brentwood South</category>
-      <description>Brentwood South ward projected shares: LAB 32.7%, REF 32.2%, CON 22.4%, LD 7.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Brentwood South Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.7%</td></tr><tr><td>REF</td><td>32.2%</td></tr><tr><td>CON</td><td>22.4%</td></tr><tr><td>LD</td><td>7.5%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/brentwood-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brentwood South ward projected shares: REF 31.8%, CON 29.9%, LAB 21.3%, LD 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Brentwood South Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.8%</td></tr><tr><td>CON</td><td>29.9%</td></tr><tr><td>LAB</td><td>21.3%</td></tr><tr><td>LD</td><td>10.0%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/brentwood-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brentwood West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/brentwood-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/brentwood-west#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brentwood West</category>
-      <description>Brentwood West ward projected shares: LD 33.2%, REF 23.1%, CON 21.4%, LAB 16.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Brentwood West Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>33.2%</td></tr><tr><td>REF</td><td>23.1%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>LAB</td><td>16.7%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/brentwood-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brentwood West ward projected shares: REF 30.8%, CON 28.6%, LAB 22.3%, LD 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Brentwood West Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.8%</td></tr><tr><td>CON</td><td>28.6%</td></tr><tr><td>LAB</td><td>22.3%</td></tr><tr><td>LD</td><td>10.9%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/brentwood-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brizes, Stondon Massey &amp; South Weald Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/brizes-stondon-massey-and-south-weald</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/brizes-stondon-massey-and-south-weald#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brizes, Stondon Massey &amp; South Weald</category>
       <description>Brizes, Stondon Massey &amp; South Weald ward projected shares: REF 53.3%, CON 26.0%, LD 10.6%, GRN 5.8%.</description>
       <content:encoded><![CDATA[<p><strong>Brizes, Stondon Massey &amp; South Weald Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>53.3%</td></tr><tr><td>CON</td><td>26.0%</td></tr><tr><td>LD</td><td>10.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LAB</td><td>4.4%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/brizes-stondon-massey-and-south-weald'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,46 +64,46 @@
       <title>Herongate, Ingrave &amp; West Horndon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/herongate-ingrave-and-west-horndon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/herongate-ingrave-and-west-horndon#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Herongate, Ingrave &amp; West Horndon</category>
-      <description>Herongate, Ingrave &amp; West Horndon ward projected shares: CON 34.4%, REF 32.8%, LAB 13.0%, OTH 8.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Herongate, Ingrave &amp; West Horndon Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.4%</td></tr><tr><td>REF</td><td>32.8%</td></tr><tr><td>LAB</td><td>13.0%</td></tr><tr><td>OTH</td><td>8.4%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/herongate-ingrave-and-west-horndon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Herongate, Ingrave &amp; West Horndon ward projected shares: CON 34.8%, REF 32.7%, LAB 17.3%, LD 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Herongate, Ingrave &amp; West Horndon Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.8%</td></tr><tr><td>REF</td><td>32.7%</td></tr><tr><td>LAB</td><td>17.3%</td></tr><tr><td>LD</td><td>9.4%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/herongate-ingrave-and-west-horndon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hutton East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/hutton-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/hutton-east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Hutton East</category>
-      <description>Hutton East ward projected shares: CON 33.9%, REF 32.3%, LD 15.4%, LAB 13.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Hutton East Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.9%</td></tr><tr><td>REF</td><td>32.3%</td></tr><tr><td>LD</td><td>15.4%</td></tr><tr><td>LAB</td><td>13.9%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/hutton-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hutton East ward projected shares: CON 34.1%, REF 32.0%, LAB 18.5%, LD 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Hutton East Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>REF</td><td>32.0%</td></tr><tr><td>LAB</td><td>18.5%</td></tr><tr><td>LD</td><td>9.4%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/hutton-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hutton North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/hutton-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/hutton-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Hutton North</category>
-      <description>Hutton North ward projected shares: CON 49.9%, REF 24.3%, LAB 13.7%, LD 6.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Hutton North Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.9%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>LAB</td><td>13.7%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/hutton-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hutton North ward projected shares: CON 33.2%, REF 32.4%, LAB 18.3%, LD 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Hutton North Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.2%</td></tr><tr><td>REF</td><td>32.4%</td></tr><tr><td>LAB</td><td>18.3%</td></tr><tr><td>LD</td><td>9.2%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/hutton-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hutton South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/hutton-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/hutton-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Hutton South</category>
-      <description>Hutton South ward projected shares: REF 38.5%, CON 36.2%, LAB 13.7%, LD 7.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Hutton South Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>38.5%</td></tr><tr><td>CON</td><td>36.2%</td></tr><tr><td>LAB</td><td>13.7%</td></tr><tr><td>LD</td><td>7.3%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/hutton-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hutton South ward projected shares: CON 37.2%, REF 29.1%, LAB 18.3%, LD 9.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Hutton South Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.2%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>LAB</td><td>18.3%</td></tr><tr><td>LD</td><td>9.7%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/hutton-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ingatestone, Fryerning &amp; Mountnessing Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brentwood/ingatestone-fryerning-and-mountnessing</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brentwood/ingatestone-fryerning-and-mountnessing#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Ingatestone, Fryerning &amp; Mountnessing</category>
-      <description>Ingatestone, Fryerning &amp; Mountnessing ward projected shares: CON 34.6%, REF 24.1%, LD 23.4%, LAB 13.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Ingatestone, Fryerning &amp; Mountnessing Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.6%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>LD</td><td>23.4%</td></tr><tr><td>LAB</td><td>13.6%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/ingatestone-fryerning-and-mountnessing'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ingatestone, Fryerning &amp; Mountnessing ward projected shares: CON 35.0%, REF 32.2%, LAB 18.1%, LD 9.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Ingatestone, Fryerning &amp; Mountnessing Ward (Brentwood)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.0%</td></tr><tr><td>REF</td><td>32.2%</td></tr><tr><td>LAB</td><td>18.1%</td></tr><tr><td>LD</td><td>9.0%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brentwood/ingatestone-fryerning-and-mountnessing'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

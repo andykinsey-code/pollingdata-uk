@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/woking</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Woking (10 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/woking.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Woking Council: LD (30 Seats)</title>
       <link>https://pollingdata.uk/local/woking</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Woking Council status: LD. Composition (30 total seats): Labour: 1, Lib Dem: 23, Other: 6.</description>
       <content:encoded><![CDATA[<p><strong>Woking Council (South East)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (30 seats):</strong> Labour: 1, Lib Dem: 23, Other: 6</p><p><a href='https://pollingdata.uk/local/woking'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Byfleet and West Byfleet Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/byfleet-and-west-byfleet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/byfleet-and-west-byfleet#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Byfleet and West Byfleet</category>
-      <description>Byfleet and West Byfleet ward projected shares: LD 32.0%, OTH 25.1%, CON 20.7%, REF 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Byfleet and West Byfleet Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.0%</td></tr><tr><td>OTH</td><td>25.1%</td></tr><tr><td>CON</td><td>20.7%</td></tr><tr><td>REF</td><td>12.5%</td></tr><tr><td>LAB</td><td>5.0%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/byfleet-and-west-byfleet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Byfleet and West Byfleet ward projected shares: LD 42.6%, CON 27.6%, REF 16.7%, LAB 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Byfleet and West Byfleet Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>42.6%</td></tr><tr><td>CON</td><td>27.6%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>LAB</td><td>6.6%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/byfleet-and-west-byfleet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Canalside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/canalside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/canalside#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Canalside</category>
-      <description>Canalside ward projected shares: LD 42.7%, CON 17.0%, LAB 14.5%, REF 10.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Canalside Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>42.7%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>LAB</td><td>14.5%</td></tr><tr><td>REF</td><td>10.7%</td></tr><tr><td>OTH</td><td>8.7%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/canalside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Canalside ward projected shares: LD 45.9%, CON 22.7%, REF 14.3%, GRN 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Canalside Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>45.9%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LAB</td><td>8.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/canalside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Goldsworth Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/goldsworth-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/goldsworth-park#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Goldsworth Park</category>
-      <description>Goldsworth Park ward projected shares: LD 48.9%, CON 18.9%, REF 12.7%, OTH 8.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Goldsworth Park Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.9%</td></tr><tr><td>CON</td><td>18.9%</td></tr><tr><td>REF</td><td>12.7%</td></tr><tr><td>OTH</td><td>8.5%</td></tr><tr><td>LAB</td><td>5.4%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/goldsworth-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Goldsworth Park ward projected shares: LD 43.0%, CON 25.2%, REF 16.9%, LAB 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Goldsworth Park Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.0%</td></tr><tr><td>CON</td><td>25.2%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>LAB</td><td>7.2%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/goldsworth-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Heathlands Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/heathlands</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/heathlands#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Heathlands</category>
-      <description>Heathlands ward projected shares: LD 58.3%, CON 21.0%, REF 11.3%, LAB 4.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Heathlands Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>58.3%</td></tr><tr><td>CON</td><td>21.0%</td></tr><tr><td>REF</td><td>11.3%</td></tr><tr><td>LAB</td><td>4.8%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/heathlands'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Heathlands ward projected shares: LD 44.3%, CON 28.0%, REF 15.1%, LAB 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Heathlands Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.3%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>LAB</td><td>6.4%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/heathlands'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hoe Valley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/hoe-valley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/hoe-valley#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Hoe Valley</category>
-      <description>Hoe Valley ward projected shares: LD 58.3%, CON 18.0%, REF 12.3%, LAB 6.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Hoe Valley Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>58.3%</td></tr><tr><td>CON</td><td>18.0%</td></tr><tr><td>REF</td><td>12.3%</td></tr><tr><td>LAB</td><td>6.0%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/hoe-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hoe Valley ward projected shares: LD 44.5%, CON 24.1%, REF 16.4%, LAB 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Hoe Valley Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.5%</td></tr><tr><td>CON</td><td>24.1%</td></tr><tr><td>REF</td><td>16.4%</td></tr><tr><td>LAB</td><td>8.0%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/hoe-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Horsell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/horsell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/horsell#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Horsell</category>
-      <description>Horsell ward projected shares: LD 58.5%, CON 21.0%, REF 11.2%, LAB 4.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Horsell Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>58.5%</td></tr><tr><td>CON</td><td>21.0%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>LAB</td><td>4.8%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/horsell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Horsell ward projected shares: LD 44.6%, CON 28.0%, REF 14.9%, LAB 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Horsell Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.6%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>REF</td><td>14.9%</td></tr><tr><td>LAB</td><td>6.3%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/horsell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Knaphill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/knaphill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/knaphill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Knaphill</category>
-      <description>Knaphill ward projected shares: LD 50.2%, CON 19.1%, REF 12.2%, OTH 8.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Knaphill Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.2%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>REF</td><td>12.2%</td></tr><tr><td>OTH</td><td>8.4%</td></tr><tr><td>LAB</td><td>5.2%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/knaphill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Knaphill ward projected shares: LD 44.8%, CON 25.5%, REF 16.2%, LAB 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Knaphill Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.8%</td></tr><tr><td>CON</td><td>25.5%</td></tr><tr><td>REF</td><td>16.2%</td></tr><tr><td>LAB</td><td>7.0%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/knaphill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Mount Hermon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/mount-hermon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/mount-hermon#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Mount Hermon</category>
-      <description>Mount Hermon ward projected shares: LD 61.0%, CON 17.1%, REF 10.5%, LAB 5.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Mount Hermon Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>61.0%</td></tr><tr><td>CON</td><td>17.1%</td></tr><tr><td>REF</td><td>10.5%</td></tr><tr><td>LAB</td><td>5.9%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/mount-hermon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Mount Hermon ward projected shares: LD 48.1%, CON 22.8%, REF 14.0%, LAB 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Mount Hermon Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.1%</td></tr><tr><td>CON</td><td>22.8%</td></tr><tr><td>REF</td><td>14.0%</td></tr><tr><td>LAB</td><td>7.9%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/mount-hermon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Pyrford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/pyrford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/pyrford#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Pyrford</category>
-      <description>Pyrford ward projected shares: LD 57.3%, CON 21.7%, REF 11.4%, LAB 4.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Pyrford Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>57.3%</td></tr><tr><td>CON</td><td>21.7%</td></tr><tr><td>REF</td><td>11.4%</td></tr><tr><td>LAB</td><td>4.6%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/pyrford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Pyrford ward projected shares: LD 43.0%, CON 29.0%, REF 15.2%, LAB 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Pyrford Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.0%</td></tr><tr><td>CON</td><td>29.0%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>LAB</td><td>6.2%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/pyrford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>St John&apos;s Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/woking/st-john-s</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/woking/st-john-s#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: St John&apos;s</category>
-      <description>St John&apos;s ward projected shares: LD 57.9%, CON 19.9%, REF 12.0%, LAB 5.1%.</description>
-      <content:encoded><![CDATA[<p><strong>St John&apos;s Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>57.9%</td></tr><tr><td>CON</td><td>19.9%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>LAB</td><td>5.1%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/st-john-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>St John&apos;s ward projected shares: LD 43.8%, CON 26.5%, REF 16.0%, LAB 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>St John&apos;s Ward (Woking)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.8%</td></tr><tr><td>CON</td><td>26.5%</td></tr><tr><td>REF</td><td>16.0%</td></tr><tr><td>LAB</td><td>6.8%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/woking/st-john-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

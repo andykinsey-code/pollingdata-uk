@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/mid-norfolk</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Mid Norfolk (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/mid-norfolk.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Mid Norfolk: CON HOLD: Projected to retain Mid Norfolk with 33.3% (range 31.2–36.0%), ahead of REF (28.2%) by 5.1 pts.</title>
+      <title>Mid Norfolk: CON HOLD: Projected to retain Mid Norfolk with 33.1% (range 31.0–35.9%), ahead of REF (28.5%) by 4.6 pts.</title>
       <link>https://pollingdata.uk/constituency/mid-norfolk</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-norfolk#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>CON HOLD: Projected to retain Mid Norfolk with 33.3% (range 31.2–36.0%), ahead of REF (28.2%) by 5.1 pts.</description>
-      <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Mid Norfolk with 33.3% (range 31.2–36.0%), ahead of REF (28.2%) by 5.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>33.3%</td><td>31.2% – 36.0%</td></tr><tr><td><strong>REF</strong></td><td>28.2%</td><td>25.4% – 30.4%</td></tr><tr><td><strong>LAB</strong></td><td>23.9%</td><td>22.4% – 25.5%</td></tr><tr><td><strong>GRN</strong></td><td>9.5%</td><td>7.9% – 11.3%</td></tr><tr><td><strong>LD</strong></td><td>4.8%</td><td>2.7% – 6.6%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/mid-norfolk'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>CON HOLD: Projected to retain Mid Norfolk with 33.1% (range 31.0–35.9%), ahead of REF (28.5%) by 4.6 pts.</description>
+      <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Mid Norfolk with 33.1% (range 31.0–35.9%), ahead of REF (28.5%) by 4.6 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>33.1%</td><td>31.0% – 35.9%</td></tr><tr><td><strong>REF</strong></td><td>28.5%</td><td>25.6% – 30.7%</td></tr><tr><td><strong>LAB</strong></td><td>23.9%</td><td>22.4% – 25.5%</td></tr><tr><td><strong>GRN</strong></td><td>9.2%</td><td>7.6% – 11.0%</td></tr><tr><td><strong>LD</strong></td><td>5.0%</td><td>3.0% – 6.8%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/mid-norfolk'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: REF needs a 2.5% swing to challenge CON in Mid Norfolk</title>
+      <title>Tactical Focus: REF needs a 2.3% swing to challenge CON in Mid Norfolk</title>
       <link>https://pollingdata.uk/constituency/mid-norfolk</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-norfolk#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>In Mid Norfolk, CON leads on 33.3% followed by REF on 28.2%. A swing of 2.5% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Mid Norfolk, CON leads on 33.3% followed by REF on 28.2%. A swing of 2.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/mid-norfolk'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>In Mid Norfolk, CON leads on 33.1% followed by REF on 28.5%. A swing of 2.3% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Mid Norfolk, CON leads on 33.1% followed by REF on 28.5%. A swing of 2.3% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/mid-norfolk'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/luton</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Luton (20 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/luton.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Luton Council: LAB (48 Seats)</title>
       <link>https://pollingdata.uk/local/luton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Luton Council status: LAB. Composition (48 total seats): Labour: 28, Conservative: 3, Lib Dem: 14, Reform UK: 1, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Luton Council (East of England)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (48 seats):</strong> Labour: 28, Conservative: 3, Lib Dem: 14, Reform UK: 1, Other: 2</p><p><a href='https://pollingdata.uk/local/luton'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Barnfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/barnfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/barnfield#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Barnfield</category>
       <description>Barnfield ward projected shares: LD 63.5%, LAB 17.4%, CON 11.4%, GRN 6.0%.</description>
       <content:encoded><![CDATA[<p><strong>Barnfield Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>63.5%</td></tr><tr><td>LAB</td><td>17.4%</td></tr><tr><td>CON</td><td>11.4%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>OTH</td><td>1.7%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/barnfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Beech Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/beech-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/beech-hill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Beech Hill</category>
       <description>Beech Hill ward projected shares: LAB 70.2%, LD 29.8%.</description>
       <content:encoded><![CDATA[<p><strong>Beech Hill Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>70.2%</td></tr><tr><td>LD</td><td>29.8%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/beech-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,25 +37,25 @@
       <title>Biscot Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/biscot</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/biscot#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Biscot</category>
-      <description>Biscot ward projected shares: LAB 44.4%, OTH 25.2%, REF 9.9%, CON 8.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Biscot Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.4%</td></tr><tr><td>OTH</td><td>25.2%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/biscot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Biscot ward projected shares: OTH 33.5%, LAB 25.8%, REF 13.2%, CON 11.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Biscot Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>33.5%</td></tr><tr><td>LAB</td><td>25.8%</td></tr><tr><td>REF</td><td>13.2%</td></tr><tr><td>CON</td><td>11.6%</td></tr><tr><td>GRN</td><td>11.5%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/biscot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bramingham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/bramingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/bramingham#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bramingham</category>
-      <description>Bramingham ward projected shares: CON 33.9%, LAB 26.1%, OTH 15.9%, REF 15.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Bramingham Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.9%</td></tr><tr><td>LAB</td><td>26.1%</td></tr><tr><td>OTH</td><td>15.9%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/bramingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bramingham ward projected shares: LAB 34.8%, CON 23.0%, REF 20.7%, OTH 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bramingham Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.8%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>OTH</td><td>10.0%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/bramingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Central</category>
       <description>Central ward projected shares: LAB 68.0%, OTH 17.3%, LD 14.7%.</description>
       <content:encoded><![CDATA[<p><strong>Central Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>68.0%</td></tr><tr><td>OTH</td><td>17.3%</td></tr><tr><td>LD</td><td>14.7%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,46 +64,46 @@
       <title>Challney Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/challney</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/challney#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Challney</category>
-      <description>Challney ward projected shares: LAB 41.1%, OTH 25.3%, CON 12.0%, REF 11.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Challney Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.1%</td></tr><tr><td>OTH</td><td>25.3%</td></tr><tr><td>CON</td><td>12.0%</td></tr><tr><td>REF</td><td>11.8%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/challney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Challney ward projected shares: LAB 32.6%, OTH 22.6%, CON 16.0%, REF 15.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Challney Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.6%</td></tr><tr><td>OTH</td><td>22.6%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>REF</td><td>15.7%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/challney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dallow Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/dallow</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/dallow#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Dallow</category>
-      <description>Dallow ward projected shares: LAB 45.1%, OTH 23.8%, REF 10.6%, CON 8.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Dallow Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.1%</td></tr><tr><td>OTH</td><td>23.8%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>CON</td><td>8.6%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/dallow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dallow ward projected shares: OTH 31.7%, LAB 26.9%, REF 14.1%, CON 11.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Dallow Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>31.7%</td></tr><tr><td>LAB</td><td>26.9%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>CON</td><td>11.4%</td></tr><tr><td>GRN</td><td>11.4%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/dallow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Farley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/farley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/farley#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Farley</category>
-      <description>Farley ward projected shares: LAB 50.1%, REF 13.9%, OTH 12.9%, CON 11.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Farley Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.1%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>OTH</td><td>12.9%</td></tr><tr><td>CON</td><td>11.9%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/farley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Farley ward projected shares: LAB 33.5%, REF 18.6%, OTH 17.1%, CON 15.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Farley Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.5%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>OTH</td><td>17.1%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/farley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>High Town Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/high-town</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/high-town#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: High Town</category>
-      <description>High Town ward projected shares: LAB 52.7%, REF 14.3%, CON 10.5%, OTH 9.6%.</description>
-      <content:encoded><![CDATA[<p><strong>High Town Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.7%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>CON</td><td>10.5%</td></tr><tr><td>OTH</td><td>9.6%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/high-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>High Town ward projected shares: LAB 36.9%, REF 19.1%, CON 14.0%, OTH 12.8%.</description>
+      <content:encoded><![CDATA[<p><strong>High Town Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.9%</td></tr><tr><td>REF</td><td>19.1%</td></tr><tr><td>CON</td><td>14.0%</td></tr><tr><td>OTH</td><td>12.8%</td></tr><tr><td>GRN</td><td>11.7%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/high-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Leagrave Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/luton/leagrave</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/luton/leagrave#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Leagrave</category>
-      <description>Leagrave ward projected shares: LAB 52.5%, REF 13.5%, OTH 12.5%, CON 12.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Leagrave Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.5%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>CON</td><td>12.3%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/leagrave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Leagrave ward projected shares: LAB 36.6%, REF 18.0%, OTH 16.7%, CON 16.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Leagrave Ward (Luton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>REF</td><td>18.0%</td></tr><tr><td>OTH</td><td>16.7%</td></tr><tr><td>CON</td><td>16.4%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/luton/leagrave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

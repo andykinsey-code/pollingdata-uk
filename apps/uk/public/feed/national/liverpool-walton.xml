@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/liverpool-walton</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Liverpool Walton (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/liverpool-walton.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Liverpool Walton: LAB HOLD: Projected to retain Liverpool Walton with 61.6% (range 58.5–66.4%), ahead of REF (23.1%) by 38.5 pts.</title>
+      <title>Liverpool Walton: LAB HOLD: Projected to retain Liverpool Walton with 61.7% (range 58.5–66.5%), ahead of REF (23.3%) by 38.4 pts.</title>
       <link>https://pollingdata.uk/constituency/liverpool-walton</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/liverpool-walton#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>LAB HOLD: Projected to retain Liverpool Walton with 61.6% (range 58.5–66.4%), ahead of REF (23.1%) by 38.5 pts.</description>
-      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Liverpool Walton with 61.6% (range 58.5–66.4%), ahead of REF (23.1%) by 38.5 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>61.6%</td><td>58.5% – 66.4%</td></tr><tr><td><strong>REF</strong></td><td>23.1%</td><td>20.9% – 25.0%</td></tr><tr><td><strong>GRN</strong></td><td>10.3%</td><td>8.7% – 11.9%</td></tr><tr><td><strong>CON</strong></td><td>2.8%</td><td>0.4% – 4.8%</td></tr><tr><td><strong>LD</strong></td><td>1.4%</td><td>0.0% – 3.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.5%</td><td>0.0% – 2.3%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/liverpool-walton'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Liverpool Walton with 61.7% (range 58.5–66.5%), ahead of REF (23.3%) by 38.4 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Liverpool Walton with 61.7% (range 58.5–66.5%), ahead of REF (23.3%) by 38.4 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>61.7%</td><td>58.5% – 66.5%</td></tr><tr><td><strong>REF</strong></td><td>23.3%</td><td>21.1% – 25.2%</td></tr><tr><td><strong>GRN</strong></td><td>10.0%</td><td>8.4% – 11.6%</td></tr><tr><td><strong>CON</strong></td><td>2.8%</td><td>0.3% – 4.8%</td></tr><tr><td><strong>LD</strong></td><td>1.5%</td><td>0.0% – 3.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.5%</td><td>0.0% – 2.2%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/liverpool-walton'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: REF needs a 19.2% swing to challenge LAB in Liverpool Walton</title>
       <link>https://pollingdata.uk/constituency/liverpool-walton</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/liverpool-walton#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>In Liverpool Walton, LAB leads on 61.6% followed by REF on 23.1%. A swing of 19.2% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Liverpool Walton, LAB leads on 61.6% followed by REF on 23.1%. A swing of 19.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/liverpool-walton'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>In Liverpool Walton, LAB leads on 61.7% followed by REF on 23.3%. A swing of 19.2% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Liverpool Walton, LAB leads on 61.7% followed by REF on 23.3%. A swing of 19.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/liverpool-walton'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

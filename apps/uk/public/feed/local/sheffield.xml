@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/sheffield</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Sheffield (28 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/sheffield.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sheffield Council: LAB/LD/GRN (84 Seats)</title>
       <link>https://pollingdata.uk/local/sheffield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Sheffield Council status: LAB/LD/GRN. Composition (84 total seats): Labour: 25, Lib Dem: 22, Green: 20, Reform UK: 13, Other: 4.</description>
       <content:encoded><![CDATA[<p><strong>Sheffield Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> LAB/LD/GRN</p><p><strong>Seat Distribution (84 seats):</strong> Labour: 25, Lib Dem: 22, Green: 20, Reform UK: 13, Other: 4</p><p><a href='https://pollingdata.uk/local/sheffield'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Beauchief and Greenhill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/beauchief-and-greenhill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/beauchief-and-greenhill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Beauchief and Greenhill</category>
-      <description>Beauchief and Greenhill ward projected shares: LAB 38.5%, LD 31.4%, GRN 14.7%, CON 10.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Beauchief and Greenhill Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.5%</td></tr><tr><td>LD</td><td>31.4%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>CON</td><td>10.8%</td></tr><tr><td>OTH</td><td>2.8%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/beauchief-and-greenhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Beauchief and Greenhill ward projected shares: LAB 51.4%, GRN 19.6%, CON 14.4%, LD 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Beauchief and Greenhill Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.4%</td></tr><tr><td>GRN</td><td>19.6%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>OTH</td><td>3.7%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/beauchief-and-greenhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Beighton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/beighton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/beighton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Beighton</category>
-      <description>Beighton ward projected shares: LAB 37.2%, REF 18.2%, LD 14.8%, CON 14.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Beighton Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>REF</td><td>18.2%</td></tr><tr><td>LD</td><td>14.8%</td></tr><tr><td>CON</td><td>14.5%</td></tr><tr><td>GRN</td><td>9.5%</td></tr><tr><td>OTH</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/beighton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Beighton ward projected shares: LAB 49.6%, CON 19.4%, GRN 12.7%, LD 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Beighton Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.6%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>12.7%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>OTH</td><td>7.4%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/beighton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Birley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/birley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/birley#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Birley</category>
-      <description>Birley ward projected shares: LAB 47.4%, CON 13.8%, OTH 12.9%, REF 9.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Birley Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.4%</td></tr><tr><td>CON</td><td>13.8%</td></tr><tr><td>OTH</td><td>12.9%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/birley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Birley ward projected shares: LAB 52.1%, CON 18.5%, GRN 12.9%, LD 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Birley Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.1%</td></tr><tr><td>CON</td><td>18.5%</td></tr><tr><td>GRN</td><td>12.9%</td></tr><tr><td>LD</td><td>8.1%</td></tr><tr><td>OTH</td><td>6.1%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/birley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Broomhill and Sharrow Vale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/broomhill-and-sharrow-vale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/broomhill-and-sharrow-vale#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Broomhill and Sharrow Vale</category>
-      <description>Broomhill and Sharrow Vale ward projected shares: GRN 49.5%, LAB 36.3%, CON 4.6%, LD 4.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Broomhill and Sharrow Vale Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>49.5%</td></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>CON</td><td>4.6%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>3.7%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/broomhill-and-sharrow-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Broomhill and Sharrow Vale ward projected shares: LAB 48.4%, GRN 32.7%, CON 6.1%, LD 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Broomhill and Sharrow Vale Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.4%</td></tr><tr><td>GRN</td><td>32.7%</td></tr><tr><td>CON</td><td>6.1%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>OTH</td><td>5.0%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/broomhill-and-sharrow-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Burngreave Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/burngreave</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/burngreave#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Burngreave</category>
-      <description>Burngreave ward projected shares: LAB 47.4%, GRN 27.6%, OTH 14.3%, CON 6.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Burngreave Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.4%</td></tr><tr><td>GRN</td><td>27.6%</td></tr><tr><td>OTH</td><td>14.3%</td></tr><tr><td>CON</td><td>6.6%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/burngreave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Burngreave ward projected shares: LAB 41.0%, GRN 25.7%, OTH 19.1%, CON 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Burngreave Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.0%</td></tr><tr><td>GRN</td><td>25.7%</td></tr><tr><td>OTH</td><td>19.1%</td></tr><tr><td>CON</td><td>8.8%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/burngreave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>City Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/city</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/city#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: City</category>
-      <description>City ward projected shares: GRN 52.6%, LAB 34.7%, LD 4.3%, OTH 4.0%.</description>
-      <content:encoded><![CDATA[<p><strong>City Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>52.6%</td></tr><tr><td>LAB</td><td>34.7%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>OTH</td><td>4.0%</td></tr><tr><td>CON</td><td>2.7%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/city'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>City ward projected shares: LAB 46.3%, GRN 36.8%, LD 5.7%, OTH 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>City Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.3%</td></tr><tr><td>GRN</td><td>36.8%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>OTH</td><td>5.4%</td></tr><tr><td>CON</td><td>3.6%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/city'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crookes and Crosspool Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/crookes-and-crosspool</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/crookes-and-crosspool#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Crookes and Crosspool</category>
-      <description>Crookes and Crosspool ward projected shares: LAB 48.7%, LD 28.4%, GRN 13.4%, CON 6.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Crookes and Crosspool Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.7%</td></tr><tr><td>LD</td><td>28.4%</td></tr><tr><td>GRN</td><td>13.4%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/crookes-and-crosspool'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crookes and Crosspool ward projected shares: LAB 42.7%, LD 26.8%, GRN 17.9%, CON 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Crookes and Crosspool Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.7%</td></tr><tr><td>LD</td><td>26.8%</td></tr><tr><td>GRN</td><td>17.9%</td></tr><tr><td>CON</td><td>8.9%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/crookes-and-crosspool'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Darnall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/darnall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/darnall#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Darnall</category>
-      <description>Darnall ward projected shares: LAB 46.2%, OTH 22.7%, GRN 15.3%, CON 9.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Darnall Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.2%</td></tr><tr><td>OTH</td><td>22.7%</td></tr><tr><td>GRN</td><td>15.3%</td></tr><tr><td>CON</td><td>9.1%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/darnall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Darnall ward projected shares: LAB 39.4%, GRN 20.4%, OTH 19.2%, CON 12.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Darnall Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.4%</td></tr><tr><td>GRN</td><td>20.4%</td></tr><tr><td>OTH</td><td>19.2%</td></tr><tr><td>CON</td><td>12.2%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/darnall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dore and Totley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/dore-and-totley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/dore-and-totley#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Dore and Totley</category>
-      <description>Dore and Totley ward projected shares: LD 46.7%, LAB 30.6%, CON 10.8%, GRN 9.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Dore and Totley Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.7%</td></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>CON</td><td>10.8%</td></tr><tr><td>GRN</td><td>9.0%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/dore-and-totley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dore and Totley ward projected shares: LAB 40.7%, LD 29.0%, CON 14.4%, GRN 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Dore and Totley Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>LD</td><td>29.0%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/dore-and-totley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>East Ecclesfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sheffield/east-ecclesfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sheffield/east-ecclesfield#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: East Ecclesfield</category>
-      <description>East Ecclesfield ward projected shares: REF 30.0%, LAB 26.7%, LD 20.2%, CON 17.5%.</description>
-      <content:encoded><![CDATA[<p><strong>East Ecclesfield Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.0%</td></tr><tr><td>LAB</td><td>26.7%</td></tr><tr><td>LD</td><td>20.2%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/east-ecclesfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>East Ecclesfield ward projected shares: LAB 35.6%, REF 28.9%, CON 23.4%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>East Ecclesfield Ward (Sheffield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.6%</td></tr><tr><td>REF</td><td>28.9%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sheffield/east-ecclesfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

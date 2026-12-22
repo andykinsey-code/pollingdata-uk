@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/windsor</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Windsor (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/windsor.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Windsor: CON HOLD: Projected to retain Windsor with 35.5% (range 33.7–37.2%), ahead of LAB (18.5%) by 17.0 pts.</title>
+      <title>Windsor: CON HOLD: Projected to retain Windsor with 35.4% (range 33.8–37.0%), ahead of LAB (18.5%) by 16.9 pts.</title>
       <link>https://pollingdata.uk/constituency/windsor</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/windsor#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>CON HOLD: Projected to retain Windsor with 35.5% (range 33.7–37.2%), ahead of LAB (18.5%) by 17.0 pts.</description>
-      <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Windsor with 35.5% (range 33.7–37.2%), ahead of LAB (18.5%) by 17.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>35.5%</td><td>33.7% – 37.2%</td></tr><tr><td><strong>LAB</strong></td><td>18.5%</td><td>15.2% – 20.9%</td></tr><tr><td><strong>LD</strong></td><td>17.8%</td><td>15.9% – 20.2%</td></tr><tr><td><strong>REF</strong></td><td>16.3%</td><td>14.4% – 18.7%</td></tr><tr><td><strong>GRN</strong></td><td>8.6%</td><td>6.9% – 10.4%</td></tr><tr><td><strong>OTH</strong></td><td>3.1%</td><td>1.1% – 4.8%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/windsor'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>CON HOLD: Projected to retain Windsor with 35.4% (range 33.8–37.0%), ahead of LAB (18.5%) by 16.9 pts.</description>
+      <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Windsor with 35.4% (range 33.8–37.0%), ahead of LAB (18.5%) by 16.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>35.4%</td><td>33.8% – 37.0%</td></tr><tr><td><strong>LAB</strong></td><td>18.5%</td><td>15.3% – 20.9%</td></tr><tr><td><strong>LD</strong></td><td>18.3%</td><td>16.4% – 20.6%</td></tr><tr><td><strong>REF</strong></td><td>16.5%</td><td>14.5% – 19.0%</td></tr><tr><td><strong>GRN</strong></td><td>8.3%</td><td>6.6% – 10.1%</td></tr><tr><td><strong>OTH</strong></td><td>2.8%</td><td>0.8% – 4.5%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/windsor'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: LAB needs a 8.5% swing to challenge CON in Windsor</title>
+      <title>Tactical Focus: LAB needs a 8.4% swing to challenge CON in Windsor</title>
       <link>https://pollingdata.uk/constituency/windsor</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/windsor#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>In Windsor, CON leads on 35.5% followed by LAB on 18.5%. A swing of 8.5% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Windsor, CON leads on 35.5% followed by LAB on 18.5%. A swing of 8.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/windsor'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>In Windsor, CON leads on 35.4% followed by LAB on 18.5%. A swing of 8.4% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Windsor, CON leads on 35.4% followed by LAB on 18.5%. A swing of 8.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/windsor'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

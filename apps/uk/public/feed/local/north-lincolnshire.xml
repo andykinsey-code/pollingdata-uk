@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/north-lincolnshire</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for North Lincolnshire (19 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/north-lincolnshire.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>North Lincolnshire Council: CON (43 Seats)</title>
       <link>https://pollingdata.uk/local/north-lincolnshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>North Lincolnshire Council status: CON. Composition (43 total seats): Labour: 15, Conservative: 27, Reform UK: 1.</description>
       <content:encoded><![CDATA[<p><strong>North Lincolnshire Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (43 seats):</strong> Labour: 15, Conservative: 27, Reform UK: 1</p><p><a href='https://pollingdata.uk/local/north-lincolnshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Ashby Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/ashby-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/ashby-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Ashby Central</category>
       <description>Ashby Central ward projected shares: LAB 60.0%, CON 40.0%.</description>
       <content:encoded><![CDATA[<p><strong>Ashby Central Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.0%</td></tr><tr><td>CON</td><td>40.0%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/ashby-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Ashby Lakeside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/ashby-lakeside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/ashby-lakeside#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Ashby Lakeside</category>
       <description>Ashby Lakeside ward projected shares: LAB 64.3%, CON 35.7%.</description>
       <content:encoded><![CDATA[<p><strong>Ashby Lakeside Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>64.3%</td></tr><tr><td>CON</td><td>35.7%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/ashby-lakeside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,34 +37,34 @@
       <title>Axholme Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/axholme-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/axholme-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Axholme Central</category>
-      <description>Axholme Central ward projected shares: CON 49.9%, LAB 23.6%, REF 20.6%, GRN 4.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Axholme Central Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.9%</td></tr><tr><td>LAB</td><td>23.6%</td></tr><tr><td>REF</td><td>20.6%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/axholme-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Axholme Central ward projected shares: CON 33.3%, LAB 31.4%, REF 27.5%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Axholme Central Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.3%</td></tr><tr><td>LAB</td><td>31.4%</td></tr><tr><td>REF</td><td>27.5%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/axholme-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Axholme North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/axholme-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/axholme-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Axholme North</category>
-      <description>Axholme North ward projected shares: CON 46.8%, REF 23.9%, LAB 23.6%, GRN 4.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Axholme North Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.8%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>LAB</td><td>23.6%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/axholme-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Axholme North ward projected shares: REF 31.9%, LAB 31.4%, CON 29.1%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Axholme North Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.9%</td></tr><tr><td>LAB</td><td>31.4%</td></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/axholme-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Axholme South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/axholme-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/axholme-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Axholme South</category>
-      <description>Axholme South ward projected shares: CON 50.8%, LAB 22.3%, REF 21.3%, GRN 3.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Axholme South Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.8%</td></tr><tr><td>LAB</td><td>22.3%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/axholme-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Axholme South ward projected shares: CON 34.5%, LAB 29.8%, REF 28.4%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Axholme South Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.5%</td></tr><tr><td>LAB</td><td>29.8%</td></tr><tr><td>REF</td><td>28.4%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/axholme-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/barton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/barton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Barton</category>
       <description>Barton ward projected shares: CON 48.8%, GRN 32.0%, LAB 19.2%.</description>
       <content:encoded><![CDATA[<p><strong>Barton Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.8%</td></tr><tr><td>GRN</td><td>32.0%</td></tr><tr><td>LAB</td><td>19.2%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/barton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Bottesford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/bottesford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/bottesford#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bottesford</category>
       <description>Bottesford ward projected shares: CON 52.8%, LAB 43.9%, GRN 1.9%, OTH 1.4%.</description>
       <content:encoded><![CDATA[<p><strong>Bottesford Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.8%</td></tr><tr><td>LAB</td><td>43.9%</td></tr><tr><td>GRN</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.4%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/bottesford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,16 +82,16 @@
       <title>Brigg &amp; Wolds Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/brigg-and-wolds</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/brigg-and-wolds#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brigg &amp; Wolds</category>
-      <description>Brigg &amp; Wolds ward projected shares: CON 50.2%, REF 24.8%, LAB 17.9%, GRN 5.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Brigg &amp; Wolds Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.2%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>LAB</td><td>17.9%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/brigg-and-wolds'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brigg &amp; Wolds ward projected shares: CON 33.8%, REF 33.0%, LAB 23.8%, GRN 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Brigg &amp; Wolds Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.8%</td></tr><tr><td>REF</td><td>33.0%</td></tr><tr><td>LAB</td><td>23.8%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/brigg-and-wolds'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Broughton &amp; Scawby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/broughton-and-scawby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/broughton-and-scawby#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Broughton &amp; Scawby</category>
       <description>Broughton &amp; Scawby ward projected shares: CON 56.0%, LAB 38.4%, GRN 5.6%.</description>
       <content:encoded><![CDATA[<p><strong>Broughton &amp; Scawby Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>56.0%</td></tr><tr><td>LAB</td><td>38.4%</td></tr><tr><td>GRN</td><td>5.6%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/broughton-and-scawby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,10 +100,10 @@
       <title>Brumby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-lincolnshire/brumby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-lincolnshire/brumby#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brumby</category>
-      <description>Brumby ward projected shares: LAB 44.0%, REF 31.0%, CON 18.3%, GRN 4.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Brumby Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.0%</td></tr><tr><td>REF</td><td>31.0%</td></tr><tr><td>CON</td><td>18.3%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/brumby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brumby ward projected shares: LAB 36.5%, REF 30.2%, CON 24.4%, GRN 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Brumby Ward (North Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.5%</td></tr><tr><td>REF</td><td>30.2%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lincolnshire/brumby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

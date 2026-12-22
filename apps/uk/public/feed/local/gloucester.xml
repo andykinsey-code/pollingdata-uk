@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/gloucester</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Gloucester (18 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/gloucester.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Gloucester Council: LD min (39 Seats)</title>
       <link>https://pollingdata.uk/local/gloucester</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Gloucester Council status: LD min. Composition (39 total seats): Labour: 7, Conservative: 10, Lib Dem: 17, Other: 5.</description>
       <content:encoded><![CDATA[<p><strong>Gloucester Council (South West)</strong></p><p><strong>Political Control:</strong> LD min</p><p><strong>Seat Distribution (39 seats):</strong> Labour: 7, Conservative: 10, Lib Dem: 17, Other: 5</p><p><a href='https://pollingdata.uk/local/gloucester'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Abbeydale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/abbeydale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/abbeydale#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Abbeydale</category>
-      <description>Abbeydale ward projected shares: CON 49.6%, LAB 20.0%, REF 17.6%, LD 6.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Abbeydale Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.6%</td></tr><tr><td>LAB</td><td>20.0%</td></tr><tr><td>REF</td><td>17.6%</td></tr><tr><td>LD</td><td>6.2%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/abbeydale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Abbeydale ward projected shares: CON 32.8%, LAB 26.7%, REF 23.5%, LD 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbeydale Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>LAB</td><td>26.7%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>LD</td><td>8.2%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/abbeydale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Abbeymead Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/abbeymead</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/abbeymead#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Abbeymead</category>
-      <description>Abbeymead ward projected shares: CON 45.9%, LAB 23.1%, REF 16.5%, LD 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Abbeymead Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.9%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/abbeymead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Abbeymead ward projected shares: LAB 30.8%, CON 27.9%, REF 22.0%, LD 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbeymead Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>CON</td><td>27.9%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/abbeymead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barnwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/barnwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/barnwood#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Barnwood</category>
-      <description>Barnwood ward projected shares: LD 31.8%, LAB 22.1%, CON 22.0%, REF 16.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Barnwood Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.8%</td></tr><tr><td>LAB</td><td>22.1%</td></tr><tr><td>CON</td><td>22.0%</td></tr><tr><td>REF</td><td>16.8%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/barnwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barnwood ward projected shares: LAB 29.5%, CON 29.3%, REF 22.4%, LD 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnwood Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.5%</td></tr><tr><td>CON</td><td>29.3%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/barnwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barton and Tredworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/barton-and-tredworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/barton-and-tredworth#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Barton and Tredworth</category>
-      <description>Barton and Tredworth ward projected shares: LAB 32.9%, CON 25.9%, REF 15.0%, LD 14.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Barton and Tredworth Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>CON</td><td>25.9%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>LD</td><td>14.6%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>OTH</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/barton-and-tredworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barton and Tredworth ward projected shares: LAB 32.7%, CON 23.4%, REF 19.9%, GRN 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Barton and Tredworth Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.7%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>GRN</td><td>9.9%</td></tr><tr><td>LD</td><td>8.4%</td></tr><tr><td>OTH</td><td>5.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/barton-and-tredworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Coney Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/coney-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/coney-hill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Coney Hill</category>
-      <description>Coney Hill ward projected shares: LAB 49.0%, CON 18.8%, REF 18.5%, GRN 6.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Coney Hill Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.0%</td></tr><tr><td>CON</td><td>18.8%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/coney-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Coney Hill ward projected shares: LAB 32.0%, CON 25.0%, REF 24.7%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Coney Hill Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>24.7%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/coney-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Elmbridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/elmbridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/elmbridge#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Elmbridge</category>
-      <description>Elmbridge ward projected shares: LD 52.8%, CON 21.3%, REF 13.4%, GRN 7.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Elmbridge Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>52.8%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>13.4%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LAB</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/elmbridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Elmbridge ward projected shares: LD 37.1%, CON 28.5%, REF 17.9%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Elmbridge Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.1%</td></tr><tr><td>CON</td><td>28.5%</td></tr><tr><td>REF</td><td>17.9%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LAB</td><td>6.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/elmbridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Grange Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/grange</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/grange#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Grange</category>
-      <description>Grange ward projected shares: CON 35.7%, LAB 20.9%, REF 18.1%, OTH 13.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Grange Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.7%</td></tr><tr><td>LAB</td><td>20.9%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>OTH</td><td>13.8%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/grange'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Grange ward projected shares: CON 30.9%, LAB 27.9%, REF 24.1%, LD 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Grange Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.9%</td></tr><tr><td>LAB</td><td>27.9%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/grange'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hucclecote Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/hucclecote</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/hucclecote#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Hucclecote</category>
-      <description>Hucclecote ward projected shares: LD 31.2%, CON 25.0%, LAB 18.6%, REF 18.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Hucclecote Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.2%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>LAB</td><td>18.6%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/hucclecote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hucclecote ward projected shares: CON 33.3%, LAB 24.8%, REF 24.8%, LD 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Hucclecote Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.3%</td></tr><tr><td>LAB</td><td>24.8%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/hucclecote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Kingsholm and Wotton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/kingsholm-and-wotton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/kingsholm-and-wotton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Kingsholm and Wotton</category>
-      <description>Kingsholm and Wotton ward projected shares: LD 31.7%, LAB 25.5%, CON 18.5%, REF 16.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Kingsholm and Wotton Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.7%</td></tr><tr><td>LAB</td><td>25.5%</td></tr><tr><td>CON</td><td>18.5%</td></tr><tr><td>REF</td><td>16.0%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/kingsholm-and-wotton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Kingsholm and Wotton ward projected shares: LAB 34.0%, CON 24.6%, REF 21.3%, LD 9.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Kingsholm and Wotton Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.0%</td></tr><tr><td>CON</td><td>24.6%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>LD</td><td>9.0%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/kingsholm-and-wotton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Kingsway Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/gloucester/kingsway</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/gloucester/kingsway#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Kingsway</category>
-      <description>Kingsway ward projected shares: LAB 52.0%, REF 16.7%, CON 15.6%, GRN 6.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Kingsway Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.0%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>CON</td><td>15.6%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/kingsway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Kingsway ward projected shares: LAB 36.1%, REF 22.2%, CON 20.8%, GRN 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Kingsway Ward (Gloucester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.1%</td></tr><tr><td>REF</td><td>22.2%</td></tr><tr><td>CON</td><td>20.8%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>OTH</td><td>2.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gloucester/kingsway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

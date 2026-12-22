@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/chorley</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Chorley (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/chorley.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Chorley: OTH HOLD: Projected to retain Chorley with 73.4% (range 70.0–78.7%), ahead of GRN (24.3%) by 49.1 pts.</title>
+      <title>Chorley: OTH HOLD: Projected to retain Chorley with 72.8% (range 69.1–78.8%), ahead of GRN (24.9%) by 47.9 pts.</title>
       <link>https://pollingdata.uk/constituency/chorley</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/chorley#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>OTH HOLD: Projected to retain Chorley with 73.4% (range 70.0–78.7%), ahead of GRN (24.3%) by 49.1 pts.</description>
-      <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Chorley with 73.4% (range 70.0–78.7%), ahead of GRN (24.3%) by 49.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>73.4%</td><td>70.0% – 78.7%</td></tr><tr><td><strong>GRN</strong></td><td>24.3%</td><td>14.5% – 30.0%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.7%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>CON</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/chorley'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>OTH HOLD: Projected to retain Chorley with 72.8% (range 69.1–78.8%), ahead of GRN (24.9%) by 47.9 pts.</description>
+      <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Chorley with 72.8% (range 69.1–78.8%), ahead of GRN (24.9%) by 47.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>72.8%</td><td>69.1% – 78.8%</td></tr><tr><td><strong>GRN</strong></td><td>24.9%</td><td>14.3% – 30.9%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.9%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>CON</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/chorley'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: GRN needs a 24.6% swing to challenge OTH in Chorley</title>
+      <title>Tactical Focus: GRN needs a 23.9% swing to challenge OTH in Chorley</title>
       <link>https://pollingdata.uk/constituency/chorley</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/chorley#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>In Chorley, OTH leads on 73.4% followed by GRN on 24.3%. A swing of 24.6% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Chorley, OTH leads on 73.4% followed by GRN on 24.3%. A swing of 24.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/chorley'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>In Chorley, OTH leads on 72.8% followed by GRN on 24.9%. A swing of 23.9% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Chorley, OTH leads on 72.8% followed by GRN on 24.9%. A swing of 23.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/chorley'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

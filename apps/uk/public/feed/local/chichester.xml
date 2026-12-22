@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/chichester</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Chichester (21 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/chichester.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Chichester Council: LD (36 Seats)</title>
       <link>https://pollingdata.uk/local/chichester</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Chichester Council status: LD. Composition (36 total seats): Conservative: 5, Lib Dem: 24, Green: 2, Other: 5.</description>
       <content:encoded><![CDATA[<p><strong>Chichester Council (South East)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (36 seats):</strong> Conservative: 5, Lib Dem: 24, Green: 2, Other: 5</p><p><a href='https://pollingdata.uk/local/chichester'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Chichester Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/chichester-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/chichester-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Chichester Central</category>
-      <description>Chichester Central ward projected shares: LD 61.0%, CON 15.1%, REF 14.6%, GRN 5.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Chichester Central Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>61.0%</td></tr><tr><td>CON</td><td>15.1%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LAB</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chichester Central ward projected shares: LD 48.0%, CON 20.2%, REF 19.4%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Chichester Central Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.0%</td></tr><tr><td>CON</td><td>20.2%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LAB</td><td>4.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chichester East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/chichester-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/chichester-east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Chichester East</category>
-      <description>Chichester East ward projected shares: LD 59.1%, REF 16.6%, CON 14.4%, GRN 5.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Chichester East Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>59.1%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chichester East ward projected shares: LD 45.4%, REF 22.1%, CON 19.2%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Chichester East Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>45.4%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>CON</td><td>19.2%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chichester North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/chichester-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/chichester-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Chichester North</category>
-      <description>Chichester North ward projected shares: LD 60.0%, CON 16.9%, REF 14.6%, GRN 5.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Chichester North Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>60.0%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LAB</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chichester North ward projected shares: LD 46.7%, CON 22.5%, REF 19.4%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Chichester North Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.7%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LAB</td><td>4.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chichester South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/chichester-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/chichester-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Chichester South</category>
-      <description>Chichester South ward projected shares: LD 34.2%, GRN 30.0%, REF 16.5%, CON 15.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Chichester South Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>34.2%</td></tr><tr><td>GRN</td><td>30.0%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>CON</td><td>15.5%</td></tr><tr><td>LAB</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chichester South ward projected shares: LD 45.6%, REF 21.9%, CON 20.7%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Chichester South Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>45.6%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>CON</td><td>20.7%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LAB</td><td>4.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chichester West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/chichester-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/chichester-west#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Chichester West</category>
-      <description>Chichester West ward projected shares: LD 58.7%, CON 17.6%, REF 15.8%, GRN 4.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Chichester West Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>58.7%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>REF</td><td>15.8%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LAB</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chichester West ward projected shares: LD 45.0%, CON 23.5%, REF 21.0%, GRN 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Chichester West Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>45.0%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>REF</td><td>21.0%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/chichester-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Easebourne Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/easebourne</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/easebourne#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Easebourne</category>
-      <description>Easebourne ward projected shares: CON 53.5%, REF 14.0%, LD 10.9%, GRN 10.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Easebourne Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.5%</td></tr><tr><td>REF</td><td>14.0%</td></tr><tr><td>LD</td><td>10.9%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LAB</td><td>10.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/easebourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Easebourne ward projected shares: CON 38.0%, REF 18.6%, LD 14.6%, GRN 14.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Easebourne Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.0%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>LD</td><td>14.6%</td></tr><tr><td>GRN</td><td>14.2%</td></tr><tr><td>LAB</td><td>14.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/easebourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fernhurst Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/fernhurst</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/fernhurst#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Fernhurst</category>
-      <description>Fernhurst ward projected shares: CON 39.4%, LD 24.1%, REF 13.7%, LAB 11.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Fernhurst Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.4%</td></tr><tr><td>LD</td><td>24.1%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>LAB</td><td>11.3%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/fernhurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fernhurst ward projected shares: CON 35.8%, REF 18.2%, LD 15.5%, LAB 15.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Fernhurst Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.8%</td></tr><tr><td>REF</td><td>18.2%</td></tr><tr><td>LD</td><td>15.5%</td></tr><tr><td>LAB</td><td>15.1%</td></tr><tr><td>GRN</td><td>14.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/fernhurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fittleworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/fittleworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/fittleworth#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Fittleworth</category>
-      <description>Fittleworth ward projected shares: LD 36.1%, CON 29.2%, REF 13.7%, GRN 10.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Fittleworth Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.1%</td></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LAB</td><td>10.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/fittleworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fittleworth ward projected shares: CON 38.9%, REF 18.2%, LD 14.8%, GRN 14.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Fittleworth Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.9%</td></tr><tr><td>REF</td><td>18.2%</td></tr><tr><td>LD</td><td>14.8%</td></tr><tr><td>GRN</td><td>14.2%</td></tr><tr><td>LAB</td><td>13.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/fittleworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Goodwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/goodwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/goodwood#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Goodwood</category>
-      <description>Goodwood ward projected shares: CON 47.9%, LD 20.1%, REF 15.5%, GRN 8.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Goodwood Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.9%</td></tr><tr><td>LD</td><td>20.1%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>LAB</td><td>7.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/goodwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Goodwood ward projected shares: CON 30.6%, LD 26.7%, REF 20.6%, GRN 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Goodwood Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.6%</td></tr><tr><td>LD</td><td>26.7%</td></tr><tr><td>REF</td><td>20.6%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>LAB</td><td>10.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/goodwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Harbour Villages Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chichester/harbour-villages</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chichester/harbour-villages#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Harbour Villages</category>
-      <description>Harbour Villages ward projected shares: LD 58.3%, CON 18.7%, REF 15.5%, GRN 4.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Harbour Villages Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>58.3%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LAB</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/harbour-villages'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Harbour Villages ward projected shares: LD 44.4%, CON 25.0%, REF 20.7%, GRN 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Harbour Villages Ward (Chichester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.4%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chichester/harbour-villages'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

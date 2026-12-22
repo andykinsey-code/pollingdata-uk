@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/cambridge</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Cambridge (14 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/cambridge.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Cambridge Council: LAB min (42 Seats)</title>
       <link>https://pollingdata.uk/local/cambridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Cambridge Council status: LAB min. Composition (42 total seats): Labour: 17, Conservative: 1, Lib Dem: 11, Green: 12, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Cambridge Council (East of England)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (42 seats):</strong> Labour: 17, Conservative: 1, Lib Dem: 11, Green: 12, Other: 1</p><p><a href='https://pollingdata.uk/local/cambridge'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/abbey#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Abbey</category>
-      <description>Abbey ward projected shares: GRN 40.8%, LAB 32.9%, LD 12.4%, CON 9.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Abbey Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>40.8%</td></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>LD</td><td>12.4%</td></tr><tr><td>CON</td><td>9.7%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Abbey ward projected shares: LAB 43.8%, GRN 21.2%, LD 16.5%, CON 12.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbey Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.8%</td></tr><tr><td>GRN</td><td>21.2%</td></tr><tr><td>LD</td><td>16.5%</td></tr><tr><td>CON</td><td>12.9%</td></tr><tr><td>OTH</td><td>3.3%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Arbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/arbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/arbury#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Arbury</category>
-      <description>Arbury ward projected shares: LAB 45.8%, GRN 26.4%, LD 11.6%, CON 11.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Arbury Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.8%</td></tr><tr><td>GRN</td><td>26.4%</td></tr><tr><td>LD</td><td>11.6%</td></tr><tr><td>CON</td><td>11.1%</td></tr><tr><td>OTH</td><td>3.3%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/arbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Arbury ward projected shares: LAB 38.9%, GRN 24.1%, LD 15.5%, CON 14.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Arbury Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.9%</td></tr><tr><td>GRN</td><td>24.1%</td></tr><tr><td>LD</td><td>15.5%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>OTH</td><td>4.4%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/arbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/castle#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Castle</category>
-      <description>Castle ward projected shares: LAB 37.1%, GRN 30.1%, LD 21.6%, CON 7.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Castle Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>GRN</td><td>30.1%</td></tr><tr><td>LD</td><td>21.6%</td></tr><tr><td>CON</td><td>7.2%</td></tr><tr><td>OTH</td><td>2.3%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Castle ward projected shares: LAB 38.4%, GRN 29.0%, LD 17.7%, CON 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Castle Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.4%</td></tr><tr><td>GRN</td><td>29.0%</td></tr><tr><td>LD</td><td>17.7%</td></tr><tr><td>CON</td><td>9.5%</td></tr><tr><td>OTH</td><td>3.1%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Cherry Hinton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/cherry-hinton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/cherry-hinton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Cherry Hinton</category>
-      <description>Cherry Hinton ward projected shares: LAB 32.1%, LD 31.3%, CON 18.7%, REF 10.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Cherry Hinton Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.1%</td></tr><tr><td>LD</td><td>31.3%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>REF</td><td>10.1%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/cherry-hinton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cherry Hinton ward projected shares: LD 41.7%, CON 24.9%, REF 13.5%, LAB 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Cherry Hinton Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>41.7%</td></tr><tr><td>CON</td><td>24.9%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>LAB</td><td>9.5%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/cherry-hinton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Coleridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/coleridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/coleridge#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Coleridge</category>
-      <description>Coleridge ward projected shares: LAB 48.0%, GRN 25.6%, LD 12.6%, CON 9.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Coleridge Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.0%</td></tr><tr><td>GRN</td><td>25.6%</td></tr><tr><td>LD</td><td>12.6%</td></tr><tr><td>CON</td><td>9.6%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/coleridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Coleridge ward projected shares: LAB 41.8%, GRN 23.0%, LD 16.8%, CON 12.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Coleridge Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.8%</td></tr><tr><td>GRN</td><td>23.0%</td></tr><tr><td>LD</td><td>16.8%</td></tr><tr><td>CON</td><td>12.7%</td></tr><tr><td>OTH</td><td>3.3%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/coleridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>East Chesterton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/east-chesterton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/east-chesterton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: East Chesterton</category>
-      <description>East Chesterton ward projected shares: LAB 46.9%, LD 20.1%, GRN 18.1%, CON 10.4%.</description>
-      <content:encoded><![CDATA[<p><strong>East Chesterton Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.9%</td></tr><tr><td>LD</td><td>20.1%</td></tr><tr><td>GRN</td><td>18.1%</td></tr><tr><td>CON</td><td>10.4%</td></tr><tr><td>OTH</td><td>2.8%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/east-chesterton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>East Chesterton ward projected shares: LAB 40.3%, GRN 24.1%, LD 15.8%, CON 13.8%.</description>
+      <content:encoded><![CDATA[<p><strong>East Chesterton Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.3%</td></tr><tr><td>GRN</td><td>24.1%</td></tr><tr><td>LD</td><td>15.8%</td></tr><tr><td>CON</td><td>13.8%</td></tr><tr><td>OTH</td><td>3.7%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/east-chesterton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>King&apos;s Hedges Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/king-s-hedges</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/king-s-hedges#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: King&apos;s Hedges</category>
-      <description>King&apos;s Hedges ward projected shares: LAB 49.5%, CON 19.1%, GRN 15.7%, LD 11.6%.</description>
-      <content:encoded><![CDATA[<p><strong>King&apos;s Hedges Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.5%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>GRN</td><td>15.7%</td></tr><tr><td>LD</td><td>11.6%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/king-s-hedges'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>King&apos;s Hedges ward projected shares: LAB 43.8%, GRN 20.9%, LD 15.5%, CON 14.3%.</description>
+      <content:encoded><![CDATA[<p><strong>King&apos;s Hedges Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.8%</td></tr><tr><td>GRN</td><td>20.9%</td></tr><tr><td>LD</td><td>15.5%</td></tr><tr><td>CON</td><td>14.3%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/king-s-hedges'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Market Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/market</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/market#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Market</category>
-      <description>Market ward projected shares: LD 38.9%, LAB 30.9%, GRN 20.0%, CON 6.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Market Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>38.9%</td></tr><tr><td>LAB</td><td>30.9%</td></tr><tr><td>GRN</td><td>20.0%</td></tr><tr><td>CON</td><td>6.1%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/market'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Market ward projected shares: LAB 41.2%, GRN 26.7%, LD 18.6%, CON 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Market Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.2%</td></tr><tr><td>GRN</td><td>26.7%</td></tr><tr><td>LD</td><td>18.6%</td></tr><tr><td>CON</td><td>8.2%</td></tr><tr><td>OTH</td><td>3.0%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/market'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Newnham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/newnham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/newnham#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Newnham</category>
-      <description>Newnham ward projected shares: GRN 44.2%, LAB 29.9%, LD 15.5%, CON 6.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Newnham Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>44.2%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>LD</td><td>15.5%</td></tr><tr><td>CON</td><td>6.2%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/newnham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Newnham ward projected shares: LAB 39.8%, GRN 25.7%, LD 20.7%, CON 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Newnham Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.8%</td></tr><tr><td>GRN</td><td>25.7%</td></tr><tr><td>LD</td><td>20.7%</td></tr><tr><td>CON</td><td>8.2%</td></tr><tr><td>OTH</td><td>3.3%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/newnham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Petersfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cambridge/petersfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cambridge/petersfield#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Petersfield</category>
-      <description>Petersfield ward projected shares: LAB 49.1%, GRN 26.0%, LD 13.7%, CON 7.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Petersfield Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.1%</td></tr><tr><td>GRN</td><td>26.0%</td></tr><tr><td>LD</td><td>13.7%</td></tr><tr><td>CON</td><td>7.3%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/petersfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Petersfield ward projected shares: LAB 43.3%, GRN 23.5%, LD 18.3%, CON 9.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Petersfield Ward (Cambridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.3%</td></tr><tr><td>GRN</td><td>23.5%</td></tr><tr><td>LD</td><td>18.3%</td></tr><tr><td>CON</td><td>9.7%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cambridge/petersfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/barnsley</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Barnsley (21 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/barnsley.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Barnsley Council: REF (63 Seats)</title>
       <link>https://pollingdata.uk/local/barnsley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Barnsley Council status: REF. Composition (63 total seats): Labour: 11, Lib Dem: 8, Reform UK: 42, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Barnsley Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (63 seats):</strong> Labour: 11, Lib Dem: 8, Reform UK: 42, Other: 2</p><p><a href='https://pollingdata.uk/local/barnsley'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Central</category>
-      <description>Central ward projected shares: LAB 58.2%, REF 27.9%, GRN 5.7%, CON 4.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Central Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>58.2%</td></tr><tr><td>REF</td><td>27.9%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Central ward projected shares: LAB 44.2%, REF 37.2%, GRN 7.6%, CON 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.2%</td></tr><tr><td>REF</td><td>37.2%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>CON</td><td>6.5%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Cudworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/cudworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/cudworth#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Cudworth</category>
-      <description>Cudworth ward projected shares: LAB 47.9%, REF 37.6%, GRN 6.1%, CON 5.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Cudworth Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.9%</td></tr><tr><td>REF</td><td>37.6%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/cudworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cudworth ward projected shares: LAB 41.6%, REF 39.0%, GRN 8.1%, CON 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Cudworth Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.6%</td></tr><tr><td>REF</td><td>39.0%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>CON</td><td>6.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/cudworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Darfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/darfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/darfield#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Darfield</category>
-      <description>Darfield ward projected shares: LAB 53.1%, REF 32.7%, CON 6.3%, GRN 5.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Darfield Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.1%</td></tr><tr><td>REF</td><td>32.7%</td></tr><tr><td>CON</td><td>6.3%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/darfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Darfield ward projected shares: REF 43.6%, LAB 37.5%, CON 8.4%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Darfield Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>43.6%</td></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>CON</td><td>8.4%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/darfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Darton East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/darton-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/darton-east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Darton East</category>
-      <description>Darton East ward projected shares: LAB 31.9%, REF 27.7%, LD 26.8%, GRN 6.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Darton East Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.9%</td></tr><tr><td>REF</td><td>27.7%</td></tr><tr><td>LD</td><td>26.8%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>CON</td><td>5.9%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/darton-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Darton East ward projected shares: LAB 42.5%, REF 36.9%, GRN 8.0%, CON 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Darton East Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.5%</td></tr><tr><td>REF</td><td>36.9%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>CON</td><td>7.9%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/darton-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Darton West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/darton-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/darton-west#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Darton West</category>
-      <description>Darton West ward projected shares: REF 53.7%, LAB 31.9%, CON 6.0%, GRN 5.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Darton West Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>53.7%</td></tr><tr><td>LAB</td><td>31.9%</td></tr><tr><td>CON</td><td>6.0%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/darton-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Darton West ward projected shares: LAB 42.5%, REF 38.2%, CON 8.0%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Darton West Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.5%</td></tr><tr><td>REF</td><td>38.2%</td></tr><tr><td>CON</td><td>8.0%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/darton-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dearne North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/dearne-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/dearne-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Dearne North</category>
-      <description>Dearne North ward projected shares: REF 56.5%, LAB 30.1%, CON 5.7%, GRN 5.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Dearne North Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>56.5%</td></tr><tr><td>LAB</td><td>30.1%</td></tr><tr><td>CON</td><td>5.7%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/dearne-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dearne North ward projected shares: REF 42.1%, LAB 40.2%, CON 7.5%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Dearne North Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>42.1%</td></tr><tr><td>LAB</td><td>40.2%</td></tr><tr><td>CON</td><td>7.5%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/dearne-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dearne South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/dearne-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/dearne-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Dearne South</category>
-      <description>Dearne South ward projected shares: REF 57.3%, LAB 28.9%, CON 6.0%, GRN 5.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Dearne South Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>57.3%</td></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>CON</td><td>6.0%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/dearne-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dearne South ward projected shares: REF 43.0%, LAB 38.5%, CON 7.9%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Dearne South Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>43.0%</td></tr><tr><td>LAB</td><td>38.5%</td></tr><tr><td>CON</td><td>7.9%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/dearne-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dodworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/dodworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/dodworth#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Dodworth</category>
-      <description>Dodworth ward projected shares: LD 28.5%, LAB 26.8%, REF 21.9%, CON 17.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Dodworth Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>28.5%</td></tr><tr><td>LAB</td><td>26.8%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>CON</td><td>17.4%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/dodworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dodworth ward projected shares: LAB 35.7%, REF 29.1%, CON 23.2%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Dodworth Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.7%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/dodworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hoyland Milton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/hoyland-milton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/hoyland-milton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Hoyland Milton</category>
-      <description>Hoyland Milton ward projected shares: REF 55.5%, LAB 29.9%, CON 6.1%, GRN 5.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Hoyland Milton Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>55.5%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>CON</td><td>6.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/hoyland-milton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hoyland Milton ward projected shares: REF 40.6%, LAB 39.9%, CON 8.1%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Hoyland Milton Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>40.6%</td></tr><tr><td>LAB</td><td>39.9%</td></tr><tr><td>CON</td><td>8.1%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/hoyland-milton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Kingstone Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnsley/kingstone</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnsley/kingstone#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Kingstone</category>
-      <description>Kingstone ward projected shares: REF 30.9%, LAB 30.8%, LD 26.6%, GRN 5.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Kingstone Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.9%</td></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>LD</td><td>26.6%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/kingstone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Kingstone ward projected shares: REF 41.2%, LAB 41.1%, GRN 7.1%, CON 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Kingstone Ward (Barnsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>41.2%</td></tr><tr><td>LAB</td><td>41.1%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnsley/kingstone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

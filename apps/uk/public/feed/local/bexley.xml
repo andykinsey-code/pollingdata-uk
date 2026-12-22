@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/bexley</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Bexley (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/bexley.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bexley Council: CON (45 Seats)</title>
       <link>https://pollingdata.uk/local/bexley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Bexley Council status: CON. Composition (45 total seats): Labour: 9, Conservative: 29, Reform UK: 7.</description>
       <content:encoded><![CDATA[<p><strong>Bexley Council (London)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (45 seats):</strong> Labour: 9, Conservative: 29, Reform UK: 7</p><p><a href='https://pollingdata.uk/local/bexley'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Barnehurst Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/barnehurst</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/barnehurst#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Barnehurst</category>
-      <description>Barnehurst ward projected shares: CON 47.6%, REF 23.6%, LAB 20.6%, GRN 5.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Barnehurst Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.6%</td></tr><tr><td>REF</td><td>23.6%</td></tr><tr><td>LAB</td><td>20.6%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/barnehurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barnehurst ward projected shares: REF 31.5%, CON 30.0%, LAB 27.5%, GRN 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnehurst Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.5%</td></tr><tr><td>CON</td><td>30.0%</td></tr><tr><td>LAB</td><td>27.5%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/barnehurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Belvedere Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/belvedere</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/belvedere#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Belvedere</category>
-      <description>Belvedere ward projected shares: LAB 51.9%, REF 24.8%, CON 11.2%, GRN 8.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Belvedere Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.9%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>CON</td><td>11.2%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/belvedere'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Belvedere ward projected shares: LAB 47.0%, REF 21.9%, CON 15.0%, GRN 10.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Belvedere Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.0%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>CON</td><td>15.0%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/belvedere'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bexleyheath Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/bexleyheath</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/bexleyheath#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bexleyheath</category>
-      <description>Bexleyheath ward projected shares: CON 47.9%, REF 22.4%, LAB 21.8%, GRN 5.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Bexleyheath Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.9%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>LAB</td><td>21.8%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/bexleyheath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bexleyheath ward projected shares: CON 30.4%, REF 29.9%, LAB 29.1%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bexleyheath Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>REF</td><td>29.9%</td></tr><tr><td>LAB</td><td>29.1%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/bexleyheath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Blackfen &amp; Lamorbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/blackfen-and-lamorbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/blackfen-and-lamorbey#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Blackfen &amp; Lamorbey</category>
-      <description>Blackfen &amp; Lamorbey ward projected shares: CON 50.7%, REF 21.4%, LAB 19.2%, GRN 6.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Blackfen &amp; Lamorbey Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.7%</td></tr><tr><td>REF</td><td>21.4%</td></tr><tr><td>LAB</td><td>19.2%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/blackfen-and-lamorbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Blackfen &amp; Lamorbey ward projected shares: CON 34.3%, REF 28.5%, LAB 25.6%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Blackfen &amp; Lamorbey Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.3%</td></tr><tr><td>REF</td><td>28.5%</td></tr><tr><td>LAB</td><td>25.6%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/blackfen-and-lamorbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Blendon &amp; Penhill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/blendon-and-penhill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/blendon-and-penhill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Blendon &amp; Penhill</category>
-      <description>Blendon &amp; Penhill ward projected shares: CON 51.4%, REF 21.7%, LAB 18.6%, GRN 5.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Blendon &amp; Penhill Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.4%</td></tr><tr><td>REF</td><td>21.7%</td></tr><tr><td>LAB</td><td>18.6%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/blendon-and-penhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Blendon &amp; Penhill ward projected shares: CON 35.2%, REF 28.9%, LAB 24.8%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Blendon &amp; Penhill Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.2%</td></tr><tr><td>REF</td><td>28.9%</td></tr><tr><td>LAB</td><td>24.8%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/blendon-and-penhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crayford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/crayford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/crayford#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Crayford</category>
-      <description>Crayford ward projected shares: REF 48.7%, LAB 23.0%, CON 19.6%, GRN 5.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Crayford Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.7%</td></tr><tr><td>LAB</td><td>23.0%</td></tr><tr><td>CON</td><td>19.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/crayford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crayford ward projected shares: REF 31.5%, LAB 30.7%, CON 26.1%, GRN 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Crayford Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.5%</td></tr><tr><td>LAB</td><td>30.7%</td></tr><tr><td>CON</td><td>26.1%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/crayford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crook Log Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/crook-log</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/crook-log#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Crook Log</category>
-      <description>Crook Log ward projected shares: CON 47.3%, LAB 22.4%, REF 22.1%, GRN 5.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Crook Log Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.3%</td></tr><tr><td>LAB</td><td>22.4%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/crook-log'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crook Log ward projected shares: LAB 29.9%, CON 29.7%, REF 29.4%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Crook Log Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>CON</td><td>29.7%</td></tr><tr><td>REF</td><td>29.4%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/crook-log'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>East Wickham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/east-wickham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/east-wickham#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: East Wickham</category>
-      <description>East Wickham ward projected shares: CON 50.0%, REF 21.9%, LAB 19.8%, GRN 5.9%.</description>
-      <content:encoded><![CDATA[<p><strong>East Wickham Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.0%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>LAB</td><td>19.8%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/east-wickham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>East Wickham ward projected shares: CON 33.4%, REF 29.1%, LAB 26.3%, GRN 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>East Wickham Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.4%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>LAB</td><td>26.3%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/east-wickham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Erith Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/erith</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/erith#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Erith</category>
-      <description>Erith ward projected shares: LAB 58.3%, REF 16.5%, GRN 10.7%, CON 10.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Erith Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>58.3%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>CON</td><td>10.3%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/erith'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Erith ward projected shares: LAB 44.4%, REF 22.0%, GRN 14.3%, CON 13.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Erith Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.4%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>GRN</td><td>14.3%</td></tr><tr><td>CON</td><td>13.7%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/erith'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Falconwood &amp; Welling Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bexley/falconwood-and-welling</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bexley/falconwood-and-welling#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Falconwood &amp; Welling</category>
-      <description>Falconwood &amp; Welling ward projected shares: CON 51.5%, REF 20.9%, LAB 18.0%, GRN 7.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Falconwood &amp; Welling Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.5%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>LAB</td><td>18.0%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/falconwood-and-welling'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Falconwood &amp; Welling ward projected shares: CON 35.4%, REF 27.8%, LAB 23.9%, GRN 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Falconwood &amp; Welling Ward (Bexley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.4%</td></tr><tr><td>REF</td><td>27.8%</td></tr><tr><td>LAB</td><td>23.9%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bexley/falconwood-and-welling'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

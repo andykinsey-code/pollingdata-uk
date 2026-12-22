@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/salford</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Salford (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/salford.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Salford: LAB HOLD: Projected to retain Salford with 44.8% (range 41.7–49.6%), ahead of REF (21.8%) by 23.0 pts.</title>
+      <title>Salford: LAB HOLD: Projected to retain Salford with 45.0% (range 41.8–49.8%), ahead of REF (22.1%) by 22.9 pts.</title>
       <link>https://pollingdata.uk/constituency/salford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/salford#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>LAB HOLD: Projected to retain Salford with 44.8% (range 41.7–49.6%), ahead of REF (21.8%) by 23.0 pts.</description>
-      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Salford with 44.8% (range 41.7–49.6%), ahead of REF (21.8%) by 23.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>44.8%</td><td>41.7% – 49.6%</td></tr><tr><td><strong>REF</strong></td><td>21.8%</td><td>20.2% – 23.6%</td></tr><tr><td><strong>GRN</strong></td><td>19.1%</td><td>15.5% – 21.6%</td></tr><tr><td><strong>CON</strong></td><td>8.0%</td><td>6.0% – 9.7%</td></tr><tr><td><strong>LD</strong></td><td>5.0%</td><td>2.9% – 6.8%</td></tr><tr><td><strong>OTH</strong></td><td>1.1%</td><td>0.0% – 3.1%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/salford'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Salford with 45.0% (range 41.8–49.8%), ahead of REF (22.1%) by 22.9 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Salford with 45.0% (range 41.8–49.8%), ahead of REF (22.1%) by 22.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>45.0%</td><td>41.8% – 49.8%</td></tr><tr><td><strong>REF</strong></td><td>22.1%</td><td>20.5% – 23.9%</td></tr><tr><td><strong>GRN</strong></td><td>18.6%</td><td>15.2% – 21.0%</td></tr><tr><td><strong>CON</strong></td><td>7.9%</td><td>5.9% – 9.7%</td></tr><tr><td><strong>LD</strong></td><td>5.2%</td><td>3.2% – 7.0%</td></tr><tr><td><strong>OTH</strong></td><td>1.0%</td><td>0.0% – 3.0%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/salford'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: REF needs a 11.5% swing to challenge LAB in Salford</title>
+      <title>Tactical Focus: REF needs a 11.4% swing to challenge LAB in Salford</title>
       <link>https://pollingdata.uk/constituency/salford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/salford#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>In Salford, LAB leads on 44.8% followed by REF on 21.8%. A swing of 11.5% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Salford, LAB leads on 44.8% followed by REF on 21.8%. A swing of 11.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/salford'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>In Salford, LAB leads on 45.0% followed by REF on 22.1%. A swing of 11.4% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Salford, LAB leads on 45.0% followed by REF on 22.1%. A swing of 11.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/salford'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

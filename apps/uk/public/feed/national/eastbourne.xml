@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/eastbourne</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Eastbourne (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/eastbourne.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Eastbourne: LD HOLD: Projected to retain Eastbourne with 45.3% (range 42.0–50.5%), ahead of CON (24.6%) by 20.7 pts.</title>
+      <title>Eastbourne: LD HOLD: Projected to retain Eastbourne with 46.0% (range 42.8–50.8%), ahead of CON (24.2%) by 21.8 pts.</title>
       <link>https://pollingdata.uk/constituency/eastbourne</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/eastbourne#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>LD HOLD: Projected to retain Eastbourne with 45.3% (range 42.0–50.5%), ahead of CON (24.6%) by 20.7 pts.</description>
-      <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Eastbourne with 45.3% (range 42.0–50.5%), ahead of CON (24.6%) by 20.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>45.3%</td><td>42.0% – 50.5%</td></tr><tr><td><strong>CON</strong></td><td>24.6%</td><td>22.0% – 26.6%</td></tr><tr><td><strong>REF</strong></td><td>20.4%</td><td>18.3% – 22.2%</td></tr><tr><td><strong>GRN</strong></td><td>5.7%</td><td>3.7% – 8.3%</td></tr><tr><td><strong>LAB</strong></td><td>3.6%</td><td>0.0% – 6.7%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/eastbourne'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>LD HOLD: Projected to retain Eastbourne with 46.0% (range 42.8–50.8%), ahead of CON (24.2%) by 21.8 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Eastbourne with 46.0% (range 42.8–50.8%), ahead of CON (24.2%) by 21.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>46.0%</td><td>42.8% – 50.8%</td></tr><tr><td><strong>CON</strong></td><td>24.2%</td><td>21.9% – 26.1%</td></tr><tr><td><strong>REF</strong></td><td>20.5%</td><td>18.5% – 22.2%</td></tr><tr><td><strong>GRN</strong></td><td>5.5%</td><td>3.5% – 8.0%</td></tr><tr><td><strong>LAB</strong></td><td>3.6%</td><td>0.0% – 6.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/eastbourne'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: CON needs a 10.3% swing to challenge LD in Eastbourne</title>
+      <title>Tactical Focus: CON needs a 10.9% swing to challenge LD in Eastbourne</title>
       <link>https://pollingdata.uk/constituency/eastbourne</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/eastbourne#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
-      <description>In Eastbourne, LD leads on 45.3% followed by CON on 24.6%. A swing of 10.3% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Eastbourne, LD leads on 45.3% followed by CON on 24.6%. A swing of 10.3% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/eastbourne'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <description>In Eastbourne, LD leads on 46.0% followed by CON on 24.2%. A swing of 10.9% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Eastbourne, LD leads on 46.0% followed by CON on 24.2%. A swing of 10.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/eastbourne'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/chesterfield</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Chesterfield (16 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/chesterfield.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Chesterfield Council: LAB (40 Seats)</title>
       <link>https://pollingdata.uk/local/chesterfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Chesterfield Council status: LAB. Composition (40 total seats): Labour: 27, Lib Dem: 11, Reform UK: 2.</description>
       <content:encoded><![CDATA[<p><strong>Chesterfield Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (40 seats):</strong> Labour: 27, Lib Dem: 11, Reform UK: 2</p><p><a href='https://pollingdata.uk/local/chesterfield'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Brampton East &amp; Boythorpe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/brampton-east-and-boythorpe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/brampton-east-and-boythorpe#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brampton East &amp; Boythorpe</category>
       <description>Brampton East &amp; Boythorpe ward projected shares: LD 34.6%, REF 29.6%, LAB 19.8%, OTH 8.4%.</description>
       <content:encoded><![CDATA[<p><strong>Brampton East &amp; Boythorpe Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>34.6%</td></tr><tr><td>REF</td><td>29.6%</td></tr><tr><td>LAB</td><td>19.8%</td></tr><tr><td>OTH</td><td>8.4%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>CON</td><td>3.5%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brampton-east-and-boythorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Brampton West &amp; Loundsley Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/brampton-west-and-loundsley-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/brampton-west-and-loundsley-green#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brampton West &amp; Loundsley Green</category>
       <description>Brampton West &amp; Loundsley Green ward projected shares: LD 45.5%, LAB 44.3%, CON 6.6%, OTH 3.6%.</description>
       <content:encoded><![CDATA[<p><strong>Brampton West &amp; Loundsley Green Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>45.5%</td></tr><tr><td>LAB</td><td>44.3%</td></tr><tr><td>CON</td><td>6.6%</td></tr><tr><td>OTH</td><td>3.6%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brampton-west-and-loundsley-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,52 +37,52 @@
       <title>Brimington North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/brimington-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/brimington-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brimington North</category>
-      <description>Brimington North ward projected shares: LAB 55.3%, REF 20.4%, CON 12.7%, GRN 7.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Brimington North Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.3%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>CON</td><td>12.7%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brimington-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brimington North ward projected shares: LAB 40.4%, REF 27.2%, CON 16.9%, GRN 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Brimington North Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.4%</td></tr><tr><td>REF</td><td>27.2%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brimington-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brimington South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/brimington-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/brimington-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brimington South</category>
-      <description>Brimington South ward projected shares: LAB 53.0%, REF 19.8%, CON 16.0%, GRN 7.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Brimington South Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.0%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brimington-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brimington South ward projected shares: LAB 37.3%, REF 26.4%, CON 21.4%, GRN 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Brimington South Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.3%</td></tr><tr><td>REF</td><td>26.4%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brimington-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brockwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/brockwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/brockwell#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Brockwell</category>
-      <description>Brockwell ward projected shares: LAB 29.6%, LD 28.8%, REF 18.5%, CON 15.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Brockwell Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>LD</td><td>28.8%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>CON</td><td>15.1%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brockwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brockwell ward projected shares: LAB 39.5%, REF 24.7%, CON 20.1%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Brockwell Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>REF</td><td>24.7%</td></tr><tr><td>CON</td><td>20.1%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/brockwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dunston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/dunston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/dunston#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Dunston</category>
-      <description>Dunston ward projected shares: LAB 55.3%, REF 19.8%, CON 13.1%, GRN 7.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Dunston Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.3%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>CON</td><td>13.1%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/dunston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dunston ward projected shares: LAB 40.4%, REF 26.4%, CON 17.5%, GRN 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunston Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.4%</td></tr><tr><td>REF</td><td>26.4%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/dunston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hasland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/hasland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/hasland#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Hasland</category>
-      <description>Hasland ward projected shares: LAB 53.8%, REF 19.9%, CON 15.3%, GRN 6.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Hasland Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.8%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>CON</td><td>15.3%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/hasland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hasland ward projected shares: LAB 38.3%, REF 26.5%, CON 20.5%, GRN 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Hasland Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.3%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/hasland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Linacre Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/linacre</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/linacre#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Linacre</category>
       <description>Linacre ward projected shares: LAB 41.0%, CON 33.4%, LD 25.6%.</description>
       <content:encoded><![CDATA[<p><strong>Linacre Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.0%</td></tr><tr><td>CON</td><td>33.4%</td></tr><tr><td>LD</td><td>25.6%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/linacre'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,16 +91,16 @@
       <title>Rother Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/rother</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/rother#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Rother</category>
-      <description>Rother ward projected shares: LAB 56.2%, REF 21.3%, CON 11.4%, GRN 7.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Rother Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.2%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>CON</td><td>11.4%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/rother'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Rother ward projected shares: LAB 41.6%, REF 28.4%, CON 15.2%, GRN 10.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Rother Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.6%</td></tr><tr><td>REF</td><td>28.4%</td></tr><tr><td>CON</td><td>15.2%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/rother'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Spire Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/chesterfield/spire</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/chesterfield/spire#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Spire</category>
       <description>Spire ward projected shares: LAB 45.1%, LD 18.4%, GRN 15.2%, CON 14.8%.</description>
       <content:encoded><![CDATA[<p><strong>Spire Ward (Chesterfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.1%</td></tr><tr><td>LD</td><td>18.4%</td></tr><tr><td>GRN</td><td>15.2%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>OTH</td><td>6.5%</td></tr></table><p><a href='https://pollingdata.uk/local/chesterfield/spire'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/watford</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Watford (12 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/watford.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Watford Council: LD Mayor (36 Seats)</title>
       <link>https://pollingdata.uk/local/watford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Watford Council status: LD Mayor. Composition (36 total seats): Labour: 4, Lib Dem: 32.</description>
       <content:encoded><![CDATA[<p><strong>Watford Council (East of England)</strong></p><p><strong>Political Control:</strong> LD Mayor</p><p><strong>Seat Distribution (36 seats):</strong> Labour: 4, Lib Dem: 32</p><p><a href='https://pollingdata.uk/local/watford'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Callowland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/callowland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/callowland#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Callowland</category>
-      <description>Callowland ward projected shares: LD 36.3%, LAB 25.0%, CON 15.3%, REF 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Callowland Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.3%</td></tr><tr><td>LAB</td><td>25.0%</td></tr><tr><td>CON</td><td>15.3%</td></tr><tr><td>REF</td><td>12.5%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/callowland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Callowland ward projected shares: LAB 33.3%, CON 20.4%, REF 16.6%, LD 15.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Callowland Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.3%</td></tr><tr><td>CON</td><td>20.4%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>LD</td><td>15.0%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>OTH</td><td>4.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/callowland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Central</category>
-      <description>Central ward projected shares: LD 36.4%, LAB 25.6%, CON 15.0%, REF 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Central Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.4%</td></tr><tr><td>LAB</td><td>25.6%</td></tr><tr><td>CON</td><td>15.0%</td></tr><tr><td>REF</td><td>12.5%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Central ward projected shares: LAB 34.1%, CON 20.0%, REF 16.6%, LD 15.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.1%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>LD</td><td>15.2%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>OTH</td><td>4.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Holywell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/holywell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/holywell#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Holywell</category>
-      <description>Holywell ward projected shares: LAB 41.9%, LD 18.7%, CON 15.5%, REF 12.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Holywell Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.9%</td></tr><tr><td>LD</td><td>18.7%</td></tr><tr><td>CON</td><td>15.5%</td></tr><tr><td>REF</td><td>12.3%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>4.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/holywell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Holywell ward projected shares: LAB 33.6%, CON 20.7%, REF 16.3%, LD 13.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Holywell Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>CON</td><td>20.7%</td></tr><tr><td>REF</td><td>16.3%</td></tr><tr><td>LD</td><td>13.9%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>OTH</td><td>5.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/holywell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Leggatts Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/leggatts</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/leggatts#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Leggatts</category>
-      <description>Leggatts ward projected shares: LAB 31.3%, LD 27.1%, CON 18.1%, REF 12.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Leggatts Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.3%</td></tr><tr><td>LD</td><td>27.1%</td></tr><tr><td>CON</td><td>18.1%</td></tr><tr><td>REF</td><td>12.6%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/leggatts'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Leggatts ward projected shares: LAB 30.6%, CON 24.1%, REF 16.7%, LD 13.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Leggatts Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>CON</td><td>24.1%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>LD</td><td>13.9%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>OTH</td><td>5.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/leggatts'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Meriden Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/meriden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/meriden#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Meriden</category>
-      <description>Meriden ward projected shares: LD 35.1%, LAB 23.0%, CON 18.3%, REF 14.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Meriden Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>35.1%</td></tr><tr><td>LAB</td><td>23.0%</td></tr><tr><td>CON</td><td>18.3%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>OTH</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/meriden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Meriden ward projected shares: LAB 30.7%, CON 24.4%, REF 19.2%, LD 13.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Meriden Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.7%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>REF</td><td>19.2%</td></tr><tr><td>LD</td><td>13.4%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/meriden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Nascot Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/nascot</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/nascot#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Nascot</category>
-      <description>Nascot ward projected shares: LD 36.5%, LAB 22.9%, CON 19.4%, REF 11.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Nascot Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.5%</td></tr><tr><td>LAB</td><td>22.9%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>REF</td><td>11.9%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>OTH</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/nascot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Nascot ward projected shares: LAB 30.5%, CON 25.8%, REF 15.8%, LD 15.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Nascot Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.5%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>REF</td><td>15.8%</td></tr><tr><td>LD</td><td>15.3%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>OTH</td><td>4.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/nascot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Oxhey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/oxhey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/oxhey#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Oxhey</category>
-      <description>Oxhey ward projected shares: LD 36.3%, LAB 24.2%, CON 18.2%, REF 12.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Oxhey Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.3%</td></tr><tr><td>LAB</td><td>24.2%</td></tr><tr><td>CON</td><td>18.2%</td></tr><tr><td>REF</td><td>12.4%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>OTH</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/oxhey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Oxhey ward projected shares: LAB 32.2%, CON 24.2%, REF 16.5%, LD 15.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Oxhey Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.2%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LD</td><td>15.1%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/oxhey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/park#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Park</category>
-      <description>Park ward projected shares: LD 36.4%, LAB 22.3%, CON 19.8%, REF 11.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Park Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.4%</td></tr><tr><td>LAB</td><td>22.3%</td></tr><tr><td>CON</td><td>19.8%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>OTH</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Park ward projected shares: LAB 29.7%, CON 26.4%, LD 15.2%, REF 14.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Park Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.7%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>LD</td><td>15.2%</td></tr><tr><td>REF</td><td>14.7%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>OTH</td><td>5.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Stanborough Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/stanborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/stanborough#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Stanborough</category>
-      <description>Stanborough ward projected shares: LD 35.5%, LAB 21.6%, CON 20.6%, REF 13.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Stanborough Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>35.5%</td></tr><tr><td>LAB</td><td>21.6%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/stanborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Stanborough ward projected shares: LAB 28.8%, CON 27.5%, REF 18.1%, LD 14.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Stanborough Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.8%</td></tr><tr><td>CON</td><td>27.5%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>LD</td><td>14.0%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/stanborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tudor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/watford/tudor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/watford/tudor#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Tudor</category>
-      <description>Tudor ward projected shares: LD 35.8%, LAB 22.6%, CON 19.8%, REF 12.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Tudor Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>35.8%</td></tr><tr><td>LAB</td><td>22.6%</td></tr><tr><td>CON</td><td>19.8%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>OTH</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/tudor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Tudor ward projected shares: LAB 30.1%, CON 26.4%, REF 17.1%, LD 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Tudor Ward (Watford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.1%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>LD</td><td>14.4%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>OTH</td><td>3.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/watford/tudor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

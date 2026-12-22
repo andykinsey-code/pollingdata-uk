@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/worthing</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Worthing (13 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/worthing.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Worthing Council: LAB min (37 Seats)</title>
       <link>https://pollingdata.uk/local/worthing</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Worthing Council status: LAB min. Composition (37 total seats): Labour: 15, Conservative: 6, Lib Dem: 1, Green: 8, Reform UK: 5, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Worthing Council (South East)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (37 seats):</strong> Labour: 15, Conservative: 6, Lib Dem: 1, Green: 8, Reform UK: 5, Other: 2</p><p><a href='https://pollingdata.uk/local/worthing'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Broadwater Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/broadwater</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/broadwater#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Broadwater</category>
-      <description>Broadwater ward projected shares: LAB 47.2%, CON 16.5%, GRN 16.1%, REF 15.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Broadwater Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.2%</td></tr><tr><td>CON</td><td>16.5%</td></tr><tr><td>GRN</td><td>16.1%</td></tr><tr><td>REF</td><td>15.4%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/broadwater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Broadwater ward projected shares: LAB 40.7%, CON 22.1%, REF 20.5%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Broadwater Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>CON</td><td>22.1%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/broadwater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/castle#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Castle</category>
-      <description>Castle ward projected shares: LAB 44.8%, REF 23.9%, CON 20.2%, GRN 7.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Castle Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.8%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>CON</td><td>20.2%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Castle ward projected shares: LAB 37.5%, CON 27.0%, REF 20.8%, GRN 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Castle Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>CON</td><td>27.0%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Central</category>
-      <description>Central ward projected shares: LAB 46.3%, CON 18.1%, GRN 17.3%, REF 14.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Central Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.3%</td></tr><tr><td>CON</td><td>18.1%</td></tr><tr><td>GRN</td><td>17.3%</td></tr><tr><td>REF</td><td>14.7%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Central ward projected shares: LAB 39.5%, CON 24.2%, REF 19.6%, GRN 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Durrington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/durrington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/durrington#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Durrington</category>
-      <description>Durrington ward projected shares: CON 36.3%, REF 29.1%, LAB 24.7%, GRN 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Durrington Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.3%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>LAB</td><td>24.7%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/durrington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Durrington ward projected shares: LAB 32.9%, CON 31.7%, REF 22.1%, GRN 9.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Durrington Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>CON</td><td>31.7%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>GRN</td><td>9.0%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/durrington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Gaisford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/gaisford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/gaisford#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Gaisford</category>
-      <description>Gaisford ward projected shares: LAB 47.7%, CON 16.5%, GRN 16.3%, REF 14.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Gaisford Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.7%</td></tr><tr><td>CON</td><td>16.5%</td></tr><tr><td>GRN</td><td>16.3%</td></tr><tr><td>REF</td><td>14.8%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/gaisford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Gaisford ward projected shares: LAB 41.4%, CON 22.1%, REF 19.7%, GRN 10.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Gaisford Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.4%</td></tr><tr><td>CON</td><td>22.1%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/gaisford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Goring Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/goring</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/goring#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Goring</category>
-      <description>Goring ward projected shares: GRN 31.7%, CON 25.1%, LAB 24.4%, REF 15.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Goring Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>31.7%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>LAB</td><td>24.4%</td></tr><tr><td>REF</td><td>15.6%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/goring'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Goring ward projected shares: CON 33.4%, LAB 32.5%, REF 20.8%, GRN 9.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Goring Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.4%</td></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>GRN</td><td>9.0%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/goring'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Heene Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/heene</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/heene#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Heene</category>
-      <description>Heene ward projected shares: LAB 44.2%, CON 20.8%, GRN 16.0%, REF 15.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Heene Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.2%</td></tr><tr><td>CON</td><td>20.8%</td></tr><tr><td>GRN</td><td>16.0%</td></tr><tr><td>REF</td><td>15.4%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/heene'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Heene ward projected shares: LAB 36.7%, CON 27.7%, REF 20.5%, GRN 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Heene Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.7%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/heene'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Marine Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/marine</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/marine#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Marine</category>
-      <description>Marine ward projected shares: LAB 42.4%, CON 31.1%, REF 15.6%, GRN 7.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Marine Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.4%</td></tr><tr><td>CON</td><td>31.1%</td></tr><tr><td>REF</td><td>15.6%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/marine'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Marine ward projected shares: LAB 34.3%, CON 30.3%, REF 20.8%, GRN 9.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Marine Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.3%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/marine'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Northbrook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/northbrook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/northbrook#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Northbrook</category>
-      <description>Northbrook ward projected shares: LAB 43.3%, REF 27.8%, CON 16.9%, GRN 8.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Northbrook Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.3%</td></tr><tr><td>REF</td><td>27.8%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/northbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Northbrook ward projected shares: LAB 41.0%, CON 22.5%, REF 20.5%, GRN 11.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Northbrook Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.0%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>GRN</td><td>11.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/northbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Offington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worthing/offington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worthing/offington#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Offington</category>
-      <description>Offington ward projected shares: CON 38.2%, LAB 27.1%, REF 23.4%, GRN 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Offington Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.2%</td></tr><tr><td>LAB</td><td>27.1%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/offington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Offington ward projected shares: LAB 36.2%, CON 28.7%, REF 20.1%, GRN 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Offington Ward (Worthing)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>CON</td><td>28.7%</td></tr><tr><td>REF</td><td>20.1%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worthing/offington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

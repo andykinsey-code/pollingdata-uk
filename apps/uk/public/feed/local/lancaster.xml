@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/lancaster</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Lancaster (27 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/lancaster.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Lancaster Council: GRN/LD/IND (61 Seats)</title>
       <link>https://pollingdata.uk/local/lancaster</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Lancaster Council status: GRN/LD/IND. Composition (61 total seats): Labour: 20, Conservative: 5, Lib Dem: 7, Green: 22, Other: 7.</description>
       <content:encoded><![CDATA[<p><strong>Lancaster Council (North West)</strong></p><p><strong>Political Control:</strong> GRN/LD/IND</p><p><strong>Seat Distribution (61 seats):</strong> Labour: 20, Conservative: 5, Lib Dem: 7, Green: 22, Other: 7</p><p><a href='https://pollingdata.uk/local/lancaster'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,25 +19,25 @@
       <title>Bare Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/bare</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/bare#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bare</category>
-      <description>Bare ward projected shares: CON 31.2%, LAB 24.0%, REF 17.6%, LD 14.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Bare Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.2%</td></tr><tr><td>LAB</td><td>24.0%</td></tr><tr><td>REF</td><td>17.6%</td></tr><tr><td>LD</td><td>14.0%</td></tr><tr><td>OTH</td><td>8.3%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/bare'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bare ward projected shares: LAB 32.0%, CON 30.5%, REF 23.4%, LD 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bare Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>CON</td><td>30.5%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>LD</td><td>7.6%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/bare'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bolton &amp; Slyne Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/bolton-and-slyne</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/bolton-and-slyne#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bolton &amp; Slyne</category>
-      <description>Bolton &amp; Slyne ward projected shares: CON 47.2%, LAB 25.7%, REF 16.3%, LD 5.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Bolton &amp; Slyne Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.2%</td></tr><tr><td>LAB</td><td>25.7%</td></tr><tr><td>REF</td><td>16.3%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/bolton-and-slyne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bolton &amp; Slyne ward projected shares: LAB 34.2%, CON 29.6%, REF 21.7%, LD 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bolton &amp; Slyne Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.2%</td></tr><tr><td>CON</td><td>29.6%</td></tr><tr><td>REF</td><td>21.7%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/bolton-and-slyne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bowerham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/bowerham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/bowerham#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bowerham</category>
       <description>Bowerham ward projected shares: GRN 50.1%, LAB 40.1%, CON 8.8%, LD 1.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bowerham Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>50.1%</td></tr><tr><td>LAB</td><td>40.1%</td></tr><tr><td>CON</td><td>8.8%</td></tr><tr><td>LD</td><td>1.0%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/bowerham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,25 +46,25 @@
       <title>Bulk Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/bulk</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/bulk#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bulk</category>
-      <description>Bulk ward projected shares: GRN 40.5%, LAB 32.1%, REF 14.9%, CON 10.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Bulk Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>40.5%</td></tr><tr><td>LAB</td><td>32.1%</td></tr><tr><td>REF</td><td>14.9%</td></tr><tr><td>CON</td><td>10.6%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/bulk'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bulk ward projected shares: LAB 42.8%, GRN 20.7%, REF 19.9%, CON 14.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bulk Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.8%</td></tr><tr><td>GRN</td><td>20.7%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>CON</td><td>14.2%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/bulk'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Carnforth &amp; Millhead Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/carnforth-and-millhead</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/carnforth-and-millhead#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Carnforth &amp; Millhead</category>
-      <description>Carnforth &amp; Millhead ward projected shares: LAB 50.7%, CON 19.8%, REF 17.3%, GRN 6.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Carnforth &amp; Millhead Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.7%</td></tr><tr><td>CON</td><td>19.8%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/carnforth-and-millhead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Carnforth &amp; Millhead ward projected shares: LAB 34.3%, CON 26.4%, REF 23.0%, GRN 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Carnforth &amp; Millhead Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.3%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/carnforth-and-millhead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/castle#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Castle</category>
       <description>Castle ward projected shares: GRN 70.0%, LAB 15.7%, REF 10.9%, LD 3.4%.</description>
       <content:encoded><![CDATA[<p><strong>Castle Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>70.0%</td></tr><tr><td>LAB</td><td>15.7%</td></tr><tr><td>REF</td><td>10.9%</td></tr><tr><td>LD</td><td>3.4%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,16 +73,16 @@
       <title>Ellel Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/ellel</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/ellel#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Ellel</category>
-      <description>Ellel ward projected shares: GRN 36.0%, LAB 27.9%, CON 17.6%, REF 16.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Ellel Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>36.0%</td></tr><tr><td>LAB</td><td>27.9%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/ellel'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ellel ward projected shares: LAB 37.2%, CON 23.5%, REF 22.3%, GRN 14.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Ellel Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>GRN</td><td>14.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/ellel'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Halton-with-Aughton &amp; Kellet Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/halton-with-aughton-and-kellet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/halton-with-aughton-and-kellet#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Halton-with-Aughton &amp; Kellet</category>
       <description>Halton-with-Aughton &amp; Kellet ward projected shares: GRN 48.0%, CON 36.8%, LAB 9.8%, LD 5.4%.</description>
       <content:encoded><![CDATA[<p><strong>Halton-with-Aughton &amp; Kellet Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>48.0%</td></tr><tr><td>CON</td><td>36.8%</td></tr><tr><td>LAB</td><td>9.8%</td></tr><tr><td>LD</td><td>5.4%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/halton-with-aughton-and-kellet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,19 +91,19 @@
       <title>Heysham Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/heysham-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/heysham-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Heysham Central</category>
-      <description>Heysham Central ward projected shares: LAB 50.8%, CON 20.6%, REF 17.7%, LD 5.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Heysham Central Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.8%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>REF</td><td>17.7%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/heysham-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Heysham Central ward projected shares: LAB 34.4%, CON 27.5%, REF 23.5%, LD 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Heysham Central Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.4%</td></tr><tr><td>CON</td><td>27.5%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>LD</td><td>7.6%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/heysham-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Heysham North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lancaster/heysham-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lancaster/heysham-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Heysham North</category>
-      <description>Heysham North ward projected shares: LAB 42.1%, REF 17.7%, CON 15.8%, OTH 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Heysham North Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.1%</td></tr><tr><td>REF</td><td>17.7%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/heysham-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Heysham North ward projected shares: LAB 39.4%, REF 23.6%, CON 21.1%, LD 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Heysham North Ward (Lancaster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.4%</td></tr><tr><td>REF</td><td>23.6%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lancaster/heysham-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,31 @@
 [
   {
+    "pollster": "Survation",
+    "raw_date": "18–22 Dec",
+    "sample_size": 2006,
+    "LAB": 29.0,
+    "CON": 21.0,
+    "REF": 22.0,
+    "LD": 10.0,
+    "GRN": 8.0,
+    "SNP": 3.0,
+    "PC": 1.0,
+    "OTH": 4.0
+  },
+  {
+    "pollster": "YouGov",
+    "raw_date": "20–21 Dec",
+    "sample_size": 2081,
+    "LAB": 27.0,
+    "CON": 22.0,
+    "REF": 22.0,
+    "LD": 12.0,
+    "GRN": 10.0,
+    "SNP": 2.0,
+    "PC": 1.0,
+    "OTH": 1.0
+  },
+  {
     "pollster": "Find Out Now",
     "raw_date": "16–17 Dec",
     "sample_size": 2813,
@@ -2572,31 +2598,5 @@
     "SNP": 3.0,
     "PC": 1.0,
     "OTH": 5.0
-  },
-  {
-    "pollster": "More in Common",
-    "raw_date": "28–30 Mar",
-    "sample_size": 2003,
-    "LAB": 19.0,
-    "CON": 21.0,
-    "REF": 30.0,
-    "LD": 11.0,
-    "GRN": 12.0,
-    "SNP": 2.0,
-    "PC": 1.0,
-    "OTH": 4.0
-  },
-  {
-    "pollster": "Lord Ashcroft Polls",
-    "raw_date": "26–30 Mar",
-    "sample_size": 5447,
-    "LAB": 17.0,
-    "CON": 21.0,
-    "REF": 21.0,
-    "LD": 9.0,
-    "GRN": 21.0,
-    "SNP": 3.0,
-    "PC": 1.0,
-    "OTH": 7.0
   }
 ]

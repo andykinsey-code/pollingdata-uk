@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/peterborough</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Peterborough (22 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/peterborough.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Peterborough Council: LAB min (60 Seats)</title>
       <link>https://pollingdata.uk/local/peterborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Peterborough Council status: LAB min. Composition (60 total seats): Labour: 11, Conservative: 12, Lib Dem: 8, Green: 6, Reform UK: 5, Other: 18.</description>
       <content:encoded><![CDATA[<p><strong>Peterborough Council (East of England)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (60 seats):</strong> Labour: 11, Conservative: 12, Lib Dem: 8, Green: 6, Reform UK: 5, Other: 18</p><p><a href='https://pollingdata.uk/local/peterborough'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Barnack Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/barnack</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/barnack#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Barnack</category>
-      <description>Barnack ward projected shares: CON 27.2%, OTH 25.0%, REF 18.6%, LAB 18.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Barnack Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>27.2%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>LAB</td><td>18.0%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/barnack'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barnack ward projected shares: CON 36.3%, REF 24.8%, LAB 24.0%, GRN 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnack Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.3%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>LAB</td><td>24.0%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/barnack'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bretton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/bretton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/bretton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bretton</category>
-      <description>Bretton ward projected shares: LAB 30.8%, REF 23.4%, CON 23.1%, OTH 13.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Bretton Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>CON</td><td>23.1%</td></tr><tr><td>OTH</td><td>13.4%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/bretton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bretton ward projected shares: CON 30.8%, LAB 30.0%, REF 20.1%, GRN 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bretton Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.8%</td></tr><tr><td>LAB</td><td>30.0%</td></tr><tr><td>REF</td><td>20.1%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>OTH</td><td>6.8%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/bretton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Central</category>
-      <description>Central ward projected shares: LAB 37.8%, OTH 19.8%, CON 19.4%, REF 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Central Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>OTH</td><td>19.8%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>REF</td><td>12.5%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Central ward projected shares: LAB 28.2%, CON 25.9%, REF 16.7%, OTH 15.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.2%</td></tr><tr><td>CON</td><td>25.9%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>OTH</td><td>15.3%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dogsthorpe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/dogsthorpe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/dogsthorpe#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Dogsthorpe</category>
-      <description>Dogsthorpe ward projected shares: LAB 38.1%, CON 29.9%, REF 15.5%, GRN 7.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Dogsthorpe Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.1%</td></tr><tr><td>CON</td><td>29.9%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>7.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/dogsthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dogsthorpe ward projected shares: CON 28.7%, LAB 28.6%, REF 20.7%, OTH 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Dogsthorpe Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.7%</td></tr><tr><td>LAB</td><td>28.6%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>OTH</td><td>9.5%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/dogsthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: East</category>
-      <description>East ward projected shares: LAB 46.9%, CON 21.4%, REF 14.7%, OTH 7.5%.</description>
-      <content:encoded><![CDATA[<p><strong>East Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.9%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>REF</td><td>14.7%</td></tr><tr><td>OTH</td><td>7.5%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>East ward projected shares: LAB 29.2%, CON 28.6%, REF 19.5%, OTH 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>East Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.2%</td></tr><tr><td>CON</td><td>28.6%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>OTH</td><td>10.0%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Eye, Thorney and Newborough Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/eye-thorney-and-newborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/eye-thorney-and-newborough#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Eye, Thorney and Newborough</category>
-      <description>Eye, Thorney and Newborough ward projected shares: CON 34.6%, REF 23.6%, LAB 21.2%, OTH 12.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Eye, Thorney and Newborough Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.6%</td></tr><tr><td>REF</td><td>23.6%</td></tr><tr><td>LAB</td><td>21.2%</td></tr><tr><td>OTH</td><td>12.4%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/eye-thorney-and-newborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Eye, Thorney and Newborough ward projected shares: CON 35.0%, LAB 28.2%, REF 20.4%, GRN 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Eye, Thorney and Newborough Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.0%</td></tr><tr><td>LAB</td><td>28.2%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>5.4%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/eye-thorney-and-newborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fletton and Stanground Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/fletton-and-stanground</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/fletton-and-stanground#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Fletton and Stanground</category>
-      <description>Fletton and Stanground ward projected shares: LD 28.8%, CON 21.8%, LAB 21.0%, REF 20.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Fletton and Stanground Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>28.8%</td></tr><tr><td>CON</td><td>21.8%</td></tr><tr><td>LAB</td><td>21.0%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/fletton-and-stanground'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fletton and Stanground ward projected shares: CON 29.1%, LAB 28.0%, REF 27.6%, GRN 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Fletton and Stanground Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>REF</td><td>27.6%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/fletton-and-stanground'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fletton and Woodston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/fletton-and-woodston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/fletton-and-woodston#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Fletton and Woodston</category>
-      <description>Fletton and Woodston ward projected shares: REF 27.4%, LAB 22.7%, CON 20.6%, GRN 16.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Fletton and Woodston Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>27.4%</td></tr><tr><td>LAB</td><td>22.7%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>GRN</td><td>16.6%</td></tr><tr><td>OTH</td><td>8.3%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/fletton-and-woodston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fletton and Woodston ward projected shares: LAB 30.2%, CON 27.5%, REF 25.4%, GRN 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Fletton and Woodston Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>CON</td><td>27.5%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/fletton-and-woodston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Glinton and Castor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/glinton-and-castor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/glinton-and-castor#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Glinton and Castor</category>
-      <description>Glinton and Castor ward projected shares: CON 28.1%, OTH 25.0%, REF 19.8%, LAB 17.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Glinton and Castor Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>LAB</td><td>17.1%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/glinton-and-castor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Glinton and Castor ward projected shares: CON 37.5%, REF 26.3%, LAB 22.8%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Glinton and Castor Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.5%</td></tr><tr><td>REF</td><td>26.3%</td></tr><tr><td>LAB</td><td>22.8%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>5.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/glinton-and-castor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Gunthorpe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/peterborough/gunthorpe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/peterborough/gunthorpe#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Gunthorpe</category>
-      <description>Gunthorpe ward projected shares: LD 27.3%, CON 26.4%, LAB 18.9%, REF 15.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Gunthorpe Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>27.3%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>LAB</td><td>18.9%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>4.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/gunthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Gunthorpe ward projected shares: CON 35.2%, LAB 25.2%, REF 20.3%, GRN 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Gunthorpe Ward (Peterborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.2%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>REF</td><td>20.3%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>OTH</td><td>6.0%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/peterborough/gunthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

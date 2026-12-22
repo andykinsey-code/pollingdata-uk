@@ -5,20 +5,36 @@
     <link>https://pollingdata.uk</link>
     <description>Daily rolling polling average, seat projections across all 650 Westminster constituencies, latest opinion polls, and macro election commentary.</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:07:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Projected Outcome: Labour Majority (342 of 650 seats, overall majority of 17).</title>
+      <title>Projected Outcome: Labour Majority (339 of 650 seats, overall majority of 14).</title>
       <link>https://pollingdata.uk/</link>
-      <guid isPermaLink="false">https://pollingdata.uk/#macro-202612220631</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:00 +0000</pubDate>
-      <description>Following the latest Find Out Now survey (16–17 Dec), our rolling polling average and Combo Consensus model put Labour on 28.1% (342 seats), Conservatives on 22.1% (142 seats), Reform UK on 21.0% (50 seats), Lib Dems on 9.6% (66 seats), and Greens on 10.1% (6 seats). Projected Outcome: Labour Majority (342 of 650 seats, overall majority of 17).</description>
-      <content:encoded><![CDATA[<p><strong>Projected Outcome: Labour Majority (342 of 650 seats, overall majority of 17).</strong></p><p>Following the latest Find Out Now survey (16–17 Dec), our rolling polling average and Combo Consensus model put Labour on 28.1% (342 seats), Conservatives on 22.1% (142 seats), Reform UK on 21.0% (50 seats), Lib Dems on 9.6% (66 seats), and Greens on 10.1% (6 seats). Projected Outcome: Labour Majority (342 of 650 seats, overall majority of 17).</p><h3>Polling Average &amp; Projected Seats</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Vote Share</th><th>Projected Seats</th></tr><tr><td><strong>LAB</strong></td><td>28.1%</td><td>0</td></tr><tr><td><strong>CON</strong></td><td>22.1%</td><td>0</td></tr><tr><td><strong>REF</strong></td><td>21.0%</td><td>0</td></tr><tr><td><strong>LD</strong></td><td>9.6%</td><td>0</td></tr><tr><td><strong>GRN</strong></td><td>10.1%</td><td>0</td></tr><tr><td><strong>SNP</strong></td><td>2.7%</td><td>0</td></tr><tr><td><strong>PC</strong></td><td>1.2%</td><td>0</td></tr><tr><td><strong>OTH</strong></td><td>4.1%</td><td>0</td></tr></table><p><a href='https://pollingdata.uk'>View interactive constituency maps, multi-model ranges, and seat simulator on PollingData.uk</a></p>]]></content:encoded>
+      <guid isPermaLink="false">https://pollingdata.uk/#macro-202612221907</guid>
+      <pubDate>Tue, 22 Dec 2026 19:07:00 +0000</pubDate>
+      <description>Following the latest Survation survey (18–22 Dec), our rolling polling average and Combo Consensus model put Labour on 28.1% (339 seats), Conservatives on 22.0% (136 seats), Reform UK on 21.2% (60 seats), Lib Dems on 9.9% (68 seats), and Greens on 9.8% (6 seats). Projected Outcome: Labour Majority (339 of 650 seats, overall majority of 14).</description>
+      <content:encoded><![CDATA[<p><strong>Projected Outcome: Labour Majority (339 of 650 seats, overall majority of 14).</strong></p><p>Following the latest Survation survey (18–22 Dec), our rolling polling average and Combo Consensus model put Labour on 28.1% (339 seats), Conservatives on 22.0% (136 seats), Reform UK on 21.2% (60 seats), Lib Dems on 9.9% (68 seats), and Greens on 9.8% (6 seats). Projected Outcome: Labour Majority (339 of 650 seats, overall majority of 14).</p><h3>Polling Average &amp; Projected Seats</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Vote Share</th><th>Projected Seats</th></tr><tr><td><strong>LAB</strong></td><td>28.1%</td><td>0</td></tr><tr><td><strong>CON</strong></td><td>22.0%</td><td>0</td></tr><tr><td><strong>REF</strong></td><td>21.2%</td><td>0</td></tr><tr><td><strong>LD</strong></td><td>9.9%</td><td>0</td></tr><tr><td><strong>GRN</strong></td><td>9.8%</td><td>0</td></tr><tr><td><strong>SNP</strong></td><td>2.6%</td><td>0</td></tr><tr><td><strong>PC</strong></td><td>1.1%</td><td>0</td></tr><tr><td><strong>OTH</strong></td><td>3.8%</td><td>0</td></tr></table><p><a href='https://pollingdata.uk'>View interactive constituency maps, multi-model ranges, and seat simulator on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Survation (18–22 Dec): LAB 29%, CON 21%, REF 22%, LD 10%, GRN 8% (n=2,006)</title>
+      <link>https://pollingdata.uk/poll-archive</link>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#survation-0-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Survation survey 18–22 Dec: LAB 29%, CON 21%, REF 22%, LD 10%, GRN 8%</description>
+      <content:encoded><![CDATA[<p><strong>Survation</strong> field survey (18–22 Dec) (n=2,006):</p><ul><li><strong>Labour (LAB):</strong> 29.0%</li><li><strong>Conservative (CON):</strong> 21.0%</li><li><strong>Reform UK (REF):</strong> 22.0%</li><li><strong>Liberal Democrat (LD):</strong> 10.0%</li><li><strong>Green Party (GRN):</strong> 8.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 4.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>YouGov (20–21 Dec): LAB 27%, CON 22%, REF 22%, LD 12%, GRN 10% (n=2,081)</title>
+      <link>https://pollingdata.uk/poll-archive</link>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-1-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <description>YouGov survey 20–21 Dec: LAB 27%, CON 22%, REF 22%, LD 12%, GRN 10%</description>
+      <content:encoded><![CDATA[<p><strong>YouGov</strong> field survey (20–21 Dec) (n=2,081):</p><ul><li><strong>Labour (LAB):</strong> 27.0%</li><li><strong>Conservative (CON):</strong> 22.0%</li><li><strong>Reform UK (REF):</strong> 22.0%</li><li><strong>Liberal Democrat (LD):</strong> 12.0%</li><li><strong>Green Party (GRN):</strong> 10.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 1.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Find Out Now (16–17 Dec): LAB 27%, CON 23%, REF 19%, LD 10%, GRN 11% (n=2,813)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-0-20261217</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-2-20261217</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
       <description>Find Out Now survey 16–17 Dec: LAB 27%, CON 23%, REF 19%, LD 10%, GRN 11%</description>
       <content:encoded><![CDATA[<p><strong>Find Out Now</strong> field survey (16–17 Dec) (n=2,813):</p><ul><li><strong>Labour (LAB):</strong> 27.0%</li><li><strong>Conservative (CON):</strong> 23.0%</li><li><strong>Reform UK (REF):</strong> 19.0%</li><li><strong>Liberal Democrat (LD):</strong> 10.0%</li><li><strong>Green Party (GRN):</strong> 11.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 7.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -26,7 +42,7 @@
     <item>
       <title>YouGov (13–14 Dec): LAB 27%, CON 21%, REF 21%, LD 12%, GRN 10% (n=2,262)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-1-20261214</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-3-20261214</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
       <description>YouGov survey 13–14 Dec: LAB 27%, CON 21%, REF 21%, LD 12%, GRN 10%</description>
       <content:encoded><![CDATA[<p><strong>YouGov</strong> field survey (13–14 Dec) (n=2,262):</p><ul><li><strong>Labour (LAB):</strong> 27.0%</li><li><strong>Conservative (CON):</strong> 21.0%</li><li><strong>Reform UK (REF):</strong> 21.0%</li><li><strong>Liberal Democrat (LD):</strong> 12.0%</li><li><strong>Green Party (GRN):</strong> 10.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 2.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -34,7 +50,7 @@
     <item>
       <title>Opinium (9–11 Dec): LAB 29%, CON 20%, REF 22%, LD 9%, GRN 10% (n=1,552)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#opinium-2-20261211</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#opinium-4-20261211</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
       <description>Opinium survey 9–11 Dec: LAB 29%, CON 20%, REF 22%, LD 9%, GRN 10%</description>
       <content:encoded><![CDATA[<p><strong>Opinium</strong> field survey (9–11 Dec) (n=1,552):</p><ul><li><strong>Labour (LAB):</strong> 29.0%</li><li><strong>Conservative (CON):</strong> 20.0%</li><li><strong>Reform UK (REF):</strong> 22.0%</li><li><strong>Liberal Democrat (LD):</strong> 9.0%</li><li><strong>Green Party (GRN):</strong> 10.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 5.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -42,7 +58,7 @@
     <item>
       <title>Find Out Now (9–10 Dec): LAB 26%, CON 21%, REF 21%, LD 10%, GRN 12% (n=2,813)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-3-20261210</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-5-20261210</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <description>Find Out Now survey 9–10 Dec: LAB 26%, CON 21%, REF 21%, LD 10%, GRN 12%</description>
       <content:encoded><![CDATA[<p><strong>Find Out Now</strong> field survey (9–10 Dec) (n=2,813):</p><ul><li><strong>Labour (LAB):</strong> 26.0%</li><li><strong>Conservative (CON):</strong> 21.0%</li><li><strong>Reform UK (REF):</strong> 21.0%</li><li><strong>Liberal Democrat (LD):</strong> 10.0%</li><li><strong>Green Party (GRN):</strong> 12.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 2.0%</li><li><strong>Other (OTH):</strong> 6.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -50,7 +66,7 @@
     <item>
       <title>Survation (8–10 Dec): LAB 30%, CON 20%, REF 23%, LD 8%, GRN 8% (n=1,998)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#survation-4-20261210</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#survation-6-20261210</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <description>Survation survey 8–10 Dec: LAB 30%, CON 20%, REF 23%, LD 8%, GRN 8%</description>
       <content:encoded><![CDATA[<p><strong>Survation</strong> field survey (8–10 Dec) (n=1,998):</p><ul><li><strong>Labour (LAB):</strong> 30.0%</li><li><strong>Conservative (CON):</strong> 20.0%</li><li><strong>Reform UK (REF):</strong> 23.0%</li><li><strong>Liberal Democrat (LD):</strong> 8.0%</li><li><strong>Green Party (GRN):</strong> 8.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 5.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -58,7 +74,7 @@
     <item>
       <title>Ipsos (3–10 Dec): LAB 31%, CON 21%, REF 23%, LD 8%, GRN 10% (n=1,460)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#ipsos-5-20261210</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#ipsos-7-20261210</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <description>Ipsos survey 3–10 Dec: LAB 31%, CON 21%, REF 23%, LD 8%, GRN 10%</description>
       <content:encoded><![CDATA[<p><strong>Ipsos</strong> field survey (3–10 Dec) (n=1,460):</p><ul><li><strong>Labour (LAB):</strong> 31.0%</li><li><strong>Conservative (CON):</strong> 21.0%</li><li><strong>Reform UK (REF):</strong> 23.0%</li><li><strong>Liberal Democrat (LD):</strong> 8.0%</li><li><strong>Green Party (GRN):</strong> 10.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 0.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -66,7 +82,7 @@
     <item>
       <title>YouGov (6–7 Dec): LAB 26%, CON 22%, REF 20%, LD 13%, GRN 10% (n=2,221)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-6-20261207</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-8-20261207</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
       <description>YouGov survey 6–7 Dec: LAB 26%, CON 22%, REF 20%, LD 13%, GRN 10%</description>
       <content:encoded><![CDATA[<p><strong>YouGov</strong> field survey (6–7 Dec) (n=2,221):</p><ul><li><strong>Labour (LAB):</strong> 26.0%</li><li><strong>Conservative (CON):</strong> 22.0%</li><li><strong>Reform UK (REF):</strong> 20.0%</li><li><strong>Liberal Democrat (LD):</strong> 13.0%</li><li><strong>Green Party (GRN):</strong> 10.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 2.0%</li><li><strong>Other (OTH):</strong> 1.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -74,7 +90,7 @@
     <item>
       <title>Lord Ashcroft Polls (3–7 Dec): LAB 30%, CON 26%, REF 17%, LD 7%, GRN 11% (n=5,039)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#lord-ashcroft-polls-7-20261207</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#lord-ashcroft-polls-9-20261207</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
       <description>Lord Ashcroft Polls survey 3–7 Dec: LAB 30%, CON 26%, REF 17%, LD 7%, GRN 11%</description>
       <content:encoded><![CDATA[<p><strong>Lord Ashcroft Polls</strong> field survey (3–7 Dec) (n=5,039):</p><ul><li><strong>Labour (LAB):</strong> 30.0%</li><li><strong>Conservative (CON):</strong> 26.0%</li><li><strong>Reform UK (REF):</strong> 17.0%</li><li><strong>Liberal Democrat (LD):</strong> 7.0%</li><li><strong>Green Party (GRN):</strong> 11.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 5.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -82,7 +98,7 @@
     <item>
       <title>Freshwater Strategy (4–6 Dec): LAB 29%, CON 23%, REF 21%, LD 9%, GRN 12% (n=1,588)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#freshwater-strategy-8-20261206</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#freshwater-strategy-10-20261206</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
       <description>Freshwater Strategy survey 4–6 Dec: LAB 29%, CON 23%, REF 21%, LD 9%, GRN 12%</description>
       <content:encoded><![CDATA[<p><strong>Freshwater Strategy</strong> field survey (4–6 Dec) (n=1,588):</p><ul><li><strong>Labour (LAB):</strong> 29.0%</li><li><strong>Conservative (CON):</strong> 23.0%</li><li><strong>Reform UK (REF):</strong> 21.0%</li><li><strong>Liberal Democrat (LD):</strong> 9.0%</li><li><strong>Green Party (GRN):</strong> 12.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 0.0%</li><li><strong>Other (OTH):</strong> 5.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -90,7 +106,7 @@
     <item>
       <title>Find Out Now (2–3 Dec): LAB 24%, CON 23%, REF 22%, LD 10%, GRN 11% (n=2,550)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-9-20261203</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-11-20261203</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <description>Find Out Now survey 2–3 Dec: LAB 24%, CON 23%, REF 22%, LD 10%, GRN 11%</description>
       <content:encoded><![CDATA[<p><strong>Find Out Now</strong> field survey (2–3 Dec) (n=2,550):</p><ul><li><strong>Labour (LAB):</strong> 24.0%</li><li><strong>Conservative (CON):</strong> 23.0%</li><li><strong>Reform UK (REF):</strong> 22.0%</li><li><strong>Liberal Democrat (LD):</strong> 10.0%</li><li><strong>Green Party (GRN):</strong> 11.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 2.0%</li><li><strong>Other (OTH):</strong> 5.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -98,7 +114,7 @@
     <item>
       <title>More in Common (27 Nov – 1 Dec): LAB 31%, CON 23%, REF 20%, LD 10%, GRN 8% (n=2,108)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#more-in-common-10-20261127</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#more-in-common-12-20261127</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
       <description>More in Common survey 27 Nov – 1 Dec: LAB 31%, CON 23%, REF 20%, LD 10%, GRN 8%</description>
       <content:encoded><![CDATA[<p><strong>More in Common</strong> field survey (27 Nov – 1 Dec) (n=2,108):</p><ul><li><strong>Labour (LAB):</strong> 31.0%</li><li><strong>Conservative (CON):</strong> 23.0%</li><li><strong>Reform UK (REF):</strong> 20.0%</li><li><strong>Liberal Democrat (LD):</strong> 10.0%</li><li><strong>Green Party (GRN):</strong> 8.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 1.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -106,7 +122,7 @@
     <item>
       <title>YouGov (29–30 Nov): LAB 25%, CON 23%, REF 22%, LD 11%, GRN 10% (n=2,255)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-11-20261130</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-13-20261130</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <description>YouGov survey 29–30 Nov: LAB 25%, CON 23%, REF 22%, LD 11%, GRN 10%</description>
       <content:encoded><![CDATA[<p><strong>YouGov</strong> field survey (29–30 Nov) (n=2,255):</p><ul><li><strong>Labour (LAB):</strong> 25.0%</li><li><strong>Conservative (CON):</strong> 23.0%</li><li><strong>Reform UK (REF):</strong> 22.0%</li><li><strong>Liberal Democrat (LD):</strong> 11.0%</li><li><strong>Green Party (GRN):</strong> 10.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 2.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -114,7 +130,7 @@
     <item>
       <title>Deltapoll (27–30 Nov): LAB 33%, CON 22%, REF 22%, LD 8%, GRN 8% (n=2,076)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#deltapoll-12-20261130</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#deltapoll-14-20261130</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <description>Deltapoll survey 27–30 Nov: LAB 33%, CON 22%, REF 22%, LD 8%, GRN 8%</description>
       <content:encoded><![CDATA[<p><strong>Deltapoll</strong> field survey (27–30 Nov) (n=2,076):</p><ul><li><strong>Labour (LAB):</strong> 33.0%</li><li><strong>Conservative (CON):</strong> 22.0%</li><li><strong>Reform UK (REF):</strong> 22.0%</li><li><strong>Liberal Democrat (LD):</strong> 8.0%</li><li><strong>Green Party (GRN):</strong> 8.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 3.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -122,7 +138,7 @@
     <item>
       <title>Survation (26–27 Nov): LAB 28%, CON 22%, REF 23%, LD 10%, GRN 8% (n=2,009)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#survation-13-20261127</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#survation-15-20261127</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
       <description>Survation survey 26–27 Nov: LAB 28%, CON 22%, REF 23%, LD 10%, GRN 8%</description>
       <content:encoded><![CDATA[<p><strong>Survation</strong> field survey (26–27 Nov) (n=2,009):</p><ul><li><strong>Labour (LAB):</strong> 28.0%</li><li><strong>Conservative (CON):</strong> 22.0%</li><li><strong>Reform UK (REF):</strong> 23.0%</li><li><strong>Liberal Democrat (LD):</strong> 10.0%</li><li><strong>Green Party (GRN):</strong> 8.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 4.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -130,7 +146,7 @@
     <item>
       <title>Find Out Now (25–26 Nov): LAB 26%, CON 21%, REF 21%, LD 9%, GRN 12% (n=2,874)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-14-20261126</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#find-out-now-16-20261126</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
       <description>Find Out Now survey 25–26 Nov: LAB 26%, CON 21%, REF 21%, LD 9%, GRN 12%</description>
       <content:encoded><![CDATA[<p><strong>Find Out Now</strong> field survey (25–26 Nov) (n=2,874):</p><ul><li><strong>Labour (LAB):</strong> 26.0%</li><li><strong>Conservative (CON):</strong> 21.0%</li><li><strong>Reform UK (REF):</strong> 21.0%</li><li><strong>Liberal Democrat (LD):</strong> 9.0%</li><li><strong>Green Party (GRN):</strong> 12.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 7.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -138,7 +154,7 @@
     <item>
       <title>BMG Research (24–26 Nov): LAB 32%, CON 22%, REF 20%, LD 8%, GRN 9% (n=1,504)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#bmg-research-15-20261126</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#bmg-research-17-20261126</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
       <description>BMG Research survey 24–26 Nov: LAB 32%, CON 22%, REF 20%, LD 8%, GRN 9%</description>
       <content:encoded><![CDATA[<p><strong>BMG Research</strong> field survey (24–26 Nov) (n=1,504):</p><ul><li><strong>Labour (LAB):</strong> 32.0%</li><li><strong>Conservative (CON):</strong> 22.0%</li><li><strong>Reform UK (REF):</strong> 20.0%</li><li><strong>Liberal Democrat (LD):</strong> 8.0%</li><li><strong>Green Party (GRN):</strong> 9.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 2.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -146,7 +162,7 @@
     <item>
       <title>YouGov (22–23 Nov): LAB 25%, CON 22%, REF 22%, LD 12%, GRN 10% (n=2,246)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-16-20261123</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#yougov-18-20261123</guid>
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
       <description>YouGov survey 22–23 Nov: LAB 25%, CON 22%, REF 22%, LD 12%, GRN 10%</description>
       <content:encoded><![CDATA[<p><strong>YouGov</strong> field survey (22–23 Nov) (n=2,246):</p><ul><li><strong>Labour (LAB):</strong> 25.0%</li><li><strong>Conservative (CON):</strong> 22.0%</li><li><strong>Reform UK (REF):</strong> 22.0%</li><li><strong>Liberal Democrat (LD):</strong> 12.0%</li><li><strong>Green Party (GRN):</strong> 10.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 2.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
@@ -154,32 +170,16 @@
     <item>
       <title>More in Common (20–23 Nov): LAB 28%, CON 25%, REF 21%, LD 10%, GRN 7% (n=2,533)</title>
       <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#more-in-common-17-20261123</guid>
+      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#more-in-common-19-20261123</guid>
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
       <description>More in Common survey 20–23 Nov: LAB 28%, CON 25%, REF 21%, LD 10%, GRN 7%</description>
       <content:encoded><![CDATA[<p><strong>More in Common</strong> field survey (20–23 Nov) (n=2,533):</p><ul><li><strong>Labour (LAB):</strong> 28.0%</li><li><strong>Conservative (CON):</strong> 25.0%</li><li><strong>Reform UK (REF):</strong> 21.0%</li><li><strong>Liberal Democrat (LD):</strong> 10.0%</li><li><strong>Green Party (GRN):</strong> 7.0%</li><li><strong>SNP (SNP):</strong> 2.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 2.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Deltapoll (20–23 Nov): LAB 32%, CON 22%, REF 24%, LD 7%, GRN 8% (n=1,933)</title>
-      <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#deltapoll-18-20261123</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <description>Deltapoll survey 20–23 Nov: LAB 32%, CON 22%, REF 24%, LD 7%, GRN 8%</description>
-      <content:encoded><![CDATA[<p><strong>Deltapoll</strong> field survey (20–23 Nov) (n=1,933):</p><ul><li><strong>Labour (LAB):</strong> 32.0%</li><li><strong>Conservative (CON):</strong> 22.0%</li><li><strong>Reform UK (REF):</strong> 24.0%</li><li><strong>Liberal Democrat (LD):</strong> 7.0%</li><li><strong>Green Party (GRN):</strong> 8.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 3.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Survation (18–21 Nov): LAB 29%, CON 23%, REF 23%, LD 9%, GRN 7% (n=1,663)</title>
-      <link>https://pollingdata.uk/poll-archive</link>
-      <guid isPermaLink="false">https://pollingdata.uk/poll-archive#survation-19-20261121</guid>
-      <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
-      <description>Survation survey 18–21 Nov: LAB 29%, CON 23%, REF 23%, LD 9%, GRN 7%</description>
-      <content:encoded><![CDATA[<p><strong>Survation</strong> field survey (18–21 Nov) (n=1,663):</p><ul><li><strong>Labour (LAB):</strong> 29.0%</li><li><strong>Conservative (CON):</strong> 23.0%</li><li><strong>Reform UK (REF):</strong> 23.0%</li><li><strong>Liberal Democrat (LD):</strong> 9.0%</li><li><strong>Green Party (GRN):</strong> 7.0%</li><li><strong>SNP (SNP):</strong> 3.0%</li><li><strong>Plaid Cymru (PC):</strong> 1.0%</li><li><strong>Other (OTH):</strong> 4.0%</li></ul><p><a href='https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election'>View Source Data</a> | <a href='https://pollingdata.uk/poll-archive'>Historical UK Poll Archive</a></p>]]></content:encoded>
-    </item>
-    <item>
       <title>2025 By-election: Runcorn And Helsby</title>
       <link>https://pollingdata.uk/constituency/runcorn-and-helsby</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/runcorn-and-helsby</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:07:00 +0000</pubDate>
       <description>Result/Update: Winner RFM. Vote shares: LAB 38.7%, CON 7.2%, REF 38.7%, LD 2.9%, GRN 7.1%, OTH 5.4%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner RFM. Vote shares: LAB 38.7%, CON 7.2%, REF 38.7%, LD 2.9%, GRN 7.1%, OTH 5.4%.</p><p><a href='https://pollingdata.uk/constituency/runcorn-and-helsby'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -187,7 +187,7 @@
       <title>2026 By-election: Gorton And Denton</title>
       <link>https://pollingdata.uk/constituency/gorton-and-denton</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/gorton-and-denton</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:07:00 +0000</pubDate>
       <description>Result/Update: Winner GRN. Vote shares: LAB 25.4%, CON 1.9%, REF 28.7%, LD 1.8%, GRN 40.7%, OTH 1.4%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner GRN. Vote shares: LAB 25.4%, CON 1.9%, REF 28.7%, LD 1.8%, GRN 40.7%, OTH 1.4%.</p><p><a href='https://pollingdata.uk/constituency/gorton-and-denton'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -195,7 +195,7 @@
       <title>2026 By-election: Makerfield</title>
       <link>https://pollingdata.uk/constituency/makerfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/makerfield</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:07:00 +0000</pubDate>
       <description>Result/Update: Winner LAB. Vote shares: LAB 54.8%, CON 2.2%, REF 34.5%, LD 0.4%, GRN 0.7%, OTH 7.4%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner LAB. Vote shares: LAB 54.8%, CON 2.2%, REF 34.5%, LD 0.4%, GRN 0.7%, OTH 7.4%.</p><p><a href='https://pollingdata.uk/constituency/makerfield'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -203,7 +203,7 @@
       <title>2026 By-election: Aberdeen South</title>
       <link>https://pollingdata.uk/constituency/aberdeen-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/aberdeen-south</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:07:00 +0000</pubDate>
       <description>Result/Update: Winner CON. Vote shares: LAB 5.4%, CON 49.5%, REF 8.6%, LD 4.4%, GRN 3.4%, SNP 28.6%, OTH 0.2%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner CON. Vote shares: LAB 5.4%, CON 49.5%, REF 8.6%, LD 4.4%, GRN 3.4%, SNP 28.6%, OTH 0.2%.</p><p><a href='https://pollingdata.uk/constituency/aberdeen-south'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -211,7 +211,7 @@
       <title>2026 By-election: Arbroath And Broughty Ferry</title>
       <link>https://pollingdata.uk/constituency/arbroath-and-broughty-ferry</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/arbroath-and-broughty-ferry</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:07:00 +0000</pubDate>
       <description>Result/Update: Winner SNP. Vote shares: LAB 15.4%, CON 19.0%, REF 18.3%, LD 6.1%, SNP 41.2%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner SNP. Vote shares: LAB 15.4%, CON 19.0%, REF 18.3%, LD 6.1%, SNP 41.2%.</p><p><a href='https://pollingdata.uk/constituency/arbroath-and-broughty-ferry'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>

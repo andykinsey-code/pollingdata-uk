@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/northumberland</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Northumberland (66 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/northumberland.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Northumberland Council: CON min (69 Seats)</title>
       <link>https://pollingdata.uk/local/northumberland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <description>Northumberland Council status: CON min. Composition (69 total seats): Labour: 8, Conservative: 28, Lib Dem: 3, Green: 2, Reform UK: 19, Other: 9.</description>
       <content:encoded><![CDATA[<p><strong>Northumberland Council (North East)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (69 seats):</strong> Labour: 8, Conservative: 28, Lib Dem: 3, Green: 2, Reform UK: 19, Other: 9</p><p><a href='https://pollingdata.uk/local/northumberland'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Alnwick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/alnwick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/alnwick#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Alnwick</category>
-      <description>Alnwick ward projected shares: CON 31.9%, LAB 23.3%, REF 17.7%, GRN 16.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Alnwick Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.9%</td></tr><tr><td>LAB</td><td>23.3%</td></tr><tr><td>REF</td><td>17.7%</td></tr><tr><td>GRN</td><td>16.9%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/alnwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Alnwick ward projected shares: LAB 31.1%, CON 25.8%, REF 23.6%, LD 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Alnwick Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.1%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>REF</td><td>23.6%</td></tr><tr><td>LD</td><td>8.4%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>4.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/alnwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Amble Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/amble</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/amble#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Amble</category>
-      <description>Amble ward projected shares: REF 43.3%, LAB 24.2%, CON 18.1%, LD 6.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Amble Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>43.3%</td></tr><tr><td>LAB</td><td>24.2%</td></tr><tr><td>CON</td><td>18.1%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>OTH</td><td>3.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/amble'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Amble ward projected shares: LAB 32.2%, REF 24.4%, CON 24.1%, LD 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Amble Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.2%</td></tr><tr><td>REF</td><td>24.4%</td></tr><tr><td>CON</td><td>24.1%</td></tr><tr><td>LD</td><td>8.0%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>OTH</td><td>5.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/amble'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Amble West with Warkworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/amble-west-with-warkworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/amble-west-with-warkworth#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Amble West with Warkworth</category>
-      <description>Amble West with Warkworth ward projected shares: REF 41.9%, LAB 22.0%, CON 20.9%, LD 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Amble West with Warkworth Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>41.9%</td></tr><tr><td>LAB</td><td>22.0%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>OTH</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/amble-west-with-warkworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Amble West with Warkworth ward projected shares: LAB 29.3%, CON 27.9%, REF 22.5%, LD 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Amble West with Warkworth Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>CON</td><td>27.9%</td></tr><tr><td>REF</td><td>22.5%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>5.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/amble-west-with-warkworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ashington Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/ashington-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/ashington-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Ashington Central</category>
-      <description>Ashington Central ward projected shares: LAB 56.7%, REF 26.3%, CON 9.1%, GRN 6.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Ashington Central Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.7%</td></tr><tr><td>REF</td><td>26.3%</td></tr><tr><td>CON</td><td>9.1%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/ashington-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ashington Central ward projected shares: LAB 42.3%, REF 35.1%, CON 12.2%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashington Central Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.3%</td></tr><tr><td>REF</td><td>35.1%</td></tr><tr><td>CON</td><td>12.2%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/ashington-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bamburgh Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/bamburgh</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/bamburgh#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bamburgh</category>
-      <description>Bamburgh ward projected shares: CON 45.8%, LAB 22.1%, REF 17.6%, LD 6.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Bamburgh Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.8%</td></tr><tr><td>LAB</td><td>22.1%</td></tr><tr><td>REF</td><td>17.6%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bamburgh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bamburgh ward projected shares: LAB 29.5%, CON 27.7%, REF 23.4%, LD 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bamburgh Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.5%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>4.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bamburgh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bedlington Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/bedlington-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/bedlington-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bedlington Central</category>
-      <description>Bedlington Central ward projected shares: LAB 29.9%, REF 26.2%, OTH 25.0%, CON 12.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Bedlington Central Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>CON</td><td>12.0%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bedlington-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bedlington Central ward projected shares: LAB 39.8%, REF 35.0%, CON 16.0%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bedlington Central Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.8%</td></tr><tr><td>REF</td><td>35.0%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bedlington-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bedlington East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/bedlington-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/bedlington-east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bedlington East</category>
-      <description>Bedlington East ward projected shares: REF 52.2%, LAB 30.2%, CON 9.6%, GRN 6.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Bedlington East Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>52.2%</td></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>CON</td><td>9.6%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bedlington-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bedlington East ward projected shares: LAB 40.3%, REF 36.3%, CON 12.8%, GRN 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bedlington East Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.3%</td></tr><tr><td>REF</td><td>36.3%</td></tr><tr><td>CON</td><td>12.8%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bedlington-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bedlington West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/bedlington-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/bedlington-west#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bedlington West</category>
-      <description>Bedlington West ward projected shares: LAB 32.4%, OTH 25.0%, REF 24.4%, CON 10.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Bedlington West Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.4%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>REF</td><td>24.4%</td></tr><tr><td>CON</td><td>10.9%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bedlington-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bedlington West ward projected shares: LAB 43.2%, REF 32.5%, CON 14.5%, GRN 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bedlington West Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.2%</td></tr><tr><td>REF</td><td>32.5%</td></tr><tr><td>CON</td><td>14.5%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bedlington-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bellingham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/bellingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/bellingham#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Bellingham</category>
-      <description>Bellingham ward projected shares: CON 57.8%, LAB 29.9%, GRN 5.8%, OTH 2.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Bellingham Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>57.8%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bellingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bellingham ward projected shares: CON 43.7%, LAB 39.9%, GRN 7.7%, OTH 3.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bellingham Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.7%</td></tr><tr><td>LAB</td><td>39.9%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/bellingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Berwick East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/northumberland/berwick-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/northumberland/berwick-east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
       <category>Ward: Berwick East</category>
-      <description>Berwick East ward projected shares: OTH 28.7%, LAB 25.2%, REF 18.1%, CON 17.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Berwick East Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>28.7%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/berwick-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Berwick East ward projected shares: LAB 33.6%, REF 24.1%, CON 22.6%, LD 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Berwick East Ward (Northumberland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>5.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/northumberland/berwick-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
