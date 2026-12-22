@@ -1,5 +1,6 @@
-import { PARTIES, NAT_2024, foldAscii } from "./js/parties.js";
+import { PARTIES, NAT_2024, foldAscii, escXml } from "./js/parties.js";
 import { FAVICON_SVG, renderConstituencyOgSvg, renderSimOgSvg } from "./js/og.js";
+import { renderEmbedSvg, computeSnapshotHash } from "./js/embed.js";
 
 const PAGE_CSP =
   "default-src 'self'; " +
@@ -7,7 +8,7 @@ const PAGE_CSP =
   "style-src 'self' 'unsafe-inline' https://*.termly.io https://jsdelivr.net https://*.jsdelivr.net https://unpkg.com; " +
   "font-src 'self' data: https://*.termly.io https://jsdelivr.net https://*.jsdelivr.net https://unpkg.com; " +
   "img-src 'self' data: blob: https://*.termly.io https://members-api.parliament.uk https://*.openfreemap.org https://*.basemaps.cartocdn.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://google.com https://google.co.uk https://googleadservices.com https://*.tile.openstreetmap.org https://openstreetmap.org https://mapbox.com https://*.tiles.mapbox.com https://stadiamaps.com https://jawg.io; " +
-  "connect-src 'self' https://termly.io https://*.termly.io https://*.api.termly.io https://*.openfreemap.org https://*.basemaps.cartocdn.com https://jsdelivr.net https://*.jsdelivr.net https://unpkg.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://google.com https://google.co.uk https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.tile.openstreetmap.org https://openstreetmap.org https://mapbox.com https://*.tiles.mapbox.com https://stadiamaps.com https://jawg.io; " +
+  "connect-src 'self' https://api.postcodes.io https://termly.io https://*.termly.io https://*.api.termly.io https://*.openfreemap.org https://*.basemaps.cartocdn.com https://jsdelivr.net https://*.jsdelivr.net https://unpkg.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://google.com https://google.co.uk https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.tile.openstreetmap.org https://openstreetmap.org https://mapbox.com https://*.tiles.mapbox.com https://stadiamaps.com https://jawg.io; " +
   "worker-src 'self' blob:; " +
   "frame-src 'self' https://termly.io https://*.termly.io https://*.googletagmanager.com https://doubleclick.net https://*.doubleclick.net https://openstreetmap.org; " +
   "object-src 'none'; " +
@@ -193,6 +194,151 @@ ${summaryLine}
           "Cache-Control": "public, max-age=600"
         }
       }));
+    }
+
+    if (path === "/api/embed/snapshot") {
+      if (request.method === "OPTIONS") {
+        return new Response(null, {
+          status: 204,
+          headers: {
+            "Access-Control-Allow-Origin": "*",
+            "Access-Control-Allow-Methods": "POST, OPTIONS",
+            "Access-Control-Allow-Headers": "Content-Type",
+            "Access-Control-Max-Age": "86400"
+          }
+        });
+      }
+
+      if (request.method !== "POST") {
+        return new Response(JSON.stringify({ error: "Method Not Allowed" }), {
+          status: 405,
+          headers: { "Content-Type": "application/json", "Allow": "POST, OPTIONS" }
+        });
+      }
+
+      try {
+        const body = await request.json();
+        const slug = String(body.slug || "").trim().toLowerCase().replace(/[^a-z0-9-]/g, "");
+        const constituency = String(body.constituency || slug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase())).trim();
+        const nowStr = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+        const dateLabel = String(body.dateLabel || nowStr).trim();
+        const rawProjections = Array.isArray(body.projections) ? body.projections : [];
+
+        if (!slug) {
+          return new Response(JSON.stringify({ error: "Missing or invalid slug" }), {
+            status: 400,
+            headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*" }
+          });
+        }
+
+        const sortedProjections = rawProjections
+          .map(p => ({
+            party: String(p.party || "OTH").toUpperCase(),
+            name: String(p.name || ""),
+            share: typeof p.share === "number" ? p.share : parseFloat(p.share) || 0
+          }))
+          .filter(p => !Number.isNaN(p.share))
+          .sort((a, b) => b.share - a.share)
+          .slice(0, 6);
+
+        const dateKey = dateLabel.replace(/\s+/g, "-").toLowerCase();
+        const hash = await computeSnapshotHash(slug, dateKey, sortedProjections);
+        const filename = `${slug}-${hash}.svg`;
+        const key = `embeds/${filename}`;
+
+        const svgContent = renderEmbedSvg({
+          constituency,
+          dateLabel,
+          projections: sortedProjections
+        });
+
+        // Store in Cloudflare R2 if binding is present
+        if (env.EMBEDS_BUCKET) {
+          try {
+            await env.EMBEDS_BUCKET.put(key, svgContent, {
+              httpMetadata: {
+                contentType: "image/svg+xml",
+                cacheControl: "public, max-age=31536000, immutable"
+              }
+            });
+          } catch (r2Err) {
+            logError("r2_embed_put", r2Err, { key });
+          }
+        }
+
+        // In-memory fallback cache for local dev / unconfigured bucket
+        globalThis.__EMBED_CACHE__ = globalThis.__EMBED_CACHE__ || new Map();
+        globalThis.__EMBED_CACHE__.set(key, svgContent);
+
+        const embedUrl = `${url.origin}/embeds/${filename}`;
+        const constUrl = `${url.origin}/constituency/${encodeURIComponent(slug)}`;
+        const htmlSnippet = `<a href="${constUrl}" target="_blank" rel="noopener"><img src="${embedUrl}" alt="${escXml(constituency)} Projected Vote Share (${escXml(dateLabel)})" width="800" height="450" style="max-width:100%;height:auto;" /></a>`;
+        const markdownSnippet = `[![${constituency} Projected Vote Share (${dateLabel})](${embedUrl})](${constUrl})`;
+
+        return new Response(JSON.stringify({
+          url: embedUrl,
+          html: htmlSnippet,
+          markdown: markdownSnippet,
+          hash
+        }), {
+          status: 200,
+          headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            "Access-Control-Allow-Origin": "*",
+            "Cache-Control": "no-cache"
+          }
+        });
+      } catch (err) {
+        logError("embed_snapshot_error", err);
+        return new Response(JSON.stringify({ error: "Failed to generate snapshot" }), {
+          status: 500,
+          headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*" }
+        });
+      }
+    }
+
+    if (path.startsWith("/embeds/")) {
+      const cleanPath = path.replace(/^\/embeds\/?/, "").trim();
+      if (!cleanPath || cleanPath.includes("..") || cleanPath.includes("/")) {
+        return new Response("Not Found", { status: 404 });
+      }
+
+      const key = `embeds/${cleanPath}`;
+
+      if (env.EMBEDS_BUCKET) {
+        try {
+          const object = await env.EMBEDS_BUCKET.get(key);
+          if (object) {
+            const headers = new Headers();
+            if (typeof object.writeHttpMetadata === "function") {
+              object.writeHttpMetadata(headers);
+            }
+            headers.set("Content-Type", "image/svg+xml; charset=utf-8");
+            headers.set("Cache-Control", "public, max-age=31536000, immutable");
+            headers.set("Access-Control-Allow-Origin", "*");
+            return withSecurityHeaders(new Response(object.body, { headers }), true);
+          }
+        } catch (r2Err) {
+          logError("r2_embed_get", r2Err, { key });
+        }
+      }
+
+      // Check fallback cache
+      const cached = globalThis.__EMBED_CACHE__?.get(key);
+      if (cached) {
+        return withSecurityHeaders(new Response(cached, {
+          headers: {
+            "Content-Type": "image/svg+xml; charset=utf-8",
+            "Cache-Control": "public, max-age=31536000, immutable",
+            "Access-Control-Allow-Origin": "*"
+          }
+        }), true);
+      }
+
+      return new Response("Snapshot not found", {
+        status: 404,
+        headers: { "Content-Type": "text/plain; charset=utf-8" }
+      });
     }
 
     if (path.startsWith("/og/")) {

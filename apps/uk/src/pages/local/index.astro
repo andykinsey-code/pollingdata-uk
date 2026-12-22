@@ -23,7 +23,7 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
           id="local-search"
           type="search"
           autocomplete="off"
-          placeholder="Search councils &amp; wards..."
+          placeholder="Search councils, wards or UK postcode..."
         />
       </div>
     </div>
@@ -53,7 +53,7 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
       <input
         id="local-search-main"
         type="search"
-        placeholder="e.g. Tameside, Hyde Werneth, Bolton, Astley Bridge..."
+        placeholder="e.g. Tameside, Hyde Werneth, Bolton, SW1A 1AA, M28 2PR..."
         autocomplete="off"
         style="width:100%; padding:0.75rem 1rem; font-size:1rem; border-radius:8px; border:1px solid var(--border, #cbd5e1); background:var(--bg, #fff); color:inherit;"
       />
@@ -65,6 +65,8 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
     const headerInput = document.getElementById("local-search");
     const mainInput = document.getElementById("local-search-main");
     const resultsEl = document.getElementById("local-results");
+
+    let currentPostcodeLookupReq = 0;
 
     function render(q) {
       const term = (q || "").trim().toLowerCase();
@@ -93,6 +95,51 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
             .join("");
         return;
       }
+
+      // Check if term is a UK postcode
+      if (window.PDPostcode && window.PDPostcode.isUkPostcode(term)) {
+        const reqId = ++currentPostcodeLookupReq;
+        resultsEl.innerHTML = '<p class="muted" style="margin:0.25rem 0;">Looking up postcode...</p>';
+
+        window.PDPostcode.lookupPostcode(term).then(result => {
+          if (reqId !== currentPostcodeLookupReq) return;
+          const currentVal = (mainInput?.value || headerInput?.value || "").trim().toLowerCase();
+          if (currentVal !== term) return;
+
+          if (!result) {
+            resultsEl.innerHTML = '<p class="muted" style="margin:0.25rem 0; color:#dc2626;">Postcode not found. Please check and try again.</p>';
+            return;
+          }
+
+          const wardUrl = result.wardSlug && result.adminDistrictSlug ? `/local/${encodeURIComponent(result.adminDistrictSlug)}/${encodeURIComponent(result.wardSlug)}` : null;
+          const constUrl = `/constituency/${encodeURIComponent(result.constituencySlug)}`;
+
+          resultsEl.innerHTML = `
+            <div style="padding:0.5rem 0.85rem; border-radius:8px; background:var(--surface-2, #f1f5f9); font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">
+              Postcode Match: ${result.postcode}
+            </div>
+            ${wardUrl ? `
+            <a href="${wardUrl}" style="display:flex; justify-content:space-between; align-items:center; padding:0.75rem 0.95rem; border-radius:8px; border:2px solid #15803d; text-decoration:none; color:inherit; background:var(--surface, #fff); margin-bottom:0.5rem;">
+              <div>
+                <span style="font-size:0.72rem; text-transform:uppercase; font-weight:700; color:#15803d; display:block;">Local Ward</span>
+                <strong style="font-size:1.05rem;">${result.ward}</strong>
+                <div class="muted" style="font-size:0.85rem;">${result.adminDistrict} · Council composition &amp; demographics</div>
+              </div>
+              <span class="mono" style="font-size:0.78rem; padding:0.2rem 0.5rem; border-radius:4px; background:#15803d; color:#fff; font-weight:700;">WARD &rarr;</span>
+            </a>` : ""}
+            <a href="${constUrl}" style="display:flex; justify-content:space-between; align-items:center; padding:0.75rem 0.95rem; border-radius:8px; border:1px solid var(--border, #e2e8f0); text-decoration:none; color:inherit; background:var(--surface, #fff);">
+              <div>
+                <span style="font-size:0.72rem; text-transform:uppercase; font-weight:700; color:var(--accent, #0284c7); display:block;">Parliamentary Constituency</span>
+                <strong style="font-size:1.05rem;">${result.constituency}</strong>
+                <div class="muted" style="font-size:0.85rem;">View Westminster polling forecast, MP profile &amp; history</div>
+              </div>
+              <span class="mono" style="font-size:0.78rem; padding:0.2rem 0.5rem; border-radius:4px; background:var(--surface-2, #f1f5f9); font-weight:700; color:var(--accent, #0284c7);">SEAT &rarr;</span>
+            </a>
+          `;
+        });
+        return;
+      }
+
       const matches = searchIndex
         .filter((item) => item.name.toLowerCase().includes(term) || (item.type === "Ward" && item.sub.toLowerCase().includes(term)))
         .slice(0, 30);

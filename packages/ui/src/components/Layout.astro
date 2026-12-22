@@ -167,6 +167,47 @@ const clientSitePayload = JSON.stringify({
         window.dataLayer.push(Object.assign({ event: eventName }, params || {}));
       };
 
+      window.PDPostcode = {
+        isUkPostcode: function (input) {
+          if (!input || typeof input !== "string") return false;
+          return /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i.test(input.trim());
+        },
+        slugify: function (text) {
+          return String(text || "")
+            .toLowerCase()
+            .replace(/&/g, "and")
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "");
+        },
+        lookupPostcode: async function (rawInput) {
+          if (!rawInput || !window.PDPostcode.isUkPostcode(rawInput)) return null;
+          const clean = rawInput.replace(/\s+/g, "").toUpperCase();
+          try {
+            const res = await fetch("https://api.postcodes.io/postcodes/" + encodeURIComponent(clean));
+            if (!res.ok) return null;
+            const data = await res.json();
+            if (!data || data.status !== 200 || !data.result) return null;
+            const r = data.result;
+            const constituency = (r.parliamentary_constituency_2024 || r.parliamentary_constituency || "").trim();
+            const ward = (r.admin_ward || "").trim();
+            const adminDistrict = (r.admin_district || "").trim();
+            if (!constituency && !ward) return null;
+            return {
+              postcode: r.postcode || rawInput.trim().toUpperCase(),
+              constituency: constituency,
+              constituencySlug: window.PDPostcode.slugify(constituency),
+              ward: ward,
+              wardSlug: window.PDPostcode.slugify(ward),
+              adminDistrict: adminDistrict,
+              adminDistrictSlug: window.PDPostcode.slugify(adminDistrict)
+            };
+          } catch (err) {
+            console.error("lookupPostcode error:", err);
+            return null;
+          }
+        }
+      };
+
       document.addEventListener("DOMContentLoaded", function () {
         const applyUtm = function () {
           document.querySelectorAll('a[href^="http"]').forEach(function (a) {

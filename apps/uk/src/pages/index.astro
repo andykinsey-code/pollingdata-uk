@@ -198,7 +198,7 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
           <p class="muted" style="margin-bottom:0.85rem; font-size:0.88rem;">Search any seat for official MP profiles, boundary maps, model confidence ranges, and 1964–2024 election history</p>
           <div class="search-wrap" style="width:100%; max-width:560px; margin:0 auto;">
             <div class="search-anchor-wrap">
-              <input id="seatSearch" type="search" autocomplete="off" placeholder="Type a constituency or region (e.g. Worsley, Clacton, Richmond)..." style="font-size:0.98rem; padding-top:0.7rem; padding-bottom:0.7rem; padding-right:1.1rem; margin-bottom:0;" />
+              <input id="seatSearch" type="search" autocomplete="off" placeholder="Type a constituency, region, or UK postcode (e.g. Worsley, SW1A 1AA)..." style="font-size:0.98rem; padding-top:0.7rem; padding-bottom:0.7rem; padding-right:1.1rem; margin-bottom:0;" />
               <div id="predictiveDropdown" class="predictive-menu hidden" style="text-align:left;"></div>
             </div>
           </div>
@@ -484,6 +484,8 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
         return a;
       }
 
+      let currentPostcodeReq = 0;
+
       function updatePredictiveDropdown() {
         const q = searchInput.value.toLowerCase().trim();
         const year = document.getElementById("yearSelect").value;
@@ -503,6 +505,78 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
           predDropdown.classList.remove("hidden");
           return;
         }
+
+        // Postcode lookup support
+        if (window.PDPostcode && window.PDPostcode.isUkPostcode(q)) {
+          const reqId = ++currentPostcodeReq;
+          predDropdown.innerHTML = '<div class="predictive-item muted" style="padding:0.65rem 0.85rem;">Looking up postcode...</div>';
+          predDropdown.classList.remove("hidden");
+
+          window.PDPostcode.lookupPostcode(q).then(result => {
+            if (reqId !== currentPostcodeReq) return;
+            if (searchInput.value.toLowerCase().trim() !== q) return;
+            if (!result) {
+              predDropdown.innerHTML = '<div class="predictive-item muted" style="padding:0.65rem 0.85rem; color:#dc2626;">Postcode not found. Please check and try again.</div>';
+              return;
+            }
+
+            const model = document.getElementById("modelSelect") ? document.getElementById("modelSelect").value : "COMBO";
+            const constLink = `/constituency/${encodeURIComponent(result.constituencySlug)}?model=${model}`;
+            const wardLink = result.wardSlug && result.adminDistrictSlug
+              ? `/local/${encodeURIComponent(result.adminDistrictSlug)}/${encodeURIComponent(result.wardSlug)}`
+              : null;
+
+            predDropdown.innerHTML = `
+              <div style="padding:0.45rem 0.85rem; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color:var(--pd-accent, #0284c7); border-bottom:1px solid var(--border, #e2e8f0); background:var(--pd-surface-subtle, #f8fafc);">
+                Postcode Match: ${result.postcode}
+              </div>
+              <a href="${constLink}" class="predictive-item" style="display:flex; justify-content:space-between; align-items:center; padding:0.7rem 0.85rem; text-decoration:none; color:inherit;">
+                <div>
+                  <span style="font-size:0.72rem; text-transform:uppercase; font-weight:700; color:var(--pd-accent, #0284c7); display:block;">Constituency</span>
+                  <strong>${result.constituency}</strong>
+                  <br/><small class="muted">View parliamentary projection, MP &amp; election history</small>
+                </div>
+                <span style="font-size:1.15rem; color:var(--pd-accent, #0284c7); font-weight:700;">&rarr;</span>
+              </a>
+              ${wardLink ? `
+              <a href="${wardLink}" class="predictive-item" style="display:flex; justify-content:space-between; align-items:center; padding:0.7rem 0.85rem; text-decoration:none; color:inherit; border-top:1px solid var(--border, #e2e8f0);">
+                <div>
+                  <span style="font-size:0.72rem; text-transform:uppercase; font-weight:700; color:#15803d; display:block;">Local Ward</span>
+                  <strong>${result.ward}</strong>
+                  <br/><small class="muted">${result.adminDistrict} · Local council &amp; demographics</small>
+                </div>
+                <span style="font-size:1.15rem; color:#15803d; font-weight:700;">&rarr;</span>
+              </a>` : ""}
+            `;
+
+            // Also filter seats table if matching seat exists
+            if (result.constituencySlug && seatsData && seatsData.length) {
+              const matched = seatsData.filter(s => s.slug === result.constituencySlug || foldAscii(s.name) === foldAscii(result.constituency));
+              if (matched.length) {
+                const thead = document.getElementById("seatsTableHead");
+                const tbody = document.getElementById("seatsTableBody");
+                document.getElementById("seatsSectionTitle").textContent = `Matching Constituency for ${result.postcode}`;
+                document.getElementById("seatsSubNote").textContent = `${result.constituency} (${result.adminDistrict})`;
+                tbody.innerHTML = matched.map(s => {
+                  const curr = s.latest_winner || s.current_party || s.winner_2024;
+                  const win = s.models?.[model]?.winner || "OTH";
+                  const sh = s.models?.[model]?.shares?.[win] ?? 0;
+                  return `<tr>
+                    <td><strong>${s.name}</strong><br/><small class="muted">${s.region}</small></td>
+                    <td>${badge(curr)}</td>
+                    <td class="mono">${s.models?.UNS?.winner ? badge(s.models.UNS.winner) : "—"}</td>
+                    <td class="mono">${s.models?.RPS?.winner ? badge(s.models.RPS.winner) : "—"}</td>
+                    <td class="mono">${s.models?.DEM?.winner ? badge(s.models.DEM.winner) : "—"}</td>
+                    <td>${badge(win)} <strong class="mono">${sh}%</strong></td>
+                    <td><a href="/constituency/${encodeURIComponent(s.slug)}?model=${model}">Profile &rarr;</a></td>
+                  </tr>`;
+                }).join("");
+              }
+            }
+          });
+          return;
+        }
+
         const qFold = foldAscii(q);
         if (year === "LIVE") {
           const model = document.getElementById("modelSelect").value;

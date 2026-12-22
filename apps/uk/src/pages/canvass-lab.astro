@@ -1085,10 +1085,43 @@ const initialNationalJson = JSON.stringify(national).replace(/</g, "\\u003c");
 
         const searchIn = document.getElementById("simSeatSearch");
         const drop = document.getElementById("simSeatDropdown");
+        let canvassPostcodeReq = 0;
         searchIn.addEventListener("focus", () => { if (searchIn.value) searchIn.select(); });
         searchIn.addEventListener("input", () => {
           const q = searchIn.value.trim().toLowerCase();
           if (!q) { drop.classList.add("hidden"); return; }
+
+          if (window.PDPostcode && window.PDPostcode.isUkPostcode(q)) {
+            const reqId = ++canvassPostcodeReq;
+            drop.innerHTML = '<div class="predictive-item muted">Looking up postcode...</div>';
+            drop.classList.remove("hidden");
+            window.PDPostcode.lookupPostcode(q).then(result => {
+              if (reqId !== canvassPostcodeReq || searchIn.value.trim().toLowerCase() !== q) return;
+              if (!result) {
+                drop.innerHTML = '<div class="predictive-item muted" style="color:#dc2626;">Postcode not found. Please try again.</div>';
+                return;
+              }
+              const found = seatsData.find(s => s.slug === result.constituencySlug || s.name.toLowerCase() === result.constituency.toLowerCase());
+              if (found) {
+                drop.innerHTML = `<div class="predictive-item" data-id="${found.id}">
+                  <div><strong style="color:var(--pd-accent, #0284c7);">Constituency: ${found.name}</strong><br/><small class="muted">${result.postcode} · ${result.adminDistrict}</small></div>
+                </div>`;
+                drop.querySelector(".predictive-item").addEventListener("click", () => {
+                  selectedSeat = found;
+                  searchIn.value = found.name;
+                  drop.classList.add("hidden");
+                  shares = { ...found.models.COMBO.shares };
+                  loadSeatCanvassData(found.slug);
+                  syncSlidersUI();
+                  runSimulation();
+                });
+              } else {
+                drop.innerHTML = `<div class="predictive-item muted">Found ${result.constituency} (no simulation data)</div>`;
+              }
+            });
+            return;
+          }
+
           const hits = seatsData.filter(s => s.name.toLowerCase().includes(q) || s.region.toLowerCase().includes(q)).slice(0, 8);
           if (!hits.length) { drop.classList.add("hidden"); return; }
           drop.innerHTML = hits.map(s => `<div class="predictive-item" data-id="${s.id}"><strong>${s.name}</strong> <small class="muted">(${s.region})</small></div>`).join("");

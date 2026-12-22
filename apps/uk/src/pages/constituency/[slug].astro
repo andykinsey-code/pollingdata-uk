@@ -137,7 +137,7 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
     <div class="search-wrap">
       <label for="quickJumpInput">Jump to Constituency</label>
       <div class="search-anchor-wrap">
-        <input id="quickJumpInput" type="search" autocomplete="off" placeholder="Search all 650 seats..." />
+        <input id="quickJumpInput" type="search" autocomplete="off" placeholder="Search seats or UK postcode (e.g. Richmond, SW1A 1AA)..." />
         <div id="quickJumpDropdown" class="predictive-menu hidden"></div>
       </div>
     </div>
@@ -355,14 +355,61 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
     </div>
 
     <article id="projectionChartCard">
-      <header class="header-flex" style="margin-bottom:0.5rem;">
+      <header class="header-flex" style="margin-bottom:0.5rem; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem;">
         <div>
           <h3 style="margin:0;">2024 Actual vs. Projected Vote Share (%)</h3>
           <small class="muted">Hover over any projected bar to view the model's min–max confidence interval</small>
         </div>
+        <div>
+          <button
+            type="button"
+            id="embedSnapshotBtn"
+            style="font-size:0.8rem; font-weight:600; padding:0.32rem 0.75rem; border-radius:999px; background:var(--pd-surface-muted, #f1f5f9); color:var(--pd-text, #0f172a); border:1px solid var(--pd-border, #cbd5e1); display:inline-flex; align-items:center; gap:0.35rem; margin:0; cursor:pointer;"
+            title="Generate a static, immutable snapshot of this chart to embed on your website, Substack, or blog"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+            <span>Embed Snapshot</span>
+          </button>
+        </div>
       </header>
       <div class="chart-box-lg">
         <canvas id="rangeChart"></canvas>
+      </div>
+
+      <!-- Frozen Snapshot Embed Panel -->
+      <div id="embedSnapshotPanel" style="display:none; margin-top:0.85rem; padding:0.9rem 1rem; border-radius:8px; border:1px solid var(--pd-border, #cbd5e1); background:var(--pd-surface-subtle, #f8fafc); font-size:0.86rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+          <div style="display:flex; align-items:center; gap:0.4rem;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+            <strong style="color:var(--pd-text, #0f172a); font-size:0.92rem;">Embed Frozen-in-Time Projection Chart</strong>
+          </div>
+          <button type="button" id="closeEmbedPanelBtn" style="background:transparent; border:none; color:var(--pd-text-muted, #64748b); font-size:1.25rem; line-height:1; padding:0.15rem 0.35rem; cursor:pointer; margin:0;" aria-label="Close embed panel">&times;</button>
+        </div>
+        <p class="muted" style="margin:0 0 0.75rem 0; font-size:0.82rem; line-height:1.45;">
+          This image is frozen at today's projection so it won't change in your article if numbers update.
+        </p>
+        <div id="embedLoadingState" style="display:none; padding:1rem 0; text-align:center; color:var(--pd-text-muted, #64748b);">
+          <span>Generating snapshot image...</span>
+        </div>
+        <div id="embedResultsState" style="display:none;">
+          <div style="margin-bottom:0.65rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
+              <label for="embedHtmlInput" style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color:var(--pd-text-muted, #64748b); margin:0;">HTML Embed (Websites &amp; Blogs)</label>
+              <button type="button" id="copyEmbedHtmlBtn" style="font-size:0.75rem; font-weight:600; padding:0.18rem 0.55rem; border-radius:4px; background:var(--pd-accent, #0284c7); color:#fff; border:none; cursor:pointer; margin:0;">Copy HTML</button>
+            </div>
+            <input type="text" id="embedHtmlInput" readonly style="font-family:monospace; font-size:0.78rem; width:100%; padding:0.35rem 0.5rem; margin:0; border-radius:4px; border:1px solid var(--pd-border, #cbd5e1); background:var(--pd-surface, #fff); color:var(--pd-text, #0f172a);" />
+          </div>
+          <div style="margin-bottom:0.65rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
+              <label for="embedMdInput" style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color:var(--pd-text-muted, #64748b); margin:0;">Markdown Embed (Substack, Reddit, Forums)</label>
+              <button type="button" id="copyEmbedMdBtn" style="font-size:0.75rem; font-weight:600; padding:0.18rem 0.55rem; border-radius:4px; background:var(--pd-accent, #0284c7); color:#fff; border:none; cursor:pointer; margin:0;">Copy Markdown</button>
+            </div>
+            <input type="text" id="embedMdInput" readonly style="font-family:monospace; font-size:0.78rem; width:100%; padding:0.35rem 0.5rem; margin:0; border-radius:4px; border:1px solid var(--pd-border, #cbd5e1); background:var(--pd-surface, #fff); color:var(--pd-text, #0f172a);" />
+          </div>
+          <div style="display:flex; justify-content:flex-end; align-items:center; gap:0.5rem; font-size:0.78rem;">
+            <a id="embedPreviewLink" href="#" target="_blank" rel="noopener" style="color:var(--pd-accent, #0284c7); text-decoration:underline;">Open SVG in new tab &rarr;</a>
+          </div>
+        </div>
       </div>
     </article>
 
@@ -628,10 +675,58 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
         return seatIndexPromise;
       }
 
+      let currentJumpPostcodeReq = 0;
+
       jumpInput.addEventListener("focus", () => { ensureSeatIndex(); });
       jumpInput.addEventListener("input", async () => {
         const q = jumpInput.value.toLowerCase().trim();
         if (!q) { jumpDropdown.classList.add("hidden"); return; }
+
+        if (window.PDPostcode && window.PDPostcode.isUkPostcode(q)) {
+          const reqId = ++currentJumpPostcodeReq;
+          jumpDropdown.innerHTML = '<div class="predictive-item muted" style="padding:0.65rem 0.85rem;">Looking up postcode...</div>';
+          jumpDropdown.classList.remove("hidden");
+
+          window.PDPostcode.lookupPostcode(q).then(result => {
+            if (reqId !== currentJumpPostcodeReq) return;
+            if (jumpInput.value.toLowerCase().trim() !== q) return;
+            if (!result) {
+              jumpDropdown.innerHTML = '<div class="predictive-item muted" style="padding:0.65rem 0.85rem; color:#dc2626;">Postcode not found. Please check and try again.</div>';
+              return;
+            }
+
+            const m = modelSelect ? modelSelect.value : "COMBO";
+            const constLink = `/constituency/${encodeURIComponent(result.constituencySlug)}?model=${m}`;
+            const wardLink = result.wardSlug && result.adminDistrictSlug
+              ? `/local/${encodeURIComponent(result.adminDistrictSlug)}/${encodeURIComponent(result.wardSlug)}`
+              : null;
+
+            jumpDropdown.innerHTML = `
+              <div style="padding:0.45rem 0.85rem; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color:var(--pd-accent, #0284c7); border-bottom:1px solid var(--border, #e2e8f0); background:var(--pd-surface-subtle, #f8fafc);">
+                Postcode Match: ${result.postcode}
+              </div>
+              <a href="${constLink}" class="predictive-item" style="display:flex; justify-content:space-between; align-items:center; padding:0.65rem 0.85rem; text-decoration:none; color:inherit;">
+                <div>
+                  <span style="font-size:0.72rem; text-transform:uppercase; font-weight:700; color:var(--pd-accent, #0284c7); display:block;">Constituency</span>
+                  <strong>${result.constituency}</strong>
+                  <br/><small class="muted">View parliamentary projection, MP &amp; election history</small>
+                </div>
+                <span style="font-size:1.15rem; color:var(--pd-accent, #0284c7); font-weight:700;">&rarr;</span>
+              </a>
+              ${wardLink ? `
+              <a href="${wardLink}" class="predictive-item" style="display:flex; justify-content:space-between; align-items:center; padding:0.65rem 0.85rem; text-decoration:none; color:inherit; border-top:1px solid var(--border, #e2e8f0);">
+                <div>
+                  <span style="font-size:0.72rem; text-transform:uppercase; font-weight:700; color:#15803d; display:block;">Local Ward</span>
+                  <strong>${result.ward}</strong>
+                  <br/><small class="muted">${result.adminDistrict} · Local council &amp; demographics</small>
+                </div>
+                <span style="font-size:1.15rem; color:#15803d; font-weight:700;">&rarr;</span>
+              </a>` : ""}
+            `;
+          });
+          return;
+        }
+
         if (!allSeats.length) await ensureSeatIndex();
         if (jumpInput.value.toLowerCase().trim() !== q || !allSeats.length) return;
         const qFold = foldAscii(q);
@@ -926,6 +1021,95 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
       renderSwingAnalysis(currentSeat, currentHistory, m);
       renderHistoryChart(currentHistory);
       renderBoundaryMap(currentSeat.slug, currentSeat.winner_2024);
+
+      // Embed Snapshot handler
+      const embedBtn = document.getElementById("embedSnapshotBtn");
+      const embedPanel = document.getElementById("embedSnapshotPanel");
+      const closeEmbedBtn = document.getElementById("closeEmbedPanelBtn");
+      const embedLoading = document.getElementById("embedLoadingState");
+      const embedResults = document.getElementById("embedResultsState");
+      const embedHtmlInput = document.getElementById("embedHtmlInput");
+      const embedMdInput = document.getElementById("embedMdInput");
+      const embedPreviewLink = document.getElementById("embedPreviewLink");
+      const copyHtmlBtn = document.getElementById("copyEmbedHtmlBtn");
+      const copyMdBtn = document.getElementById("copyEmbedMdBtn");
+
+      if (closeEmbedBtn && embedPanel) {
+        closeEmbedBtn.addEventListener("click", () => {
+          embedPanel.style.display = "none";
+        });
+      }
+
+      function setupCopyButton(btn, input) {
+        if (!btn || !input) return;
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(input.value);
+            const orig = btn.textContent;
+            btn.textContent = "Copied!";
+            btn.style.background = "#15803d";
+            setTimeout(() => {
+              btn.textContent = orig;
+              btn.style.background = "";
+            }, 2000);
+          } catch (e) {
+            input.select();
+            document.execCommand("copy");
+          }
+        });
+      }
+      setupCopyButton(copyHtmlBtn, embedHtmlInput);
+      setupCopyButton(copyMdBtn, embedMdInput);
+
+      if (embedBtn && embedPanel) {
+        embedBtn.addEventListener("click", async () => {
+          embedPanel.style.display = "block";
+          embedLoading.style.display = "block";
+          embedResults.style.display = "none";
+
+          const activeModelKey = modelSelect ? modelSelect.value : "COMBO";
+          const activeModelObj = currentSeat.models[activeModelKey] || currentSeat.models.COMBO;
+          const projections = Object.entries(activeModelObj.shares || {})
+            .filter(([, share]) => Number(share) > 0)
+            .map(([code, share]) => ({
+              party: code,
+              name: PARTY_NAMES[code] || code,
+              share: Number(share)
+            }));
+
+          const dateLabel = new Date().toLocaleDateString("en-GB", {
+            day: "numeric",
+            month: "short",
+            year: "numeric"
+          });
+
+          try {
+            const resp = await fetch("/api/embed/snapshot", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                slug: currentSeat.slug,
+                constituency: currentSeat.name,
+                dateLabel,
+                projections
+              })
+            });
+
+            if (!resp.ok) throw new Error("Server returned " + resp.status);
+            const data = await resp.json();
+
+            embedHtmlInput.value = data.html || "";
+            embedMdInput.value = data.markdown || "";
+            if (embedPreviewLink) embedPreviewLink.href = data.url || "#";
+
+            embedLoading.style.display = "none";
+            embedResults.style.display = "block";
+          } catch (err) {
+            console.error("Embed snapshot error:", err);
+            embedLoading.innerHTML = `<span style="color:#dc2626;">Failed to generate snapshot. Please try again.</span>`;
+          }
+        });
+      }
     })();
   </script>
 
