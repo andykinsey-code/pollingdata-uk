@@ -1,0 +1,181 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import { ukSiteConfig as site } from "../../site.config";
+import cookiePolicyHtml from "./cookie-policy.html?raw";
+
+const pageTitle = `Cookie Policy | ${site.siteName}`;
+const pageDesc = "Cookie Policy and tracking technology notice for PollingData.uk (CK Digital Media Ltd).";
+---
+<Layout site={site} title={pageTitle} description={pageDesc} canonicalPath="/cookie-policy">
+  <main class="container" style="padding-top:1.5rem; padding-bottom:3.5rem; max-width:880px;">
+    <nav class="pd-breadcrumbs" aria-label="Breadcrumb" style="margin-bottom:1.25rem; font-size:0.85rem;">
+      <a href="/" style="color:var(--pd-accent); text-decoration:none;">Home</a>
+      <span style="color:var(--pd-text-muted); margin:0 0.35rem;">/</span>
+      <span style="color:var(--pd-text-muted);">Cookie Policy</span>
+    </nav>
+
+    <div class="cookie-policy-wrapper">
+      <style is:inline>
+        .cookie-policy-wrapper {
+          background: var(--pd-surface, #ffffff);
+          border: 1px solid var(--pd-border, #e2e8f0);
+          border-radius: 0.75rem;
+          padding: 2.5rem 3rem;
+          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+          line-height: 1.6;
+        }
+        @media (max-width: 640px) {
+          .cookie-policy-wrapper {
+            padding: 1.5rem 1.25rem;
+          }
+        }
+        .cookie-policy-wrapper [data-custom-class='body'],
+        .cookie-policy-wrapper [data-custom-class='body'] * {
+          background: transparent !important;
+        }
+        .cookie-policy-wrapper [data-custom-class='title'],
+        .cookie-policy-wrapper [data-custom-class='title'] * {
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+          font-size: 1.75rem !important;
+          font-weight: 800 !important;
+          color: var(--pd-text, #0f172a) !important;
+          margin-top: 0.5rem !important;
+          margin-bottom: 0.25rem !important;
+          line-height: 1.25 !important;
+        }
+        .cookie-policy-wrapper [data-custom-class='subtitle'],
+        .cookie-policy-wrapper [data-custom-class='subtitle'] * {
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+          color: var(--pd-text-muted, #64748b) !important;
+          font-size: 0.9rem !important;
+          font-weight: 500 !important;
+        }
+        .cookie-policy-wrapper [data-custom-class='heading_1'],
+        .cookie-policy-wrapper [data-custom-class='heading_1'] * {
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+          font-size: 1.2rem !important;
+          font-weight: 700 !important;
+          color: var(--pd-text, #0f172a) !important;
+          letter-spacing: -0.01em !important;
+        }
+        .cookie-policy-wrapper h2 {
+          margin-top: 1.75rem !important;
+          margin-bottom: 0.75rem !important;
+          padding-bottom: 0.35rem !important;
+          border-bottom: 1px solid var(--pd-border, #e2e8f0) !important;
+        }
+        .cookie-policy-wrapper [data-custom-class='heading_2'],
+        .cookie-policy-wrapper [data-custom-class='heading_2'] * {
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+          font-size: 1.05rem !important;
+          font-weight: 600 !important;
+          color: var(--pd-text, #0f172a) !important;
+        }
+        .cookie-policy-wrapper h3 {
+          margin-top: 1.25rem !important;
+          margin-bottom: 0.5rem !important;
+        }
+        .cookie-policy-wrapper [data-custom-class='body_text'],
+        .cookie-policy-wrapper [data-custom-class='body_text'] * {
+          color: var(--pd-text-secondary, #334155) !important;
+          font-size: 0.94rem !important;
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+          line-height: 1.65 !important;
+        }
+        .cookie-policy-wrapper [data-custom-class='link'],
+        .cookie-policy-wrapper [data-custom-class='link'] * {
+          color: var(--pd-accent, #0284c7) !important;
+          font-size: inherit !important;
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+          word-break: break-word !important;
+          text-decoration: underline !important;
+          text-underline-offset: 2px !important;
+          transition: color 0.15s ease !important;
+        }
+        .cookie-policy-wrapper [data-custom-class='link']:hover,
+        .cookie-policy-wrapper [data-custom-class='link'] *:hover {
+          color: var(--pd-accent-dark, #0369a1) !important;
+        }
+        .cookie-policy-wrapper ul {
+          list-style-type: disc !important;
+          padding-left: 1.5rem !important;
+          margin: 0.75rem 0 !important;
+        }
+        .cookie-policy-wrapper ul > li {
+          margin-bottom: 0.4rem !important;
+        }
+        .cookie-policy-wrapper section[data-custom-class='body_text'] {
+          background: var(--pd-surface-muted, #f8fafc) !important;
+          border-color: var(--pd-border, #e2e8f0) !important;
+          border-radius: 0.5rem !important;
+          overflow: hidden;
+        }
+        .cookie-policy-wrapper section[data-custom-class='body_text'] div {
+          border-bottom-color: var(--pd-border, #e2e8f0) !important;
+        }
+        .cookie-policy-wrapper table {
+          width: 100%;
+          border-collapse: collapse;
+          margin: 0;
+        }
+        .cookie-policy-wrapper table th {
+          color: var(--pd-text, #0f172a) !important;
+          font-size: 0.85rem !important;
+          font-weight: 600 !important;
+        }
+        .cookie-policy-wrapper table td {
+          font-size: 0.85rem !important;
+        }
+        .cookie-policy-wrapper table td span {
+          color: var(--pd-text-secondary, #475569) !important;
+        }
+
+        /* Dark Mode support */
+        [data-theme='dark'] .cookie-policy-wrapper {
+          background: var(--pd-surface, #0f172a);
+          border-color: var(--pd-border, #334155);
+        }
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='title'],
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='title'] * {
+          color: var(--pd-text, #f8fafc) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='subtitle'],
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='subtitle'] * {
+          color: var(--pd-text-muted, #94a3b8) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='heading_1'],
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='heading_1'] *,
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='heading_2'],
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='heading_2'] * {
+          color: var(--pd-text, #f8fafc) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper h2 {
+          border-bottom-color: var(--pd-border, #334155) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='body_text'],
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='body_text'] * {
+          color: var(--pd-text-secondary, #cbd5e1) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='link'],
+        [data-theme='dark'] .cookie-policy-wrapper [data-custom-class='link'] * {
+          color: var(--pd-accent-bright, #38bdf8) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper section[data-custom-class='body_text'] {
+          background: var(--pd-surface-muted, #1e293b) !important;
+          border-color: var(--pd-border, #334155) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper section[data-custom-class='body_text'] div {
+          border-bottom-color: var(--pd-border, #334155) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper table th {
+          color: var(--pd-text, #f8fafc) !important;
+        }
+        [data-theme='dark'] .cookie-policy-wrapper table td span {
+          color: var(--pd-text-secondary, #cbd5e1) !important;
+        }
+      </style>
+
+      <div class="cookie-policy-content" set:html={cookiePolicyHtml} />
+    </div>
+  </main>
+</Layout>
