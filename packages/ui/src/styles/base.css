@@ -934,3 +934,83 @@ nav[aria-label="breadcrumb"] li:last-child {
   padding-bottom: 0;
   border-bottom: none;
 }
+
+/* Termly Consent Banner & Modal - Reset Text Links */
+/* Prevent Pico CSS global [role="button"] and keyboard focus rings from turning Termly text links into blue pill buttons */
+#termly-code-snippet-support span[role="button"],
+#termly-code-snippet-support a,
+#termly-code-snippet-support [role="link"],
+#termly-code-snippet-support [data-testid*="-link"],
+#termly-code-snippet-support [data-focus-id*="-link"],
+[class*="termly"] [class*="message"] [role="button"],
+[class*="termly"] [class*="message"] a,
+[class*="termly"] [class*="content"] span[role="button"],
+[class*="termly"] [class*="content"] a:not([class*="Button"]):not([class*="button"]),
+[class*="termly"] [class*="logo"] a,
+[class*="termly"] [class*="logo"] [role="button"],
+[data-termly-part="banner-message"] [role="button"],
+[data-termly-part="banner-message"] a,
+.t-consentPrompt [class*="message"] [role="button"],
+.t-consentPrompt [class*="message"] a,
+.t-consentPrompt [class*="logo"] a {
+  display: inline !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  vertical-align: baseline !important;
+  cursor: pointer !important;
+  outline: none !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+#termly-code-snippet-support span[role="button"]:hover,
+#termly-code-snippet-support a:hover,
+#termly-code-snippet-support [role="link"]:hover,
+#termly-code-snippet-support [data-testid*="-link"]:hover,
+[class*="termly"] [class*="message"] [role="button"]:hover,
+[class*="termly"] [class*="message"] a:hover,
+[data-termly-part="banner-message"] [role="button"]:hover,
+[data-termly-part="banner-message"] a:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  text-decoration: underline !important;
+}
+
+#termly-code-snippet-support span[role="button"]:focus,
+#termly-code-snippet-support span[role="button"]:focus-visible,
+#termly-code-snippet-support a:focus,
+#termly-code-snippet-support a:focus-visible,
+#termly-code-snippet-support [role="link"]:focus,
+#termly-code-snippet-support [role="link"]:focus-visible,
+[class*="termly"] [class*="message"] [role="button"]:focus-visible,
+[class*="termly"] [class*="message"] a:focus-visible,
+[class*="termly"] [class*="logo"] a:focus-visible,
+[class*="termly"] [class*="logo"] [role="button"]:focus-visible,
+[data-termly-part="banner-message"] [role="button"]:focus-visible,
+[data-termly-part="banner-message"] a:focus-visible {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  outline: 1px dotted currentColor !important;
+  outline-offset: 1px !important;
+}
+
