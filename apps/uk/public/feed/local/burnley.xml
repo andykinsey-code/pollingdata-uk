@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Burnley Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/burnley</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Burnley (15 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/burnley.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Burnley Council: IND/GRN/LD (45 Seats)</title>
+      <link>https://pollingdata.uk/local/burnley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Burnley Council status: IND/GRN/LD. Composition (45 total seats): Labour: 10, Conservative: 4, Lib Dem: 6, Green: 3, Reform UK: 12, Other: 10.</description>
+      <content:encoded><![CDATA[<p><strong>Burnley Council (North West)</strong></p><p><strong>Political Control:</strong> IND/GRN/LD</p><p><strong>Seat Distribution (45 seats):</strong> Labour: 10, Conservative: 4, Lib Dem: 6, Green: 3, Reform UK: 12, Other: 10</p><p><a href='https://pollingdata.uk/local/burnley'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bank Hall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/bank-hall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/bank-hall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bank Hall</category>
+      <description>Bank Hall ward projected shares: OTH 26.0%, LAB 21.8%, REF 19.3%, LD 14.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bank Hall Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>26.0%</td></tr><tr><td>LAB</td><td>21.8%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>LD</td><td>14.7%</td></tr><tr><td>CON</td><td>12.5%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/bank-hall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Briercliffe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/briercliffe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/briercliffe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Briercliffe</category>
+      <description>Briercliffe ward projected shares: LD 31.3%, REF 29.2%, LAB 19.3%, CON 15.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Briercliffe Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.3%</td></tr><tr><td>REF</td><td>29.2%</td></tr><tr><td>LAB</td><td>19.3%</td></tr><tr><td>CON</td><td>15.7%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/briercliffe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brunshaw Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/brunshaw</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/brunshaw#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brunshaw</category>
+      <description>Brunshaw ward projected shares: LAB 36.6%, REF 31.3%, CON 14.0%, LD 13.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Brunshaw Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>REF</td><td>31.3%</td></tr><tr><td>CON</td><td>14.0%</td></tr><tr><td>LD</td><td>13.5%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/brunshaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cliviger with Worsthorne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/cliviger-with-worsthorne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/cliviger-with-worsthorne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cliviger with Worsthorne</category>
+      <description>Cliviger with Worsthorne ward projected shares: REF 29.1%, CON 27.1%, LAB 16.9%, LD 14.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Cliviger with Worsthorne Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>CON</td><td>27.1%</td></tr><tr><td>LAB</td><td>16.9%</td></tr><tr><td>LD</td><td>14.5%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/cliviger-with-worsthorne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coal Clough with Deerplay Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/coal-clough-with-deerplay</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/coal-clough-with-deerplay#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coal Clough with Deerplay</category>
+      <description>Coal Clough with Deerplay ward projected shares: LD 38.8%, REF 21.7%, LAB 19.6%, CON 15.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Coal Clough with Deerplay Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>38.8%</td></tr><tr><td>REF</td><td>21.7%</td></tr><tr><td>LAB</td><td>19.6%</td></tr><tr><td>CON</td><td>15.6%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/coal-clough-with-deerplay'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Daneshouse with Stoneyholme Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/daneshouse-with-stoneyholme</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/daneshouse-with-stoneyholme#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Daneshouse with Stoneyholme</category>
+      <description>Daneshouse with Stoneyholme ward projected shares: OTH 27.8%, LAB 24.7%, LD 16.2%, REF 14.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Daneshouse with Stoneyholme Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>27.8%</td></tr><tr><td>LAB</td><td>24.7%</td></tr><tr><td>LD</td><td>16.2%</td></tr><tr><td>REF</td><td>14.0%</td></tr><tr><td>CON</td><td>9.2%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/daneshouse-with-stoneyholme'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gannow Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/gannow</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/gannow#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gannow</category>
+      <description>Gannow ward projected shares: REF 30.2%, LAB 28.3%, LD 23.0%, CON 13.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Gannow Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.2%</td></tr><tr><td>LAB</td><td>28.3%</td></tr><tr><td>LD</td><td>23.0%</td></tr><tr><td>CON</td><td>13.9%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/gannow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gawthorpe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/gawthorpe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/gawthorpe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gawthorpe</category>
+      <description>Gawthorpe ward projected shares: LAB 36.5%, REF 30.5%, CON 14.6%, LD 13.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Gawthorpe Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.5%</td></tr><tr><td>REF</td><td>30.5%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>LD</td><td>13.8%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/gawthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hapton with Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/hapton-with-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/hapton-with-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hapton with Park</category>
+      <description>Hapton with Park ward projected shares: REF 38.4%, CON 23.2%, LAB 19.5%, LD 14.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Hapton with Park Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>38.4%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>LD</td><td>14.3%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/hapton-with-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lanehead Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/burnley/lanehead</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/burnley/lanehead#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lanehead</category>
+      <description>Lanehead ward projected shares: LAB 28.7%, REF 27.7%, CON 14.7%, LD 14.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Lanehead Ward (Burnley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.7%</td></tr><tr><td>REF</td><td>27.7%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>LD</td><td>14.7%</td></tr><tr><td>OTH</td><td>9.1%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/burnley/lanehead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

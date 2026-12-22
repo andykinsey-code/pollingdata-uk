@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Clackmannanshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/clackmannanshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Clackmannanshire (5 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/clackmannanshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Clackmannanshire Council: SNP min (18 Seats)</title>
+      <link>https://pollingdata.uk/local/clackmannanshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/clackmannanshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Clackmannanshire Council status: SNP min. Composition (18 total seats): Labour: 5, Conservative: 3, SNP: 8, Green: 1, Other: 1.</description>
+      <content:encoded><![CDATA[<p><strong>Clackmannanshire Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP min</p><p><strong>Seat Distribution (18 seats):</strong> Labour: 5, Conservative: 3, SNP: 8, Green: 1, Other: 1</p><p><a href='https://pollingdata.uk/local/clackmannanshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clackmannanshire Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/clackmannanshire/clackmannanshire-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/clackmannanshire/clackmannanshire-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clackmannanshire Central</category>
+      <description>Clackmannanshire Central ward projected shares: SNP 40.1%, LAB 36.5%, REF 10.9%, CON 4.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Clackmannanshire Central Ward (Clackmannanshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>40.1%</td></tr><tr><td>LAB</td><td>36.5%</td></tr><tr><td>REF</td><td>10.9%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/clackmannanshire/clackmannanshire-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clackmannanshire East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/clackmannanshire/clackmannanshire-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/clackmannanshire/clackmannanshire-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clackmannanshire East</category>
+      <description>Clackmannanshire East ward projected shares: LAB 37.8%, SNP 30.5%, CON 13.8%, REF 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Clackmannanshire East Ward (Clackmannanshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>SNP</td><td>30.5%</td></tr><tr><td>CON</td><td>13.8%</td></tr><tr><td>REF</td><td>8.8%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/clackmannanshire/clackmannanshire-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clackmannanshire North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/clackmannanshire/clackmannanshire-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/clackmannanshire/clackmannanshire-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clackmannanshire North</category>
+      <description>Clackmannanshire North ward projected shares: LAB 35.5%, SNP 34.6%, CON 12.0%, REF 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Clackmannanshire North Ward (Clackmannanshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.5%</td></tr><tr><td>SNP</td><td>34.6%</td></tr><tr><td>CON</td><td>12.0%</td></tr><tr><td>REF</td><td>10.5%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/clackmannanshire/clackmannanshire-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clackmannanshire South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/clackmannanshire/clackmannanshire-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/clackmannanshire/clackmannanshire-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clackmannanshire South</category>
+      <description>Clackmannanshire South ward projected shares: LAB 33.4%, SNP 31.3%, GRN 11.1%, REF 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Clackmannanshire South Ward (Clackmannanshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.4%</td></tr><tr><td>SNP</td><td>31.3%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>REF</td><td>10.5%</td></tr><tr><td>OTH</td><td>8.0%</td></tr><tr><td>CON</td><td>4.5%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/clackmannanshire/clackmannanshire-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clackmannanshire West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/clackmannanshire/clackmannanshire-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/clackmannanshire/clackmannanshire-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clackmannanshire West</category>
+      <description>Clackmannanshire West ward projected shares: SNP 35.3%, LAB 34.8%, CON 11.5%, REF 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Clackmannanshire West Ward (Clackmannanshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>35.3%</td></tr><tr><td>LAB</td><td>34.8%</td></tr><tr><td>CON</td><td>11.5%</td></tr><tr><td>REF</td><td>10.9%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/clackmannanshire/clackmannanshire-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

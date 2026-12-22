@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Renfrewshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/renfrewshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Renfrewshire (12 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/renfrewshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Renfrewshire Council: SNP min (43 Seats)</title>
+      <link>https://pollingdata.uk/local/renfrewshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Renfrewshire Council status: SNP min. Composition (43 total seats): Labour: 12, Conservative: 3, Lib Dem: 1, SNP: 20, Reform UK: 3, Other: 4.</description>
+      <content:encoded><![CDATA[<p><strong>Renfrewshire Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP min</p><p><strong>Seat Distribution (43 seats):</strong> Labour: 12, Conservative: 3, Lib Dem: 1, SNP: 20, Reform UK: 3, Other: 4</p><p><a href='https://pollingdata.uk/local/renfrewshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bishopton, Bridge of Weir and Langbank Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/bishopton-bridge-of-weir-and-langbank</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/bishopton-bridge-of-weir-and-langbank#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bishopton, Bridge of Weir and Langbank</category>
+      <description>Bishopton, Bridge of Weir and Langbank ward projected shares: LAB 41.3%, SNP 32.2%, CON 12.8%, REF 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishopton, Bridge of Weir and Langbank Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.3%</td></tr><tr><td>SNP</td><td>32.2%</td></tr><tr><td>CON</td><td>12.8%</td></tr><tr><td>REF</td><td>7.6%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/bishopton-bridge-of-weir-and-langbank'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Erskine and Inchinnan Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/erskine-and-inchinnan</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/erskine-and-inchinnan#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Erskine and Inchinnan</category>
+      <description>Erskine and Inchinnan ward projected shares: LAB 37.1%, SNP 36.8%, REF 15.4%, CON 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Erskine and Inchinnan Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>SNP</td><td>36.8%</td></tr><tr><td>REF</td><td>15.4%</td></tr><tr><td>CON</td><td>4.7%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/erskine-and-inchinnan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Houston, Crosslee and Linwood Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/houston-crosslee-and-linwood</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/houston-crosslee-and-linwood#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Houston, Crosslee and Linwood</category>
+      <description>Houston, Crosslee and Linwood ward projected shares: LAB 37.4%, SNP 37.1%, CON 10.3%, REF 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Houston, Crosslee and Linwood Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.4%</td></tr><tr><td>SNP</td><td>37.1%</td></tr><tr><td>CON</td><td>10.3%</td></tr><tr><td>REF</td><td>8.2%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/houston-crosslee-and-linwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Johnstone North, Kilbarchan, Howwood and Lochwinnoch Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/johnstone-north-kilbarchan-howwood-and-lochwinnoch</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/johnstone-north-kilbarchan-howwood-and-lochwinnoch#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Johnstone North, Kilbarchan, Howwood and Lochwinnoch</category>
+      <description>Johnstone North, Kilbarchan, Howwood and Lochwinnoch ward projected shares: LAB 43.0%, SNP 32.1%, REF 8.3%, OTH 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Johnstone North, Kilbarchan, Howwood and Lochwinnoch Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.0%</td></tr><tr><td>SNP</td><td>32.1%</td></tr><tr><td>REF</td><td>8.3%</td></tr><tr><td>OTH</td><td>6.6%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>CON</td><td>3.7%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/johnstone-north-kilbarchan-howwood-and-lochwinnoch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Johnstone South and Elderslie Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/johnstone-south-and-elderslie</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/johnstone-south-and-elderslie#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Johnstone South and Elderslie</category>
+      <description>Johnstone South and Elderslie ward projected shares: LAB 37.2%, SNP 36.8%, REF 8.9%, OTH 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Johnstone South and Elderslie Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>SNP</td><td>36.8%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>OTH</td><td>6.6%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>CON</td><td>3.8%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/johnstone-south-and-elderslie'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paisley East and Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/paisley-east-and-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/paisley-east-and-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Paisley East and Central</category>
+      <description>Paisley East and Central ward projected shares: LAB 39.2%, SNP 32.9%, OTH 8.7%, REF 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Paisley East and Central Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.2%</td></tr><tr><td>SNP</td><td>32.9%</td></tr><tr><td>OTH</td><td>8.7%</td></tr><tr><td>REF</td><td>7.9%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>CON</td><td>3.1%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/paisley-east-and-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paisley Northeast and Ralston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/paisley-northeast-and-ralston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/paisley-northeast-and-ralston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Paisley Northeast and Ralston</category>
+      <description>Paisley Northeast and Ralston ward projected shares: LAB 37.0%, SNP 34.7%, CON 12.8%, REF 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Paisley Northeast and Ralston Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.0%</td></tr><tr><td>SNP</td><td>34.7%</td></tr><tr><td>CON</td><td>12.8%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/paisley-northeast-and-ralston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paisley Northwest Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/paisley-northwest</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/paisley-northwest#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Paisley Northwest</category>
+      <description>Paisley Northwest ward projected shares: LAB 44.4%, SNP 38.0%, REF 8.1%, GRN 4.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Paisley Northwest Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.4%</td></tr><tr><td>SNP</td><td>38.0%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>CON</td><td>2.9%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/paisley-northwest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paisley Southeast Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/paisley-southeast</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/paisley-southeast#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Paisley Southeast</category>
+      <description>Paisley Southeast ward projected shares: SNP 42.1%, LAB 30.6%, OTH 8.7%, REF 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Paisley Southeast Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>42.1%</td></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>OTH</td><td>8.7%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>CON</td><td>3.9%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/paisley-southeast'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paisley Southwest Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/renfrewshire/paisley-southwest</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/renfrewshire/paisley-southwest#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Paisley Southwest</category>
+      <description>Paisley Southwest ward projected shares: SNP 38.2%, LAB 36.8%, REF 8.5%, LD 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Paisley Southwest Ward (Renfrewshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>38.2%</td></tr><tr><td>LAB</td><td>36.8%</td></tr><tr><td>REF</td><td>8.5%</td></tr><tr><td>LD</td><td>7.7%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>CON</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/renfrewshire/paisley-southwest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

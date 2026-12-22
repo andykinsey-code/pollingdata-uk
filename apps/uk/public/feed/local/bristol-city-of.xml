@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Bristol, City of Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/bristol-city-of</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Bristol, City of (34 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/bristol-city-of.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bristol, City of Council: No overall control (0 Seats)</title>
+      <link>https://pollingdata.uk/local/bristol-city-of</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Bristol, City of Council status: No overall control. Composition (0 total seats): .</description>
+      <content:encoded><![CDATA[<p><strong>Bristol, City of Council (South West)</strong></p><p><strong>Political Control:</strong> No overall control</p><p><strong>Seat Distribution (0 seats):</strong> </p><p><a href='https://pollingdata.uk/local/bristol-city-of'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ashley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/ashley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/ashley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ashley</category>
+      <description>Ashley ward projected shares: GRN 71.6%, LAB 20.6%, REF 4.2%, CON 2.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashley Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>71.6%</td></tr><tr><td>LAB</td><td>20.6%</td></tr><tr><td>REF</td><td>4.2%</td></tr><tr><td>CON</td><td>2.3%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/ashley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Avonmouth and Lawrence Weston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/avonmouth-and-lawrence-weston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/avonmouth-and-lawrence-weston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Avonmouth and Lawrence Weston</category>
+      <description>Avonmouth and Lawrence Weston ward projected shares: LAB 58.1%, GRN 14.9%, REF 12.7%, CON 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Avonmouth and Lawrence Weston Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>58.1%</td></tr><tr><td>GRN</td><td>14.9%</td></tr><tr><td>REF</td><td>12.7%</td></tr><tr><td>CON</td><td>9.9%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/avonmouth-and-lawrence-weston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bedminster Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/bedminster</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/bedminster#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bedminster</category>
+      <description>Bedminster ward projected shares: LAB 39.5%, GRN 38.7%, REF 12.1%, CON 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bedminster Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>GRN</td><td>38.7%</td></tr><tr><td>REF</td><td>12.1%</td></tr><tr><td>CON</td><td>6.1%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/bedminster'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bishopston and Ashley Down Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/bishopston-and-ashley-down</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/bishopston-and-ashley-down#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bishopston and Ashley Down</category>
+      <description>Bishopston and Ashley Down ward projected shares: GRN 48.4%, LAB 31.6%, REF 8.6%, CON 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishopston and Ashley Down Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>48.4%</td></tr><tr><td>LAB</td><td>31.6%</td></tr><tr><td>REF</td><td>8.6%</td></tr><tr><td>CON</td><td>6.0%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/bishopston-and-ashley-down'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bishopsworth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/bishopsworth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/bishopsworth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bishopsworth</category>
+      <description>Bishopsworth ward projected shares: LAB 37.1%, CON 21.8%, GRN 21.8%, REF 15.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishopsworth Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>CON</td><td>21.8%</td></tr><tr><td>GRN</td><td>21.8%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/bishopsworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brislington East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/brislington-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/brislington-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brislington East</category>
+      <description>Brislington East ward projected shares: LAB 50.6%, GRN 31.6%, CON 11.0%, LD 3.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Brislington East Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.6%</td></tr><tr><td>GRN</td><td>31.6%</td></tr><tr><td>CON</td><td>11.0%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/brislington-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brislington West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/brislington-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/brislington-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brislington West</category>
+      <description>Brislington West ward projected shares: LAB 30.7%, LD 28.8%, GRN 26.9%, CON 10.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Brislington West Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.7%</td></tr><tr><td>LD</td><td>28.8%</td></tr><tr><td>GRN</td><td>26.9%</td></tr><tr><td>CON</td><td>10.1%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/brislington-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Central</category>
+      <description>Central ward projected shares: GRN 76.8%, LAB 17.1%, REF 3.6%, CON 1.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>76.8%</td></tr><tr><td>LAB</td><td>17.1%</td></tr><tr><td>REF</td><td>3.6%</td></tr><tr><td>CON</td><td>1.4%</td></tr><tr><td>LD</td><td>0.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clifton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/clifton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/clifton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clifton</category>
+      <description>Clifton ward projected shares: GRN 60.5%, LAB 18.5%, OTH 12.6%, REF 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Clifton Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>60.5%</td></tr><tr><td>LAB</td><td>18.5%</td></tr><tr><td>OTH</td><td>12.6%</td></tr><tr><td>REF</td><td>4.2%</td></tr><tr><td>CON</td><td>3.1%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/clifton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clifton Down Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bristol-city-of/clifton-down</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bristol-city-of/clifton-down#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clifton Down</category>
+      <description>Clifton Down ward projected shares: GRN 78.1%, LAB 14.9%, REF 3.7%, CON 2.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Clifton Down Ward (Bristol, City of)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>78.1%</td></tr><tr><td>LAB</td><td>14.9%</td></tr><tr><td>REF</td><td>3.7%</td></tr><tr><td>CON</td><td>2.2%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bristol-city-of/clifton-down'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

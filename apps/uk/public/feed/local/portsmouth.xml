@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Portsmouth Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/portsmouth</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Portsmouth (14 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/portsmouth.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Portsmouth Council: LD (42 Seats)</title>
+      <link>https://pollingdata.uk/local/portsmouth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Portsmouth Council status: LD. Composition (42 total seats): Labour: 4, Conservative: 3, Lib Dem: 22, Reform UK: 12, Other: 1.</description>
+      <content:encoded><![CDATA[<p><strong>Portsmouth Council (South East)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (42 seats):</strong> Labour: 4, Conservative: 3, Lib Dem: 22, Reform UK: 12, Other: 1</p><p><a href='https://pollingdata.uk/local/portsmouth'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Baffins Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/baffins</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/baffins#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Baffins</category>
+      <description>Baffins ward projected shares: LD 29.2%, CON 23.5%, LAB 20.8%, REF 20.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Baffins Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>29.2%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>LAB</td><td>20.8%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/baffins'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Central Southsea Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/central-southsea</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/central-southsea#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Central Southsea</category>
+      <description>Central Southsea ward projected shares: LAB 41.6%, LD 25.1%, REF 14.0%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Southsea Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.6%</td></tr><tr><td>LD</td><td>25.1%</td></tr><tr><td>REF</td><td>14.0%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>CON</td><td>8.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/central-southsea'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Charles Dickens Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/charles-dickens</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/charles-dickens#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Charles Dickens</category>
+      <description>Charles Dickens ward projected shares: LAB 41.9%, REF 24.0%, GRN 10.4%, OTH 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Charles Dickens Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.9%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>OTH</td><td>9.3%</td></tr><tr><td>CON</td><td>7.5%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/charles-dickens'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Copnor Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/copnor</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/copnor#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Copnor</category>
+      <description>Copnor ward projected shares: REF 45.4%, CON 24.5%, LAB 20.5%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Copnor Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>45.4%</td></tr><tr><td>CON</td><td>24.5%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/copnor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cosham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/cosham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/cosham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cosham</category>
+      <description>Cosham ward projected shares: REF 37.8%, LAB 30.7%, CON 22.2%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Cosham Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>37.8%</td></tr><tr><td>LAB</td><td>30.7%</td></tr><tr><td>CON</td><td>22.2%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/cosham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Drayton and Farlington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/drayton-and-farlington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/drayton-and-farlington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Drayton and Farlington</category>
+      <description>Drayton and Farlington ward projected shares: CON 51.0%, REF 19.9%, LAB 19.7%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Drayton and Farlington Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.0%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>LAB</td><td>19.7%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/drayton-and-farlington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastney and Craneswater Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/eastney-and-craneswater</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/eastney-and-craneswater#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastney and Craneswater</category>
+      <description>Eastney and Craneswater ward projected shares: LD 33.0%, LAB 29.1%, REF 16.8%, CON 12.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastney and Craneswater Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>33.0%</td></tr><tr><td>LAB</td><td>29.1%</td></tr><tr><td>REF</td><td>16.8%</td></tr><tr><td>CON</td><td>12.6%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/eastney-and-craneswater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fratton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/fratton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/fratton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fratton</category>
+      <description>Fratton ward projected shares: LD 32.2%, LAB 31.0%, REF 16.3%, CON 10.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Fratton Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.2%</td></tr><tr><td>LAB</td><td>31.0%</td></tr><tr><td>REF</td><td>16.3%</td></tr><tr><td>CON</td><td>10.7%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/fratton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hilsea Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/hilsea</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/hilsea#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hilsea</category>
+      <description>Hilsea ward projected shares: REF 45.6%, CON 22.7%, LAB 22.3%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Hilsea Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>45.6%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>LAB</td><td>22.3%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/hilsea'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Milton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/portsmouth/milton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/portsmouth/milton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Milton</category>
+      <description>Milton ward projected shares: LD 32.6%, LAB 29.4%, REF 17.6%, CON 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Milton Ward (Portsmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.6%</td></tr><tr><td>LAB</td><td>29.4%</td></tr><tr><td>REF</td><td>17.6%</td></tr><tr><td>CON</td><td>12.0%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/portsmouth/milton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

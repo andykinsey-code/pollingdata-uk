@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - North Lanarkshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/north-lanarkshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for North Lanarkshire (21 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/north-lanarkshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>North Lanarkshire Council: LAB min (77 Seats)</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>North Lanarkshire Council status: LAB min. Composition (77 total seats): Labour: 32, Conservative: 5, SNP: 23, Green: 1, Other: 16.</description>
+      <content:encoded><![CDATA[<p><strong>North Lanarkshire Council (Scotland)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (77 seats):</strong> Labour: 32, Conservative: 5, SNP: 23, Green: 1, Other: 16</p><p><a href='https://pollingdata.uk/local/north-lanarkshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Airdrie Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/airdrie-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/airdrie-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Airdrie Central</category>
+      <description>Airdrie Central ward projected shares: LAB 47.3%, SNP 37.4%, REF 9.0%, CON 2.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Airdrie Central Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.3%</td></tr><tr><td>SNP</td><td>37.4%</td></tr><tr><td>REF</td><td>9.0%</td></tr><tr><td>CON</td><td>2.9%</td></tr><tr><td>GRN</td><td>1.2%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>LD</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/airdrie-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Airdrie North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/airdrie-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/airdrie-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Airdrie North</category>
+      <description>Airdrie North ward projected shares: LAB 41.4%, SNP 30.5%, OTH 13.5%, REF 9.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Airdrie North Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.4%</td></tr><tr><td>SNP</td><td>30.5%</td></tr><tr><td>OTH</td><td>13.5%</td></tr><tr><td>REF</td><td>9.7%</td></tr><tr><td>CON</td><td>3.1%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>GRN</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/airdrie-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Airdrie South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/airdrie-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/airdrie-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Airdrie South</category>
+      <description>Airdrie South ward projected shares: LAB 40.4%, SNP 24.6%, OTH 13.9%, REF 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Airdrie South Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.4%</td></tr><tr><td>SNP</td><td>24.6%</td></tr><tr><td>OTH</td><td>13.9%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>CON</td><td>9.5%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>GRN</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/airdrie-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bellshill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/bellshill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/bellshill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bellshill</category>
+      <description>Bellshill ward projected shares: LAB 45.4%, SNP 32.8%, REF 8.1%, OTH 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bellshill Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.4%</td></tr><tr><td>SNP</td><td>32.8%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>OTH</td><td>6.8%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>CON</td><td>2.1%</td></tr><tr><td>LD</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/bellshill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coatbridge North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/coatbridge-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/coatbridge-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coatbridge North</category>
+      <description>Coatbridge North ward projected shares: SNP 39.5%, LAB 38.0%, REF 8.4%, OTH 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Coatbridge North Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>39.5%</td></tr><tr><td>LAB</td><td>38.0%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>OTH</td><td>6.9%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>CON</td><td>2.3%</td></tr><tr><td>LD</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/coatbridge-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coatbridge South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/coatbridge-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/coatbridge-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coatbridge South</category>
+      <description>Coatbridge South ward projected shares: LAB 45.5%, SNP 32.5%, REF 8.1%, OTH 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Coatbridge South Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.5%</td></tr><tr><td>SNP</td><td>32.5%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>OTH</td><td>6.8%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>CON</td><td>2.2%</td></tr><tr><td>LD</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/coatbridge-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coatbridge West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/coatbridge-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/coatbridge-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coatbridge West</category>
+      <description>Coatbridge West ward projected shares: SNP 43.3%, LAB 40.2%, REF 8.4%, GRN 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Coatbridge West Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>43.3%</td></tr><tr><td>LAB</td><td>40.2%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>CON</td><td>2.3%</td></tr><tr><td>LD</td><td>0.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/coatbridge-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cumbernauld East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/cumbernauld-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/cumbernauld-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cumbernauld East</category>
+      <description>Cumbernauld East ward projected shares: SNP 48.1%, LAB 33.0%, REF 9.2%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Cumbernauld East Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>48.1%</td></tr><tr><td>LAB</td><td>33.0%</td></tr><tr><td>REF</td><td>9.2%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>CON</td><td>2.8%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/cumbernauld-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cumbernauld North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/cumbernauld-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/cumbernauld-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cumbernauld North</category>
+      <description>Cumbernauld North ward projected shares: SNP 39.5%, LAB 36.2%, CON 9.4%, REF 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Cumbernauld North Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>39.5%</td></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>CON</td><td>9.4%</td></tr><tr><td>REF</td><td>8.3%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/cumbernauld-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cumbernauld South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-lanarkshire/cumbernauld-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-lanarkshire/cumbernauld-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cumbernauld South</category>
+      <description>Cumbernauld South ward projected shares: LAB 41.7%, SNP 39.8%, REF 8.9%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Cumbernauld South Ward (North Lanarkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.7%</td></tr><tr><td>SNP</td><td>39.8%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>CON</td><td>3.0%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-lanarkshire/cumbernauld-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

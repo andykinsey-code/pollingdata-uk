@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Newcastle-under-Lyme Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/newcastle-under-lyme</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Newcastle-under-Lyme (21 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/newcastle-under-lyme.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Newcastle-under-Lyme Council: REF (44 Seats)</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Newcastle-under-Lyme Council status: REF. Composition (44 total seats): Labour: 2, Conservative: 15, Reform UK: 27.</description>
+      <content:encoded><![CDATA[<p><strong>Newcastle-under-Lyme Council (West Midlands)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (44 seats):</strong> Labour: 2, Conservative: 15, Reform UK: 27</p><p><a href='https://pollingdata.uk/local/newcastle-under-lyme'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Audley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/audley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/audley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Audley</category>
+      <description>Audley ward projected shares: REF 48.1%, LAB 23.6%, CON 20.6%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Audley Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.1%</td></tr><tr><td>LAB</td><td>23.6%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/audley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradwell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/bradwell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/bradwell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradwell</category>
+      <description>Bradwell ward projected shares: REF 49.3%, LAB 22.5%, CON 20.5%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradwell Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>49.3%</td></tr><tr><td>LAB</td><td>22.5%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/bradwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clayton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/clayton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/clayton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clayton</category>
+      <description>Clayton ward projected shares: REF 48.1%, LAB 23.9%, CON 20.6%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Clayton Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.1%</td></tr><tr><td>LAB</td><td>23.9%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/clayton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Crackley &amp; Red Street Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/crackley-and-red-street</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/crackley-and-red-street#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Crackley &amp; Red Street</category>
+      <description>Crackley &amp; Red Street ward projected shares: REF 48.7%, LAB 25.2%, CON 18.2%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Crackley &amp; Red Street Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.7%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>CON</td><td>18.2%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/crackley-and-red-street'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cross Heath Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/cross-heath</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/cross-heath#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cross Heath</category>
+      <description>Cross Heath ward projected shares: REF 48.9%, LAB 27.3%, CON 15.9%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Cross Heath Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.9%</td></tr><tr><td>LAB</td><td>27.3%</td></tr><tr><td>CON</td><td>15.9%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/cross-heath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Holditch &amp; Chesterton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/holditch-and-chesterton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/holditch-and-chesterton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Holditch &amp; Chesterton</category>
+      <description>Holditch &amp; Chesterton ward projected shares: REF 49.5%, LAB 26.5%, CON 15.9%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Holditch &amp; Chesterton Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>49.5%</td></tr><tr><td>LAB</td><td>26.5%</td></tr><tr><td>CON</td><td>15.9%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/holditch-and-chesterton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Keele Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/keele</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/keele#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Keele</category>
+      <description>Keele ward projected shares: LAB 59.4%, REF 15.4%, CON 10.8%, GRN 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Keele Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.4%</td></tr><tr><td>REF</td><td>15.4%</td></tr><tr><td>CON</td><td>10.8%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/keele'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kidsgrove &amp; Ravenscliffe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/kidsgrove-and-ravenscliffe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/kidsgrove-and-ravenscliffe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kidsgrove &amp; Ravenscliffe</category>
+      <description>Kidsgrove &amp; Ravenscliffe ward projected shares: REF 50.5%, LAB 23.5%, CON 20.0%, GRN 3.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Kidsgrove &amp; Ravenscliffe Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.5%</td></tr><tr><td>LAB</td><td>23.5%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/kidsgrove-and-ravenscliffe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Knutton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/knutton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/knutton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Knutton</category>
+      <description>Knutton ward projected shares: REF 50.5%, LAB 25.2%, CON 16.3%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Knutton Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.5%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>CON</td><td>16.3%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/knutton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Loggerheads Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newcastle-under-lyme/loggerheads</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newcastle-under-lyme/loggerheads#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Loggerheads</category>
+      <description>Loggerheads ward projected shares: CON 49.5%, LAB 23.1%, REF 18.9%, GRN 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Loggerheads Ward (Newcastle-under-Lyme)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.5%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>REF</td><td>18.9%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newcastle-under-lyme/loggerheads'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

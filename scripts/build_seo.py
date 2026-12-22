@@ -69,7 +69,8 @@ urls = [
     f"  <url><loc>https://pollingdata.uk/simulator</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>",
     f"  <url><loc>https://pollingdata.uk/maps</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>",
     f"  <url><loc>https://pollingdata.uk/voter-breakdown</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
-    f"  <url><loc>https://pollingdata.uk/poll-archive</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>"
+    f"  <url><loc>https://pollingdata.uk/poll-archive</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>",
+    f"  <url><loc>https://pollingdata.uk/feed/national.xml</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>"
 ]
 
 if os.path.exists("data/output/seats.json"):

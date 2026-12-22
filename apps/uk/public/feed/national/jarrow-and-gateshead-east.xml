@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Jarrow and Gateshead East Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/jarrow-and-gateshead-east</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Jarrow and Gateshead East (North East).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/jarrow-and-gateshead-east.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jarrow and Gateshead East: LAB HOLD: Projected to retain Jarrow and Gateshead East with 42.3% (range 39.0–47.3%), ahead of REF (36.2%) by 6.1 pts.</title>
+      <link>https://pollingdata.uk/constituency/jarrow-and-gateshead-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/jarrow-and-gateshead-east#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Jarrow and Gateshead East with 42.3% (range 39.0–47.3%), ahead of REF (36.2%) by 6.1 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Jarrow and Gateshead East with 42.3% (range 39.0–47.3%), ahead of REF (36.2%) by 6.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>42.3%</td><td>39.0% – 47.3%</td></tr><tr><td><strong>REF</strong></td><td>36.2%</td><td>32.2% – 38.9%</td></tr><tr><td><strong>GRN</strong></td><td>9.9%</td><td>8.2% – 11.7%</td></tr><tr><td><strong>CON</strong></td><td>7.9%</td><td>6.0% – 9.6%</td></tr><tr><td><strong>LD</strong></td><td>3.0%</td><td>0.6% – 5.0%</td></tr><tr><td><strong>OTH</strong></td><td>0.5%</td><td>0.0% – 2.3%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/jarrow-and-gateshead-east'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: REF needs a 3.0% swing to challenge LAB in Jarrow and Gateshead East</title>
+      <link>https://pollingdata.uk/constituency/jarrow-and-gateshead-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/jarrow-and-gateshead-east#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Jarrow and Gateshead East, LAB leads on 42.3% followed by REF on 36.2%. A swing of 3.0% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Jarrow and Gateshead East, LAB leads on 42.3% followed by REF on 36.2%. A swing of 3.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/jarrow-and-gateshead-east'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

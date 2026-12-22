@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - East Lothian Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/east-lothian</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for East Lothian (6 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/east-lothian.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>East Lothian Council: LAB min (22 Seats)</title>
+      <link>https://pollingdata.uk/local/east-lothian</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lothian#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>East Lothian Council status: LAB min. Composition (22 total seats): Labour: 10, Conservative: 4, SNP: 6, Green: 1, Other: 1.</description>
+      <content:encoded><![CDATA[<p><strong>East Lothian Council (Scotland)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (22 seats):</strong> Labour: 10, Conservative: 4, SNP: 6, Green: 1, Other: 1</p><p><a href='https://pollingdata.uk/local/east-lothian'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dunbar and East Linton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-lothian/dunbar-and-east-linton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lothian/dunbar-and-east-linton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dunbar and East Linton</category>
+      <description>Dunbar and East Linton ward projected shares: LAB 39.9%, SNP 25.9%, CON 16.7%, REF 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunbar and East Linton Ward (East Lothian)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.9%</td></tr><tr><td>SNP</td><td>25.9%</td></tr><tr><td>CON</td><td>16.7%</td></tr><tr><td>REF</td><td>7.7%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lothian/dunbar-and-east-linton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Haddington and Lammermuir Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-lothian/haddington-and-lammermuir</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lothian/haddington-and-lammermuir#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Haddington and Lammermuir</category>
+      <description>Haddington and Lammermuir ward projected shares: LAB 45.5%, SNP 23.1%, CON 14.1%, REF 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Haddington and Lammermuir Ward (East Lothian)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.5%</td></tr><tr><td>SNP</td><td>23.1%</td></tr><tr><td>CON</td><td>14.1%</td></tr><tr><td>REF</td><td>7.6%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lothian/haddington-and-lammermuir'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Musselburgh Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-lothian/musselburgh</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lothian/musselburgh#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Musselburgh</category>
+      <description>Musselburgh ward projected shares: LAB 39.7%, SNP 29.6%, GRN 14.8%, REF 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Musselburgh Ward (East Lothian)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.7%</td></tr><tr><td>SNP</td><td>29.6%</td></tr><tr><td>GRN</td><td>14.8%</td></tr><tr><td>REF</td><td>7.1%</td></tr><tr><td>CON</td><td>5.8%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lothian/musselburgh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>North Berwick Coastal Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-lothian/north-berwick-coastal</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lothian/north-berwick-coastal#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: North Berwick Coastal</category>
+      <description>North Berwick Coastal ward projected shares: LAB 41.3%, SNP 25.0%, CON 16.9%, REF 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>North Berwick Coastal Ward (East Lothian)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.3%</td></tr><tr><td>SNP</td><td>25.0%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>REF</td><td>7.3%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lothian/north-berwick-coastal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Preston, Seton and Gosford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-lothian/preston-seton-and-gosford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lothian/preston-seton-and-gosford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Preston, Seton and Gosford</category>
+      <description>Preston, Seton and Gosford ward projected shares: LAB 43.7%, SNP 23.8%, CON 14.6%, REF 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Preston, Seton and Gosford Ward (East Lothian)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.7%</td></tr><tr><td>SNP</td><td>23.8%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>REF</td><td>8.0%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lothian/preston-seton-and-gosford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tranent, Wallyford and Macmerry Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-lothian/tranent-wallyford-and-macmerry</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lothian/tranent-wallyford-and-macmerry#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Tranent, Wallyford and Macmerry</category>
+      <description>Tranent, Wallyford and Macmerry ward projected shares: LAB 45.1%, SNP 23.4%, REF 7.9%, CON 7.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Tranent, Wallyford and Macmerry Ward (East Lothian)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.1%</td></tr><tr><td>SNP</td><td>23.4%</td></tr><tr><td>REF</td><td>7.9%</td></tr><tr><td>CON</td><td>7.4%</td></tr><tr><td>OTH</td><td>6.7%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lothian/tranent-wallyford-and-macmerry'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

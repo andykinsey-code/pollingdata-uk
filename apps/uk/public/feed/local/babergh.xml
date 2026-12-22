@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Babergh Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/babergh</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Babergh (24 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/babergh.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Babergh Council: GRN/IND/LD (32 Seats)</title>
+      <link>https://pollingdata.uk/local/babergh</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Babergh Council status: GRN/IND/LD. Composition (32 total seats): Labour: 1, Conservative: 6, Lib Dem: 4, Green: 10, Reform UK: 2, Other: 9.</description>
+      <content:encoded><![CDATA[<p><strong>Babergh Council (East of England)</strong></p><p><strong>Political Control:</strong> GRN/IND/LD</p><p><strong>Seat Distribution (32 seats):</strong> Labour: 1, Conservative: 6, Lib Dem: 4, Green: 10, Reform UK: 2, Other: 9</p><p><a href='https://pollingdata.uk/local/babergh'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Assington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/assington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/assington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Assington</category>
+      <description>Assington ward projected shares: LD 33.1%, CON 25.0%, REF 18.8%, LAB 14.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Assington Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>33.1%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>18.8%</td></tr><tr><td>LAB</td><td>14.8%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/assington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Box Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/box-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/box-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Box Vale</category>
+      <description>Box Vale ward projected shares: LD 33.0%, CON 23.8%, REF 18.5%, LAB 16.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Box Vale Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>33.0%</td></tr><tr><td>CON</td><td>23.8%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/box-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brantham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/brantham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/brantham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brantham</category>
+      <description>Brantham ward projected shares: OTH 25.0%, CON 22.3%, REF 19.5%, LAB 16.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Brantham Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>CON</td><td>22.3%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/brantham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brett Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/brett-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/brett-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brett Vale</category>
+      <description>Brett Vale ward projected shares: OTH 25.0%, CON 24.0%, REF 18.4%, LAB 15.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Brett Vale Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>LAB</td><td>15.9%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>8.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/brett-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bures St Mary &amp; Nayland Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/bures-st-mary-and-nayland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/bures-st-mary-and-nayland#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bures St Mary &amp; Nayland</category>
+      <description>Bures St Mary &amp; Nayland ward projected shares: CON 48.8%, REF 18.7%, LAB 16.0%, GRN 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bures St Mary &amp; Nayland Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.8%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>LAB</td><td>16.0%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>8.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/bures-st-mary-and-nayland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Capel St Mary Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/capel-st-mary</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/capel-st-mary#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Capel St Mary</category>
+      <description>Capel St Mary ward projected shares: LD 32.9%, CON 25.0%, REF 18.8%, LAB 14.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Capel St Mary Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.9%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>18.8%</td></tr><tr><td>LAB</td><td>14.6%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/capel-st-mary'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chadacre Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/chadacre</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/chadacre#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chadacre</category>
+      <description>Chadacre ward projected shares: REF 31.0%, CON 22.9%, LAB 16.6%, OTH 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Chadacre Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.0%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>LAB</td><td>16.6%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>7.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/chadacre'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Copdock &amp; Washbrook Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/copdock-and-washbrook</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/copdock-and-washbrook#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Copdock &amp; Washbrook</category>
+      <description>Copdock &amp; Washbrook ward projected shares: REF 43.9%, CON 24.2%, LAB 15.2%, GRN 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Copdock &amp; Washbrook Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>43.9%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>LAB</td><td>15.2%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/copdock-and-washbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Bergholt Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/east-bergholt</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/east-bergholt#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Bergholt</category>
+      <description>East Bergholt ward projected shares: GRN 33.2%, CON 24.0%, REF 18.5%, LAB 15.9%.</description>
+      <content:encoded><![CDATA[<p><strong>East Bergholt Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>33.2%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>LAB</td><td>15.9%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/east-bergholt'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ganges Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/babergh/ganges</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/babergh/ganges#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ganges</category>
+      <description>Ganges ward projected shares: OTH 25.0%, CON 22.7%, REF 19.3%, LAB 16.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Ganges Ward (Babergh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>LAB</td><td>16.4%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LD</td><td>7.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/babergh/ganges'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

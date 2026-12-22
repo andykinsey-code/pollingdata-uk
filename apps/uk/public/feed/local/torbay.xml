@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Torbay Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/torbay</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Torbay (16 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/torbay.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Torbay Council: CON min (36 Seats)</title>
+      <link>https://pollingdata.uk/local/torbay</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Torbay Council status: CON min. Composition (36 total seats): Conservative: 17, Lib Dem: 15, Other: 4.</description>
+      <content:encoded><![CDATA[<p><strong>Torbay Council (South West)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (36 seats):</strong> Conservative: 17, Lib Dem: 15, Other: 4</p><p><a href='https://pollingdata.uk/local/torbay'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barton with Watcombe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/barton-with-watcombe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/barton-with-watcombe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barton with Watcombe</category>
+      <description>Barton with Watcombe ward projected shares: LD 52.0%, REF 19.9%, CON 19.4%, GRN 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Barton with Watcombe Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>52.0%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LAB</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/barton-with-watcombe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Churston with Galmpton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/churston-with-galmpton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/churston-with-galmpton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Churston with Galmpton</category>
+      <description>Churston with Galmpton ward projected shares: CON 51.0%, LD 28.5%, REF 14.3%, GRN 3.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Churston with Galmpton Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.0%</td></tr><tr><td>LD</td><td>28.5%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LAB</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/churston-with-galmpton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clifton with Maidenway Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/clifton-with-maidenway</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/clifton-with-maidenway#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clifton with Maidenway</category>
+      <description>Clifton with Maidenway ward projected shares: LD 51.5%, CON 20.9%, REF 19.9%, GRN 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Clifton with Maidenway Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.5%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/clifton-with-maidenway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cockington with Chelston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/cockington-with-chelston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/cockington-with-chelston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cockington with Chelston</category>
+      <description>Cockington with Chelston ward projected shares: CON 34.1%, LD 26.8%, REF 18.6%, OTH 12.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Cockington with Chelston Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>LD</td><td>26.8%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>OTH</td><td>12.7%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LAB</td><td>3.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/cockington-with-chelston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Collaton St Mary Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/collaton-st-mary</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/collaton-st-mary#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Collaton St Mary</category>
+      <description>Collaton St Mary ward projected shares: CON 47.0%, LD 30.5%, REF 15.1%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Collaton St Mary Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.0%</td></tr><tr><td>LD</td><td>30.5%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LAB</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/collaton-st-mary'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ellacombe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/ellacombe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/ellacombe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ellacombe</category>
+      <description>Ellacombe ward projected shares: LD 53.1%, REF 19.9%, CON 18.4%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Ellacombe Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>53.1%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>CON</td><td>18.4%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LAB</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/ellacombe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Furzeham with Summercombe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/furzeham-with-summercombe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/furzeham-with-summercombe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Furzeham with Summercombe</category>
+      <description>Furzeham with Summercombe ward projected shares: CON 41.3%, LD 28.5%, REF 15.1%, OTH 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Furzeham with Summercombe Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>41.3%</td></tr><tr><td>LD</td><td>28.5%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>OTH</td><td>8.3%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LAB</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/furzeham-with-summercombe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Goodrington with Roselands Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/goodrington-with-roselands</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/goodrington-with-roselands#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Goodrington with Roselands</category>
+      <description>Goodrington with Roselands ward projected shares: CON 47.7%, LD 25.6%, REF 19.6%, GRN 3.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Goodrington with Roselands Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.7%</td></tr><tr><td>LD</td><td>25.6%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LAB</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/goodrington-with-roselands'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>King&apos;s Ash Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/king-s-ash</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/king-s-ash#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: King&apos;s Ash</category>
+      <description>King&apos;s Ash ward projected shares: CON 44.6%, LD 31.4%, REF 15.3%, GRN 4.5%.</description>
+      <content:encoded><![CDATA[<p><strong>King&apos;s Ash Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.6%</td></tr><tr><td>LD</td><td>31.4%</td></tr><tr><td>REF</td><td>15.3%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/king-s-ash'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Preston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/torbay/preston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torbay/preston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Preston</category>
+      <description>Preston ward projected shares: CON 47.1%, LD 25.4%, REF 19.9%, GRN 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Preston Ward (Torbay)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.1%</td></tr><tr><td>LD</td><td>25.4%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LAB</td><td>3.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torbay/preston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

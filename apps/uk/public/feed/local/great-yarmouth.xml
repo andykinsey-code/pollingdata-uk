@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Great Yarmouth Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/great-yarmouth</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Great Yarmouth (17 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/great-yarmouth.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Great Yarmouth Council: CON min (39 Seats)</title>
+      <link>https://pollingdata.uk/local/great-yarmouth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Great Yarmouth Council status: CON min. Composition (39 total seats): Labour: 18, Conservative: 18, Other: 3.</description>
+      <content:encoded><![CDATA[<p><strong>Great Yarmouth Council (East of England)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (39 seats):</strong> Labour: 18, Conservative: 18, Other: 3</p><p><a href='https://pollingdata.uk/local/great-yarmouth'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradwell North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/bradwell-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/bradwell-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradwell North</category>
+      <description>Bradwell North ward projected shares: CON 44.2%, REF 32.2%, LAB 17.6%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradwell North Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.2%</td></tr><tr><td>REF</td><td>32.2%</td></tr><tr><td>LAB</td><td>17.6%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/bradwell-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradwell South and Hopton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/bradwell-south-and-hopton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/bradwell-south-and-hopton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradwell South and Hopton</category>
+      <description>Bradwell South and Hopton ward projected shares: CON 33.8%, REF 32.0%, LAB 27.6%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradwell South and Hopton Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.8%</td></tr><tr><td>REF</td><td>32.0%</td></tr><tr><td>LAB</td><td>27.6%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/bradwell-south-and-hopton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Caister North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/caister-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/caister-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Caister North</category>
+      <description>Caister North ward projected shares: CON 44.4%, REF 33.8%, LAB 16.0%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Caister North Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.4%</td></tr><tr><td>REF</td><td>33.8%</td></tr><tr><td>LAB</td><td>16.0%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/caister-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Caister South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/caister-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/caister-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Caister South</category>
+      <description>Caister South ward projected shares: REF 32.6%, CON 31.4%, LAB 17.6%, OTH 12.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Caister South Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>32.6%</td></tr><tr><td>CON</td><td>31.4%</td></tr><tr><td>LAB</td><td>17.6%</td></tr><tr><td>OTH</td><td>12.9%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/caister-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Central And Northgate Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/central-and-northgate</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/central-and-northgate#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Central And Northgate</category>
+      <description>Central And Northgate ward projected shares: LAB 47.1%, REF 33.3%, CON 12.4%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Central And Northgate Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.1%</td></tr><tr><td>REF</td><td>33.3%</td></tr><tr><td>CON</td><td>12.4%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/central-and-northgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claydon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/claydon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/claydon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Claydon</category>
+      <description>Claydon ward projected shares: LAB 45.8%, REF 34.2%, CON 13.2%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Claydon Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.8%</td></tr><tr><td>REF</td><td>34.2%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/claydon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Flegg Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/east-flegg</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/east-flegg#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Flegg</category>
+      <description>East Flegg ward projected shares: CON 44.2%, REF 33.8%, LAB 16.2%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>East Flegg Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.2%</td></tr><tr><td>REF</td><td>33.8%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/east-flegg'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fleggburgh Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/fleggburgh</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/fleggburgh#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fleggburgh</category>
+      <description>Fleggburgh ward projected shares: REF 31.8%, OTH 25.5%, LAB 18.4%, CON 18.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Fleggburgh Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.8%</td></tr><tr><td>OTH</td><td>25.5%</td></tr><tr><td>LAB</td><td>18.4%</td></tr><tr><td>CON</td><td>18.4%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/fleggburgh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gorleston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/gorleston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/gorleston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gorleston</category>
+      <description>Gorleston ward projected shares: CON 43.3%, REF 30.5%, LAB 19.5%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Gorleston Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.3%</td></tr><tr><td>REF</td><td>30.5%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/gorleston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lothingland Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/great-yarmouth/lothingland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/great-yarmouth/lothingland#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lothingland</category>
+      <description>Lothingland ward projected shares: CON 43.6%, REF 33.2%, LAB 17.3%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Lothingland Ward (Great Yarmouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.6%</td></tr><tr><td>REF</td><td>33.2%</td></tr><tr><td>LAB</td><td>17.3%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/great-yarmouth/lothingland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

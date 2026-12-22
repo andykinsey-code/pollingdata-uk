@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - West Dunbartonshire Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/west-dunbartonshire</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for West Dunbartonshire (Scotland).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/west-dunbartonshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>West Dunbartonshire: LAB HOLD: Projected to retain West Dunbartonshire with 41.7% (range 39.6–44.4%), ahead of SNP (35.6%) by 6.1 pts.</title>
+      <link>https://pollingdata.uk/constituency/west-dunbartonshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/west-dunbartonshire#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain West Dunbartonshire with 41.7% (range 39.6–44.4%), ahead of SNP (35.6%) by 6.1 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain West Dunbartonshire with 41.7% (range 39.6–44.4%), ahead of SNP (35.6%) by 6.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>41.7%</td><td>39.6% – 44.4%</td></tr><tr><td><strong>SNP</strong></td><td>35.6%</td><td>32.0% – 38.2%</td></tr><tr><td><strong>REF</strong></td><td>11.5%</td><td>8.9% – 15.1%</td></tr><tr><td><strong>GRN</strong></td><td>6.5%</td><td>4.5% – 8.9%</td></tr><tr><td><strong>CON</strong></td><td>3.0%</td><td>0.6% – 5.0%</td></tr><tr><td><strong>LD</strong></td><td>1.1%</td><td>0.0% – 3.2%</td></tr><tr><td><strong>OTH</strong></td><td>0.4%</td><td>0.0% – 2.1%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr></table><p><a href='https://pollingdata.uk/constituency/west-dunbartonshire'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: SNP needs a 3.1% swing to challenge LAB in West Dunbartonshire</title>
+      <link>https://pollingdata.uk/constituency/west-dunbartonshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/west-dunbartonshire#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In West Dunbartonshire, LAB leads on 41.7% followed by SNP on 35.6%. A swing of 3.1% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In West Dunbartonshire, LAB leads on 41.7% followed by SNP on 35.6%. A swing of 3.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/west-dunbartonshire'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

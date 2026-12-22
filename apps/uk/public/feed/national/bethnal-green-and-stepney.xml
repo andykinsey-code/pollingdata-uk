@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Bethnal Green and Stepney Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/bethnal-green-and-stepney</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Bethnal Green and Stepney (London).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/bethnal-green-and-stepney.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bethnal Green and Stepney: LAB HOLD: Projected to retain Bethnal Green and Stepney with 30.8% (range 27.3–33.3%), ahead of OTH (26.4%) by 4.4 pts. Battleground alert: models diverge (UNS: OTH, RPS: LAB, DEM: LAB).</title>
+      <link>https://pollingdata.uk/constituency/bethnal-green-and-stepney</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/bethnal-green-and-stepney#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Bethnal Green and Stepney with 30.8% (range 27.3–33.3%), ahead of OTH (26.4%) by 4.4 pts. Battleground alert: models diverge (UNS: OTH, RPS: LAB, DEM: LAB).</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Bethnal Green and Stepney with 30.8% (range 27.3–33.3%), ahead of OTH (26.4%) by 4.4 pts. Battleground alert: models diverge (UNS: OTH, RPS: LAB, DEM: LAB).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>30.8%</td><td>27.3% – 33.3%</td></tr><tr><td><strong>OTH</strong></td><td>26.4%</td><td>22.3% – 33.1%</td></tr><tr><td><strong>GRN</strong></td><td>22.0%</td><td>16.1% – 25.7%</td></tr><tr><td><strong>LD</strong></td><td>8.6%</td><td>6.2% – 10.5%</td></tr><tr><td><strong>REF</strong></td><td>8.3%</td><td>5.4% – 12.5%</td></tr><tr><td><strong>CON</strong></td><td>3.7%</td><td>1.0% – 5.8%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/bethnal-green-and-stepney'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: OTH needs a 2.2% swing to challenge LAB in Bethnal Green and Stepney</title>
+      <link>https://pollingdata.uk/constituency/bethnal-green-and-stepney</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/bethnal-green-and-stepney#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Bethnal Green and Stepney, LAB leads on 30.8% followed by OTH on 26.4%. A swing of 2.2% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Bethnal Green and Stepney, LAB leads on 30.8% followed by OTH on 26.4%. A swing of 2.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/bethnal-green-and-stepney'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

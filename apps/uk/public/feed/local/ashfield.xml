@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Ashfield Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/ashfield</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Ashfield (23 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/ashfield.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ashfield Council: IND (35 Seats)</title>
+      <link>https://pollingdata.uk/local/ashfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Ashfield Council status: IND. Composition (35 total seats): Conservative: 1, Reform UK: 3, Other: 31.</description>
+      <content:encoded><![CDATA[<p><strong>Ashfield Council (East Midlands)</strong></p><p><strong>Political Control:</strong> IND</p><p><strong>Seat Distribution (35 seats):</strong> Conservative: 1, Reform UK: 3, Other: 31</p><p><a href='https://pollingdata.uk/local/ashfield'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abbey Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/abbey-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/abbey-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Abbey Hill</category>
+      <description>Abbey Hill ward projected shares: REF 41.0%, OTH 34.0%, LAB 16.5%, CON 4.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbey Hill Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>41.0%</td></tr><tr><td>OTH</td><td>34.0%</td></tr><tr><td>LAB</td><td>16.5%</td></tr><tr><td>CON</td><td>4.5%</td></tr><tr><td>GRN</td><td>3.5%</td></tr><tr><td>LD</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/abbey-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Annesley &amp; Kirkby Woodhouse Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/annesley-and-kirkby-woodhouse</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/annesley-and-kirkby-woodhouse#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Annesley &amp; Kirkby Woodhouse</category>
+      <description>Annesley &amp; Kirkby Woodhouse ward projected shares: REF 37.8%, OTH 35.1%, LAB 17.6%, CON 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Annesley &amp; Kirkby Woodhouse Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>37.8%</td></tr><tr><td>OTH</td><td>35.1%</td></tr><tr><td>LAB</td><td>17.6%</td></tr><tr><td>CON</td><td>5.5%</td></tr><tr><td>GRN</td><td>3.2%</td></tr><tr><td>LD</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/annesley-and-kirkby-woodhouse'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ashfields Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/ashfields</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/ashfields#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ashfields</category>
+      <description>Ashfields ward projected shares: REF 38.9%, OTH 34.3%, LAB 17.5%, CON 4.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashfields Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>38.9%</td></tr><tr><td>OTH</td><td>34.3%</td></tr><tr><td>LAB</td><td>17.5%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>GRN</td><td>3.5%</td></tr><tr><td>LD</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/ashfields'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Carsic Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/carsic</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/carsic#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Carsic</category>
+      <description>Carsic ward projected shares: REF 65.8%, LAB 18.7%, OTH 7.5%, CON 3.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Carsic Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>65.8%</td></tr><tr><td>LAB</td><td>18.7%</td></tr><tr><td>OTH</td><td>7.5%</td></tr><tr><td>CON</td><td>3.9%</td></tr><tr><td>GRN</td><td>3.5%</td></tr><tr><td>LD</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/carsic'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Greenwood &amp; Summit Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/greenwood-and-summit</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/greenwood-and-summit#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Greenwood &amp; Summit</category>
+      <description>Greenwood &amp; Summit ward projected shares: REF 39.9%, OTH 33.4%, LAB 17.8%, CON 4.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Greenwood &amp; Summit Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>39.9%</td></tr><tr><td>OTH</td><td>33.4%</td></tr><tr><td>LAB</td><td>17.8%</td></tr><tr><td>CON</td><td>4.5%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/greenwood-and-summit'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hucknall Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/hucknall-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/hucknall-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hucknall Central</category>
+      <description>Hucknall Central ward projected shares: LAB 26.9%, OTH 25.7%, REF 23.5%, CON 16.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Hucknall Central Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>26.9%</td></tr><tr><td>OTH</td><td>25.7%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>CON</td><td>16.2%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/hucknall-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hucknall North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/hucknall-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/hucknall-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hucknall North</category>
+      <description>Hucknall North ward projected shares: OTH 25.8%, LAB 24.8%, REF 23.0%, CON 18.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Hucknall North Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.8%</td></tr><tr><td>LAB</td><td>24.8%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/hucknall-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hucknall South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/hucknall-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/hucknall-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hucknall South</category>
+      <description>Hucknall South ward projected shares: LAB 25.9%, OTH 25.7%, REF 23.7%, CON 17.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Hucknall South Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>25.9%</td></tr><tr><td>OTH</td><td>25.7%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/hucknall-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hucknall West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/hucknall-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/hucknall-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hucknall West</category>
+      <description>Hucknall West ward projected shares: CON 28.0%, LAB 23.7%, REF 23.6%, OTH 17.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Hucknall West Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>LAB</td><td>23.7%</td></tr><tr><td>REF</td><td>23.6%</td></tr><tr><td>OTH</td><td>17.3%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/hucknall-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Huthwaite &amp; Brierley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashfield/huthwaite-and-brierley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashfield/huthwaite-and-brierley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Huthwaite &amp; Brierley</category>
+      <description>Huthwaite &amp; Brierley ward projected shares: REF 40.7%, OTH 32.7%, LAB 17.5%, CON 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Huthwaite &amp; Brierley Ward (Ashfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>40.7%</td></tr><tr><td>OTH</td><td>32.7%</td></tr><tr><td>LAB</td><td>17.5%</td></tr><tr><td>CON</td><td>5.0%</td></tr><tr><td>GRN</td><td>3.3%</td></tr><tr><td>LD</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashfield/huthwaite-and-brierley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

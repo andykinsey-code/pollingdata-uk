@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Kingston upon Hull West and Haltemprice Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/kingston-upon-hull-west-and-haltemprice</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Kingston upon Hull West and Haltemprice (Yorkshire and The Humber).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/kingston-upon-hull-west-and-haltemprice.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kingston upon Hull West and Haltemprice: LAB HOLD: Projected to retain Kingston upon Hull West and Haltemprice with 38.9% (range 36.4–42.3%), ahead of REF (32.0%) by 6.9 pts.</title>
+      <link>https://pollingdata.uk/constituency/kingston-upon-hull-west-and-haltemprice</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/kingston-upon-hull-west-and-haltemprice#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Kingston upon Hull West and Haltemprice with 38.9% (range 36.4–42.3%), ahead of REF (32.0%) by 6.9 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Kingston upon Hull West and Haltemprice with 38.9% (range 36.4–42.3%), ahead of REF (32.0%) by 6.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>38.9%</td><td>36.4% – 42.3%</td></tr><tr><td><strong>REF</strong></td><td>32.0%</td><td>28.2% – 34.7%</td></tr><tr><td><strong>CON</strong></td><td>16.4%</td><td>14.9% – 17.9%</td></tr><tr><td><strong>GRN</strong></td><td>7.4%</td><td>5.5% – 9.7%</td></tr><tr><td><strong>LD</strong></td><td>4.9%</td><td>2.7% – 6.8%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/kingston-upon-hull-west-and-haltemprice'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: REF needs a 3.4% swing to challenge LAB in Kingston upon Hull West and Haltemprice</title>
+      <link>https://pollingdata.uk/constituency/kingston-upon-hull-west-and-haltemprice</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/kingston-upon-hull-west-and-haltemprice#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Kingston upon Hull West and Haltemprice, LAB leads on 38.9% followed by REF on 32.0%. A swing of 3.4% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Kingston upon Hull West and Haltemprice, LAB leads on 38.9% followed by REF on 32.0%. A swing of 3.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/kingston-upon-hull-west-and-haltemprice'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

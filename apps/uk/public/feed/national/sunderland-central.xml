@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Sunderland Central Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/sunderland-central</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Sunderland Central (North East).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/sunderland-central.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sunderland Central: REF GAIN from LAB: Projected to win Sunderland Central with 35.7% (range 31.7–38.5%) vs LAB on 33.9%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</title>
+      <link>https://pollingdata.uk/constituency/sunderland-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/sunderland-central#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>REF GAIN from LAB: Projected to win Sunderland Central with 35.7% (range 31.7–38.5%) vs LAB on 33.9%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</description>
+      <content:encoded><![CDATA[<p><strong>REF GAIN from LAB: Projected to win Sunderland Central with 35.7% (range 31.7–38.5%) vs LAB on 33.9%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>REF</strong></td><td>35.7%</td><td>31.7% – 38.5%</td></tr><tr><td><strong>LAB</strong></td><td>33.9%</td><td>31.3% – 37.6%</td></tr><tr><td><strong>CON</strong></td><td>12.5%</td><td>11.0% – 14.1%</td></tr><tr><td><strong>GRN</strong></td><td>11.0%</td><td>9.5% – 12.5%</td></tr><tr><td><strong>LD</strong></td><td>6.5%</td><td>4.8% – 8.1%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/sunderland-central'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: LAB needs a 0.9% swing to challenge REF in Sunderland Central</title>
+      <link>https://pollingdata.uk/constituency/sunderland-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/sunderland-central#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Sunderland Central, REF leads on 35.7% followed by LAB on 33.9%. A swing of 0.9% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Sunderland Central, REF leads on 35.7% followed by LAB on 33.9%. A swing of 0.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/sunderland-central'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

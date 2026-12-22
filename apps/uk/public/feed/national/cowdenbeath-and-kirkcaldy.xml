@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Cowdenbeath and Kirkcaldy Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/cowdenbeath-and-kirkcaldy</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Cowdenbeath and Kirkcaldy (Scotland).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/cowdenbeath-and-kirkcaldy.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cowdenbeath and Kirkcaldy: LAB HOLD: Projected to retain Cowdenbeath and Kirkcaldy with 39.5% (range 37.4–42.1%), ahead of SNP (30.0%) by 9.5 pts.</title>
+      <link>https://pollingdata.uk/constituency/cowdenbeath-and-kirkcaldy</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/cowdenbeath-and-kirkcaldy#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Cowdenbeath and Kirkcaldy with 39.5% (range 37.4–42.1%), ahead of SNP (30.0%) by 9.5 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Cowdenbeath and Kirkcaldy with 39.5% (range 37.4–42.1%), ahead of SNP (30.0%) by 9.5 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>39.5%</td><td>37.4% – 42.1%</td></tr><tr><td><strong>SNP</strong></td><td>30.0%</td><td>27.0% – 32.3%</td></tr><tr><td><strong>REF</strong></td><td>12.5%</td><td>10.0% – 16.0%</td></tr><tr><td><strong>CON</strong></td><td>7.1%</td><td>4.8% – 9.0%</td></tr><tr><td><strong>GRN</strong></td><td>6.6%</td><td>4.6% – 9.1%</td></tr><tr><td><strong>LD</strong></td><td>2.5%</td><td>0.0% – 4.6%</td></tr><tr><td><strong>OTH</strong></td><td>1.6%</td><td>0.0% – 3.5%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr></table><p><a href='https://pollingdata.uk/constituency/cowdenbeath-and-kirkcaldy'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: SNP needs a 4.8% swing to challenge LAB in Cowdenbeath and Kirkcaldy</title>
+      <link>https://pollingdata.uk/constituency/cowdenbeath-and-kirkcaldy</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/cowdenbeath-and-kirkcaldy#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Cowdenbeath and Kirkcaldy, LAB leads on 39.5% followed by SNP on 30.0%. A swing of 4.8% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Cowdenbeath and Kirkcaldy, LAB leads on 39.5% followed by SNP on 30.0%. A swing of 4.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/cowdenbeath-and-kirkcaldy'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

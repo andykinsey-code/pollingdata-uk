@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Neath Port Talbot Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/neath-port-talbot</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Neath Port Talbot (34 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/neath-port-talbot.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neath Port Talbot Council: IND/PC (60 Seats)</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Neath Port Talbot Council status: IND/PC. Composition (60 total seats): Labour: 26, Lib Dem: 3, Green: 1, Plaid Cymru: 11, Other: 19.</description>
+      <content:encoded><![CDATA[<p><strong>Neath Port Talbot Council (Wales)</strong></p><p><strong>Political Control:</strong> IND/PC</p><p><strong>Seat Distribution (60 seats):</strong> Labour: 26, Lib Dem: 3, Green: 1, Plaid Cymru: 11, Other: 19</p><p><a href='https://pollingdata.uk/local/neath-port-talbot'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aberavon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/aberavon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/aberavon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aberavon</category>
+      <description>Aberavon ward projected shares: LAB 42.2%, PC 25.9%, REF 21.0%, CON 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Aberavon Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.2%</td></tr><tr><td>PC</td><td>25.9%</td></tr><tr><td>REF</td><td>21.0%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/aberavon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aberdulais Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/aberdulais</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/aberdulais#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aberdulais</category>
+      <description>Aberdulais ward projected shares: OTH 25.0%, LAB 24.9%, REF 23.9%, PC 12.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Aberdulais Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>LAB</td><td>24.9%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>PC</td><td>12.8%</td></tr><tr><td>CON</td><td>5.6%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/aberdulais'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Allt-wen Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/allt-wen</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/allt-wen#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Allt-wen</category>
+      <description>Allt-wen ward projected shares: PC 30.3%, LD 20.0%, CON 16.6%, REF 14.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Allt-wen Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>30.3%</td></tr><tr><td>LD</td><td>20.0%</td></tr><tr><td>CON</td><td>16.6%</td></tr><tr><td>REF</td><td>14.8%</td></tr><tr><td>LAB</td><td>14.2%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/allt-wen'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Baglan Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/baglan</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/baglan#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Baglan</category>
+      <description>Baglan ward projected shares: LAB 55.2%, REF 18.8%, PC 14.6%, CON 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Baglan Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.2%</td></tr><tr><td>REF</td><td>18.8%</td></tr><tr><td>PC</td><td>14.6%</td></tr><tr><td>CON</td><td>6.0%</td></tr><tr><td>GRN</td><td>3.4%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/baglan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blaengwrach and Glynneath West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/blaengwrach-and-glynneath-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/blaengwrach-and-glynneath-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blaengwrach and Glynneath West</category>
+      <description>Blaengwrach and Glynneath West ward projected shares: REF 25.5%, OTH 25.0%, LAB 24.1%, PC 12.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Blaengwrach and Glynneath West Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>25.5%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>PC</td><td>12.1%</td></tr><tr><td>CON</td><td>5.9%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/blaengwrach-and-glynneath-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Briton Ferry East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/briton-ferry-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/briton-ferry-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Briton Ferry East</category>
+      <description>Briton Ferry East ward projected shares: LAB 55.8%, REF 20.0%, PC 13.4%, CON 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Briton Ferry East Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.8%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>PC</td><td>13.4%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/briton-ferry-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Briton Ferry West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/briton-ferry-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/briton-ferry-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Briton Ferry West</category>
+      <description>Briton Ferry West ward projected shares: LAB 32.0%, OTH 25.8%, REF 20.4%, PC 12.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Briton Ferry West Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>OTH</td><td>25.8%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>PC</td><td>12.7%</td></tr><tr><td>CON</td><td>4.2%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/briton-ferry-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bryn and Cwmavon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/bryn-and-cwmavon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/bryn-and-cwmavon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bryn and Cwmavon</category>
+      <description>Bryn and Cwmavon ward projected shares: LAB 55.3%, REF 20.3%, PC 13.4%, CON 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bryn and Cwmavon Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.3%</td></tr><tr><td>REF</td><td>20.3%</td></tr><tr><td>PC</td><td>13.4%</td></tr><tr><td>CON</td><td>5.4%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/bryn-and-cwmavon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bryn-coch North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/bryn-coch-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/bryn-coch-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bryn-coch North</category>
+      <description>Bryn-coch North ward projected shares: PC 37.7%, REF 24.0%, LAB 22.5%, CON 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bryn-coch North Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>37.7%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>LAB</td><td>22.5%</td></tr><tr><td>CON</td><td>8.4%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/bryn-coch-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bryn-coch South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/neath-port-talbot/bryn-coch-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/neath-port-talbot/bryn-coch-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bryn-coch South</category>
+      <description>Bryn-coch South ward projected shares: PC 38.7%, REF 24.2%, LAB 23.1%, CON 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bryn-coch South Ward (Neath Port Talbot)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>38.7%</td></tr><tr><td>REF</td><td>24.2%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>CON</td><td>6.6%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/neath-port-talbot/bryn-coch-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

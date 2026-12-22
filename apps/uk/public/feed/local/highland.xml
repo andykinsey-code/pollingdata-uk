@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Highland Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/highland</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Highland (21 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/highland.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Highland Council: SNP/IND (74 Seats)</title>
+      <link>https://pollingdata.uk/local/highland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Highland Council status: SNP/IND. Composition (74 total seats): Labour: 2, Conservative: 6, Lib Dem: 16, SNP: 19, Green: 3, Other: 28.</description>
+      <content:encoded><![CDATA[<p><strong>Highland Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP/IND</p><p><strong>Seat Distribution (74 seats):</strong> Labour: 2, Conservative: 6, Lib Dem: 16, SNP: 19, Green: 3, Other: 28</p><p><a href='https://pollingdata.uk/local/highland'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aird and Loch Ness Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/aird-and-loch-ness</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/aird-and-loch-ness#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aird and Loch Ness</category>
+      <description>Aird and Loch Ness ward projected shares: LD 30.2%, SNP 29.4%, GRN 10.8%, CON 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Aird and Loch Ness Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>30.2%</td></tr><tr><td>SNP</td><td>29.4%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>CON</td><td>9.5%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>OTH</td><td>6.6%</td></tr><tr><td>LAB</td><td>5.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/aird-and-loch-ness'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Badenoch and Strathspey Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/badenoch-and-strathspey</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/badenoch-and-strathspey#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Badenoch and Strathspey</category>
+      <description>Badenoch and Strathspey ward projected shares: SNP 30.8%, CON 28.3%, OTH 12.8%, LAB 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Badenoch and Strathspey Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>30.8%</td></tr><tr><td>CON</td><td>28.3%</td></tr><tr><td>OTH</td><td>12.8%</td></tr><tr><td>LAB</td><td>10.3%</td></tr><tr><td>REF</td><td>8.7%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/badenoch-and-strathspey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Black Isle Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/black-isle</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/black-isle#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Black Isle</category>
+      <description>Black Isle ward projected shares: LD 42.5%, SNP 28.7%, OTH 9.1%, REF 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Black Isle Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>42.5%</td></tr><tr><td>SNP</td><td>28.7%</td></tr><tr><td>OTH</td><td>9.1%</td></tr><tr><td>REF</td><td>8.0%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>CON</td><td>2.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/black-isle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Caol and Mallaig Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/caol-and-mallaig</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/caol-and-mallaig#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Caol and Mallaig</category>
+      <description>Caol and Mallaig ward projected shares: LD 32.4%, SNP 26.5%, CON 12.1%, OTH 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Caol and Mallaig Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.4%</td></tr><tr><td>SNP</td><td>26.5%</td></tr><tr><td>CON</td><td>12.1%</td></tr><tr><td>OTH</td><td>8.4%</td></tr><tr><td>REF</td><td>7.9%</td></tr><tr><td>LAB</td><td>7.2%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/caol-and-mallaig'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cromarty Firth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/cromarty-firth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/cromarty-firth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cromarty Firth</category>
+      <description>Cromarty Firth ward projected shares: LD 37.1%, SNP 28.9%, OTH 13.0%, REF 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Cromarty Firth Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.1%</td></tr><tr><td>SNP</td><td>28.9%</td></tr><tr><td>OTH</td><td>13.0%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>LAB</td><td>4.2%</td></tr><tr><td>CON</td><td>2.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/cromarty-firth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Culloden and Ardersier Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/culloden-and-ardersier</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/culloden-and-ardersier#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Culloden and Ardersier</category>
+      <description>Culloden and Ardersier ward projected shares: SNP 33.8%, LD 26.7%, LAB 9.2%, CON 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Culloden and Ardersier Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.8%</td></tr><tr><td>LD</td><td>26.7%</td></tr><tr><td>LAB</td><td>9.2%</td></tr><tr><td>CON</td><td>8.9%</td></tr><tr><td>OTH</td><td>8.5%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/culloden-and-ardersier'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dingwall and Seaforth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/dingwall-and-seaforth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/dingwall-and-seaforth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dingwall and Seaforth</category>
+      <description>Dingwall and Seaforth ward projected shares: LD 38.8%, SNP 28.1%, OTH 13.1%, REF 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Dingwall and Seaforth Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>38.8%</td></tr><tr><td>SNP</td><td>28.1%</td></tr><tr><td>OTH</td><td>13.1%</td></tr><tr><td>REF</td><td>8.6%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>CON</td><td>2.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/dingwall-and-seaforth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Sutherland and Edderton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/east-sutherland-and-edderton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/east-sutherland-and-edderton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Sutherland and Edderton</category>
+      <description>East Sutherland and Edderton ward projected shares: LD 41.1%, SNP 29.7%, OTH 9.2%, REF 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>East Sutherland and Edderton Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>41.1%</td></tr><tr><td>SNP</td><td>29.7%</td></tr><tr><td>OTH</td><td>9.2%</td></tr><tr><td>REF</td><td>8.8%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>CON</td><td>3.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/east-sutherland-and-edderton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eilean á Chèo Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/eilean-ch-o</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/eilean-ch-o#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eilean á Chèo</category>
+      <description>Eilean á Chèo ward projected shares: SNP 33.6%, LD 24.2%, OTH 12.6%, CON 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Eilean á Chèo Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.6%</td></tr><tr><td>LD</td><td>24.2%</td></tr><tr><td>OTH</td><td>12.6%</td></tr><tr><td>CON</td><td>10.0%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>LAB</td><td>7.1%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/eilean-ch-o'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fort William and Ardnamurchan Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/highland/fort-william-and-ardnamurchan</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/highland/fort-william-and-ardnamurchan#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fort William and Ardnamurchan</category>
+      <description>Fort William and Ardnamurchan ward projected shares: LD 30.2%, SNP 27.5%, LAB 9.3%, GRN 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Fort William and Ardnamurchan Ward (Highland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>30.2%</td></tr><tr><td>SNP</td><td>27.5%</td></tr><tr><td>LAB</td><td>9.3%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>CON</td><td>8.4%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>OTH</td><td>6.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/highland/fort-william-and-ardnamurchan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

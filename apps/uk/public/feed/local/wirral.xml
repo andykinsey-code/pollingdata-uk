@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Wirral Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/wirral</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Wirral (22 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/wirral.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wirral Council: LAB min (66 Seats)</title>
+      <link>https://pollingdata.uk/local/wirral</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Wirral Council status: LAB min. Composition (66 total seats): Labour: 27, Conservative: 14, Lib Dem: 6, Green: 14, Reform UK: 3, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>Wirral Council (North West)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (66 seats):</strong> Labour: 27, Conservative: 14, Lib Dem: 6, Green: 14, Reform UK: 3, Other: 2</p><p><a href='https://pollingdata.uk/local/wirral'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bebington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/bebington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/bebington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bebington</category>
+      <description>Bebington ward projected shares: GRN 46.7%, LAB 31.2%, REF 13.7%, CON 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bebington Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>46.7%</td></tr><tr><td>LAB</td><td>31.2%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>CON</td><td>5.2%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/bebington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bidston and St James Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/bidston-and-st-james</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/bidston-and-st-james#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bidston and St James</category>
+      <description>Bidston and St James ward projected shares: LAB 57.8%, GRN 20.3%, REF 15.2%, CON 4.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bidston and St James Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>57.8%</td></tr><tr><td>GRN</td><td>20.3%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>CON</td><td>4.0%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/bidston-and-st-james'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Birkenhead and Tranmere Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/birkenhead-and-tranmere</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/birkenhead-and-tranmere#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Birkenhead and Tranmere</category>
+      <description>Birkenhead and Tranmere ward projected shares: GRN 46.6%, LAB 33.0%, REF 14.0%, CON 3.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Birkenhead and Tranmere Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>46.6%</td></tr><tr><td>LAB</td><td>33.0%</td></tr><tr><td>REF</td><td>14.0%</td></tr><tr><td>CON</td><td>3.5%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/birkenhead-and-tranmere'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bromborough Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/bromborough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/bromborough#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bromborough</category>
+      <description>Bromborough ward projected shares: LAB 39.5%, GRN 31.6%, REF 17.3%, CON 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bromborough Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>GRN</td><td>31.6%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>CON</td><td>8.1%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/bromborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clatterbridge Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/clatterbridge</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/clatterbridge#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clatterbridge</category>
+      <description>Clatterbridge ward projected shares: CON 43.3%, LAB 29.5%, REF 14.6%, GRN 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Clatterbridge Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.3%</td></tr><tr><td>LAB</td><td>29.5%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/clatterbridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claughton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/claughton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/claughton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Claughton</category>
+      <description>Claughton ward projected shares: LAB 56.5%, GRN 19.7%, REF 14.6%, CON 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Claughton Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.5%</td></tr><tr><td>GRN</td><td>19.7%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>CON</td><td>5.8%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/claughton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/eastham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/eastham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastham</category>
+      <description>Eastham ward projected shares: LAB 35.4%, LD 28.2%, REF 18.5%, CON 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastham Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>LD</td><td>28.2%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>CON</td><td>10.0%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/eastham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Greasby, Frankby and Irby Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/greasby-frankby-and-irby</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/greasby-frankby-and-irby#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Greasby, Frankby and Irby</category>
+      <description>Greasby, Frankby and Irby ward projected shares: LAB 44.4%, CON 20.7%, GRN 17.8%, REF 13.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Greasby, Frankby and Irby Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.4%</td></tr><tr><td>CON</td><td>20.7%</td></tr><tr><td>GRN</td><td>17.8%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/greasby-frankby-and-irby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Heswall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/heswall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/heswall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Heswall</category>
+      <description>Heswall ward projected shares: REF 38.1%, LAB 28.6%, CON 20.5%, GRN 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Heswall Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>38.1%</td></tr><tr><td>LAB</td><td>28.6%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/heswall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hoylake and Meols Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wirral/hoylake-and-meols</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wirral/hoylake-and-meols#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hoylake and Meols</category>
+      <description>Hoylake and Meols ward projected shares: CON 41.8%, LAB 32.2%, REF 13.3%, GRN 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Hoylake and Meols Ward (Wirral)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>41.8%</td></tr><tr><td>LAB</td><td>32.2%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wirral/hoylake-and-meols'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

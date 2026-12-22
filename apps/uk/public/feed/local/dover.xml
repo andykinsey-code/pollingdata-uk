@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Dover Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/dover</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Dover (17 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/dover.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dover Council: LAB min (32 Seats)</title>
+      <link>https://pollingdata.uk/local/dover</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Dover Council status: LAB min. Composition (32 total seats): Labour: 12, Conservative: 14, Other: 6.</description>
+      <content:encoded><![CDATA[<p><strong>Dover Council (South East)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (32 seats):</strong> Labour: 12, Conservative: 14, Other: 6</p><p><a href='https://pollingdata.uk/local/dover'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alkham &amp; Capel-le-Ferne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/alkham-and-capel-le-ferne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/alkham-and-capel-le-ferne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alkham &amp; Capel-le-Ferne</category>
+      <description>Alkham &amp; Capel-le-Ferne ward projected shares: CON 43.6%, REF 24.2%, LAB 21.5%, GRN 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Alkham &amp; Capel-le-Ferne Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.6%</td></tr><tr><td>REF</td><td>24.2%</td></tr><tr><td>LAB</td><td>21.5%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/alkham-and-capel-le-ferne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aylesham, Eythorne &amp; Shepherdswell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/aylesham-eythorne-and-shepherdswell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/aylesham-eythorne-and-shepherdswell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aylesham, Eythorne &amp; Shepherdswell</category>
+      <description>Aylesham, Eythorne &amp; Shepherdswell ward projected shares: LAB 25.3%, REF 23.7%, CON 22.5%, OTH 17.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Aylesham, Eythorne &amp; Shepherdswell Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>25.3%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>OTH</td><td>17.8%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/aylesham-eythorne-and-shepherdswell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Buckland Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/buckland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/buckland#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Buckland</category>
+      <description>Buckland ward projected shares: LAB 39.0%, REF 24.9%, OTH 13.5%, CON 11.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Buckland Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.0%</td></tr><tr><td>REF</td><td>24.9%</td></tr><tr><td>OTH</td><td>13.5%</td></tr><tr><td>CON</td><td>11.9%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/buckland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dover Downs &amp; River Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/dover-downs-and-river</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/dover-downs-and-river#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dover Downs &amp; River</category>
+      <description>Dover Downs &amp; River ward projected shares: CON 42.7%, REF 23.4%, LAB 22.7%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Dover Downs &amp; River Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.7%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>LAB</td><td>22.7%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/dover-downs-and-river'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastry Rural Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/eastry-rural</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/eastry-rural#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastry Rural</category>
+      <description>Eastry Rural ward projected shares: CON 41.3%, LAB 23.9%, REF 23.5%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastry Rural Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>41.3%</td></tr><tr><td>LAB</td><td>23.9%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/eastry-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Guston, Kingsdown &amp; St Margaret&apos;s-at-Cliffe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/guston-kingsdown-and-st-margaret-s-at-cliffe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/guston-kingsdown-and-st-margaret-s-at-cliffe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Guston, Kingsdown &amp; St Margaret&apos;s-at-Cliffe</category>
+      <description>Guston, Kingsdown &amp; St Margaret&apos;s-at-Cliffe ward projected shares: CON 42.4%, LAB 23.7%, REF 22.7%, GRN 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Guston, Kingsdown &amp; St Margaret&apos;s-at-Cliffe Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.4%</td></tr><tr><td>LAB</td><td>23.7%</td></tr><tr><td>REF</td><td>22.7%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/guston-kingsdown-and-st-margaret-s-at-cliffe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Little Stour &amp; Ashstone Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/little-stour-and-ashstone</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/little-stour-and-ashstone#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Little Stour &amp; Ashstone</category>
+      <description>Little Stour &amp; Ashstone ward projected shares: CON 48.7%, REF 20.9%, LAB 19.3%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Little Stour &amp; Ashstone Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.7%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>LAB</td><td>19.3%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/little-stour-and-ashstone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Maxton &amp; Elms Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/maxton-and-elms-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/maxton-and-elms-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Maxton &amp; Elms Vale</category>
+      <description>Maxton &amp; Elms Vale ward projected shares: LAB 49.9%, REF 23.8%, CON 14.6%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Maxton &amp; Elms Vale Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.9%</td></tr><tr><td>REF</td><td>23.8%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/maxton-and-elms-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Middle Deal Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/middle-deal</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/middle-deal#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Middle Deal</category>
+      <description>Middle Deal ward projected shares: LAB 38.3%, REF 23.9%, OTH 13.7%, CON 13.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Middle Deal Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.3%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>OTH</td><td>13.7%</td></tr><tr><td>CON</td><td>13.6%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/middle-deal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mill Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dover/mill-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dover/mill-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Mill Hill</category>
+      <description>Mill Hill ward projected shares: LAB 49.4%, REF 24.6%, CON 14.8%, GRN 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Mill Hill Ward (Dover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.4%</td></tr><tr><td>REF</td><td>24.6%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dover/mill-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

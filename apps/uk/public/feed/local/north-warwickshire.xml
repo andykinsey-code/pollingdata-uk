@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - North Warwickshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/north-warwickshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for North Warwickshire (17 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/north-warwickshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>North Warwickshire Council: CON min (35 Seats)</title>
+      <link>https://pollingdata.uk/local/north-warwickshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>North Warwickshire Council status: CON min. Composition (35 total seats): Labour: 11, Conservative: 17, Reform UK: 2, Other: 5.</description>
+      <content:encoded><![CDATA[<p><strong>North Warwickshire Council (West Midlands)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (35 seats):</strong> Labour: 11, Conservative: 17, Reform UK: 2, Other: 5</p><p><a href='https://pollingdata.uk/local/north-warwickshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Arley and Whitacre Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/arley-and-whitacre</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/arley-and-whitacre#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Arley and Whitacre</category>
+      <description>Arley and Whitacre ward projected shares: LAB 39.5%, REF 31.3%, CON 19.4%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Arley and Whitacre Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>REF</td><td>31.3%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/arley-and-whitacre'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Atherstone Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/atherstone-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/atherstone-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Atherstone Central</category>
+      <description>Atherstone Central ward projected shares: REF 40.1%, LAB 36.3%, CON 16.8%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Atherstone Central Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>40.1%</td></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>CON</td><td>16.8%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/atherstone-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Atherstone North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/atherstone-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/atherstone-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Atherstone North</category>
+      <description>Atherstone North ward projected shares: CON 45.9%, REF 26.4%, LAB 21.3%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Atherstone North Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.9%</td></tr><tr><td>REF</td><td>26.4%</td></tr><tr><td>LAB</td><td>21.3%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/atherstone-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Atherstone South and Mancetter Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/atherstone-south-and-mancetter</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/atherstone-south-and-mancetter#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Atherstone South and Mancetter</category>
+      <description>Atherstone South and Mancetter ward projected shares: CON 34.0%, LAB 33.1%, REF 26.8%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Atherstone South and Mancetter Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.0%</td></tr><tr><td>LAB</td><td>33.1%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/atherstone-south-and-mancetter'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Baddesley and Grendon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/baddesley-and-grendon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/baddesley-and-grendon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Baddesley and Grendon</category>
+      <description>Baddesley and Grendon ward projected shares: CON 46.8%, REF 25.6%, LAB 21.2%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Baddesley and Grendon Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.8%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>LAB</td><td>21.2%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/baddesley-and-grendon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coleshill North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/coleshill-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/coleshill-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coleshill North</category>
+      <description>Coleshill North ward projected shares: LAB 34.4%, CON 34.2%, REF 24.7%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Coleshill North Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.4%</td></tr><tr><td>CON</td><td>34.2%</td></tr><tr><td>REF</td><td>24.7%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/coleshill-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coleshill South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/coleshill-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/coleshill-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coleshill South</category>
+      <description>Coleshill South ward projected shares: CON 48.4%, REF 25.4%, LAB 20.0%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Coleshill South Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.4%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>LAB</td><td>20.0%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/coleshill-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Curdworth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/curdworth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/curdworth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Curdworth</category>
+      <description>Curdworth ward projected shares: CON 48.1%, REF 25.2%, LAB 20.5%, GRN 4.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Curdworth Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.1%</td></tr><tr><td>REF</td><td>25.2%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/curdworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dordon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/dordon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/dordon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dordon</category>
+      <description>Dordon ward projected shares: REF 27.4%, OTH 25.0%, LAB 21.9%, CON 19.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Dordon Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>27.4%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>LAB</td><td>21.9%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/dordon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fillongley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-warwickshire/fillongley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-warwickshire/fillongley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fillongley</category>
+      <description>Fillongley ward projected shares: CON 46.6%, REF 25.1%, LAB 22.2%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Fillongley Ward (North Warwickshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.6%</td></tr><tr><td>REF</td><td>25.1%</td></tr><tr><td>LAB</td><td>22.2%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-warwickshire/fillongley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

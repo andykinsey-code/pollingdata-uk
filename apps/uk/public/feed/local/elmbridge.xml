@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Elmbridge Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/elmbridge</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Elmbridge (16 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/elmbridge.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Elmbridge Council: LD/IND (48 Seats)</title>
+      <link>https://pollingdata.uk/local/elmbridge</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Elmbridge Council status: LD/IND. Composition (48 total seats): Conservative: 9, Lib Dem: 20, Reform UK: 2, Other: 17.</description>
+      <content:encoded><![CDATA[<p><strong>Elmbridge Council (South East)</strong></p><p><strong>Political Control:</strong> LD/IND</p><p><strong>Seat Distribution (48 seats):</strong> Conservative: 9, Lib Dem: 20, Reform UK: 2, Other: 17</p><p><a href='https://pollingdata.uk/local/elmbridge'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claygate Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/claygate</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/claygate#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Claygate</category>
+      <description>Claygate ward projected shares: LD 51.6%, CON 23.9%, REF 10.3%, OTH 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Claygate Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.6%</td></tr><tr><td>CON</td><td>23.9%</td></tr><tr><td>REF</td><td>10.3%</td></tr><tr><td>OTH</td><td>8.5%</td></tr><tr><td>GRN</td><td>3.3%</td></tr><tr><td>LAB</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/claygate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cobham and Downside Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/cobham-and-downside</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/cobham-and-downside#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cobham and Downside</category>
+      <description>Cobham and Downside ward projected shares: CON 45.2%, LD 22.5%, REF 14.5%, LAB 12.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Cobham and Downside Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.2%</td></tr><tr><td>LD</td><td>22.5%</td></tr><tr><td>REF</td><td>14.5%</td></tr><tr><td>LAB</td><td>12.3%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/cobham-and-downside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Esher Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/esher</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/esher#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Esher</category>
+      <description>Esher ward projected shares: LD 35.6%, OTH 25.1%, CON 22.2%, REF 10.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Esher Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>35.6%</td></tr><tr><td>OTH</td><td>25.1%</td></tr><tr><td>CON</td><td>22.2%</td></tr><tr><td>REF</td><td>10.7%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LAB</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/esher'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hersham Village Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/hersham-village</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/hersham-village#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hersham Village</category>
+      <description>Hersham Village ward projected shares: LD 51.5%, CON 31.0%, REF 10.8%, GRN 3.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Hersham Village Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.5%</td></tr><tr><td>CON</td><td>31.0%</td></tr><tr><td>REF</td><td>10.8%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LAB</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/hersham-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hinchley Wood and Weston Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/hinchley-wood-and-weston-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/hinchley-wood-and-weston-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hinchley Wood and Weston Green</category>
+      <description>Hinchley Wood and Weston Green ward projected shares: LD 35.9%, CON 23.1%, OTH 16.8%, GRN 11.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Hinchley Wood and Weston Green Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>35.9%</td></tr><tr><td>CON</td><td>23.1%</td></tr><tr><td>OTH</td><td>16.8%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>LAB</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/hinchley-wood-and-weston-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Long Ditton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/long-ditton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/long-ditton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Long Ditton</category>
+      <description>Long Ditton ward projected shares: LD 61.5%, CON 21.3%, REF 10.3%, GRN 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Long Ditton Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>61.5%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>10.3%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LAB</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/long-ditton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Molesey East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/molesey-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/molesey-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Molesey East</category>
+      <description>Molesey East ward projected shares: LD 44.4%, CON 30.2%, REF 10.5%, OTH 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Molesey East Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.4%</td></tr><tr><td>CON</td><td>30.2%</td></tr><tr><td>REF</td><td>10.5%</td></tr><tr><td>OTH</td><td>8.5%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LAB</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/molesey-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Molesey West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/molesey-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/molesey-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Molesey West</category>
+      <description>Molesey West ward projected shares: LD 34.6%, OTH 25.1%, CON 22.5%, REF 11.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Molesey West Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>34.6%</td></tr><tr><td>OTH</td><td>25.1%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>REF</td><td>11.3%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LAB</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/molesey-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Oatlands and Burwood Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/oatlands-and-burwood-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/oatlands-and-burwood-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Oatlands and Burwood Park</category>
+      <description>Oatlands and Burwood Park ward projected shares: CON 40.0%, LD 35.5%, REF 18.3%, GRN 3.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Oatlands and Burwood Park Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.0%</td></tr><tr><td>LD</td><td>35.5%</td></tr><tr><td>REF</td><td>18.3%</td></tr><tr><td>GRN</td><td>3.3%</td></tr><tr><td>LAB</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/oatlands-and-burwood-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Oxshott and Stoke D&apos;Abernon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/elmbridge/oxshott-and-stoke-d-abernon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/elmbridge/oxshott-and-stoke-d-abernon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Oxshott and Stoke D&apos;Abernon</category>
+      <description>Oxshott and Stoke D&apos;Abernon ward projected shares: CON 53.1%, LD 15.8%, REF 13.0%, LAB 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Oxshott and Stoke D&apos;Abernon Ward (Elmbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.1%</td></tr><tr><td>LD</td><td>15.8%</td></tr><tr><td>REF</td><td>13.0%</td></tr><tr><td>LAB</td><td>12.5%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/elmbridge/oxshott-and-stoke-d-abernon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

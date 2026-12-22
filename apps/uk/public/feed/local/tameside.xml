@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Tameside Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/tameside</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Tameside (19 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/tameside.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tameside Council: LAB min (57 Seats)</title>
+      <link>https://pollingdata.uk/local/tameside</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Tameside Council status: LAB min. Composition (57 total seats): Labour: 25, Conservative: 5, Reform UK: 19, Other: 8.</description>
+      <content:encoded><![CDATA[<p><strong>Tameside Council (North West)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (57 seats):</strong> Labour: 25, Conservative: 5, Reform UK: 19, Other: 8</p><p><a href='https://pollingdata.uk/local/tameside'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ashton Hurst Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/ashton-hurst</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/ashton-hurst#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ashton Hurst</category>
+      <description>Ashton Hurst ward projected shares: LAB 43.6%, REF 33.2%, CON 9.3%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashton Hurst Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.6%</td></tr><tr><td>REF</td><td>33.2%</td></tr><tr><td>CON</td><td>9.3%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>4.2%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/ashton-hurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ashton St Michael&apos;s Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/ashton-st-michael-s</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/ashton-st-michael-s#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ashton St Michael&apos;s</category>
+      <description>Ashton St Michael&apos;s ward projected shares: LAB 44.6%, REF 31.9%, GRN 8.3%, CON 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashton St Michael&apos;s Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.6%</td></tr><tr><td>REF</td><td>31.9%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>CON</td><td>7.9%</td></tr><tr><td>OTH</td><td>5.1%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/ashton-st-michael-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ashton Waterloo Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/ashton-waterloo</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/ashton-waterloo#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ashton Waterloo</category>
+      <description>Ashton Waterloo ward projected shares: LAB 44.3%, REF 32.5%, CON 9.1%, GRN 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashton Waterloo Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.3%</td></tr><tr><td>REF</td><td>32.5%</td></tr><tr><td>CON</td><td>9.1%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>4.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/ashton-waterloo'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Audenshaw Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/audenshaw</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/audenshaw#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Audenshaw</category>
+      <description>Audenshaw ward projected shares: LAB 36.6%, REF 32.0%, OTH 11.8%, CON 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Audenshaw Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>REF</td><td>32.0%</td></tr><tr><td>OTH</td><td>11.8%</td></tr><tr><td>CON</td><td>9.2%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/audenshaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Denton North East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/denton-north-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/denton-north-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Denton North East</category>
+      <description>Denton North East ward projected shares: LAB 40.3%, REF 28.5%, GRN 11.1%, OTH 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Denton North East Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.3%</td></tr><tr><td>REF</td><td>28.5%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>OTH</td><td>10.9%</td></tr><tr><td>CON</td><td>7.0%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/denton-north-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Denton South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/denton-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/denton-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Denton South</category>
+      <description>Denton South ward projected shares: LAB 33.3%, REF 28.0%, OTH 18.7%, GRN 10.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Denton South Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.3%</td></tr><tr><td>REF</td><td>28.0%</td></tr><tr><td>OTH</td><td>18.7%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>CON</td><td>7.0%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/denton-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Denton West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/denton-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/denton-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Denton West</category>
+      <description>Denton West ward projected shares: LAB 48.7%, REF 27.1%, GRN 11.2%, CON 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Denton West Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.7%</td></tr><tr><td>REF</td><td>27.1%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>CON</td><td>8.0%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/denton-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Droylsden East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/droylsden-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/droylsden-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Droylsden East</category>
+      <description>Droylsden East ward projected shares: LAB 43.4%, REF 34.2%, CON 8.8%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Droylsden East Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.4%</td></tr><tr><td>REF</td><td>34.2%</td></tr><tr><td>CON</td><td>8.8%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/droylsden-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Droylsden West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/droylsden-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/droylsden-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Droylsden West</category>
+      <description>Droylsden West ward projected shares: REF 34.8%, LAB 26.6%, OTH 19.7%, CON 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Droylsden West Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.8%</td></tr><tr><td>LAB</td><td>26.6%</td></tr><tr><td>OTH</td><td>19.7%</td></tr><tr><td>CON</td><td>9.2%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/droylsden-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dukinfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/tameside/dukinfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/tameside/dukinfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dukinfield</category>
+      <description>Dukinfield ward projected shares: LAB 45.4%, REF 34.5%, CON 7.5%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Dukinfield Ward (Tameside)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.4%</td></tr><tr><td>REF</td><td>34.5%</td></tr><tr><td>CON</td><td>7.5%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tameside/dukinfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

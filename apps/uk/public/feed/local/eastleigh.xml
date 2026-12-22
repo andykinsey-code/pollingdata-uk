@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Eastleigh Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/eastleigh</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Eastleigh (14 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/eastleigh.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eastleigh Council: LD (39 Seats)</title>
+      <link>https://pollingdata.uk/local/eastleigh</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Eastleigh Council status: LD. Composition (39 total seats): Conservative: 1, Lib Dem: 34, Other: 4.</description>
+      <content:encoded><![CDATA[<p><strong>Eastleigh Council (South East)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (39 seats):</strong> Conservative: 1, Lib Dem: 34, Other: 4</p><p><a href='https://pollingdata.uk/local/eastleigh'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bishopstoke Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/bishopstoke</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/bishopstoke#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bishopstoke</category>
+      <description>Bishopstoke ward projected shares: OTH 25.4%, CON 22.6%, LD 20.9%, REF 15.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishopstoke Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.4%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>LD</td><td>20.9%</td></tr><tr><td>REF</td><td>15.6%</td></tr><tr><td>LAB</td><td>9.2%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/bishopstoke'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Botley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/botley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/botley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Botley</category>
+      <description>Botley ward projected shares: LD 42.7%, CON 25.0%, REF 16.5%, LAB 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Botley Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>42.7%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LAB</td><td>10.3%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/botley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bursledon &amp; Hound North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/bursledon-and-hound-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/bursledon-and-hound-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bursledon &amp; Hound North</category>
+      <description>Bursledon &amp; Hound North ward projected shares: LD 43.3%, CON 22.8%, REF 16.8%, LAB 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bursledon &amp; Hound North Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.3%</td></tr><tr><td>CON</td><td>22.8%</td></tr><tr><td>REF</td><td>16.8%</td></tr><tr><td>LAB</td><td>11.1%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/bursledon-and-hound-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chandler&apos;s Ford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/chandler-s-ford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/chandler-s-ford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chandler&apos;s Ford</category>
+      <description>Chandler&apos;s Ford ward projected shares: LD 47.0%, CON 24.0%, REF 14.3%, LAB 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Chandler&apos;s Ford Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.0%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>LAB</td><td>8.5%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/chandler-s-ford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastleigh Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/eastleigh-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/eastleigh-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastleigh Central</category>
+      <description>Eastleigh Central ward projected shares: LD 47.7%, CON 19.1%, REF 14.4%, LAB 9.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastleigh Central Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.7%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>LAB</td><td>9.8%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/eastleigh-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastleigh North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/eastleigh-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/eastleigh-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastleigh North</category>
+      <description>Eastleigh North ward projected shares: LD 48.2%, CON 20.9%, REF 15.1%, LAB 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastleigh North Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.2%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>LAB</td><td>9.4%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/eastleigh-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastleigh South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/eastleigh-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/eastleigh-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastleigh South</category>
+      <description>Eastleigh South ward projected shares: LD 46.6%, CON 19.6%, REF 15.5%, LAB 11.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastleigh South Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.6%</td></tr><tr><td>CON</td><td>19.6%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>LAB</td><td>11.0%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/eastleigh-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fair Oak &amp; Horton Heath Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/fair-oak-and-horton-heath</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/fair-oak-and-horton-heath#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fair Oak &amp; Horton Heath</category>
+      <description>Fair Oak &amp; Horton Heath ward projected shares: LD 38.8%, CON 30.8%, REF 14.4%, LAB 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Fair Oak &amp; Horton Heath Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>38.8%</td></tr><tr><td>CON</td><td>30.8%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>LAB</td><td>9.1%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/fair-oak-and-horton-heath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hamble &amp; Netley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/hamble-and-netley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/hamble-and-netley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hamble &amp; Netley</category>
+      <description>Hamble &amp; Netley ward projected shares: LD 40.8%, CON 27.2%, REF 17.3%, LAB 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Hamble &amp; Netley Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>40.8%</td></tr><tr><td>CON</td><td>27.2%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>LAB</td><td>9.5%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/hamble-and-netley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hedge End North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/eastleigh/hedge-end-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/eastleigh/hedge-end-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hedge End North</category>
+      <description>Hedge End North ward projected shares: LD 43.8%, CON 24.1%, REF 15.6%, LAB 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Hedge End North Ward (Eastleigh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.8%</td></tr><tr><td>CON</td><td>24.1%</td></tr><tr><td>REF</td><td>15.6%</td></tr><tr><td>LAB</td><td>10.5%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastleigh/hedge-end-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

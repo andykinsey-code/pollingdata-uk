@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - High Peak Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/high-peak</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for High Peak (28 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/high-peak.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>High Peak Council: LAB (43 Seats)</title>
+      <link>https://pollingdata.uk/local/high-peak</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>High Peak Council status: LAB. Composition (43 total seats): Labour: 27, Conservative: 9, Lib Dem: 1, Green: 2, Reform UK: 1, Other: 3.</description>
+      <content:encoded><![CDATA[<p><strong>High Peak Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (43 seats):</strong> Labour: 27, Conservative: 9, Lib Dem: 1, Green: 2, Reform UK: 1, Other: 3</p><p><a href='https://pollingdata.uk/local/high-peak'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barms Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/barms</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/barms#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barms</category>
+      <description>Barms ward projected shares: LAB 53.7%, CON 20.5%, REF 16.2%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Barms Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.7%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>REF</td><td>16.2%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/barms'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blackbrook Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/blackbrook</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/blackbrook#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blackbrook</category>
+      <description>Blackbrook ward projected shares: LAB 41.4%, CON 22.0%, REF 14.6%, OTH 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Blackbrook Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.4%</td></tr><tr><td>CON</td><td>22.0%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/blackbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burbage Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/burbage</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/burbage#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burbage</category>
+      <description>Burbage ward projected shares: LAB 54.0%, CON 21.5%, REF 15.0%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Burbage Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.0%</td></tr><tr><td>CON</td><td>21.5%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/burbage'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Buxton Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/buxton-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/buxton-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Buxton Central</category>
+      <description>Buxton Central ward projected shares: LAB 56.4%, CON 18.4%, REF 14.5%, GRN 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Buxton Central Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.4%</td></tr><tr><td>CON</td><td>18.4%</td></tr><tr><td>REF</td><td>14.5%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/buxton-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chapel East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/chapel-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/chapel-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chapel East</category>
+      <description>Chapel East ward projected shares: CON 46.3%, LAB 29.3%, REF 15.3%, GRN 7.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chapel East Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.3%</td></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>REF</td><td>15.3%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/chapel-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chapel West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/chapel-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/chapel-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chapel West</category>
+      <description>Chapel West ward projected shares: LAB 41.4%, CON 34.2%, REF 15.3%, GRN 7.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chapel West Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.4%</td></tr><tr><td>CON</td><td>34.2%</td></tr><tr><td>REF</td><td>15.3%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/chapel-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Corbar Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/corbar</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/corbar#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Corbar</category>
+      <description>Corbar ward projected shares: CON 35.4%, LAB 28.3%, REF 14.6%, OTH 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Corbar Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.4%</td></tr><tr><td>LAB</td><td>28.3%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/corbar'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cote Heath Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/cote-heath</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/cote-heath#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cote Heath</category>
+      <description>Cote Heath ward projected shares: CON 34.0%, REF 28.3%, LAB 28.0%, GRN 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Cote Heath Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.0%</td></tr><tr><td>REF</td><td>28.3%</td></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/cote-heath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dinting Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/dinting</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/dinting#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dinting</category>
+      <description>Dinting ward projected shares: CON 47.2%, LAB 28.5%, REF 13.8%, GRN 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Dinting Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.2%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>REF</td><td>13.8%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/dinting'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gamesley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/high-peak/gamesley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/high-peak/gamesley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gamesley</category>
+      <description>Gamesley ward projected shares: LAB 57.0%, REF 17.3%, CON 15.8%, GRN 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Gamesley Ward (High Peak)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>57.0%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/high-peak/gamesley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

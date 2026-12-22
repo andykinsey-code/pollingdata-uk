@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Bath and North East Somerset Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/bath-and-north-east-somerset</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Bath and North East Somerset (33 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/bath-and-north-east-somerset.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bath and North East Somerset Council: LD (59 Seats)</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Bath and North East Somerset Council status: LD. Composition (59 total seats): Labour: 6, Conservative: 2, Lib Dem: 38, Green: 3, Other: 10.</description>
+      <content:encoded><![CDATA[<p><strong>Bath and North East Somerset Council (South West)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (59 seats):</strong> Labour: 6, Conservative: 2, Lib Dem: 38, Green: 3, Other: 10</p><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bathavon North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/bathavon-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/bathavon-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bathavon North</category>
+      <description>Bathavon North ward projected shares: LD 51.2%, CON 15.1%, GRN 11.1%, LAB 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bathavon North Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.2%</td></tr><tr><td>CON</td><td>15.1%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>LAB</td><td>10.4%</td></tr><tr><td>REF</td><td>9.8%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/bathavon-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bathavon South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/bathavon-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/bathavon-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bathavon South</category>
+      <description>Bathavon South ward projected shares: LD 48.6%, CON 16.7%, REF 13.5%, GRN 12.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bathavon South Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.6%</td></tr><tr><td>CON</td><td>16.7%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>LAB</td><td>7.8%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/bathavon-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bathwick Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/bathwick</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/bathwick#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bathwick</category>
+      <description>Bathwick ward projected shares: LD 54.0%, GRN 15.3%, LAB 10.5%, CON 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bathwick Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>54.0%</td></tr><tr><td>GRN</td><td>15.3%</td></tr><tr><td>LAB</td><td>10.5%</td></tr><tr><td>CON</td><td>9.5%</td></tr><tr><td>REF</td><td>7.9%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/bathwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chew Valley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/chew-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/chew-valley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chew Valley</category>
+      <description>Chew Valley ward projected shares: LD 29.6%, LAB 26.1%, CON 22.3%, REF 14.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Chew Valley Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>29.6%</td></tr><tr><td>LAB</td><td>26.1%</td></tr><tr><td>CON</td><td>22.3%</td></tr><tr><td>REF</td><td>14.8%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/chew-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clutton &amp; Farmborough Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/clutton-and-farmborough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/clutton-and-farmborough#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clutton &amp; Farmborough</category>
+      <description>Clutton &amp; Farmborough ward projected shares: GRN 31.8%, LAB 26.7%, CON 21.7%, REF 15.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Clutton &amp; Farmborough Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>31.8%</td></tr><tr><td>LAB</td><td>26.7%</td></tr><tr><td>CON</td><td>21.7%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/clutton-and-farmborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Combe Down Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/combe-down</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/combe-down#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Combe Down</category>
+      <description>Combe Down ward projected shares: LD 39.0%, OTH 14.5%, GRN 13.1%, CON 12.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Combe Down Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>39.0%</td></tr><tr><td>OTH</td><td>14.5%</td></tr><tr><td>GRN</td><td>13.1%</td></tr><tr><td>CON</td><td>12.7%</td></tr><tr><td>LAB</td><td>10.8%</td></tr><tr><td>REF</td><td>9.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/combe-down'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>High Littleton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/high-littleton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/high-littleton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: High Littleton</category>
+      <description>High Littleton ward projected shares: OTH 25.2%, LAB 24.9%, CON 22.4%, REF 15.7%.</description>
+      <content:encoded><![CDATA[<p><strong>High Littleton Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.2%</td></tr><tr><td>LAB</td><td>24.9%</td></tr><tr><td>CON</td><td>22.4%</td></tr><tr><td>REF</td><td>15.7%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/high-littleton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Keynsham East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Keynsham East</category>
+      <description>Keynsham East ward projected shares: LD 29.5%, LAB 25.1%, CON 23.0%, REF 15.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Keynsham East Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>29.5%</td></tr><tr><td>LAB</td><td>25.1%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Keynsham North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Keynsham North</category>
+      <description>Keynsham North ward projected shares: LD 29.5%, LAB 26.5%, CON 21.1%, REF 15.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Keynsham North Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>29.5%</td></tr><tr><td>LAB</td><td>26.5%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Keynsham South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Keynsham South</category>
+      <description>Keynsham South ward projected shares: LAB 40.9%, CON 17.8%, REF 16.1%, OTH 12.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Keynsham South Ward (Bath and North East Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.9%</td></tr><tr><td>CON</td><td>17.8%</td></tr><tr><td>REF</td><td>16.1%</td></tr><tr><td>OTH</td><td>12.8%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bath-and-north-east-somerset/keynsham-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

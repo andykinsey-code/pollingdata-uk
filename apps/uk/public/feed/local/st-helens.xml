@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - St. Helens Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/st-helens</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for St. Helens (18 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/st-helens.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>St. Helens Council: REF (48 Seats)</title>
+      <link>https://pollingdata.uk/local/st-helens</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>St. Helens Council status: REF. Composition (48 total seats): Labour: 2, Conservative: 1, Lib Dem: 3, Reform UK: 34, Other: 8.</description>
+      <content:encoded><![CDATA[<p><strong>St. Helens Council (North West)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (48 seats):</strong> Labour: 2, Conservative: 1, Lib Dem: 3, Reform UK: 34, Other: 8</p><p><a href='https://pollingdata.uk/local/st-helens'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Billinge &amp; Seneley Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/billinge-and-seneley-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/billinge-and-seneley-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Billinge &amp; Seneley Green</category>
+      <description>Billinge &amp; Seneley Green ward projected shares: REF 48.0%, LAB 32.0%, CON 9.1%, GRN 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Billinge &amp; Seneley Green Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.0%</td></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>CON</td><td>9.1%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/billinge-and-seneley-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blackbrook Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/blackbrook</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/blackbrook#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blackbrook</category>
+      <description>Blackbrook ward projected shares: REF 48.8%, LAB 31.8%, GRN 8.8%, CON 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Blackbrook Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.8%</td></tr><tr><td>LAB</td><td>31.8%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>CON</td><td>7.9%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/blackbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bold &amp; Lea Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/bold-and-lea-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/bold-and-lea-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bold &amp; Lea Green</category>
+      <description>Bold &amp; Lea Green ward projected shares: REF 44.4%, LAB 33.6%, GRN 8.0%, OTH 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bold &amp; Lea Green Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>44.4%</td></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>OTH</td><td>5.6%</td></tr><tr><td>CON</td><td>5.0%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/bold-and-lea-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eccleston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/eccleston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/eccleston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eccleston</category>
+      <description>Eccleston ward projected shares: LAB 32.9%, LD 28.6%, REF 18.3%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Eccleston Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>LD</td><td>28.6%</td></tr><tr><td>REF</td><td>18.3%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>CON</td><td>6.4%</td></tr><tr><td>OTH</td><td>6.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/eccleston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Haydock Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/haydock</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/haydock#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Haydock</category>
+      <description>Haydock ward projected shares: REF 47.8%, LAB 30.1%, GRN 11.6%, CON 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Haydock Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>47.8%</td></tr><tr><td>LAB</td><td>30.1%</td></tr><tr><td>GRN</td><td>11.6%</td></tr><tr><td>CON</td><td>7.9%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/haydock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moss Bank Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/moss-bank</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/moss-bank#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Moss Bank</category>
+      <description>Moss Bank ward projected shares: REF 48.6%, LAB 32.3%, CON 8.3%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Moss Bank Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.6%</td></tr><tr><td>LAB</td><td>32.3%</td></tr><tr><td>CON</td><td>8.3%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/moss-bank'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Newton-le-Willows East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/newton-le-willows-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/newton-le-willows-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Newton-le-Willows East</category>
+      <description>Newton-le-Willows East ward projected shares: LAB 53.4%, REF 28.9%, GRN 9.1%, CON 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Newton-le-Willows East Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.4%</td></tr><tr><td>REF</td><td>28.9%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>CON</td><td>6.0%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/newton-le-willows-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Newton-le-Willows West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/newton-le-willows-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/newton-le-willows-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Newton-le-Willows West</category>
+      <description>Newton-le-Willows West ward projected shares: LAB 35.2%, OTH 25.2%, REF 20.9%, GRN 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Newton-le-Willows West Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.2%</td></tr><tr><td>OTH</td><td>25.2%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>CON</td><td>6.0%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/newton-le-willows-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Parr Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/parr</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/parr#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Parr</category>
+      <description>Parr ward projected shares: REF 48.7%, LAB 34.3%, GRN 9.4%, CON 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Parr Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.7%</td></tr><tr><td>LAB</td><td>34.3%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/parr'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Peasley Cross &amp; Fingerpost Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-helens/peasley-cross-and-fingerpost</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-helens/peasley-cross-and-fingerpost#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Peasley Cross &amp; Fingerpost</category>
+      <description>Peasley Cross &amp; Fingerpost ward projected shares: REF 45.1%, LAB 34.3%, GRN 8.4%, OTH 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Peasley Cross &amp; Fingerpost Ward (St. Helens)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>45.1%</td></tr><tr><td>LAB</td><td>34.3%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>OTH</td><td>5.3%</td></tr><tr><td>CON</td><td>4.1%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-helens/peasley-cross-and-fingerpost'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

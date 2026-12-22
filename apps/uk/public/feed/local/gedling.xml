@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Gedling Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/gedling</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Gedling (19 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/gedling.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gedling Council: LAB (41 Seats)</title>
+      <link>https://pollingdata.uk/local/gedling</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Gedling Council status: LAB. Composition (41 total seats): Labour: 24, Conservative: 9, Lib Dem: 4, Other: 4.</description>
+      <content:encoded><![CDATA[<p><strong>Gedling Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (41 seats):</strong> Labour: 24, Conservative: 9, Lib Dem: 4, Other: 4</p><p><a href='https://pollingdata.uk/local/gedling'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bestwood St Albans Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/bestwood-st-albans</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/bestwood-st-albans#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bestwood St Albans</category>
+      <description>Bestwood St Albans ward projected shares: LAB 43.5%, CON 28.6%, REF 17.6%, GRN 7.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bestwood St Albans Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.5%</td></tr><tr><td>CON</td><td>28.6%</td></tr><tr><td>REF</td><td>17.6%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/bestwood-st-albans'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Calverton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/calverton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/calverton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Calverton</category>
+      <description>Calverton ward projected shares: CON 35.5%, LAB 25.2%, REF 23.5%, OTH 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Calverton Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.5%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>OTH</td><td>8.9%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/calverton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Carlton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/carlton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/carlton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Carlton</category>
+      <description>Carlton ward projected shares: LAB 55.8%, REF 17.2%, CON 16.3%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Carlton Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.8%</td></tr><tr><td>REF</td><td>17.2%</td></tr><tr><td>CON</td><td>16.3%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/carlton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Carlton Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/carlton-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/carlton-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Carlton Hill</category>
+      <description>Carlton Hill ward projected shares: LAB 56.7%, REF 17.8%, CON 15.3%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Carlton Hill Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.7%</td></tr><tr><td>REF</td><td>17.8%</td></tr><tr><td>CON</td><td>15.3%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/carlton-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cavendish Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/cavendish</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/cavendish#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cavendish</category>
+      <description>Cavendish ward projected shares: LAB 30.6%, LD 27.6%, REF 18.4%, CON 15.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Cavendish Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>LD</td><td>27.6%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/cavendish'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Colwick Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/colwick</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/colwick#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Colwick</category>
+      <description>Colwick ward projected shares: LAB 32.4%, OTH 25.2%, REF 17.1%, CON 14.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Colwick Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.4%</td></tr><tr><td>OTH</td><td>25.2%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/colwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coppice Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/coppice</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/coppice#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coppice</category>
+      <description>Coppice ward projected shares: LAB 55.8%, REF 18.4%, CON 15.8%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Coppice Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.8%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/coppice'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Daybrook Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/daybrook</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/daybrook#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Daybrook</category>
+      <description>Daybrook ward projected shares: LAB 57.8%, REF 18.4%, CON 13.3%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Daybrook Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>57.8%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>CON</td><td>13.3%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/daybrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dumbles Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/dumbles</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/dumbles#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dumbles</category>
+      <description>Dumbles ward projected shares: CON 45.7%, LAB 27.3%, REF 17.8%, GRN 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Dumbles Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.7%</td></tr><tr><td>LAB</td><td>27.3%</td></tr><tr><td>REF</td><td>17.8%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/dumbles'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ernehale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gedling/ernehale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gedling/ernehale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ernehale</category>
+      <description>Ernehale ward projected shares: LAB 30.5%, OTH 25.2%, REF 18.0%, CON 16.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Ernehale Ward (Gedling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.5%</td></tr><tr><td>OTH</td><td>25.2%</td></tr><tr><td>REF</td><td>18.0%</td></tr><tr><td>CON</td><td>16.6%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gedling/ernehale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - West Dunbartonshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/west-dunbartonshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for West Dunbartonshire (6 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/west-dunbartonshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>West Dunbartonshire Council: LAB min (22 Seats)</title>
+      <link>https://pollingdata.uk/local/west-dunbartonshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-dunbartonshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>West Dunbartonshire Council status: LAB min. Composition (22 total seats): Labour: 8, SNP: 7, Other: 7.</description>
+      <content:encoded><![CDATA[<p><strong>West Dunbartonshire Council (Scotland)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (22 seats):</strong> Labour: 8, SNP: 7, Other: 7</p><p><a href='https://pollingdata.uk/local/west-dunbartonshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clydebank Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-dunbartonshire/clydebank-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-dunbartonshire/clydebank-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clydebank Central</category>
+      <description>Clydebank Central ward projected shares: SNP 34.2%, LAB 30.5%, OTH 19.1%, REF 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Clydebank Central Ward (West Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>34.2%</td></tr><tr><td>LAB</td><td>30.5%</td></tr><tr><td>OTH</td><td>19.1%</td></tr><tr><td>REF</td><td>8.6%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>CON</td><td>2.2%</td></tr><tr><td>LD</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-dunbartonshire/clydebank-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clydebank Waterfront Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-dunbartonshire/clydebank-waterfront</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-dunbartonshire/clydebank-waterfront#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clydebank Waterfront</category>
+      <description>Clydebank Waterfront ward projected shares: SNP 40.1%, LAB 30.6%, OTH 12.8%, REF 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Clydebank Waterfront Ward (West Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>40.1%</td></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>OTH</td><td>12.8%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>CON</td><td>2.2%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-dunbartonshire/clydebank-waterfront'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dumbarton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-dunbartonshire/dumbarton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-dunbartonshire/dumbarton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dumbarton</category>
+      <description>Dumbarton ward projected shares: LAB 44.5%, SNP 38.7%, REF 8.1%, GRN 4.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Dumbarton Ward (West Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.5%</td></tr><tr><td>SNP</td><td>38.7%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>CON</td><td>2.5%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-dunbartonshire/dumbarton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kilpatrick Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-dunbartonshire/kilpatrick</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-dunbartonshire/kilpatrick#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kilpatrick</category>
+      <description>Kilpatrick ward projected shares: LAB 47.2%, SNP 35.4%, REF 8.5%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Kilpatrick Ward (West Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.2%</td></tr><tr><td>SNP</td><td>35.4%</td></tr><tr><td>REF</td><td>8.5%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>CON</td><td>2.5%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-dunbartonshire/kilpatrick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Leven Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-dunbartonshire/leven</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-dunbartonshire/leven#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Leven</category>
+      <description>Leven ward projected shares: LAB 46.9%, SNP 30.9%, REF 8.1%, OTH 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Leven Ward (West Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.9%</td></tr><tr><td>SNP</td><td>30.9%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>OTH</td><td>6.5%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>CON</td><td>2.0%</td></tr><tr><td>LD</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-dunbartonshire/leven'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lomond Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-dunbartonshire/lomond</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-dunbartonshire/lomond#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lomond</category>
+      <description>Lomond ward projected shares: LAB 48.2%, SNP 26.7%, OTH 8.6%, REF 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Lomond Ward (West Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.2%</td></tr><tr><td>SNP</td><td>26.7%</td></tr><tr><td>OTH</td><td>8.6%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>CON</td><td>2.6%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-dunbartonshire/lomond'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

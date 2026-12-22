@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Cheshire West and Chester Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/cheshire-west-and-chester</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Cheshire West and Chester (45 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/cheshire-west-and-chester.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cheshire West and Chester Council: LAB min (70 Seats)</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Cheshire West and Chester Council status: LAB min. Composition (70 total seats): Labour: 35, Conservative: 20, Lib Dem: 1, Green: 3, Reform UK: 3, Other: 8.</description>
+      <content:encoded><![CDATA[<p><strong>Cheshire West and Chester Council (North West)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (70 seats):</strong> Labour: 35, Conservative: 20, Lib Dem: 1, Green: 3, Reform UK: 3, Other: 8</p><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blacon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/blacon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/blacon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blacon</category>
+      <description>Blacon ward projected shares: LAB 55.3%, REF 16.4%, CON 15.5%, GRN 10.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Blacon Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.3%</td></tr><tr><td>REF</td><td>16.4%</td></tr><tr><td>CON</td><td>15.5%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/blacon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Central &amp; Grange Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/central-and-grange</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/central-and-grange#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Central &amp; Grange</category>
+      <description>Central &amp; Grange ward projected shares: LAB 65.3%, REF 17.8%, GRN 7.7%, CON 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Central &amp; Grange Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>65.3%</td></tr><tr><td>REF</td><td>17.8%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>CON</td><td>6.0%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/central-and-grange'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chester City &amp; the Garden Quarter Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/chester-city-and-the-garden-quarter</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/chester-city-and-the-garden-quarter#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chester City &amp; the Garden Quarter</category>
+      <description>Chester City &amp; the Garden Quarter ward projected shares: LAB 62.3%, GRN 12.5%, REF 11.9%, CON 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chester City &amp; the Garden Quarter Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>62.3%</td></tr><tr><td>GRN</td><td>12.5%</td></tr><tr><td>REF</td><td>11.9%</td></tr><tr><td>CON</td><td>10.4%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/chester-city-and-the-garden-quarter'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Christleton &amp; Huntington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/christleton-and-huntington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/christleton-and-huntington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Christleton &amp; Huntington</category>
+      <description>Christleton &amp; Huntington ward projected shares: CON 26.1%, REF 25.4%, LAB 22.1%, OTH 14.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Christleton &amp; Huntington Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>26.1%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>LAB</td><td>22.1%</td></tr><tr><td>OTH</td><td>14.0%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/christleton-and-huntington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Davenham, Moulton &amp; Kingsmead Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/davenham-moulton-and-kingsmead</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/davenham-moulton-and-kingsmead#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Davenham, Moulton &amp; Kingsmead</category>
+      <description>Davenham, Moulton &amp; Kingsmead ward projected shares: CON 42.7%, LAB 27.9%, REF 18.6%, GRN 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Davenham, Moulton &amp; Kingsmead Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.7%</td></tr><tr><td>LAB</td><td>27.9%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/davenham-moulton-and-kingsmead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Farndon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/farndon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/farndon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Farndon</category>
+      <description>Farndon ward projected shares: CON 53.1%, LAB 20.3%, REF 13.7%, LD 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Farndon Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.1%</td></tr><tr><td>LAB</td><td>20.3%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/farndon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Frodsham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/frodsham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/frodsham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Frodsham</category>
+      <description>Frodsham ward projected shares: LAB 59.6%, REF 18.3%, CON 11.3%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Frodsham Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.6%</td></tr><tr><td>REF</td><td>18.3%</td></tr><tr><td>CON</td><td>11.3%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/frodsham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gowy Rural Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/gowy-rural</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/gowy-rural#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gowy Rural</category>
+      <description>Gowy Rural ward projected shares: LAB 33.2%, REF 31.2%, CON 24.9%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Gowy Rural Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.2%</td></tr><tr><td>REF</td><td>31.2%</td></tr><tr><td>CON</td><td>24.9%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/gowy-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Great Boughton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/great-boughton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/great-boughton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Great Boughton</category>
+      <description>Great Boughton ward projected shares: LAB 43.7%, CON 17.9%, REF 14.1%, OTH 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Great Boughton Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.7%</td></tr><tr><td>CON</td><td>17.9%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>GRN</td><td>9.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/great-boughton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Handbridge Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cheshire-west-and-chester/handbridge-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cheshire-west-and-chester/handbridge-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Handbridge Park</category>
+      <description>Handbridge Park ward projected shares: CON 38.7%, LAB 34.6%, REF 12.6%, LD 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Handbridge Park Ward (Cheshire West and Chester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.7%</td></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>REF</td><td>12.6%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cheshire-west-and-chester/handbridge-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

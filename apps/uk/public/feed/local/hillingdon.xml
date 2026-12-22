@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Hillingdon Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/hillingdon</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Hillingdon (21 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/hillingdon.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hillingdon Council: CON (53 Seats)</title>
+      <link>https://pollingdata.uk/local/hillingdon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Hillingdon Council status: CON. Composition (53 total seats): Labour: 16, Conservative: 30, Green: 1, Reform UK: 4, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>Hillingdon Council (London)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (53 seats):</strong> Labour: 16, Conservative: 30, Green: 1, Reform UK: 4, Other: 2</p><p><a href='https://pollingdata.uk/local/hillingdon'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Belmore Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/belmore</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/belmore#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Belmore</category>
+      <description>Belmore ward projected shares: LAB 60.5%, CON 18.1%, REF 11.2%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Belmore Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.5%</td></tr><tr><td>CON</td><td>18.1%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>OTH</td><td>2.3%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/belmore'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Charville Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/charville</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/charville#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Charville</category>
+      <description>Charville ward projected shares: CON 43.8%, LAB 32.9%, REF 12.8%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Charville Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.8%</td></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>REF</td><td>12.8%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>OTH</td><td>2.3%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/charville'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Colham &amp; Cowley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/colham-and-cowley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/colham-and-cowley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Colham &amp; Cowley</category>
+      <description>Colham &amp; Cowley ward projected shares: CON 46.8%, LAB 24.5%, REF 15.0%, GRN 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Colham &amp; Cowley Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.8%</td></tr><tr><td>LAB</td><td>24.5%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/colham-and-cowley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastcote Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/eastcote</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/eastcote#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastcote</category>
+      <description>Eastcote ward projected shares: CON 56.5%, LAB 18.8%, REF 11.9%, GRN 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastcote Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>56.5%</td></tr><tr><td>LAB</td><td>18.8%</td></tr><tr><td>REF</td><td>11.9%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/eastcote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harefield Village Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/harefield-village</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/harefield-village#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Harefield Village</category>
+      <description>Harefield Village ward projected shares: CON 57.0%, LAB 17.2%, REF 13.5%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Harefield Village Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>57.0%</td></tr><tr><td>LAB</td><td>17.2%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/harefield-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hayes Town Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/hayes-town</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/hayes-town#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hayes Town</category>
+      <description>Hayes Town ward projected shares: LAB 60.9%, CON 14.5%, REF 11.6%, GRN 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Hayes Town Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.9%</td></tr><tr><td>CON</td><td>14.5%</td></tr><tr><td>REF</td><td>11.6%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>OTH</td><td>3.1%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/hayes-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Heathrow Villages Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/heathrow-villages</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/heathrow-villages#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Heathrow Villages</category>
+      <description>Heathrow Villages ward projected shares: LAB 47.9%, REF 26.2%, CON 15.2%, GRN 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Heathrow Villages Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.9%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>CON</td><td>15.2%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/heathrow-villages'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hillingdon East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/hillingdon-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/hillingdon-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hillingdon East</category>
+      <description>Hillingdon East ward projected shares: CON 52.0%, LAB 20.9%, REF 14.8%, GRN 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Hillingdon East Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.0%</td></tr><tr><td>LAB</td><td>20.9%</td></tr><tr><td>REF</td><td>14.8%</td></tr><tr><td>GRN</td><td>9.9%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/hillingdon-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hillingdon West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/hillingdon-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/hillingdon-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hillingdon West</category>
+      <description>Hillingdon West ward projected shares: OTH 25.5%, LAB 24.5%, CON 22.2%, REF 14.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Hillingdon West Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.5%</td></tr><tr><td>LAB</td><td>24.5%</td></tr><tr><td>CON</td><td>22.2%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>11.4%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/hillingdon-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ickenham &amp; South Harefield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hillingdon/ickenham-and-south-harefield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hillingdon/ickenham-and-south-harefield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ickenham &amp; South Harefield</category>
+      <description>Ickenham &amp; South Harefield ward projected shares: CON 53.4%, LAB 20.4%, REF 15.2%, GRN 8.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Ickenham &amp; South Harefield Ward (Hillingdon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.4%</td></tr><tr><td>LAB</td><td>20.4%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hillingdon/ickenham-and-south-harefield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

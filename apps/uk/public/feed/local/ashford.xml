@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Ashford Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/ashford</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Ashford (39 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/ashford.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ashford Council: IND/GRN (47 Seats)</title>
+      <link>https://pollingdata.uk/local/ashford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Ashford Council status: IND/GRN. Composition (47 total seats): Labour: 8, Conservative: 17, Green: 11, Other: 11.</description>
+      <content:encoded><![CDATA[<p><strong>Ashford Council (South East)</strong></p><p><strong>Political Control:</strong> IND/GRN</p><p><strong>Seat Distribution (47 seats):</strong> Labour: 8, Conservative: 17, Green: 11, Other: 11</p><p><a href='https://pollingdata.uk/local/ashford'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aylesford &amp; East Stour Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/aylesford-and-east-stour</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/aylesford-and-east-stour#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aylesford &amp; East Stour</category>
+      <description>Aylesford &amp; East Stour ward projected shares: GRN 35.9%, LAB 22.5%, REF 21.8%, CON 16.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Aylesford &amp; East Stour Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>35.9%</td></tr><tr><td>LAB</td><td>22.5%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/aylesford-and-east-stour'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beaver Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/beaver</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/beaver#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Beaver</category>
+      <description>Beaver ward projected shares: LAB 32.4%, REF 23.2%, GRN 22.8%, CON 17.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Beaver Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.4%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>GRN</td><td>22.8%</td></tr><tr><td>CON</td><td>17.9%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/beaver'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Biddenden Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/biddenden</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/biddenden#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Biddenden</category>
+      <description>Biddenden ward projected shares: CON 53.7%, REF 20.4%, LAB 12.7%, GRN 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Biddenden Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.7%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>LAB</td><td>12.7%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/biddenden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bircholt Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/bircholt</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/bircholt#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bircholt</category>
+      <description>Bircholt ward projected shares: OTH 25.8%, CON 23.3%, REF 21.3%, LAB 17.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bircholt Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.8%</td></tr><tr><td>CON</td><td>23.3%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>LAB</td><td>17.7%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/bircholt'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bockhanger Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/bockhanger</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/bockhanger#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bockhanger</category>
+      <description>Bockhanger ward projected shares: LAB 43.9%, REF 23.0%, CON 20.2%, GRN 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bockhanger Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.9%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>CON</td><td>20.2%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/bockhanger'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bybrook Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/bybrook</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/bybrook#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bybrook</category>
+      <description>Bybrook ward projected shares: GRN 33.4%, REF 21.9%, CON 21.8%, LAB 19.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bybrook Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>33.4%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>CON</td><td>21.8%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/bybrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Charing Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/charing</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/charing#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Charing</category>
+      <description>Charing ward projected shares: CON 54.5%, REF 20.4%, LAB 12.2%, GRN 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Charing Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>54.5%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>LAB</td><td>12.2%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/charing'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Conningbrook &amp; Little Burton Farm Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/conningbrook-and-little-burton-farm</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/conningbrook-and-little-burton-farm#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Conningbrook &amp; Little Burton Farm</category>
+      <description>Conningbrook &amp; Little Burton Farm ward projected shares: OTH 26.2%, LAB 22.1%, REF 20.0%, CON 17.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Conningbrook &amp; Little Burton Farm Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>26.2%</td></tr><tr><td>LAB</td><td>22.1%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/conningbrook-and-little-burton-farm'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Downs North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/downs-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/downs-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Downs North</category>
+      <description>Downs North ward projected shares: GRN 34.5%, CON 26.9%, REF 19.5%, LAB 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Downs North Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>34.5%</td></tr><tr><td>CON</td><td>26.9%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>LAB</td><td>14.4%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/downs-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Downs West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ashford/downs-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ashford/downs-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Downs West</category>
+      <description>Downs West ward projected shares: CON 53.7%, REF 19.0%, LAB 13.4%, GRN 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Downs West Ward (Ashford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.7%</td></tr><tr><td>REF</td><td>19.0%</td></tr><tr><td>LAB</td><td>13.4%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ashford/downs-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

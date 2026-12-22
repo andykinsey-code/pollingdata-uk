@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Redcar and Cleveland Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/redcar-and-cleveland</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Redcar and Cleveland (24 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/redcar-and-cleveland.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Redcar and Cleveland Council: LAB min (59 Seats)</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Redcar and Cleveland Council status: LAB min. Composition (59 total seats): Labour: 20, Conservative: 12, Lib Dem: 10, Reform UK: 1, Other: 16.</description>
+      <content:encoded><![CDATA[<p><strong>Redcar and Cleveland Council (North East)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (59 seats):</strong> Labour: 20, Conservative: 12, Lib Dem: 10, Reform UK: 1, Other: 16</p><p><a href='https://pollingdata.uk/local/redcar-and-cleveland'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Belmont Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/belmont</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/belmont#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Belmont</category>
+      <description>Belmont ward projected shares: CON 48.5%, LAB 27.3%, OTH 14.7%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Belmont Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.5%</td></tr><tr><td>LAB</td><td>27.3%</td></tr><tr><td>OTH</td><td>14.7%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/belmont'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brotton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/brotton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/brotton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brotton</category>
+      <description>Brotton ward projected shares: CON 33.4%, LAB 29.7%, OTH 27.4%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Brotton Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.4%</td></tr><tr><td>LAB</td><td>29.7%</td></tr><tr><td>OTH</td><td>27.4%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/brotton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coatham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/coatham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/coatham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coatham</category>
+      <description>Coatham ward projected shares: LAB 51.7%, CON 21.5%, REF 19.5%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Coatham Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.7%</td></tr><tr><td>CON</td><td>21.5%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/coatham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dormanstown Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/dormanstown</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/dormanstown#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dormanstown</category>
+      <description>Dormanstown ward projected shares: LAB 40.0%, REF 20.5%, CON 20.3%, OTH 12.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Dormanstown Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.0%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>CON</td><td>20.3%</td></tr><tr><td>OTH</td><td>12.7%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/dormanstown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/eston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/eston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eston</category>
+      <description>Eston ward projected shares: CON 36.8%, LAB 35.9%, REF 20.8%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Eston Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.8%</td></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/eston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Grangetown Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/grangetown</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/grangetown#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Grangetown</category>
+      <description>Grangetown ward projected shares: LAB 55.2%, REF 21.9%, CON 16.1%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Grangetown Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.2%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>CON</td><td>16.1%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/grangetown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Guisborough Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/guisborough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/guisborough#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Guisborough</category>
+      <description>Guisborough ward projected shares: LAB 45.9%, CON 33.5%, OTH 10.6%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Guisborough Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.9%</td></tr><tr><td>CON</td><td>33.5%</td></tr><tr><td>OTH</td><td>10.6%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/guisborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hutton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/hutton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/hutton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hutton</category>
+      <description>Hutton ward projected shares: CON 43.1%, LAB 28.0%, LD 20.0%, GRN 4.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Hutton Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.1%</td></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>LD</td><td>20.0%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/hutton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kirkleatham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/kirkleatham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/kirkleatham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kirkleatham</category>
+      <description>Kirkleatham ward projected shares: LAB 43.6%, CON 29.1%, REF 20.8%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Kirkleatham Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.6%</td></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/kirkleatham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lockwood Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/redcar-and-cleveland/lockwood</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/redcar-and-cleveland/lockwood#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lockwood</category>
+      <description>Lockwood ward projected shares: CON 33.4%, LAB 29.8%, OTH 27.2%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Lockwood Ward (Redcar and Cleveland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.4%</td></tr><tr><td>LAB</td><td>29.8%</td></tr><tr><td>OTH</td><td>27.2%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>REF</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redcar-and-cleveland/lockwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

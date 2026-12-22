@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - North East Lincolnshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/north-east-lincolnshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for North East Lincolnshire (15 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/north-east-lincolnshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>North East Lincolnshire Council: CON min (42 Seats)</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>North East Lincolnshire Council status: CON min. Composition (42 total seats): Labour: 11, Conservative: 10, Lib Dem: 3, Reform UK: 14, Other: 4.</description>
+      <content:encoded><![CDATA[<p><strong>North East Lincolnshire Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (42 seats):</strong> Labour: 11, Conservative: 10, Lib Dem: 3, Reform UK: 14, Other: 4</p><p><a href='https://pollingdata.uk/local/north-east-lincolnshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Croft Baker Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/croft-baker</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/croft-baker#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Croft Baker</category>
+      <description>Croft Baker ward projected shares: LAB 44.2%, REF 35.1%, CON 15.4%, GRN 3.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Croft Baker Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.2%</td></tr><tr><td>REF</td><td>35.1%</td></tr><tr><td>CON</td><td>15.4%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/croft-baker'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Marsh Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/east-marsh</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/east-marsh#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Marsh</category>
+      <description>East Marsh ward projected shares: REF 29.1%, LAB 28.3%, LD 26.1%, CON 11.7%.</description>
+      <content:encoded><![CDATA[<p><strong>East Marsh Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>LAB</td><td>28.3%</td></tr><tr><td>LD</td><td>26.1%</td></tr><tr><td>CON</td><td>11.7%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/east-marsh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Freshney Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/freshney</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/freshney#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Freshney</category>
+      <description>Freshney ward projected shares: REF 35.8%, LAB 26.4%, OTH 16.9%, CON 16.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Freshney Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>35.8%</td></tr><tr><td>LAB</td><td>26.4%</td></tr><tr><td>OTH</td><td>16.9%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>GRN</td><td>3.4%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/freshney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Haverstoe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/haverstoe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/haverstoe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Haverstoe</category>
+      <description>Haverstoe ward projected shares: CON 37.5%, REF 36.7%, LAB 21.0%, GRN 3.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Haverstoe Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.5%</td></tr><tr><td>REF</td><td>36.7%</td></tr><tr><td>LAB</td><td>21.0%</td></tr><tr><td>GRN</td><td>3.1%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/haverstoe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Heneage Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/heneage</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/heneage#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Heneage</category>
+      <description>Heneage ward projected shares: LAB 42.1%, REF 37.3%, CON 15.0%, GRN 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Heneage Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.1%</td></tr><tr><td>REF</td><td>37.3%</td></tr><tr><td>CON</td><td>15.0%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/heneage'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Humberston and New Waltham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/humberston-and-new-waltham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/humberston-and-new-waltham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Humberston and New Waltham</category>
+      <description>Humberston and New Waltham ward projected shares: CON 44.4%, REF 31.7%, LAB 17.3%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Humberston and New Waltham Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.4%</td></tr><tr><td>REF</td><td>31.7%</td></tr><tr><td>LAB</td><td>17.3%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/humberston-and-new-waltham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Immingham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/immingham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/immingham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Immingham</category>
+      <description>Immingham ward projected shares: CON 41.4%, REF 33.7%, LAB 17.8%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Immingham Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>41.4%</td></tr><tr><td>REF</td><td>33.7%</td></tr><tr><td>LAB</td><td>17.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/immingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Park</category>
+      <description>Park ward projected shares: REF 34.7%, LAB 34.6%, CON 24.9%, GRN 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Park Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.7%</td></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>CON</td><td>24.9%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Scartho Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/scartho</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/scartho#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Scartho</category>
+      <description>Scartho ward projected shares: CON 34.6%, REF 31.7%, LAB 26.8%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Scartho Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.6%</td></tr><tr><td>REF</td><td>31.7%</td></tr><tr><td>LAB</td><td>26.8%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/scartho'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sidney Sussex Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-east-lincolnshire/sidney-sussex</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-east-lincolnshire/sidney-sussex#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Sidney Sussex</category>
+      <description>Sidney Sussex ward projected shares: LAB 42.3%, REF 38.0%, CON 13.3%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Sidney Sussex Ward (North East Lincolnshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.3%</td></tr><tr><td>REF</td><td>38.0%</td></tr><tr><td>CON</td><td>13.3%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-east-lincolnshire/sidney-sussex'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

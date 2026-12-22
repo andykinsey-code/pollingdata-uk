@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Dacorum Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/dacorum</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Dacorum (25 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/dacorum.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dacorum Council: LD min (51 Seats)</title>
+      <link>https://pollingdata.uk/local/dacorum</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Dacorum Council status: LD min. Composition (51 total seats): Labour: 4, Conservative: 18, Lib Dem: 17, Other: 12.</description>
+      <content:encoded><![CDATA[<p><strong>Dacorum Council (East of England)</strong></p><p><strong>Political Control:</strong> LD min</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 4, Conservative: 18, Lib Dem: 17, Other: 12</p><p><a href='https://pollingdata.uk/local/dacorum'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Adeyfield East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/adeyfield-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/adeyfield-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Adeyfield East</category>
+      <description>Adeyfield East ward projected shares: LAB 37.0%, CON 30.9%, REF 19.1%, LD 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Adeyfield East Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.0%</td></tr><tr><td>CON</td><td>30.9%</td></tr><tr><td>REF</td><td>19.1%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/adeyfield-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Adeyfield West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/adeyfield-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/adeyfield-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Adeyfield West</category>
+      <description>Adeyfield West ward projected shares: LAB 23.9%, REF 19.4%, LD 18.9%, CON 18.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Adeyfield West Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>23.9%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>LD</td><td>18.9%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/adeyfield-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldbury and Wigginton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/aldbury-and-wigginton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/aldbury-and-wigginton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldbury and Wigginton</category>
+      <description>Aldbury and Wigginton ward projected shares: LD 57.6%, CON 24.0%, REF 9.8%, GRN 4.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldbury and Wigginton Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>57.6%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>9.8%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/aldbury-and-wigginton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Apsley and Corner Hall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/apsley-and-corner-hall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/apsley-and-corner-hall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Apsley and Corner Hall</category>
+      <description>Apsley and Corner Hall ward projected shares: LAB 25.8%, LD 23.8%, CON 17.8%, REF 17.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Apsley and Corner Hall Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>25.8%</td></tr><tr><td>LD</td><td>23.8%</td></tr><tr><td>CON</td><td>17.8%</td></tr><tr><td>REF</td><td>17.4%</td></tr><tr><td>OTH</td><td>8.3%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/apsley-and-corner-hall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ashridge Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/ashridge</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/ashridge#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ashridge</category>
+      <description>Ashridge ward projected shares: CON 49.9%, LD 32.5%, REF 9.4%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashridge Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.9%</td></tr><tr><td>LD</td><td>32.5%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/ashridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bennetts End Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/bennetts-end</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/bennetts-end#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bennetts End</category>
+      <description>Bennetts End ward projected shares: LAB 49.3%, CON 18.9%, REF 18.4%, LD 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bennetts End Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.3%</td></tr><tr><td>CON</td><td>18.9%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/bennetts-end'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Berkhamsted Castle Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/berkhamsted-castle</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/berkhamsted-castle#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Berkhamsted Castle</category>
+      <description>Berkhamsted Castle ward projected shares: LD 46.3%, CON 22.2%, OTH 12.7%, REF 9.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Berkhamsted Castle Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.3%</td></tr><tr><td>CON</td><td>22.2%</td></tr><tr><td>OTH</td><td>12.7%</td></tr><tr><td>REF</td><td>9.7%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/berkhamsted-castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Berkhamsted East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/berkhamsted-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/berkhamsted-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Berkhamsted East</category>
+      <description>Berkhamsted East ward projected shares: LD 60.2%, CON 20.8%, REF 9.3%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Berkhamsted East Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>60.2%</td></tr><tr><td>CON</td><td>20.8%</td></tr><tr><td>REF</td><td>9.3%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LAB</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/berkhamsted-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Berkhamsted West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/berkhamsted-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/berkhamsted-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Berkhamsted West</category>
+      <description>Berkhamsted West ward projected shares: LD 59.1%, CON 21.9%, REF 9.6%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Berkhamsted West Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>59.1%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LAB</td><td>4.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/berkhamsted-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bovingdon, Flaunden and Chipperfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/dacorum/bovingdon-flaunden-and-chipperfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/dacorum/bovingdon-flaunden-and-chipperfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bovingdon, Flaunden and Chipperfield</category>
+      <description>Bovingdon, Flaunden and Chipperfield ward projected shares: CON 46.9%, LAB 21.9%, REF 17.7%, LD 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bovingdon, Flaunden and Chipperfield Ward (Dacorum)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.9%</td></tr><tr><td>LAB</td><td>21.9%</td></tr><tr><td>REF</td><td>17.7%</td></tr><tr><td>LD</td><td>7.3%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dacorum/bovingdon-flaunden-and-chipperfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Gateshead Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/gateshead</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Gateshead (22 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/gateshead.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gateshead Council: REF (66 Seats)</title>
+      <link>https://pollingdata.uk/local/gateshead</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Gateshead Council status: REF. Composition (66 total seats): Labour: 12, Lib Dem: 13, Green: 3, Reform UK: 38.</description>
+      <content:encoded><![CDATA[<p><strong>Gateshead Council (North East)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (66 seats):</strong> Labour: 12, Lib Dem: 13, Green: 3, Reform UK: 38</p><p><a href='https://pollingdata.uk/local/gateshead'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Birtley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/birtley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/birtley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Birtley</category>
+      <description>Birtley ward projected shares: LAB 37.9%, REF 28.3%, LD 18.9%, CON 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Birtley Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.9%</td></tr><tr><td>REF</td><td>28.3%</td></tr><tr><td>LD</td><td>18.9%</td></tr><tr><td>CON</td><td>8.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/birtley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blaydon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/blaydon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/blaydon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blaydon</category>
+      <description>Blaydon ward projected shares: REF 48.5%, LAB 33.6%, CON 8.3%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Blaydon Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.5%</td></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>CON</td><td>8.3%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/blaydon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridges Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/bridges</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/bridges#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridges</category>
+      <description>Bridges ward projected shares: GRN 37.7%, LAB 31.6%, REF 17.2%, LD 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridges Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>37.7%</td></tr><tr><td>LAB</td><td>31.6%</td></tr><tr><td>REF</td><td>17.2%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>CON</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/bridges'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chopwell and Rowlands Gill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/chopwell-and-rowlands-gill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/chopwell-and-rowlands-gill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chopwell and Rowlands Gill</category>
+      <description>Chopwell and Rowlands Gill ward projected shares: LAB 57.8%, REF 23.0%, CON 9.6%, GRN 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Chopwell and Rowlands Gill Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>57.8%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>CON</td><td>9.6%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/chopwell-and-rowlands-gill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chowdene Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/chowdene</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/chowdene#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chowdene</category>
+      <description>Chowdene ward projected shares: REF 48.2%, LAB 29.0%, CON 8.1%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Chowdene Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.2%</td></tr><tr><td>LAB</td><td>29.0%</td></tr><tr><td>CON</td><td>8.1%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/chowdene'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Crawcrook and Greenside Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/crawcrook-and-greenside</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/crawcrook-and-greenside#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Crawcrook and Greenside</category>
+      <description>Crawcrook and Greenside ward projected shares: LAB 57.8%, REF 22.3%, CON 9.6%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Crawcrook and Greenside Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>57.8%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>CON</td><td>9.6%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/crawcrook-and-greenside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Deckham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/deckham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/deckham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Deckham</category>
+      <description>Deckham ward projected shares: REF 47.3%, LAB 30.1%, GRN 8.8%, LD 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Deckham Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>47.3%</td></tr><tr><td>LAB</td><td>30.1%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>CON</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/deckham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dunston and Teams Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/dunston-and-teams</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/dunston-and-teams#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dunston and Teams</category>
+      <description>Dunston and Teams ward projected shares: LAB 54.6%, REF 21.4%, GRN 10.2%, LD 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunston and Teams Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.6%</td></tr><tr><td>REF</td><td>21.4%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>CON</td><td>6.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/dunston-and-teams'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dunston Hill and Whickham East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/dunston-hill-and-whickham-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/dunston-hill-and-whickham-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dunston Hill and Whickham East</category>
+      <description>Dunston Hill and Whickham East ward projected shares: REF 38.9%, LAB 26.8%, LD 16.4%, CON 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunston Hill and Whickham East Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>38.9%</td></tr><tr><td>LAB</td><td>26.8%</td></tr><tr><td>LD</td><td>16.4%</td></tr><tr><td>CON</td><td>9.6%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/dunston-hill-and-whickham-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Felling Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/gateshead/felling</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/gateshead/felling#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Felling</category>
+      <description>Felling ward projected shares: REF 50.8%, LAB 34.4%, GRN 7.6%, CON 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Felling Ward (Gateshead)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.8%</td></tr><tr><td>LAB</td><td>34.4%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>CON</td><td>4.6%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/gateshead/felling'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

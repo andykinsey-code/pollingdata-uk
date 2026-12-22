@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Islington Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/islington</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Islington (17 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/islington.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Islington Council: LAB (51 Seats)</title>
+      <link>https://pollingdata.uk/local/islington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Islington Council status: LAB. Composition (51 total seats): Labour: 32, Green: 19.</description>
+      <content:encoded><![CDATA[<p><strong>Islington Council (London)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 32, Green: 19</p><p><a href='https://pollingdata.uk/local/islington'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Arsenal Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/arsenal</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/arsenal#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Arsenal</category>
+      <description>Arsenal ward projected shares: LAB 34.7%, OTH 30.6%, GRN 24.3%, REF 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Arsenal Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.7%</td></tr><tr><td>OTH</td><td>30.6%</td></tr><tr><td>GRN</td><td>24.3%</td></tr><tr><td>REF</td><td>5.3%</td></tr><tr><td>CON</td><td>2.8%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/arsenal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barnsbury Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/barnsbury</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/barnsbury#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barnsbury</category>
+      <description>Barnsbury ward projected shares: LAB 59.4%, GRN 17.8%, REF 9.4%, CON 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnsbury Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.4%</td></tr><tr><td>GRN</td><td>17.8%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>CON</td><td>6.2%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/barnsbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bunhill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/bunhill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/bunhill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bunhill</category>
+      <description>Bunhill ward projected shares: LAB 60.3%, GRN 18.3%, REF 8.7%, LD 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bunhill Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.3%</td></tr><tr><td>GRN</td><td>18.3%</td></tr><tr><td>REF</td><td>8.7%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>CON</td><td>5.5%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/bunhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Caledonian Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/caledonian</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/caledonian#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Caledonian</category>
+      <description>Caledonian ward projected shares: LAB 59.3%, GRN 19.8%, REF 8.9%, CON 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Caledonian Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.3%</td></tr><tr><td>GRN</td><td>19.8%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/caledonian'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Canonbury Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/canonbury</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/canonbury#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Canonbury</category>
+      <description>Canonbury ward projected shares: LAB 52.0%, GRN 26.3%, REF 9.5%, CON 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Canonbury Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.0%</td></tr><tr><td>GRN</td><td>26.3%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>CON</td><td>5.8%</td></tr><tr><td>LD</td><td>5.3%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/canonbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clerkenwell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/clerkenwell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/clerkenwell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clerkenwell</category>
+      <description>Clerkenwell ward projected shares: LAB 42.4%, GRN 36.4%, REF 8.9%, LD 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Clerkenwell Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.4%</td></tr><tr><td>GRN</td><td>36.4%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/clerkenwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Finsbury Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/finsbury-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/finsbury-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Finsbury Park</category>
+      <description>Finsbury Park ward projected shares: LAB 34.1%, OTH 32.7%, GRN 24.0%, REF 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Finsbury Park Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.1%</td></tr><tr><td>OTH</td><td>32.7%</td></tr><tr><td>GRN</td><td>24.0%</td></tr><tr><td>REF</td><td>5.0%</td></tr><tr><td>CON</td><td>2.3%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/finsbury-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Highbury Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/highbury</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/highbury#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Highbury</category>
+      <description>Highbury ward projected shares: GRN 32.5%, OTH 28.4%, LAB 27.3%, REF 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Highbury Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>32.5%</td></tr><tr><td>OTH</td><td>28.4%</td></tr><tr><td>LAB</td><td>27.3%</td></tr><tr><td>REF</td><td>5.8%</td></tr><tr><td>CON</td><td>3.4%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/highbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hillrise Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/hillrise</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/hillrise#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hillrise</category>
+      <description>Hillrise ward projected shares: LAB 48.9%, OTH 33.1%, GRN 7.1%, REF 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Hillrise Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.9%</td></tr><tr><td>OTH</td><td>33.1%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>REF</td><td>5.8%</td></tr><tr><td>CON</td><td>3.2%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/hillrise'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Holloway Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/islington/holloway</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/islington/holloway#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Holloway</category>
+      <description>Holloway ward projected shares: LAB 58.7%, GRN 19.5%, REF 8.9%, LD 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Holloway Ward (Islington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>58.7%</td></tr><tr><td>GRN</td><td>19.5%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>CON</td><td>5.2%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/islington/holloway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

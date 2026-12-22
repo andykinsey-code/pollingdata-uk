@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Brentwood and Ongar Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/brentwood-and-ongar</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Brentwood and Ongar (East of England).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/brentwood-and-ongar.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Brentwood and Ongar: CON HOLD: Projected to retain Brentwood and Ongar with 33.4% (range 31.2–36.3%), ahead of REF (33.0%) by 0.4 pts. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).</title>
+      <link>https://pollingdata.uk/constituency/brentwood-and-ongar</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/brentwood-and-ongar#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>CON HOLD: Projected to retain Brentwood and Ongar with 33.4% (range 31.2–36.3%), ahead of REF (33.0%) by 0.4 pts. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).</description>
+      <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Brentwood and Ongar with 33.4% (range 31.2–36.3%), ahead of REF (33.0%) by 0.4 pts. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>33.4%</td><td>31.2% – 36.3%</td></tr><tr><td><strong>REF</strong></td><td>33.0%</td><td>29.2% – 35.7%</td></tr><tr><td><strong>LAB</strong></td><td>17.9%</td><td>15.7% – 19.8%</td></tr><tr><td><strong>LD</strong></td><td>9.1%</td><td>7.5% – 10.8%</td></tr><tr><td><strong>GRN</strong></td><td>6.1%</td><td>4.0% – 8.8%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/brentwood-and-ongar'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: REF needs a 0.2% swing to challenge CON in Brentwood and Ongar</title>
+      <link>https://pollingdata.uk/constituency/brentwood-and-ongar</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/brentwood-and-ongar#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Brentwood and Ongar, CON leads on 33.4% followed by REF on 33.0%. A swing of 0.2% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Brentwood and Ongar, CON leads on 33.4% followed by REF on 33.0%. A swing of 0.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/brentwood-and-ongar'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Melton Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/melton</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Melton (16 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/melton.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Melton Council: IND/LAB (28 Seats)</title>
+      <link>https://pollingdata.uk/local/melton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Melton Council status: IND/LAB. Composition (28 total seats): Labour: 5, Conservative: 11, Lib Dem: 1, Other: 11.</description>
+      <content:encoded><![CDATA[<p><strong>Melton Council (East Midlands)</strong></p><p><strong>Political Control:</strong> IND/LAB</p><p><strong>Seat Distribution (28 seats):</strong> Labour: 5, Conservative: 11, Lib Dem: 1, Other: 11</p><p><a href='https://pollingdata.uk/local/melton'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Asfordby Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/asfordby</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/asfordby#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Asfordby</category>
+      <description>Asfordby ward projected shares: LAB 28.9%, CON 25.0%, REF 21.3%, OTH 13.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Asfordby Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>OTH</td><td>13.2%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/asfordby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bottesford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/bottesford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/bottesford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bottesford</category>
+      <description>Bottesford ward projected shares: CON 40.6%, LAB 27.2%, REF 20.4%, GRN 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bottesford Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.6%</td></tr><tr><td>LAB</td><td>27.2%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/bottesford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Croxton Kerrial Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/croxton-kerrial</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/croxton-kerrial#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Croxton Kerrial</category>
+      <description>Croxton Kerrial ward projected shares: CON 51.5%, REF 19.7%, LAB 15.8%, GRN 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Croxton Kerrial Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.5%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>LAB</td><td>15.8%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/croxton-kerrial'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Frisby-on-the-Wreake Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/frisby-on-the-wreake</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/frisby-on-the-wreake#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Frisby-on-the-Wreake</category>
+      <description>Frisby-on-the-Wreake ward projected shares: CON 52.9%, REF 18.5%, LAB 15.6%, GRN 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Frisby-on-the-Wreake Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.9%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>LAB</td><td>15.6%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/frisby-on-the-wreake'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gaddesby Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/gaddesby</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/gaddesby#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gaddesby</category>
+      <description>Gaddesby ward projected shares: CON 53.3%, REF 19.1%, LAB 15.1%, GRN 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Gaddesby Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.3%</td></tr><tr><td>REF</td><td>19.1%</td></tr><tr><td>LAB</td><td>15.1%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/gaddesby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Long Clawson and Stathern Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/long-clawson-and-stathern</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/long-clawson-and-stathern#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Long Clawson and Stathern</category>
+      <description>Long Clawson and Stathern ward projected shares: CON 39.7%, REF 18.7%, LAB 16.5%, OTH 13.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Long Clawson and Stathern Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.7%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>LAB</td><td>16.5%</td></tr><tr><td>OTH</td><td>13.3%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/long-clawson-and-stathern'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Melton Craven Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/melton-craven</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/melton-craven#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Melton Craven</category>
+      <description>Melton Craven ward projected shares: CON 38.1%, REF 21.1%, LAB 16.0%, OTH 13.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Melton Craven Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.1%</td></tr><tr><td>REF</td><td>21.1%</td></tr><tr><td>LAB</td><td>16.0%</td></tr><tr><td>OTH</td><td>13.3%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/melton-craven'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Melton Dorian Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/melton-dorian</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/melton-dorian#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Melton Dorian</category>
+      <description>Melton Dorian ward projected shares: LAB 25.3%, CON 25.0%, REF 20.2%, OTH 17.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Melton Dorian Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>25.3%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>20.2%</td></tr><tr><td>OTH</td><td>17.4%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/melton-dorian'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Melton Egerton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/melton-egerton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/melton-egerton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Melton Egerton</category>
+      <description>Melton Egerton ward projected shares: LAB 29.4%, CON 23.3%, REF 21.8%, OTH 13.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Melton Egerton Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.4%</td></tr><tr><td>CON</td><td>23.3%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>OTH</td><td>13.3%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/melton-egerton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Melton Newport Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/melton/melton-newport</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/melton/melton-newport#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Melton Newport</category>
+      <description>Melton Newport ward projected shares: CON 34.1%, REF 20.6%, OTH 17.4%, LAB 15.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Melton Newport Ward (Melton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>REF</td><td>20.6%</td></tr><tr><td>OTH</td><td>17.4%</td></tr><tr><td>LAB</td><td>15.8%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/melton/melton-newport'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - King&apos;s Lynn and West Norfolk Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for King&apos;s Lynn and West Norfolk (35 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/king-s-lynn-and-west-norfolk.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>King&apos;s Lynn and West Norfolk Council: IND/LD/GRN (55 Seats)</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>King&apos;s Lynn and West Norfolk Council status: IND/LD/GRN. Composition (55 total seats): Labour: 6, Conservative: 19, Lib Dem: 3, Reform UK: 5, Other: 22.</description>
+      <content:encoded><![CDATA[<p><strong>King&apos;s Lynn and West Norfolk Council (East of England)</strong></p><p><strong>Political Control:</strong> IND/LD/GRN</p><p><strong>Seat Distribution (55 seats):</strong> Labour: 6, Conservative: 19, Lib Dem: 3, Reform UK: 5, Other: 22</p><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Airfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/airfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/airfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Airfield</category>
+      <description>Airfield ward projected shares: OTH 35.4%, REF 21.5%, LAB 17.3%, CON 17.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Airfield Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>35.4%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>LAB</td><td>17.3%</td></tr><tr><td>CON</td><td>17.1%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/airfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bircham with Rudhams Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/bircham-with-rudhams</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/bircham-with-rudhams#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bircham with Rudhams</category>
+      <description>Bircham with Rudhams ward projected shares: CON 26.5%, OTH 25.0%, REF 19.2%, LAB 15.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bircham with Rudhams Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>26.5%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>REF</td><td>19.2%</td></tr><tr><td>LAB</td><td>15.2%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/bircham-with-rudhams'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brancaster Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/brancaster</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/brancaster#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brancaster</category>
+      <description>Brancaster ward projected shares: CON 54.4%, REF 19.0%, LAB 13.1%, LD 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Brancaster Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>54.4%</td></tr><tr><td>REF</td><td>19.0%</td></tr><tr><td>LAB</td><td>13.1%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/brancaster'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burnham Market &amp; Docking Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/burnham-market-and-docking</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/burnham-market-and-docking#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burnham Market &amp; Docking</category>
+      <description>Burnham Market &amp; Docking ward projected shares: CON 51.9%, REF 19.3%, LAB 14.8%, LD 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Burnham Market &amp; Docking Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.9%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>LAB</td><td>14.8%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/burnham-market-and-docking'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clenchwarton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/clenchwarton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/clenchwarton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clenchwarton</category>
+      <description>Clenchwarton ward projected shares: CON 27.4%, OTH 25.0%, REF 20.3%, LAB 13.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Clenchwarton Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>27.4%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>REF</td><td>20.3%</td></tr><tr><td>LAB</td><td>13.7%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/clenchwarton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Denver Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/denver</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/denver#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Denver</category>
+      <description>Denver ward projected shares: REF 48.8%, CON 19.8%, LAB 15.6%, OTH 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Denver Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.8%</td></tr><tr><td>CON</td><td>19.8%</td></tr><tr><td>LAB</td><td>15.6%</td></tr><tr><td>OTH</td><td>7.9%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/denver'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dersingham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/dersingham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/dersingham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dersingham</category>
+      <description>Dersingham ward projected shares: CON 53.9%, REF 18.7%, LAB 13.7%, LD 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Dersingham Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.9%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>LAB</td><td>13.7%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/dersingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Downham Old Town Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/downham-old-town</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/downham-old-town#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Downham Old Town</category>
+      <description>Downham Old Town ward projected shares: LAB 42.3%, REF 21.8%, CON 15.2%, OTH 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Downham Old Town Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.3%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>CON</td><td>15.2%</td></tr><tr><td>OTH</td><td>11.5%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/downham-old-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Downham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/east-downham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/east-downham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Downham</category>
+      <description>East Downham ward projected shares: LD 28.7%, REF 22.2%, LAB 18.1%, CON 16.0%.</description>
+      <content:encoded><![CDATA[<p><strong>East Downham Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>28.7%</td></tr><tr><td>REF</td><td>22.2%</td></tr><tr><td>LAB</td><td>18.1%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>OTH</td><td>9.3%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/east-downham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Emneth &amp; Outwell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/emneth-and-outwell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/emneth-and-outwell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Emneth &amp; Outwell</category>
+      <description>Emneth &amp; Outwell ward projected shares: CON 43.9%, REF 22.9%, LAB 16.4%, OTH 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Emneth &amp; Outwell Ward (King&apos;s Lynn and West Norfolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.9%</td></tr><tr><td>REF</td><td>22.9%</td></tr><tr><td>LAB</td><td>16.4%</td></tr><tr><td>OTH</td><td>8.6%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/king-s-lynn-and-west-norfolk/emneth-and-outwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

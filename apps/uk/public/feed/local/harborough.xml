@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Harborough Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/harborough</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Harborough (19 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/harborough.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Harborough Council: CON min (34 Seats)</title>
+      <link>https://pollingdata.uk/local/harborough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Harborough Council status: CON min. Composition (34 total seats): Labour: 2, Conservative: 16, Lib Dem: 7, Green: 3, Reform UK: 1, Other: 5.</description>
+      <content:encoded><![CDATA[<p><strong>Harborough Council (East Midlands)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (34 seats):</strong> Labour: 2, Conservative: 16, Lib Dem: 7, Green: 3, Reform UK: 1, Other: 5</p><p><a href='https://pollingdata.uk/local/harborough'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Billesdon &amp; Tilton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/billesdon-and-tilton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/billesdon-and-tilton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Billesdon &amp; Tilton</category>
+      <description>Billesdon &amp; Tilton ward projected shares: CON 57.1%, REF 15.0%, LAB 13.1%, LD 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Billesdon &amp; Tilton Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>57.1%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>LAB</td><td>13.1%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/billesdon-and-tilton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bosworth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/bosworth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/bosworth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bosworth</category>
+      <description>Bosworth ward projected shares: CON 49.6%, REF 19.9%, LAB 15.7%, LD 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bosworth Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.6%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>LAB</td><td>15.7%</td></tr><tr><td>LD</td><td>9.2%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/bosworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Broughton Astley-Primethorpe &amp; Sutton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/broughton-astley-primethorpe-and-sutton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/broughton-astley-primethorpe-and-sutton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Broughton Astley-Primethorpe &amp; Sutton</category>
+      <description>Broughton Astley-Primethorpe &amp; Sutton ward projected shares: CON 50.1%, REF 20.8%, LAB 14.7%, LD 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Broughton Astley-Primethorpe &amp; Sutton Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.1%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>LAB</td><td>14.7%</td></tr><tr><td>LD</td><td>8.8%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/broughton-astley-primethorpe-and-sutton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Broughton Astley South &amp; Leire Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/broughton-astley-south-and-leire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/broughton-astley-south-and-leire#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Broughton Astley South &amp; Leire</category>
+      <description>Broughton Astley South &amp; Leire ward projected shares: CON 36.5%, REF 19.6%, LAB 15.8%, OTH 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Broughton Astley South &amp; Leire Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.5%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>LAB</td><td>15.8%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>LD</td><td>9.8%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/broughton-astley-south-and-leire'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dunton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/dunton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/dunton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dunton</category>
+      <description>Dunton ward projected shares: CON 51.9%, REF 19.8%, LAB 14.0%, LD 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunton Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.9%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>LAB</td><td>14.0%</td></tr><tr><td>LD</td><td>8.9%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/dunton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fleckney Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/fleckney</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/fleckney#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fleckney</category>
+      <description>Fleckney ward projected shares: REF 32.6%, CON 26.1%, LD 21.4%, LAB 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Fleckney Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>32.6%</td></tr><tr><td>CON</td><td>26.1%</td></tr><tr><td>LD</td><td>21.4%</td></tr><tr><td>LAB</td><td>14.4%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/fleckney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Glen Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/glen</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/glen#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Glen</category>
+      <description>Glen ward projected shares: CON 53.0%, LAB 20.0%, REF 12.8%, GRN 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Glen Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.0%</td></tr><tr><td>LAB</td><td>20.0%</td></tr><tr><td>REF</td><td>12.8%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/glen'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kibworths Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/kibworths</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/kibworths#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kibworths</category>
+      <description>Kibworths ward projected shares: CON 50.9%, LAB 19.8%, REF 13.9%, GRN 9.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Kibworths Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.9%</td></tr><tr><td>LAB</td><td>19.8%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>GRN</td><td>9.0%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/kibworths'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lubenham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/lubenham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/lubenham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lubenham</category>
+      <description>Lubenham ward projected shares: LD 30.6%, CON 24.0%, LAB 20.4%, REF 15.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Lubenham Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>30.6%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>LAB</td><td>20.4%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/lubenham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lutterworth East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/harborough/lutterworth-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/harborough/lutterworth-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lutterworth East</category>
+      <description>Lutterworth East ward projected shares: OTH 25.0%, CON 23.2%, REF 20.7%, LAB 16.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Lutterworth East Ward (Harborough)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>LAB</td><td>16.7%</td></tr><tr><td>LD</td><td>8.8%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/harborough/lutterworth-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

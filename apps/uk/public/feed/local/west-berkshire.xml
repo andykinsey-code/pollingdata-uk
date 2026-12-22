@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - West Berkshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/west-berkshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for West Berkshire (24 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/west-berkshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>West Berkshire Council: LD (43 Seats)</title>
+      <link>https://pollingdata.uk/local/west-berkshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>West Berkshire Council status: LD. Composition (43 total seats): Labour: 1, Conservative: 11, Lib Dem: 28, Green: 2, Other: 1.</description>
+      <content:encoded><![CDATA[<p><strong>West Berkshire Council (South East)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (43 seats):</strong> Labour: 1, Conservative: 11, Lib Dem: 28, Green: 2, Other: 1</p><p><a href='https://pollingdata.uk/local/west-berkshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldermaston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/aldermaston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/aldermaston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldermaston</category>
+      <description>Aldermaston ward projected shares: CON 48.0%, LAB 21.7%, REF 15.2%, GRN 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldermaston Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.0%</td></tr><tr><td>LAB</td><td>21.7%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/aldermaston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Basildon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/basildon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/basildon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Basildon</category>
+      <description>Basildon ward projected shares: LD 32.4%, CON 23.5%, LAB 21.8%, REF 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Basildon Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.4%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>LAB</td><td>21.8%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/basildon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/bradfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/bradfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradfield</category>
+      <description>Bradfield ward projected shares: CON 46.8%, LAB 22.9%, REF 14.4%, GRN 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradfield Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.8%</td></tr><tr><td>LAB</td><td>22.9%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LD</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/bradfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bucklebury Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/bucklebury</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/bucklebury#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bucklebury</category>
+      <description>Bucklebury ward projected shares: LD 31.7%, CON 24.4%, LAB 21.2%, REF 15.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bucklebury Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.7%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>LAB</td><td>21.2%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/bucklebury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burghfield &amp; Mortimer Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/burghfield-and-mortimer</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/burghfield-and-mortimer#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burghfield &amp; Mortimer</category>
+      <description>Burghfield &amp; Mortimer ward projected shares: LD 31.9%, CON 23.2%, LAB 21.9%, REF 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Burghfield &amp; Mortimer Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.9%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>LAB</td><td>21.9%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/burghfield-and-mortimer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chieveley &amp; Cold Ash Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/chieveley-and-cold-ash</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/chieveley-and-cold-ash#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chieveley &amp; Cold Ash</category>
+      <description>Chieveley &amp; Cold Ash ward projected shares: LD 40.1%, CON 38.4%, REF 11.4%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Chieveley &amp; Cold Ash Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>40.1%</td></tr><tr><td>CON</td><td>38.4%</td></tr><tr><td>REF</td><td>11.4%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/chieveley-and-cold-ash'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Downlands Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/downlands</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/downlands#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Downlands</category>
+      <description>Downlands ward projected shares: CON 51.2%, LD 24.3%, REF 13.1%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Downlands Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.2%</td></tr><tr><td>LD</td><td>24.3%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LAB</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/downlands'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hungerford &amp; Kintbury Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/hungerford-and-kintbury</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/hungerford-and-kintbury#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hungerford &amp; Kintbury</category>
+      <description>Hungerford &amp; Kintbury ward projected shares: LD 41.3%, CON 35.7%, REF 12.6%, GRN 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Hungerford &amp; Kintbury Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>41.3%</td></tr><tr><td>CON</td><td>35.7%</td></tr><tr><td>REF</td><td>12.6%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/hungerford-and-kintbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lambourn Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/lambourn</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/lambourn#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lambourn</category>
+      <description>Lambourn ward projected shares: CON 52.0%, LD 24.6%, REF 13.5%, GRN 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Lambourn Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.0%</td></tr><tr><td>LD</td><td>24.6%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/lambourn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Newbury Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-berkshire/newbury-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-berkshire/newbury-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Newbury Central</category>
+      <description>Newbury Central ward projected shares: LD 52.0%, CON 23.8%, REF 11.8%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Newbury Central Ward (West Berkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>52.0%</td></tr><tr><td>CON</td><td>23.8%</td></tr><tr><td>REF</td><td>11.8%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LAB</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-berkshire/newbury-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

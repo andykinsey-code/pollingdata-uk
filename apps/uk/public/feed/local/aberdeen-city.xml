@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Aberdeen City Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/aberdeen-city</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Aberdeen City (13 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/aberdeen-city.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Aberdeen City Council: SNP/LD (45 Seats)</title>
+      <link>https://pollingdata.uk/local/aberdeen-city</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Aberdeen City Council status: SNP/LD. Composition (45 total seats): Labour: 11, Conservative: 6, Lib Dem: 3, SNP: 19, Reform UK: 1, Other: 5.</description>
+      <content:encoded><![CDATA[<p><strong>Aberdeen City Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP/LD</p><p><strong>Seat Distribution (45 seats):</strong> Labour: 11, Conservative: 6, Lib Dem: 3, SNP: 19, Reform UK: 1, Other: 5</p><p><a href='https://pollingdata.uk/local/aberdeen-city'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Airyhall/Broomhill/Garthdee Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/airyhall-broomhill-garthdee</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/airyhall-broomhill-garthdee#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Airyhall/Broomhill/Garthdee</category>
+      <description>Airyhall/Broomhill/Garthdee ward projected shares: SNP 32.8%, CON 27.6%, LAB 15.0%, LD 11.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Airyhall/Broomhill/Garthdee Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>32.8%</td></tr><tr><td>CON</td><td>27.6%</td></tr><tr><td>LAB</td><td>15.0%</td></tr><tr><td>LD</td><td>11.7%</td></tr><tr><td>REF</td><td>8.2%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/airyhall-broomhill-garthdee'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridge of Don Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/bridge-of-don</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/bridge-of-don#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridge of Don</category>
+      <description>Bridge of Don ward projected shares: SNP 36.9%, LAB 25.4%, CON 18.7%, REF 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridge of Don Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>36.9%</td></tr><tr><td>LAB</td><td>25.4%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>REF</td><td>10.3%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>GRN</td><td>3.5%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/bridge-of-don'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dyce/Bucksburn/Danestone Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/dyce-bucksburn-danestone</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/dyce-bucksburn-danestone#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dyce/Bucksburn/Danestone</category>
+      <description>Dyce/Bucksburn/Danestone ward projected shares: SNP 38.9%, LAB 24.9%, CON 10.8%, REF 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Dyce/Bucksburn/Danestone Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>38.9%</td></tr><tr><td>LAB</td><td>24.9%</td></tr><tr><td>CON</td><td>10.8%</td></tr><tr><td>REF</td><td>10.3%</td></tr><tr><td>OTH</td><td>7.3%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/dyce-bucksburn-danestone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>George St/Harbour Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/george-st-harbour</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/george-st-harbour#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: George St/Harbour</category>
+      <description>George St/Harbour ward projected shares: SNP 40.5%, LAB 25.3%, CON 10.5%, REF 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>George St/Harbour Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>40.5%</td></tr><tr><td>LAB</td><td>25.3%</td></tr><tr><td>CON</td><td>10.5%</td></tr><tr><td>REF</td><td>7.1%</td></tr><tr><td>OTH</td><td>6.8%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/george-st-harbour'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hazlehead/Queens Cross/Countesswells Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/hazlehead-queens-cross-countesswells</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/hazlehead-queens-cross-countesswells#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hazlehead/Queens Cross/Countesswells</category>
+      <description>Hazlehead/Queens Cross/Countesswells ward projected shares: SNP 31.1%, CON 25.7%, LAB 14.4%, LD 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Hazlehead/Queens Cross/Countesswells Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>31.1%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>LAB</td><td>14.4%</td></tr><tr><td>LD</td><td>9.9%</td></tr><tr><td>REF</td><td>8.0%</td></tr><tr><td>OTH</td><td>6.8%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/hazlehead-queens-cross-countesswells'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hilton/Woodside/Stockethill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/hilton-woodside-stockethill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/hilton-woodside-stockethill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hilton/Woodside/Stockethill</category>
+      <description>Hilton/Woodside/Stockethill ward projected shares: SNP 45.1%, LAB 27.5%, REF 10.0%, CON 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Hilton/Woodside/Stockethill Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>45.1%</td></tr><tr><td>LAB</td><td>27.5%</td></tr><tr><td>REF</td><td>10.0%</td></tr><tr><td>CON</td><td>8.9%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/hilton-woodside-stockethill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kincorth/Nigg/Cove Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/kincorth-nigg-cove</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/kincorth-nigg-cove#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kincorth/Nigg/Cove</category>
+      <description>Kincorth/Nigg/Cove ward projected shares: SNP 31.2%, CON 25.1%, LAB 20.8%, REF 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Kincorth/Nigg/Cove Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>31.2%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>LAB</td><td>20.8%</td></tr><tr><td>REF</td><td>9.3%</td></tr><tr><td>OTH</td><td>6.6%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/kincorth-nigg-cove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kingswells/Sheddocksley/Summerhill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/kingswells-sheddocksley-summerhill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/kingswells-sheddocksley-summerhill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kingswells/Sheddocksley/Summerhill</category>
+      <description>Kingswells/Sheddocksley/Summerhill ward projected shares: SNP 35.9%, LAB 27.0%, LD 11.7%, REF 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Kingswells/Sheddocksley/Summerhill Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>35.9%</td></tr><tr><td>LAB</td><td>27.0%</td></tr><tr><td>LD</td><td>11.7%</td></tr><tr><td>REF</td><td>10.4%</td></tr><tr><td>CON</td><td>10.1%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/kingswells-sheddocksley-summerhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lower Deeside Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/lower-deeside</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/lower-deeside#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lower Deeside</category>
+      <description>Lower Deeside ward projected shares: SNP 23.7%, LAB 22.3%, CON 21.4%, REF 16.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Lower Deeside Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>23.7%</td></tr><tr><td>LAB</td><td>22.3%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>REF</td><td>16.4%</td></tr><tr><td>OTH</td><td>8.8%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/lower-deeside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Midstocket/Rosemount Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/aberdeen-city/midstocket-rosemount</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/aberdeen-city/midstocket-rosemount#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Midstocket/Rosemount</category>
+      <description>Midstocket/Rosemount ward projected shares: SNP 35.3%, LAB 29.3%, CON 17.2%, REF 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Midstocket/Rosemount Ward (Aberdeen City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>35.3%</td></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>CON</td><td>17.2%</td></tr><tr><td>REF</td><td>8.3%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/aberdeen-city/midstocket-rosemount'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

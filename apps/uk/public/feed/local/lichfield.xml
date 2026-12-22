@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Lichfield Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/lichfield</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Lichfield (22 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/lichfield.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lichfield Council: CON min (47 Seats)</title>
+      <link>https://pollingdata.uk/local/lichfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Lichfield Council status: CON min. Composition (47 total seats): Labour: 15, Conservative: 21, Lib Dem: 7, Green: 1, Reform UK: 1, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>Lichfield Council (West Midlands)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (47 seats):</strong> Labour: 15, Conservative: 21, Lib Dem: 7, Green: 1, Reform UK: 1, Other: 2</p><p><a href='https://pollingdata.uk/local/lichfield'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alrewas &amp; Fradley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/alrewas-and-fradley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/alrewas-and-fradley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alrewas &amp; Fradley</category>
+      <description>Alrewas &amp; Fradley ward projected shares: CON 39.3%, LAB 22.6%, REF 20.2%, OTH 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Alrewas &amp; Fradley Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.3%</td></tr><tr><td>LAB</td><td>22.6%</td></tr><tr><td>REF</td><td>20.2%</td></tr><tr><td>OTH</td><td>8.6%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/alrewas-and-fradley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Armitage with Handsacre Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/armitage-with-handsacre</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/armitage-with-handsacre#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Armitage with Handsacre</category>
+      <description>Armitage with Handsacre ward projected shares: CON 48.4%, LAB 21.7%, REF 21.0%, GRN 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Armitage with Handsacre Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.4%</td></tr><tr><td>LAB</td><td>21.7%</td></tr><tr><td>REF</td><td>21.0%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/armitage-with-handsacre'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boley Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/boley-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/boley-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Boley Park</category>
+      <description>Boley Park ward projected shares: CON 50.9%, LAB 21.3%, REF 18.7%, LD 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Boley Park Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.9%</td></tr><tr><td>LAB</td><td>21.3%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/boley-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boney Hay &amp; Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/boney-hay-and-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/boney-hay-and-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Boney Hay &amp; Central</category>
+      <description>Boney Hay &amp; Central ward projected shares: LAB 46.8%, CON 23.2%, REF 22.0%, GRN 4.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Boney Hay &amp; Central Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.8%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/boney-hay-and-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bourne Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/bourne-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/bourne-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bourne Vale</category>
+      <description>Bourne Vale ward projected shares: CON 45.8%, REF 24.1%, LAB 23.0%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bourne Vale Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.8%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>LAB</td><td>23.0%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/bourne-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chadsmead Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/chadsmead</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/chadsmead#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chadsmead</category>
+      <description>Chadsmead ward projected shares: LD 28.9%, LAB 24.8%, REF 21.5%, CON 19.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Chadsmead Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>28.9%</td></tr><tr><td>LAB</td><td>24.8%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>CON</td><td>19.6%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/chadsmead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chase Terrace Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/chase-terrace</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/chase-terrace#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chase Terrace</category>
+      <description>Chase Terrace ward projected shares: LAB 46.9%, CON 23.6%, REF 21.0%, GRN 4.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Chase Terrace Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.9%</td></tr><tr><td>CON</td><td>23.6%</td></tr><tr><td>REF</td><td>21.0%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/chase-terrace'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chasetown Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/chasetown</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/chasetown#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chasetown</category>
+      <description>Chasetown ward projected shares: LAB 49.0%, REF 22.0%, CON 19.3%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chasetown Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.0%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>CON</td><td>19.3%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/chasetown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Colton &amp; the Ridwares Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/colton-and-the-ridwares</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/colton-and-the-ridwares#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Colton &amp; the Ridwares</category>
+      <description>Colton &amp; the Ridwares ward projected shares: CON 50.3%, REF 20.8%, LAB 20.5%, LD 4.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Colton &amp; the Ridwares Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.3%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/colton-and-the-ridwares'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Curborough Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lichfield/curborough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lichfield/curborough#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Curborough</category>
+      <description>Curborough ward projected shares: LAB 35.5%, REF 34.8%, CON 21.1%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Curborough Ward (Lichfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.5%</td></tr><tr><td>REF</td><td>34.8%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lichfield/curborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

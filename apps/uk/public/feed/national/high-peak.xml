@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - High Peak Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/high-peak</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for High Peak (East Midlands).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/high-peak.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>High Peak: LAB HOLD: Projected to retain High Peak with 38.6% (range 36.6–41.2%), ahead of CON (27.7%) by 10.9 pts.</title>
+      <link>https://pollingdata.uk/constituency/high-peak</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/high-peak#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain High Peak with 38.6% (range 36.6–41.2%), ahead of CON (27.7%) by 10.9 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain High Peak with 38.6% (range 36.6–41.2%), ahead of CON (27.7%) by 10.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>38.6%</td><td>36.6% – 41.2%</td></tr><tr><td><strong>CON</strong></td><td>27.7%</td><td>26.1% – 29.3%</td></tr><tr><td><strong>REF</strong></td><td>20.7%</td><td>19.1% – 22.2%</td></tr><tr><td><strong>GRN</strong></td><td>10.7%</td><td>8.9% – 12.3%</td></tr><tr><td><strong>LD</strong></td><td>2.1%</td><td>0.0% – 4.2%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/high-peak'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: CON needs a 5.5% swing to challenge LAB in High Peak</title>
+      <link>https://pollingdata.uk/constituency/high-peak</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/high-peak#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In High Peak, LAB leads on 38.6% followed by CON on 27.7%. A swing of 5.5% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In High Peak, LAB leads on 38.6% followed by CON on 27.7%. A swing of 5.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/high-peak'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

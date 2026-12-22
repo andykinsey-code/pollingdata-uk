@@ -121,6 +121,7 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
   title={`${seat.name} Polling Projection & Election History (1964–2026) | PollingData.uk`}
   description={pageDesc}
   canonicalPath={canonicalPath}
+  rssFeed={{ title: `${seat.name} Forecast & Election Updates`, href: `/feed/national/${seat.slug}.xml` }}
   ogImage={`${site.siteUrl}/og/${encodeURIComponent(seat.slug)}.svg`}
   ogImageAlt={`${seat.name} UK General Election polling projection summary card`}
   needsChartJs={true}
@@ -164,7 +165,13 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
       </div>
       <div class="hero-summary-pane">
         <div style="margin-bottom:0.55rem;">
-          <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">Next GE Constituency Projection</span>
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.45rem;">
+            <span class="briefing-badge" style="display:inline-block;">Next GE Constituency Projection</span>
+            <a href={`/feed/national/${seat.slug}.xml`} target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.15rem 0.45rem;border-radius:4px;background:var(--pd-surface-muted);" title={`Subscribe to RSS feed for ${seat.name}`}>
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+              <span>RSS</span>
+            </a>
+          </div>
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;"><h2 id="seatTitle" style="margin:0 0 0.2rem 0; font-size:1.45rem;">{seat.name}</h2>{winnerPartySlug ? (
   <a href={"/party/" + winnerPartySlug} class="party-badge" style={"background-color:" + winnerPartyColor + ";color:" + winnerPartyText + ";text-decoration:none;padding:0.3rem 0.7rem;border-radius:999px;font-size:0.85rem;font-weight:700;display:inline-flex;align-items:center;gap:0.35rem;"} title={"View " + winnerPartyName + " seat breakdown"}>{winnerPartyName} Held &rarr;</a>
 ) : (
@@ -518,26 +525,6 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
         </div>
       )}
     </article>
-
-    {constituencyWards.length > 0 && (
-      <article style="margin-top:1.25rem;">
-        <header style="margin-bottom:0.5rem;">
-          <h3 style="margin:0; font-size:1.05rem;">Council Wards in {seat.name}</h3>
-          <small class="muted">Explore local election forecasts, councillors, and ward boundaries</small>
-        </header>
-        <div class="filter-pills">
-          {constituencyWards.map((w) => (
-            <a
-              href={`/local/${encodeURIComponent(w.borough_slug)}/${encodeURIComponent(w.ward_slug)}`}
-              class="filter-pill-btn"
-              style="text-decoration:none;"
-            >
-              {w.ward_name}{multiBorough ? ` (${w.borough_name})` : ""}
-            </a>
-          ))}
-        </div>
-      </article>
-    )}
 
     {constituencyWards.length > 0 && (
       <article style="margin-top:1.25rem;">

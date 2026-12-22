@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - East Ayrshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/east-ayrshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for East Ayrshire (9 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/east-ayrshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>East Ayrshire Council: SNP min (32 Seats)</title>
+      <link>https://pollingdata.uk/local/east-ayrshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>East Ayrshire Council status: SNP min. Composition (32 total seats): Labour: 8, Conservative: 4, SNP: 14, Other: 6.</description>
+      <content:encoded><![CDATA[<p><strong>East Ayrshire Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP min</p><p><strong>Seat Distribution (32 seats):</strong> Labour: 8, Conservative: 4, SNP: 14, Other: 6</p><p><a href='https://pollingdata.uk/local/east-ayrshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Annick Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/annick</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/annick#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Annick</category>
+      <description>Annick ward projected shares: SNP 31.4%, LAB 29.8%, OTH 12.9%, CON 12.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Annick Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>31.4%</td></tr><tr><td>LAB</td><td>29.8%</td></tr><tr><td>OTH</td><td>12.9%</td></tr><tr><td>CON</td><td>12.4%</td></tr><tr><td>REF</td><td>8.8%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/annick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ballochmyle Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/ballochmyle</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/ballochmyle#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ballochmyle</category>
+      <description>Ballochmyle ward projected shares: SNP 38.0%, LAB 34.9%, CON 11.9%, REF 10.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Ballochmyle Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>38.0%</td></tr><tr><td>LAB</td><td>34.9%</td></tr><tr><td>CON</td><td>11.9%</td></tr><tr><td>REF</td><td>10.1%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>0.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/ballochmyle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cumnock and New Cumnock Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/cumnock-and-new-cumnock</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/cumnock-and-new-cumnock#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cumnock and New Cumnock</category>
+      <description>Cumnock and New Cumnock ward projected shares: LAB 35.4%, SNP 28.0%, CON 21.6%, REF 10.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Cumnock and New Cumnock Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>SNP</td><td>28.0%</td></tr><tr><td>CON</td><td>21.6%</td></tr><tr><td>REF</td><td>10.2%</td></tr><tr><td>GRN</td><td>3.0%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/cumnock-and-new-cumnock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Doon Valley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/doon-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/doon-valley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Doon Valley</category>
+      <description>Doon Valley ward projected shares: LAB 31.4%, SNP 30.6%, CON 14.7%, REF 10.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Doon Valley Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.4%</td></tr><tr><td>SNP</td><td>30.6%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>OTH</td><td>8.6%</td></tr><tr><td>GRN</td><td>3.0%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/doon-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Irvine Valley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/irvine-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/irvine-valley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Irvine Valley</category>
+      <description>Irvine Valley ward projected shares: LAB 36.9%, SNP 33.9%, REF 9.5%, OTH 8.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Irvine Valley Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.9%</td></tr><tr><td>SNP</td><td>33.9%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>OTH</td><td>8.7%</td></tr><tr><td>CON</td><td>6.2%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/irvine-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kilmarnock East and Hurlford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/kilmarnock-east-and-hurlford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/kilmarnock-east-and-hurlford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kilmarnock East and Hurlford</category>
+      <description>Kilmarnock East and Hurlford ward projected shares: SNP 38.5%, LAB 34.6%, REF 9.5%, OTH 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Kilmarnock East and Hurlford Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>38.5%</td></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>OTH</td><td>6.6%</td></tr><tr><td>CON</td><td>5.8%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/kilmarnock-east-and-hurlford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kilmarnock North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/kilmarnock-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/kilmarnock-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kilmarnock North</category>
+      <description>Kilmarnock North ward projected shares: SNP 43.5%, LAB 29.4%, REF 8.7%, OTH 8.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Kilmarnock North Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>43.5%</td></tr><tr><td>LAB</td><td>29.4%</td></tr><tr><td>REF</td><td>8.7%</td></tr><tr><td>OTH</td><td>8.7%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/kilmarnock-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kilmarnock South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/kilmarnock-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/kilmarnock-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kilmarnock South</category>
+      <description>Kilmarnock South ward projected shares: SNP 43.4%, LAB 38.0%, REF 9.4%, CON 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Kilmarnock South Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>43.4%</td></tr><tr><td>LAB</td><td>38.0%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>CON</td><td>4.4%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>0.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/kilmarnock-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kilmarnock West and Crosshouse Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-ayrshire/kilmarnock-west-and-crosshouse</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-ayrshire/kilmarnock-west-and-crosshouse#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kilmarnock West and Crosshouse</category>
+      <description>Kilmarnock West and Crosshouse ward projected shares: SNP 38.3%, LAB 35.1%, CON 11.9%, REF 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Kilmarnock West and Crosshouse Ward (East Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>38.3%</td></tr><tr><td>LAB</td><td>35.1%</td></tr><tr><td>CON</td><td>11.9%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-ayrshire/kilmarnock-west-and-crosshouse'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

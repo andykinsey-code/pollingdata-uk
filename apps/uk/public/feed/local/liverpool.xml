@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Liverpool Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/liverpool</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Liverpool (64 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/liverpool.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Liverpool Council: LAB (85 Seats)</title>
+      <link>https://pollingdata.uk/local/liverpool</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Liverpool Council status: LAB. Composition (85 total seats): Labour: 57, Lib Dem: 13, Green: 4, Other: 11.</description>
+      <content:encoded><![CDATA[<p><strong>Liverpool Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (85 seats):</strong> Labour: 57, Lib Dem: 13, Green: 4, Other: 11</p><p><a href='https://pollingdata.uk/local/liverpool'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aigburth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/aigburth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/aigburth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aigburth</category>
+      <description>Aigburth ward projected shares: GRN 45.0%, LD 36.7%, LAB 10.2%, REF 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Aigburth Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>45.0%</td></tr><tr><td>LD</td><td>36.7%</td></tr><tr><td>LAB</td><td>10.2%</td></tr><tr><td>REF</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>CON</td><td>0.5%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/aigburth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Allerton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/allerton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/allerton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Allerton</category>
+      <description>Allerton ward projected shares: LD 62.0%, LAB 24.1%, GRN 10.5%, CON 3.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Allerton Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>62.0%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>CON</td><td>3.5%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/allerton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/anfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/anfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Anfield</category>
+      <description>Anfield ward projected shares: LAB 64.8%, REF 15.5%, GRN 12.2%, CON 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Anfield Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>64.8%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>GRN</td><td>12.2%</td></tr><tr><td>CON</td><td>3.8%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/anfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Arundel Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/arundel</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/arundel#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Arundel</category>
+      <description>Arundel ward projected shares: LAB 73.4%, GRN 15.8%, LD 10.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Arundel Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>73.4%</td></tr><tr><td>GRN</td><td>15.8%</td></tr><tr><td>LD</td><td>10.8%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/arundel'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Belle Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/belle-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/belle-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Belle Vale</category>
+      <description>Belle Vale ward projected shares: LAB 73.0%, OTH 14.0%, LD 9.1%, GRN 3.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Belle Vale Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>73.0%</td></tr><tr><td>OTH</td><td>14.0%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>GRN</td><td>3.9%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/belle-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Broadgreen Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/broadgreen</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/broadgreen#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Broadgreen</category>
+      <description>Broadgreen ward projected shares: LAB 55.9%, LD 33.1%, GRN 8.9%, OTH 2.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Broadgreen Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.9%</td></tr><tr><td>LD</td><td>33.1%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>OTH</td><td>2.1%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/broadgreen'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brownlow Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/brownlow-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/brownlow-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brownlow Hill</category>
+      <description>Brownlow Hill ward projected shares: LAB 68.7%, GRN 21.0%, LD 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Brownlow Hill Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>68.7%</td></tr><tr><td>GRN</td><td>21.0%</td></tr><tr><td>LD</td><td>10.3%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/brownlow-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Calderstones Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/calderstones</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/calderstones#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Calderstones</category>
+      <description>Calderstones ward projected shares: LD 66.6%, LAB 19.9%, GRN 9.4%, CON 4.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Calderstones Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>66.6%</td></tr><tr><td>LAB</td><td>19.9%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>CON</td><td>4.0%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/calderstones'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Canning Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/canning</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/canning#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Canning</category>
+      <description>Canning ward projected shares: LAB 63.8%, GRN 21.3%, LD 9.6%, OTH 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Canning Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>63.8%</td></tr><tr><td>GRN</td><td>21.3%</td></tr><tr><td>LD</td><td>9.6%</td></tr><tr><td>OTH</td><td>5.3%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/canning'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Childwall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/liverpool/childwall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/liverpool/childwall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Childwall</category>
+      <description>Childwall ward projected shares: LAB 38.5%, LD 29.7%, GRN 13.0%, REF 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Childwall Ward (Liverpool)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.5%</td></tr><tr><td>LD</td><td>29.7%</td></tr><tr><td>GRN</td><td>13.0%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/liverpool/childwall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

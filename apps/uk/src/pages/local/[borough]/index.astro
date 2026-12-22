@@ -94,6 +94,7 @@ const wardMapDataJson = JSON.stringify(wardSummaries).replace(/</g, "\\u003c");
   title={`${borough.borough_name} Local & Ward Breakdown | PollingData.uk`}
   description={`Council composition, Census 2021 population, overlapping Westminster constituencies, and ward-by-ward estimates for ${borough.borough_name}.`}
   canonicalPath={`/local/${borough.borough_slug}`}
+  rssFeed={{ title: `${borough.borough_name} Council & Ward Updates`, href: `/feed/local/${borough.borough_slug}.xml` }}
 >
   <main id="main-content" class="container" style="padding-bottom:3rem;">
     <nav aria-label="Breadcrumb" style="margin:1rem 0 0.75rem;">
@@ -112,9 +113,15 @@ const wardMapDataJson = JSON.stringify(wardSummaries).replace(/</g, "\\u003c");
 
     <article class="hero-split-card" style={`border-top:4px solid ${controlColor}; margin-bottom:1.25rem;`}>
       <div class="hero-summary-pane" style="grid-column:1 / -1; padding:1.5rem;">
-        <span class="briefing-badge" style="margin-bottom:0.45rem; display:inline-block;">
-          Council &amp; Ward Breakdown{borough.region ? ` · ${borough.region}` : ""}
-        </span>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.45rem;">
+          <span class="briefing-badge">
+            Council &amp; Ward Breakdown{borough.region ? ` · ${borough.region}` : ""}
+          </span>
+          <a href={`/feed/local/${borough.borough_slug}.xml`} target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.15rem 0.45rem;border-radius:4px;background:var(--pd-surface-muted);" title={`Subscribe to RSS feed for ${borough.borough_name} Council`}>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+            <span>RSS</span>
+          </a>
+        </div>
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:1rem;">
           <div>
             <h1 style="margin:0 0 0.35rem; font-size:clamp(1.6rem, 3vw, 2.2rem); line-height:1.15;">{borough.borough_name}</h1>

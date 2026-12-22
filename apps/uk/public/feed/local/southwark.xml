@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Southwark Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/southwark</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Southwark (23 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/southwark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Southwark Council: GRN/LD (63 Seats)</title>
+      <link>https://pollingdata.uk/local/southwark</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Southwark Council status: GRN/LD. Composition (63 total seats): Labour: 29, Lib Dem: 12, Green: 22.</description>
+      <content:encoded><![CDATA[<p><strong>Southwark Council (London)</strong></p><p><strong>Political Control:</strong> GRN/LD</p><p><strong>Seat Distribution (63 seats):</strong> Labour: 29, Lib Dem: 12, Green: 22</p><p><a href='https://pollingdata.uk/local/southwark'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Borough &amp; Bankside Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/borough-and-bankside</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/borough-and-bankside#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Borough &amp; Bankside</category>
+      <description>Borough &amp; Bankside ward projected shares: LD 41.7%, LAB 29.4%, GRN 12.6%, REF 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Borough &amp; Bankside Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>41.7%</td></tr><tr><td>LAB</td><td>29.4%</td></tr><tr><td>GRN</td><td>12.6%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/borough-and-bankside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Camberwell Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/camberwell-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/camberwell-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Camberwell Green</category>
+      <description>Camberwell Green ward projected shares: LAB 63.2%, GRN 18.2%, REF 6.7%, LD 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Camberwell Green Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>63.2%</td></tr><tr><td>GRN</td><td>18.2%</td></tr><tr><td>REF</td><td>6.7%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/camberwell-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Champion Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/champion-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/champion-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Champion Hill</category>
+      <description>Champion Hill ward projected shares: LAB 65.3%, GRN 19.9%, CON 5.2%, REF 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Champion Hill Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>65.3%</td></tr><tr><td>GRN</td><td>19.9%</td></tr><tr><td>CON</td><td>5.2%</td></tr><tr><td>REF</td><td>5.1%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/champion-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chaucer Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/chaucer</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/chaucer#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chaucer</category>
+      <description>Chaucer ward projected shares: GRN 39.1%, LAB 30.2%, LD 15.0%, REF 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Chaucer Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>39.1%</td></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>LD</td><td>15.0%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>CON</td><td>4.7%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/chaucer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dulwich Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/dulwich-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/dulwich-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dulwich Hill</category>
+      <description>Dulwich Hill ward projected shares: LAB 49.6%, GRN 33.7%, REF 5.9%, CON 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Dulwich Hill Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.6%</td></tr><tr><td>GRN</td><td>33.7%</td></tr><tr><td>REF</td><td>5.9%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/dulwich-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dulwich Village Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/dulwich-village</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/dulwich-village#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dulwich Village</category>
+      <description>Dulwich Village ward projected shares: LAB 61.5%, GRN 18.7%, CON 8.0%, LD 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Dulwich Village Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>61.5%</td></tr><tr><td>GRN</td><td>18.7%</td></tr><tr><td>CON</td><td>8.0%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>REF</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/dulwich-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dulwich Wood Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/dulwich-wood</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/dulwich-wood#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dulwich Wood</category>
+      <description>Dulwich Wood ward projected shares: LAB 63.7%, GRN 18.6%, CON 6.7%, REF 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Dulwich Wood Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>63.7%</td></tr><tr><td>GRN</td><td>18.6%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>REF</td><td>5.6%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/dulwich-wood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Faraday Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/faraday</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/faraday#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Faraday</category>
+      <description>Faraday ward projected shares: LAB 62.8%, GRN 21.5%, REF 6.1%, CON 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Faraday Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>62.8%</td></tr><tr><td>GRN</td><td>21.5%</td></tr><tr><td>REF</td><td>6.1%</td></tr><tr><td>CON</td><td>3.8%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/faraday'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Goose Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/goose-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/goose-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Goose Green</category>
+      <description>Goose Green ward projected shares: GRN 44.8%, LAB 39.4%, REF 5.8%, LD 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Goose Green Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>44.8%</td></tr><tr><td>LAB</td><td>39.4%</td></tr><tr><td>REF</td><td>5.8%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>CON</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/goose-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>London Bridge &amp; West Bermondsey Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/southwark/london-bridge-and-west-bermondsey</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/southwark/london-bridge-and-west-bermondsey#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: London Bridge &amp; West Bermondsey</category>
+      <description>London Bridge &amp; West Bermondsey ward projected shares: LAB 46.1%, LD 24.2%, GRN 13.4%, REF 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>London Bridge &amp; West Bermondsey Ward (Southwark)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.1%</td></tr><tr><td>LD</td><td>24.2%</td></tr><tr><td>GRN</td><td>13.4%</td></tr><tr><td>REF</td><td>10.4%</td></tr><tr><td>CON</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/southwark/london-bridge-and-west-bermondsey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

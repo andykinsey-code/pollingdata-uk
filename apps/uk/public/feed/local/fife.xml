@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Fife Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/fife</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Fife (22 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/fife.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fife Council: LAB min (75 Seats)</title>
+      <link>https://pollingdata.uk/local/fife</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Fife Council status: LAB min. Composition (75 total seats): Labour: 18, Conservative: 6, Lib Dem: 13, SNP: 34, Reform UK: 2, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>Fife Council (Scotland)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (75 seats):</strong> Labour: 18, Conservative: 6, Lib Dem: 13, SNP: 34, Reform UK: 2, Other: 2</p><p><a href='https://pollingdata.uk/local/fife'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Buckhaven, Methil and Wemyss Villages Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/buckhaven-methil-and-wemyss-villages</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/buckhaven-methil-and-wemyss-villages#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Buckhaven, Methil and Wemyss Villages</category>
+      <description>Buckhaven, Methil and Wemyss Villages ward projected shares: SNP 48.9%, LAB 33.8%, REF 11.0%, CON 3.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Buckhaven, Methil and Wemyss Villages Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>48.9%</td></tr><tr><td>LAB</td><td>33.8%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>CON</td><td>3.2%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>GRN</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/buckhaven-methil-and-wemyss-villages'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burntisland, Kinghorn and Western Kirkcaldy Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/burntisland-kinghorn-and-western-kirkcaldy</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/burntisland-kinghorn-and-western-kirkcaldy#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burntisland, Kinghorn and Western Kirkcaldy</category>
+      <description>Burntisland, Kinghorn and Western Kirkcaldy ward projected shares: LAB 30.0%, SNP 30.0%, REF 16.9%, CON 14.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Burntisland, Kinghorn and Western Kirkcaldy Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.0%</td></tr><tr><td>SNP</td><td>30.0%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>CON</td><td>14.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/burntisland-kinghorn-and-western-kirkcaldy'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cowdenbeath Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/cowdenbeath</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/cowdenbeath#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cowdenbeath</category>
+      <description>Cowdenbeath ward projected shares: LAB 36.8%, SNP 36.7%, CON 10.6%, REF 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Cowdenbeath Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.8%</td></tr><tr><td>SNP</td><td>36.7%</td></tr><tr><td>CON</td><td>10.6%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>GRN</td><td>3.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/cowdenbeath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cupar Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/cupar</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/cupar#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cupar</category>
+      <description>Cupar ward projected shares: LD 52.8%, SNP 19.4%, OTH 8.3%, REF 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Cupar Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>52.8%</td></tr><tr><td>SNP</td><td>19.4%</td></tr><tr><td>OTH</td><td>8.3%</td></tr><tr><td>REF</td><td>6.7%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>CON</td><td>2.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/cupar'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dunfermline Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/dunfermline-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/dunfermline-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dunfermline Central</category>
+      <description>Dunfermline Central ward projected shares: LAB 37.2%, SNP 33.3%, LD 10.5%, REF 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunfermline Central Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>SNP</td><td>33.3%</td></tr><tr><td>LD</td><td>10.5%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/dunfermline-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dunfermline North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/dunfermline-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/dunfermline-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dunfermline North</category>
+      <description>Dunfermline North ward projected shares: LAB 36.8%, SNP 30.8%, REF 16.5%, CON 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunfermline North Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.8%</td></tr><tr><td>SNP</td><td>30.8%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>CON</td><td>5.6%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/dunfermline-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dunfermline South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/dunfermline-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/dunfermline-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dunfermline South</category>
+      <description>Dunfermline South ward projected shares: LAB 37.6%, SNP 34.4%, LD 10.1%, REF 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunfermline South Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.6%</td></tr><tr><td>SNP</td><td>34.4%</td></tr><tr><td>LD</td><td>10.1%</td></tr><tr><td>REF</td><td>7.3%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>CON</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/dunfermline-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Neuk and Landward Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/east-neuk-and-landward</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/east-neuk-and-landward#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Neuk and Landward</category>
+      <description>East Neuk and Landward ward projected shares: LD 53.1%, SNP 27.1%, REF 6.9%, LAB 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>East Neuk and Landward Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>53.1%</td></tr><tr><td>SNP</td><td>27.1%</td></tr><tr><td>REF</td><td>6.9%</td></tr><tr><td>LAB</td><td>5.4%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>CON</td><td>3.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/east-neuk-and-landward'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Glenrothes Central and Thornton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/glenrothes-central-and-thornton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/glenrothes-central-and-thornton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Glenrothes Central and Thornton</category>
+      <description>Glenrothes Central and Thornton ward projected shares: SNP 44.5%, LAB 38.3%, REF 10.4%, CON 3.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Glenrothes Central and Thornton Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>44.5%</td></tr><tr><td>LAB</td><td>38.3%</td></tr><tr><td>REF</td><td>10.4%</td></tr><tr><td>CON</td><td>3.6%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>GRN</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/glenrothes-central-and-thornton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Glenrothes North, Leslie and Markinch Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fife/glenrothes-north-leslie-and-markinch</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fife/glenrothes-north-leslie-and-markinch#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Glenrothes North, Leslie and Markinch</category>
+      <description>Glenrothes North, Leslie and Markinch ward projected shares: SNP 40.5%, LAB 35.0%, REF 10.9%, CON 10.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Glenrothes North, Leslie and Markinch Ward (Fife)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>40.5%</td></tr><tr><td>LAB</td><td>35.0%</td></tr><tr><td>REF</td><td>10.9%</td></tr><tr><td>CON</td><td>10.1%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>GRN</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fife/glenrothes-north-leslie-and-markinch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Dunfermline and Dollar Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/dunfermline-and-dollar</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Dunfermline and Dollar (Scotland).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/dunfermline-and-dollar.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dunfermline and Dollar: LAB HOLD: Projected to retain Dunfermline and Dollar with 39.3% (range 37.4–41.6%), ahead of SNP (29.1%) by 10.2 pts.</title>
+      <link>https://pollingdata.uk/constituency/dunfermline-and-dollar</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dunfermline-and-dollar#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Dunfermline and Dollar with 39.3% (range 37.4–41.6%), ahead of SNP (29.1%) by 10.2 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Dunfermline and Dollar with 39.3% (range 37.4–41.6%), ahead of SNP (29.1%) by 10.2 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>39.3%</td><td>37.4% – 41.6%</td></tr><tr><td><strong>SNP</strong></td><td>29.1%</td><td>25.9% – 31.5%</td></tr><tr><td><strong>REF</strong></td><td>10.9%</td><td>8.2% – 14.7%</td></tr><tr><td><strong>GRN</strong></td><td>7.8%</td><td>6.0% – 9.9%</td></tr><tr><td><strong>CON</strong></td><td>6.7%</td><td>4.3% – 8.6%</td></tr><tr><td><strong>LD</strong></td><td>5.3%</td><td>3.0% – 7.2%</td></tr><tr><td><strong>OTH</strong></td><td>0.7%</td><td>0.0% – 2.5%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr></table><p><a href='https://pollingdata.uk/constituency/dunfermline-and-dollar'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: SNP needs a 5.1% swing to challenge LAB in Dunfermline and Dollar</title>
+      <link>https://pollingdata.uk/constituency/dunfermline-and-dollar</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dunfermline-and-dollar#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Dunfermline and Dollar, LAB leads on 39.3% followed by SNP on 29.1%. A swing of 5.1% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Dunfermline and Dollar, LAB leads on 39.3% followed by SNP on 29.1%. A swing of 5.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/dunfermline-and-dollar'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

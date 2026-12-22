@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - South Derbyshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/south-derbyshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for South Derbyshire (15 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/south-derbyshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>South Derbyshire Council: LAB (36 Seats)</title>
+      <link>https://pollingdata.uk/local/south-derbyshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>South Derbyshire Council status: LAB. Composition (36 total seats): Labour: 21, Conservative: 11, Lib Dem: 2, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>South Derbyshire Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (36 seats):</strong> Labour: 21, Conservative: 11, Lib Dem: 2, Other: 2</p><p><a href='https://pollingdata.uk/local/south-derbyshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/aston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/aston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aston</category>
+      <description>Aston ward projected shares: CON 47.1%, LAB 24.5%, REF 18.9%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Aston Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.1%</td></tr><tr><td>LAB</td><td>24.5%</td></tr><tr><td>REF</td><td>18.9%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/aston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Church Gresley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/church-gresley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/church-gresley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Church Gresley</category>
+      <description>Church Gresley ward projected shares: LAB 51.7%, REF 20.4%, CON 18.5%, GRN 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Church Gresley Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.7%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>CON</td><td>18.5%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/church-gresley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Etwall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/etwall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/etwall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Etwall</category>
+      <description>Etwall ward projected shares: CON 45.9%, LAB 25.8%, REF 18.7%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Etwall Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.9%</td></tr><tr><td>LAB</td><td>25.8%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/etwall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hatton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/hatton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/hatton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hatton</category>
+      <description>Hatton ward projected shares: CON 47.6%, LAB 22.3%, REF 17.3%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Hatton Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.6%</td></tr><tr><td>LAB</td><td>22.3%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/hatton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hilton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/hilton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/hilton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hilton</category>
+      <description>Hilton ward projected shares: CON 28.8%, LAB 25.3%, LD 23.0%, REF 15.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Hilton Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>LAB</td><td>25.3%</td></tr><tr><td>LD</td><td>23.0%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/hilton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Linton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/linton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/linton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Linton</category>
+      <description>Linton ward projected shares: LAB 48.8%, REF 21.5%, CON 21.0%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Linton Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.8%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>CON</td><td>21.0%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/linton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Melbourne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/melbourne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/melbourne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Melbourne</category>
+      <description>Melbourne ward projected shares: LAB 36.3%, CON 34.8%, REF 19.9%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Melbourne Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>CON</td><td>34.8%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/melbourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Midway Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/midway</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/midway#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Midway</category>
+      <description>Midway ward projected shares: LAB 48.7%, REF 22.0%, CON 20.8%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Midway Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.7%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>CON</td><td>20.8%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/midway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Newhall and Stanton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/newhall-and-stanton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/newhall-and-stanton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Newhall and Stanton</category>
+      <description>Newhall and Stanton ward projected shares: LAB 48.4%, REF 22.7%, CON 20.4%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Newhall and Stanton Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.4%</td></tr><tr><td>REF</td><td>22.7%</td></tr><tr><td>CON</td><td>20.4%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/newhall-and-stanton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Repton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-derbyshire/repton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-derbyshire/repton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Repton</category>
+      <description>Repton ward projected shares: CON 47.3%, LAB 24.1%, REF 19.3%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Repton Ward (South Derbyshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.3%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-derbyshire/repton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

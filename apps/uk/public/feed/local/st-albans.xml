@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - St Albans Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/st-albans</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for St Albans (20 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/st-albans.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>St Albans Council: LD (56 Seats)</title>
+      <link>https://pollingdata.uk/local/st-albans</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>St Albans Council status: LD. Composition (56 total seats): Labour: 2, Conservative: 5, Lib Dem: 44, Green: 3, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>St Albans Council (East of England)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (56 seats):</strong> Labour: 2, Conservative: 5, Lib Dem: 44, Green: 3, Other: 2</p><p><a href='https://pollingdata.uk/local/st-albans'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Batchwood Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/batchwood</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/batchwood#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Batchwood</category>
+      <description>Batchwood ward projected shares: LD 61.9%, CON 13.1%, REF 10.7%, GRN 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Batchwood Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>61.9%</td></tr><tr><td>CON</td><td>13.1%</td></tr><tr><td>REF</td><td>10.7%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LAB</td><td>6.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/batchwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bernards Heath Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/bernards-heath</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/bernards-heath#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bernards Heath</category>
+      <description>Bernards Heath ward projected shares: LD 65.1%, CON 11.3%, REF 9.2%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bernards Heath Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>65.1%</td></tr><tr><td>CON</td><td>11.3%</td></tr><tr><td>REF</td><td>9.2%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LAB</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/bernards-heath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clarence Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/clarence</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/clarence#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clarence</category>
+      <description>Clarence ward projected shares: LD 57.7%, GRN 15.9%, CON 11.1%, REF 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Clarence Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>57.7%</td></tr><tr><td>GRN</td><td>15.9%</td></tr><tr><td>CON</td><td>11.1%</td></tr><tr><td>REF</td><td>9.2%</td></tr><tr><td>LAB</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/clarence'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Colney Heath Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/colney-heath</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/colney-heath#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Colney Heath</category>
+      <description>Colney Heath ward projected shares: LD 60.9%, CON 15.0%, REF 11.7%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Colney Heath Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>60.9%</td></tr><tr><td>CON</td><td>15.0%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LAB</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/colney-heath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cunningham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/cunningham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/cunningham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cunningham</category>
+      <description>Cunningham ward projected shares: LD 62.4%, CON 12.8%, REF 10.2%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Cunningham Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>62.4%</td></tr><tr><td>CON</td><td>12.8%</td></tr><tr><td>REF</td><td>10.2%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LAB</td><td>6.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/cunningham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harpenden East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/harpenden-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/harpenden-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Harpenden East</category>
+      <description>Harpenden East ward projected shares: LD 51.6%, CON 20.9%, REF 9.4%, OTH 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Harpenden East Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.6%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>OTH</td><td>8.5%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LAB</td><td>4.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/harpenden-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harpenden North &amp; Rural Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/harpenden-north-and-rural</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/harpenden-north-and-rural#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Harpenden North &amp; Rural</category>
+      <description>Harpenden North &amp; Rural ward projected shares: LD 51.9%, CON 30.0%, REF 8.9%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Harpenden North &amp; Rural Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.9%</td></tr><tr><td>CON</td><td>30.0%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/harpenden-north-and-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harpenden South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/harpenden-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/harpenden-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Harpenden South</category>
+      <description>Harpenden South ward projected shares: CON 49.2%, LD 33.8%, REF 8.7%, GRN 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Harpenden South Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.2%</td></tr><tr><td>LD</td><td>33.8%</td></tr><tr><td>REF</td><td>8.7%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/harpenden-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harpenden West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/harpenden-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/harpenden-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Harpenden West</category>
+      <description>Harpenden West ward projected shares: LD 51.9%, CON 30.6%, REF 8.5%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Harpenden West Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.9%</td></tr><tr><td>CON</td><td>30.6%</td></tr><tr><td>REF</td><td>8.5%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/harpenden-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hill End Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/st-albans/hill-end</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/st-albans/hill-end#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hill End</category>
+      <description>Hill End ward projected shares: LD 63.6%, CON 12.8%, REF 9.8%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Hill End Ward (St Albans)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>63.6%</td></tr><tr><td>CON</td><td>12.8%</td></tr><tr><td>REF</td><td>9.8%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LAB</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/st-albans/hill-end'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - East Hampshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/east-hampshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for East Hampshire (31 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/east-hampshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>East Hampshire Council: CON/IND (43 Seats)</title>
+      <link>https://pollingdata.uk/local/east-hampshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>East Hampshire Council status: CON/IND. Composition (43 total seats): Labour: 1, Conservative: 18, Lib Dem: 14, Green: 1, Other: 9.</description>
+      <content:encoded><![CDATA[<p><strong>East Hampshire Council (South East)</strong></p><p><strong>Political Control:</strong> CON/IND</p><p><strong>Seat Distribution (43 seats):</strong> Labour: 1, Conservative: 18, Lib Dem: 14, Green: 1, Other: 9</p><p><a href='https://pollingdata.uk/local/east-hampshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alton Amery Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/alton-amery</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/alton-amery#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alton Amery</category>
+      <description>Alton Amery ward projected shares: LD 46.7%, CON 27.2%, REF 14.5%, GRN 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Alton Amery Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.7%</td></tr><tr><td>CON</td><td>27.2%</td></tr><tr><td>REF</td><td>14.5%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LAB</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/alton-amery'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alton Ashdell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/alton-ashdell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/alton-ashdell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alton Ashdell</category>
+      <description>Alton Ashdell ward projected shares: LD 47.7%, CON 26.6%, REF 13.9%, LAB 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Alton Ashdell Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.7%</td></tr><tr><td>CON</td><td>26.6%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>LAB</td><td>5.6%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/alton-ashdell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alton Eastbrooke Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/alton-eastbrooke</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/alton-eastbrooke#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alton Eastbrooke</category>
+      <description>Alton Eastbrooke ward projected shares: LAB 31.7%, CON 22.9%, LD 21.3%, REF 16.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Alton Eastbrooke Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.7%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>LD</td><td>21.3%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/alton-eastbrooke'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alton Holybourne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/alton-holybourne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/alton-holybourne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alton Holybourne</category>
+      <description>Alton Holybourne ward projected shares: CON 51.1%, LD 22.7%, REF 14.1%, GRN 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Alton Holybourne Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.1%</td></tr><tr><td>LD</td><td>22.7%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LAB</td><td>5.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/alton-holybourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alton Westbrooke Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/alton-westbrooke</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/alton-westbrooke#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alton Westbrooke</category>
+      <description>Alton Westbrooke ward projected shares: LD 47.3%, CON 25.3%, REF 15.2%, LAB 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Alton Westbrooke Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.3%</td></tr><tr><td>CON</td><td>25.3%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>LAB</td><td>5.7%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/alton-westbrooke'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alton Whitedown Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/alton-whitedown</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/alton-whitedown#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alton Whitedown</category>
+      <description>Alton Whitedown ward projected shares: LD 46.9%, CON 26.6%, REF 14.3%, GRN 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Alton Whitedown Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.9%</td></tr><tr><td>CON</td><td>26.6%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LAB</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/alton-whitedown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alton Wooteys Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/alton-wooteys</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/alton-wooteys#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alton Wooteys</category>
+      <description>Alton Wooteys ward projected shares: LD 47.0%, CON 24.1%, REF 15.4%, GRN 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Alton Wooteys Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.0%</td></tr><tr><td>CON</td><td>24.1%</td></tr><tr><td>REF</td><td>15.4%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LAB</td><td>6.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/alton-wooteys'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bentworth &amp; Froyle Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/bentworth-and-froyle</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/bentworth-and-froyle#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bentworth &amp; Froyle</category>
+      <description>Bentworth &amp; Froyle ward projected shares: CON 52.5%, LD 22.8%, REF 13.2%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bentworth &amp; Froyle Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.5%</td></tr><tr><td>LD</td><td>22.8%</td></tr><tr><td>REF</td><td>13.2%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/bentworth-and-froyle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Binsted, Bentley &amp; Selborne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/binsted-bentley-and-selborne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/binsted-bentley-and-selborne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Binsted, Bentley &amp; Selborne</category>
+      <description>Binsted, Bentley &amp; Selborne ward projected shares: CON 52.6%, LD 22.3%, REF 13.6%, GRN 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Binsted, Bentley &amp; Selborne Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.6%</td></tr><tr><td>LD</td><td>22.3%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/binsted-bentley-and-selborne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bramshott &amp; Liphook Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-hampshire/bramshott-and-liphook</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-hampshire/bramshott-and-liphook#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bramshott &amp; Liphook</category>
+      <description>Bramshott &amp; Liphook ward projected shares: CON 51.7%, LD 21.2%, REF 13.1%, LAB 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bramshott &amp; Liphook Ward (East Hampshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.7%</td></tr><tr><td>LD</td><td>21.2%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>LAB</td><td>8.0%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-hampshire/bramshott-and-liphook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

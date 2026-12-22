@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Belfast South and Mid Down Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/belfast-south-and-mid-down</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Belfast South and Mid Down (Northern Ireland).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/belfast-south-and-mid-down.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Belfast South and Mid Down: OTH HOLD: Projected to retain Belfast South and Mid Down with 89.7% (range 84.9–92.9%), ahead of GRN (8.0%) by 81.7 pts.</title>
+      <link>https://pollingdata.uk/constituency/belfast-south-and-mid-down</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/belfast-south-and-mid-down#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>OTH HOLD: Projected to retain Belfast South and Mid Down with 89.7% (range 84.9–92.9%), ahead of GRN (8.0%) by 81.7 pts.</description>
+      <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Belfast South and Mid Down with 89.7% (range 84.9–92.9%), ahead of GRN (8.0%) by 81.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>89.7%</td><td>84.9% – 92.9%</td></tr><tr><td><strong>GRN</strong></td><td>8.0%</td><td>5.2% – 10.1%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.7%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>CON</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/belfast-south-and-mid-down'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: GRN needs a 40.9% swing to challenge OTH in Belfast South and Mid Down</title>
+      <link>https://pollingdata.uk/constituency/belfast-south-and-mid-down</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/belfast-south-and-mid-down#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Belfast South and Mid Down, OTH leads on 89.7% followed by GRN on 8.0%. A swing of 40.9% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Belfast South and Mid Down, OTH leads on 89.7% followed by GRN on 8.0%. A swing of 40.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/belfast-south-and-mid-down'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

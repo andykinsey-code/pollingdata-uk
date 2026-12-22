@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Dover and Deal Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/dover-and-deal</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Dover and Deal (South East).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/dover-and-deal.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dover and Deal: LAB HOLD: Projected to retain Dover and Deal with 32.5% (range 30.1–35.9%), ahead of REF (32.5%) by 0.0 pts. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</title>
+      <link>https://pollingdata.uk/constituency/dover-and-deal</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dover-and-deal#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Dover and Deal with 32.5% (range 30.1–35.9%), ahead of REF (32.5%) by 0.0 pts. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Dover and Deal with 32.5% (range 30.1–35.9%), ahead of REF (32.5%) by 0.0 pts. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>32.5%</td><td>30.1% – 35.9%</td></tr><tr><td><strong>REF</strong></td><td>32.5%</td><td>29.3% – 34.9%</td></tr><tr><td><strong>CON</strong></td><td>19.7%</td><td>17.9% – 21.8%</td></tr><tr><td><strong>GRN</strong></td><td>10.0%</td><td>8.3% – 11.8%</td></tr><tr><td><strong>LD</strong></td><td>3.7%</td><td>1.4% – 5.6%</td></tr><tr><td><strong>OTH</strong></td><td>1.4%</td><td>0.0% – 3.3%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/dover-and-deal'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: REF needs a 0.0% swing to challenge LAB in Dover and Deal</title>
+      <link>https://pollingdata.uk/constituency/dover-and-deal</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dover-and-deal#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Dover and Deal, LAB leads on 32.5% followed by REF on 32.5%. A swing of 0.0% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Dover and Deal, LAB leads on 32.5% followed by REF on 32.5%. A swing of 0.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/dover-and-deal'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

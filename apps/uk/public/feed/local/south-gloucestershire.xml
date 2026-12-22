@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - South Gloucestershire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/south-gloucestershire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for South Gloucestershire (28 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/south-gloucestershire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>South Gloucestershire Council: LD/LAB (61 Seats)</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>South Gloucestershire Council status: LD/LAB. Composition (61 total seats): Labour: 15, Conservative: 23, Lib Dem: 19, Other: 4.</description>
+      <content:encoded><![CDATA[<p><strong>South Gloucestershire Council (South West)</strong></p><p><strong>Political Control:</strong> LD/LAB</p><p><strong>Seat Distribution (61 seats):</strong> Labour: 15, Conservative: 23, Lib Dem: 19, Other: 4</p><p><a href='https://pollingdata.uk/local/south-gloucestershire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bitton &amp; Oldland Common Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/bitton-and-oldland-common</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/bitton-and-oldland-common#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bitton &amp; Oldland Common</category>
+      <description>Bitton &amp; Oldland Common ward projected shares: CON 46.9%, LAB 26.0%, REF 15.7%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bitton &amp; Oldland Common Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.9%</td></tr><tr><td>LAB</td><td>26.0%</td></tr><tr><td>REF</td><td>15.7%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/bitton-and-oldland-common'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boyd Valley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/boyd-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/boyd-valley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Boyd Valley</category>
+      <description>Boyd Valley ward projected shares: CON 37.7%, LD 36.8%, REF 15.8%, LAB 4.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Boyd Valley Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.7%</td></tr><tr><td>LD</td><td>36.8%</td></tr><tr><td>REF</td><td>15.8%</td></tr><tr><td>LAB</td><td>4.9%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/boyd-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradley Stoke North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/bradley-stoke-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/bradley-stoke-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradley Stoke North</category>
+      <description>Bradley Stoke North ward projected shares: CON 44.1%, LAB 27.6%, REF 13.7%, GRN 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradley Stoke North Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.1%</td></tr><tr><td>LAB</td><td>27.6%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/bradley-stoke-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradley Stoke South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/bradley-stoke-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/bradley-stoke-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradley Stoke South</category>
+      <description>Bradley Stoke South ward projected shares: LAB 42.1%, CON 30.4%, REF 14.2%, GRN 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradley Stoke South Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.1%</td></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>REF</td><td>14.2%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/bradley-stoke-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Charfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/charfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/charfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Charfield</category>
+      <description>Charfield ward projected shares: LD 51.2%, CON 21.9%, REF 15.9%, LAB 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Charfield Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.2%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>REF</td><td>15.9%</td></tr><tr><td>LAB</td><td>5.5%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/charfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Charlton &amp; Cribbs Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/charlton-and-cribbs</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/charlton-and-cribbs#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Charlton &amp; Cribbs</category>
+      <description>Charlton &amp; Cribbs ward projected shares: LAB 41.2%, CON 31.2%, REF 14.2%, GRN 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Charlton &amp; Cribbs Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.2%</td></tr><tr><td>CON</td><td>31.2%</td></tr><tr><td>REF</td><td>14.2%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/charlton-and-cribbs'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chipping Sodbury &amp; Cotswold Edge Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/chipping-sodbury-and-cotswold-edge</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/chipping-sodbury-and-cotswold-edge#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chipping Sodbury &amp; Cotswold Edge</category>
+      <description>Chipping Sodbury &amp; Cotswold Edge ward projected shares: LD 37.7%, CON 37.4%, REF 15.0%, LAB 4.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Chipping Sodbury &amp; Cotswold Edge Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.7%</td></tr><tr><td>CON</td><td>37.4%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>LAB</td><td>4.9%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/chipping-sodbury-and-cotswold-edge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dodington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/dodington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/dodington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dodington</category>
+      <description>Dodington ward projected shares: LD 50.8%, CON 22.7%, REF 15.8%, LAB 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Dodington Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.8%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>15.8%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/dodington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Emersons Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/emersons-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/emersons-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Emersons Green</category>
+      <description>Emersons Green ward projected shares: LAB 47.3%, CON 25.5%, REF 14.5%, GRN 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Emersons Green Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.3%</td></tr><tr><td>CON</td><td>25.5%</td></tr><tr><td>REF</td><td>14.5%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/emersons-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Filton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-gloucestershire/filton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-gloucestershire/filton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Filton</category>
+      <description>Filton ward projected shares: LAB 54.9%, CON 17.4%, REF 14.1%, GRN 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Filton Ward (South Gloucestershire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.9%</td></tr><tr><td>CON</td><td>17.4%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-gloucestershire/filton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

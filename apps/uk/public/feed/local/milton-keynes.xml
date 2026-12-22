@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Milton Keynes Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/milton-keynes</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Milton Keynes (19 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/milton-keynes.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Milton Keynes Council: LD/LAB (60 Seats)</title>
+      <link>https://pollingdata.uk/local/milton-keynes</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Milton Keynes Council status: LD/LAB. Composition (60 total seats): Labour: 19, Conservative: 12, Lib Dem: 20, Reform UK: 9.</description>
+      <content:encoded><![CDATA[<p><strong>Milton Keynes Council (South East)</strong></p><p><strong>Political Control:</strong> LD/LAB</p><p><strong>Seat Distribution (60 seats):</strong> Labour: 19, Conservative: 12, Lib Dem: 20, Reform UK: 9</p><p><a href='https://pollingdata.uk/local/milton-keynes'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bletchley East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/bletchley-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/bletchley-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bletchley East</category>
+      <description>Bletchley East ward projected shares: LAB 51.5%, CON 18.6%, REF 16.7%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bletchley East Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.5%</td></tr><tr><td>CON</td><td>18.6%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/bletchley-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bletchley Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/bletchley-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/bletchley-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bletchley Park</category>
+      <description>Bletchley Park ward projected shares: LAB 48.9%, CON 21.8%, REF 17.0%, GRN 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bletchley Park Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.9%</td></tr><tr><td>CON</td><td>21.8%</td></tr><tr><td>REF</td><td>17.0%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/bletchley-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bletchley West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/bletchley-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/bletchley-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bletchley West</category>
+      <description>Bletchley West ward projected shares: REF 42.6%, CON 23.4%, LAB 22.3%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bletchley West Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>42.6%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>LAB</td><td>22.3%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/bletchley-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradwell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/bradwell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/bradwell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradwell</category>
+      <description>Bradwell ward projected shares: LD 28.9%, LAB 27.4%, CON 20.6%, REF 14.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradwell Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>28.9%</td></tr><tr><td>LAB</td><td>27.4%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>REF</td><td>14.9%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/bradwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Broughton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/broughton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/broughton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Broughton</category>
+      <description>Broughton ward projected shares: LD 31.5%, LAB 27.4%, CON 18.6%, REF 12.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Broughton Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.5%</td></tr><tr><td>LAB</td><td>27.4%</td></tr><tr><td>CON</td><td>18.6%</td></tr><tr><td>REF</td><td>12.6%</td></tr><tr><td>GRN</td><td>9.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/broughton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Campbell Park &amp; Old Woughton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/campbell-park-and-old-woughton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/campbell-park-and-old-woughton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Campbell Park &amp; Old Woughton</category>
+      <description>Campbell Park &amp; Old Woughton ward projected shares: LD 30.7%, LAB 26.3%, CON 21.6%, REF 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Campbell Park &amp; Old Woughton Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>30.7%</td></tr><tr><td>LAB</td><td>26.3%</td></tr><tr><td>CON</td><td>21.6%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/campbell-park-and-old-woughton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Central Milton Keynes Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/central-milton-keynes</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/central-milton-keynes#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Central Milton Keynes</category>
+      <description>Central Milton Keynes ward projected shares: LAB 53.0%, CON 17.6%, REF 14.3%, GRN 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Milton Keynes Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.0%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/central-milton-keynes'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Danesborough &amp; Walton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/danesborough-and-walton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/danesborough-and-walton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Danesborough &amp; Walton</category>
+      <description>Danesborough &amp; Walton ward projected shares: CON 37.1%, LAB 34.7%, REF 14.3%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Danesborough &amp; Walton Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.1%</td></tr><tr><td>LAB</td><td>34.7%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/danesborough-and-walton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Loughton &amp; Shenley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/loughton-and-shenley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/loughton-and-shenley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Loughton &amp; Shenley</category>
+      <description>Loughton &amp; Shenley ward projected shares: LAB 53.2%, CON 19.3%, REF 13.8%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Loughton &amp; Shenley Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.2%</td></tr><tr><td>CON</td><td>19.3%</td></tr><tr><td>REF</td><td>13.8%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/loughton-and-shenley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Monkston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/milton-keynes/monkston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/milton-keynes/monkston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Monkston</category>
+      <description>Monkston ward projected shares: LD 31.4%, LAB 28.5%, CON 18.7%, REF 13.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Monkston Ward (Milton Keynes)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.4%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/milton-keynes/monkston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

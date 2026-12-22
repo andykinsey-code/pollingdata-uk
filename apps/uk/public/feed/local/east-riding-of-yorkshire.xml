@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - East Riding of Yorkshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/east-riding-of-yorkshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for East Riding of Yorkshire (26 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/east-riding-of-yorkshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>East Riding of Yorkshire Council: CON min (67 Seats)</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>East Riding of Yorkshire Council status: CON min. Composition (67 total seats): Labour: 4, Conservative: 24, Lib Dem: 21, Green: 3, Reform UK: 3, Other: 12.</description>
+      <content:encoded><![CDATA[<p><strong>East Riding of Yorkshire Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (67 seats):</strong> Labour: 4, Conservative: 24, Lib Dem: 21, Green: 3, Reform UK: 3, Other: 12</p><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beverley Rural Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/beverley-rural</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/beverley-rural#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Beverley Rural</category>
+      <description>Beverley Rural ward projected shares: LD 29.7%, CON 25.4%, LAB 21.4%, REF 18.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Beverley Rural Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>29.7%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>LAB</td><td>21.4%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/beverley-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridlington Central and Old Town Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-central-and-old-town</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-central-and-old-town#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridlington Central and Old Town</category>
+      <description>Bridlington Central and Old Town ward projected shares: OTH 26.5%, REF 25.9%, CON 21.1%, LAB 17.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridlington Central and Old Town Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>26.5%</td></tr><tr><td>REF</td><td>25.9%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>LAB</td><td>17.4%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-central-and-old-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridlington North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridlington North</category>
+      <description>Bridlington North ward projected shares: LD 28.8%, CON 26.7%, REF 25.3%, LAB 14.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridlington North Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>28.8%</td></tr><tr><td>CON</td><td>26.7%</td></tr><tr><td>REF</td><td>25.3%</td></tr><tr><td>LAB</td><td>14.2%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridlington South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridlington South</category>
+      <description>Bridlington South ward projected shares: GRN 29.8%, REF 26.3%, CON 21.4%, LAB 17.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridlington South Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>29.8%</td></tr><tr><td>REF</td><td>26.3%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>LAB</td><td>17.0%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/bridlington-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cottingham North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/cottingham-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/cottingham-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cottingham North</category>
+      <description>Cottingham North ward projected shares: LAB 39.7%, REF 21.5%, LD 18.1%, CON 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Cottingham North Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.7%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>LD</td><td>18.1%</td></tr><tr><td>CON</td><td>12.5%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/cottingham-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cottingham South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/cottingham-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/cottingham-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cottingham South</category>
+      <description>Cottingham South ward projected shares: LAB 53.1%, REF 21.9%, CON 11.9%, GRN 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Cottingham South Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.1%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>CON</td><td>11.9%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>5.3%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/cottingham-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/dale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/dale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dale</category>
+      <description>Dale ward projected shares: CON 34.3%, LAB 20.0%, REF 18.1%, OTH 17.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Dale Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.3%</td></tr><tr><td>LAB</td><td>20.0%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>OTH</td><td>17.1%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/dale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Driffield and Rural Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/driffield-and-rural</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/driffield-and-rural#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Driffield and Rural</category>
+      <description>Driffield and Rural ward projected shares: CON 40.9%, REF 22.3%, LAB 18.3%, OTH 9.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Driffield and Rural Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.9%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>LAB</td><td>18.3%</td></tr><tr><td>OTH</td><td>9.7%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/driffield-and-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Wolds and Coastal Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/east-wolds-and-coastal</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/east-wolds-and-coastal#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Wolds and Coastal</category>
+      <description>East Wolds and Coastal ward projected shares: CON 42.5%, REF 33.4%, LAB 14.8%, GRN 4.1%.</description>
+      <content:encoded><![CDATA[<p><strong>East Wolds and Coastal Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.5%</td></tr><tr><td>REF</td><td>33.4%</td></tr><tr><td>LAB</td><td>14.8%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/east-wolds-and-coastal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Goole North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/east-riding-of-yorkshire/goole-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-riding-of-yorkshire/goole-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Goole North</category>
+      <description>Goole North ward projected shares: CON 51.3%, REF 20.6%, LAB 18.7%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Goole North Ward (East Riding of Yorkshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.3%</td></tr><tr><td>REF</td><td>20.6%</td></tr><tr><td>LAB</td><td>18.7%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-riding-of-yorkshire/goole-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

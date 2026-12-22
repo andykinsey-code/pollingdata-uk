@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Ipswich Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/ipswich</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Ipswich (16 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/ipswich.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ipswich Council: LAB (48 Seats)</title>
+      <link>https://pollingdata.uk/local/ipswich</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Ipswich Council status: LAB. Composition (48 total seats): Labour: 29, Conservative: 5, Lib Dem: 3, Green: 1, Reform UK: 10.</description>
+      <content:encoded><![CDATA[<p><strong>Ipswich Council (East of England)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (48 seats):</strong> Labour: 29, Conservative: 5, Lib Dem: 3, Green: 1, Reform UK: 10</p><p><a href='https://pollingdata.uk/local/ipswich'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alexandra Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/alexandra</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/alexandra#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alexandra</category>
+      <description>Alexandra ward projected shares: LAB 47.6%, GRN 19.0%, CON 15.1%, REF 14.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Alexandra Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.6%</td></tr><tr><td>GRN</td><td>19.0%</td></tr><tr><td>CON</td><td>15.1%</td></tr><tr><td>REF</td><td>14.9%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/alexandra'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bixley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/bixley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/bixley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bixley</category>
+      <description>Bixley ward projected shares: CON 40.0%, LAB 25.9%, REF 24.0%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bixley Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.0%</td></tr><tr><td>LAB</td><td>25.9%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/bixley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridge Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/bridge</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/bridge#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridge</category>
+      <description>Bridge ward projected shares: LAB 45.0%, REF 25.4%, CON 17.1%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridge Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.0%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>CON</td><td>17.1%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Castle Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/castle-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/castle-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Castle Hill</category>
+      <description>Castle Hill ward projected shares: CON 38.8%, REF 27.4%, LAB 14.0%, GRN 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Castle Hill Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.8%</td></tr><tr><td>REF</td><td>27.4%</td></tr><tr><td>LAB</td><td>14.0%</td></tr><tr><td>GRN</td><td>12.5%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/castle-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gainsborough Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/gainsborough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/gainsborough#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gainsborough</category>
+      <description>Gainsborough ward projected shares: LAB 44.4%, REF 25.8%, CON 17.7%, GRN 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Gainsborough Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.4%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>CON</td><td>17.7%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/gainsborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gipping Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/gipping</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/gipping#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gipping</category>
+      <description>Gipping ward projected shares: LAB 45.5%, REF 25.6%, CON 16.6%, GRN 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Gipping Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.5%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>CON</td><td>16.6%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/gipping'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Holywells Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/holywells</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/holywells#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Holywells</category>
+      <description>Holywells ward projected shares: LAB 53.2%, CON 17.6%, REF 16.1%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Holywells Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.2%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>REF</td><td>16.1%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/holywells'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Priory Heath Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/priory-heath</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/priory-heath#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Priory Heath</category>
+      <description>Priory Heath ward projected shares: LAB 43.5%, REF 26.0%, CON 18.2%, GRN 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Priory Heath Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.5%</td></tr><tr><td>REF</td><td>26.0%</td></tr><tr><td>CON</td><td>18.2%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/priory-heath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rushmere Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/rushmere</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/rushmere#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Rushmere</category>
+      <description>Rushmere ward projected shares: LAB 51.5%, CON 20.3%, REF 16.5%, GRN 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Rushmere Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.5%</td></tr><tr><td>CON</td><td>20.3%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/rushmere'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sprites Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/ipswich/sprites</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/ipswich/sprites#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Sprites</category>
+      <description>Sprites ward projected shares: LAB 41.3%, REF 26.9%, CON 20.9%, GRN 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Sprites Ward (Ipswich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.3%</td></tr><tr><td>REF</td><td>26.9%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/ipswich/sprites'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

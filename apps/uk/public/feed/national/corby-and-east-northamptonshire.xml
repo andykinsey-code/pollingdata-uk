@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Corby and East Northamptonshire Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/corby-and-east-northamptonshire</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Corby and East Northamptonshire (East Midlands).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/corby-and-east-northamptonshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Corby and East Northamptonshire: LAB HOLD: Projected to retain Corby and East Northamptonshire with 35.5% (range 33.5–38.1%), ahead of CON (27.6%) by 7.9 pts.</title>
+      <link>https://pollingdata.uk/constituency/corby-and-east-northamptonshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/corby-and-east-northamptonshire#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Corby and East Northamptonshire with 35.5% (range 33.5–38.1%), ahead of CON (27.6%) by 7.9 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Corby and East Northamptonshire with 35.5% (range 33.5–38.1%), ahead of CON (27.6%) by 7.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>35.5%</td><td>33.5% – 38.1%</td></tr><tr><td><strong>CON</strong></td><td>27.6%</td><td>25.9% – 29.4%</td></tr><tr><td><strong>REF</strong></td><td>25.2%</td><td>22.8% – 27.2%</td></tr><tr><td><strong>GRN</strong></td><td>8.2%</td><td>6.4% – 10.2%</td></tr><tr><td><strong>LD</strong></td><td>2.9%</td><td>0.3% – 4.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/corby-and-east-northamptonshire'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: CON needs a 3.9% swing to challenge LAB in Corby and East Northamptonshire</title>
+      <link>https://pollingdata.uk/constituency/corby-and-east-northamptonshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/corby-and-east-northamptonshire#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Corby and East Northamptonshire, LAB leads on 35.5% followed by CON on 27.6%. A swing of 3.9% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Corby and East Northamptonshire, LAB leads on 35.5% followed by CON on 27.6%. A swing of 3.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/corby-and-east-northamptonshire'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

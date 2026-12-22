@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Stafford Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/stafford</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Stafford (23 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/stafford.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stafford Council: LAB/IND/GRN (40 Seats)</title>
+      <link>https://pollingdata.uk/local/stafford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Stafford Council status: LAB/IND/GRN. Composition (40 total seats): Labour: 11, Conservative: 15, Lib Dem: 1, Green: 5, Other: 8.</description>
+      <content:encoded><![CDATA[<p><strong>Stafford Council (West Midlands)</strong></p><p><strong>Political Control:</strong> LAB/IND/GRN</p><p><strong>Seat Distribution (40 seats):</strong> Labour: 11, Conservative: 15, Lib Dem: 1, Green: 5, Other: 8</p><p><a href='https://pollingdata.uk/local/stafford'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barlaston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/barlaston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/barlaston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barlaston</category>
+      <description>Barlaston ward projected shares: CON 50.3%, REF 21.5%, LAB 21.1%, GRN 3.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Barlaston Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.3%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>LAB</td><td>21.1%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/barlaston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Baswich Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/baswich</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/baswich#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Baswich</category>
+      <description>Baswich ward projected shares: CON 48.3%, LAB 25.1%, REF 18.0%, GRN 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Baswich Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.3%</td></tr><tr><td>LAB</td><td>25.1%</td></tr><tr><td>REF</td><td>18.0%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/baswich'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Common Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/common</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/common#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Common</category>
+      <description>Common ward projected shares: LAB 53.6%, REF 19.7%, CON 16.7%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Common Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.6%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>CON</td><td>16.7%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/common'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/coton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/coton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coton</category>
+      <description>Coton ward projected shares: LAB 40.9%, CON 27.6%, REF 19.8%, GRN 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Coton Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.9%</td></tr><tr><td>CON</td><td>27.6%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>GRN</td><td>9.5%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/coton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Doxey &amp; Castletown Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/doxey-and-castletown</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/doxey-and-castletown#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Doxey &amp; Castletown</category>
+      <description>Doxey &amp; Castletown ward projected shares: GRN 32.7%, LAB 28.5%, REF 19.6%, CON 17.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Doxey &amp; Castletown Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>32.7%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/doxey-and-castletown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eccleshall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/eccleshall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/eccleshall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eccleshall</category>
+      <description>Eccleshall ward projected shares: CON 48.5%, LAB 24.1%, REF 19.1%, GRN 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Eccleshall Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.5%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>REF</td><td>19.1%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/eccleshall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Forebridge Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/forebridge</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/forebridge#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Forebridge</category>
+      <description>Forebridge ward projected shares: LAB 53.8%, REF 18.5%, CON 17.0%, GRN 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Forebridge Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.8%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/forebridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fulford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/fulford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/fulford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fulford</category>
+      <description>Fulford ward projected shares: CON 37.8%, REF 21.5%, LAB 21.3%, LD 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Fulford Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.8%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>LAB</td><td>21.3%</td></tr><tr><td>LD</td><td>14.4%</td></tr><tr><td>GRN</td><td>3.4%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/fulford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gnosall &amp; Woodseaves Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/gnosall-and-woodseaves</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/gnosall-and-woodseaves#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gnosall &amp; Woodseaves</category>
+      <description>Gnosall &amp; Woodseaves ward projected shares: CON 35.6%, LAB 24.6%, REF 19.3%, GRN 18.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Gnosall &amp; Woodseaves Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.6%</td></tr><tr><td>LAB</td><td>24.6%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>GRN</td><td>18.4%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/gnosall-and-woodseaves'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Haywood &amp; Hixon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stafford/haywood-and-hixon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stafford/haywood-and-hixon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Haywood &amp; Hixon</category>
+      <description>Haywood &amp; Hixon ward projected shares: CON 50.2%, LAB 21.4%, OTH 16.3%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Haywood &amp; Hixon Ward (Stafford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.2%</td></tr><tr><td>LAB</td><td>21.4%</td></tr><tr><td>OTH</td><td>16.3%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>REF</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stafford/haywood-and-hixon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

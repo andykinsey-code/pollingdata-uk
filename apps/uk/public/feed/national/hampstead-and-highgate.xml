@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Hampstead and Highgate Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/hampstead-and-highgate</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Hampstead and Highgate (London).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/hampstead-and-highgate.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hampstead and Highgate: LAB HOLD: Projected to retain Hampstead and Highgate with 41.6% (range 39.5–44.4%), ahead of GRN (20.5%) by 21.1 pts.</title>
+      <link>https://pollingdata.uk/constituency/hampstead-and-highgate</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/hampstead-and-highgate#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Hampstead and Highgate with 41.6% (range 39.5–44.4%), ahead of GRN (20.5%) by 21.1 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Hampstead and Highgate with 41.6% (range 39.5–44.4%), ahead of GRN (20.5%) by 21.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>41.6%</td><td>39.5% – 44.4%</td></tr><tr><td><strong>GRN</strong></td><td>20.5%</td><td>16.0% – 23.5%</td></tr><tr><td><strong>CON</strong></td><td>16.4%</td><td>14.4% – 18.1%</td></tr><tr><td><strong>REF</strong></td><td>10.3%</td><td>7.6% – 14.3%</td></tr><tr><td><strong>LD</strong></td><td>10.2%</td><td>8.7% – 11.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.8%</td><td>0.0% – 2.7%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/hampstead-and-highgate'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: GRN needs a 10.6% swing to challenge LAB in Hampstead and Highgate</title>
+      <link>https://pollingdata.uk/constituency/hampstead-and-highgate</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/hampstead-and-highgate#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Hampstead and Highgate, LAB leads on 41.6% followed by GRN on 20.5%. A swing of 10.6% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Hampstead and Highgate, LAB leads on 41.6% followed by GRN on 20.5%. A swing of 10.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/hampstead-and-highgate'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

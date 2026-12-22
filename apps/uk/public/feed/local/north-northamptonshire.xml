@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - North Northamptonshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/north-northamptonshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for North Northamptonshire (26 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/north-northamptonshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>North Northamptonshire Council: REF (68 Seats)</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>North Northamptonshire Council status: REF. Composition (68 total seats): Labour: 4, Conservative: 11, Lib Dem: 1, Green: 8, Reform UK: 39, Other: 5.</description>
+      <content:encoded><![CDATA[<p><strong>North Northamptonshire Council (East Midlands)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (68 seats):</strong> Labour: 4, Conservative: 11, Lib Dem: 1, Green: 8, Reform UK: 39, Other: 5</p><p><a href='https://pollingdata.uk/local/north-northamptonshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brickhill and Queensway Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/brickhill-and-queensway</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/brickhill-and-queensway#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brickhill and Queensway</category>
+      <description>Brickhill and Queensway ward projected shares: REF 47.9%, LAB 25.5%, CON 17.5%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Brickhill and Queensway Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>47.9%</td></tr><tr><td>LAB</td><td>25.5%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/brickhill-and-queensway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burton and Broughton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/burton-and-broughton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/burton-and-broughton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burton and Broughton</category>
+      <description>Burton and Broughton ward projected shares: CON 43.7%, LAB 22.1%, REF 17.5%, GRN 14.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Burton and Broughton Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.7%</td></tr><tr><td>LAB</td><td>22.1%</td></tr><tr><td>REF</td><td>17.5%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/burton-and-broughton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clover Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/clover-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/clover-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clover Hill</category>
+      <description>Clover Hill ward projected shares: GRN 39.3%, LAB 23.1%, CON 19.0%, REF 16.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Clover Hill Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>39.3%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>CON</td><td>19.0%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/clover-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Corby Rural Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/corby-rural</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/corby-rural#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Corby Rural</category>
+      <description>Corby Rural ward projected shares: CON 36.2%, LAB 35.1%, REF 16.9%, GRN 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Corby Rural Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.2%</td></tr><tr><td>LAB</td><td>35.1%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/corby-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Corby West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/corby-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/corby-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Corby West</category>
+      <description>Corby West ward projected shares: REF 35.7%, LAB 35.6%, CON 20.6%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Corby West Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>35.7%</td></tr><tr><td>LAB</td><td>35.6%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/corby-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Croyland and Swanspool Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/croyland-and-swanspool</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/croyland-and-swanspool#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Croyland and Swanspool</category>
+      <description>Croyland and Swanspool ward projected shares: REF 46.4%, LAB 26.3%, CON 18.0%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Croyland and Swanspool Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.4%</td></tr><tr><td>LAB</td><td>26.3%</td></tr><tr><td>CON</td><td>18.0%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/croyland-and-swanspool'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Desborough Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/desborough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/desborough#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Desborough</category>
+      <description>Desborough ward projected shares: CON 39.2%, LAB 20.9%, REF 16.4%, GRN 13.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Desborough Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.2%</td></tr><tr><td>LAB</td><td>20.9%</td></tr><tr><td>REF</td><td>16.4%</td></tr><tr><td>GRN</td><td>13.0%</td></tr><tr><td>OTH</td><td>9.1%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/desborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Earls Barton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/earls-barton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/earls-barton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Earls Barton</category>
+      <description>Earls Barton ward projected shares: CON 37.4%, REF 20.3%, LAB 16.2%, OTH 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Earls Barton Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.4%</td></tr><tr><td>REF</td><td>20.3%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>LD</td><td>7.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/earls-barton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Finedon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/finedon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/finedon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Finedon</category>
+      <description>Finedon ward projected shares: REF 45.1%, LAB 26.4%, CON 19.4%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Finedon Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>45.1%</td></tr><tr><td>LAB</td><td>26.4%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/finedon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hatton Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/north-northamptonshire/hatton-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-northamptonshire/hatton-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hatton Park</category>
+      <description>Hatton Park ward projected shares: REF 46.0%, LAB 24.7%, CON 20.5%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Hatton Park Ward (North Northamptonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.0%</td></tr><tr><td>LAB</td><td>24.7%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-northamptonshire/hatton-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

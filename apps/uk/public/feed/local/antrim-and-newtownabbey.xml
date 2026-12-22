@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Antrim and Newtownabbey Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/antrim-and-newtownabbey</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Antrim and Newtownabbey (40 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/antrim-and-newtownabbey.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Antrim and Newtownabbey Council: NULL (40 Seats)</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Antrim and Newtownabbey Council status: NULL. Composition (40 total seats): Other: 40.</description>
+      <content:encoded><![CDATA[<p><strong>Antrim and Newtownabbey Council ()</strong></p><p><strong>Political Control:</strong> NULL</p><p><strong>Seat Distribution (40 seats):</strong> Other: 40</p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abbey Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/abbey</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/abbey#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Abbey</category>
+      <description>Abbey ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Abbey Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldergrove Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/aldergrove</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/aldergrove#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldergrove</category>
+      <description>Aldergrove ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Aldergrove Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/aldergrove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Antrim Centre Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/antrim-centre</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/antrim-centre#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Antrim Centre</category>
+      <description>Antrim Centre ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Antrim Centre Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/antrim-centre'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ballyclare East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/ballyclare-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/ballyclare-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ballyclare East</category>
+      <description>Ballyclare East ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Ballyclare East Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/ballyclare-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ballyclare West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/ballyclare-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/ballyclare-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ballyclare West</category>
+      <description>Ballyclare West ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Ballyclare West Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/ballyclare-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ballyduff Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/ballyduff</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/ballyduff#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ballyduff</category>
+      <description>Ballyduff ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Ballyduff Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/ballyduff'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ballyhenry Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/ballyhenry</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/ballyhenry#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ballyhenry</category>
+      <description>Ballyhenry ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Ballyhenry Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/ballyhenry'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ballynure Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/ballynure</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/ballynure#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ballynure</category>
+      <description>Ballynure ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Ballynure Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/ballynure'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ballyrobert Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/ballyrobert</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/ballyrobert#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ballyrobert</category>
+      <description>Ballyrobert ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Ballyrobert Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/ballyrobert'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burnthill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/antrim-and-newtownabbey/burnthill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/antrim-and-newtownabbey/burnthill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burnthill</category>
+      <description>Burnthill ward projected shares: Modelled ward estimates.</description>
+      <content:encoded><![CDATA[<p><strong>Burnthill Ward (Antrim and Newtownabbey)</strong></p><p><a href='https://pollingdata.uk/local/antrim-and-newtownabbey/burnthill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

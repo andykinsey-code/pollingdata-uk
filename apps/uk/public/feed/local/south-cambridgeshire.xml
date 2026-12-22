@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - South Cambridgeshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/south-cambridgeshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for South Cambridgeshire (26 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/south-cambridgeshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>South Cambridgeshire Council: LD (45 Seats)</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>South Cambridgeshire Council status: LD. Composition (45 total seats): Conservative: 2, Lib Dem: 43.</description>
+      <content:encoded><![CDATA[<p><strong>South Cambridgeshire Council (East of England)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (45 seats):</strong> Conservative: 2, Lib Dem: 43</p><p><a href='https://pollingdata.uk/local/south-cambridgeshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Balsham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/balsham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/balsham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Balsham</category>
+      <description>Balsham ward projected shares: LD 55.2%, CON 21.8%, REF 11.1%, LAB 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Balsham Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>55.2%</td></tr><tr><td>CON</td><td>21.8%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>LAB</td><td>5.9%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/balsham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bar Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/bar-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/bar-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bar Hill</category>
+      <description>Bar Hill ward projected shares: LD 48.5%, CON 22.7%, REF 12.9%, LAB 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bar Hill Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.5%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>LAB</td><td>7.5%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/bar-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barrington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/barrington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/barrington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barrington</category>
+      <description>Barrington ward projected shares: LD 55.4%, CON 21.4%, REF 11.1%, LAB 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Barrington Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>55.4%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>LAB</td><td>6.1%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/barrington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bassingbourn Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/bassingbourn</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/bassingbourn#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bassingbourn</category>
+      <description>Bassingbourn ward projected shares: LD 54.6%, CON 21.1%, REF 11.6%, LAB 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bassingbourn Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>54.6%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>REF</td><td>11.6%</td></tr><tr><td>LAB</td><td>6.4%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/bassingbourn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Caldecote Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/caldecote</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/caldecote#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Caldecote</category>
+      <description>Caldecote ward projected shares: LD 50.4%, CON 21.3%, REF 11.9%, LAB 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Caldecote Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.4%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>11.9%</td></tr><tr><td>LAB</td><td>7.3%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/caldecote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cambourne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/cambourne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/cambourne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cambourne</category>
+      <description>Cambourne ward projected shares: LD 51.0%, CON 17.0%, REF 11.4%, LAB 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Cambourne Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.0%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>REF</td><td>11.4%</td></tr><tr><td>LAB</td><td>9.2%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>4.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/cambourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Caxton &amp; Papworth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/caxton-and-papworth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/caxton-and-papworth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Caxton &amp; Papworth</category>
+      <description>Caxton &amp; Papworth ward projected shares: LD 50.0%, CON 20.4%, REF 12.3%, LAB 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Caxton &amp; Papworth Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.0%</td></tr><tr><td>CON</td><td>20.4%</td></tr><tr><td>REF</td><td>12.3%</td></tr><tr><td>LAB</td><td>8.1%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/caxton-and-papworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cottenham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/cottenham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/cottenham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cottenham</category>
+      <description>Cottenham ward projected shares: LD 46.5%, CON 23.5%, REF 13.1%, LAB 10.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Cottenham Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.5%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>LAB</td><td>10.7%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/cottenham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Duxford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/duxford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/duxford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Duxford</category>
+      <description>Duxford ward projected shares: LD 56.0%, CON 20.5%, REF 11.0%, LAB 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Duxford Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>56.0%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>LAB</td><td>6.4%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/duxford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fen Ditton &amp; Fulbourn Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/south-cambridgeshire/fen-ditton-and-fulbourn</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/south-cambridgeshire/fen-ditton-and-fulbourn#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fen Ditton &amp; Fulbourn</category>
+      <description>Fen Ditton &amp; Fulbourn ward projected shares: LD 56.0%, CON 20.3%, REF 10.2%, LAB 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Fen Ditton &amp; Fulbourn Ward (South Cambridgeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>56.0%</td></tr><tr><td>CON</td><td>20.3%</td></tr><tr><td>REF</td><td>10.2%</td></tr><tr><td>LAB</td><td>6.8%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-cambridgeshire/fen-ditton-and-fulbourn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

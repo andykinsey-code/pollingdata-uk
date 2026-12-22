@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Braintree Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/braintree</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Braintree (26 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/braintree.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Braintree Council: CON (49 Seats)</title>
+      <link>https://pollingdata.uk/local/braintree</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Braintree Council status: CON. Composition (49 total seats): Labour: 9, Conservative: 25, Green: 4, Reform UK: 1, Other: 10.</description>
+      <content:encoded><![CDATA[<p><strong>Braintree Council (East of England)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (49 seats):</strong> Labour: 9, Conservative: 25, Green: 4, Reform UK: 1, Other: 10</p><p><a href='https://pollingdata.uk/local/braintree'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bocking Blackwater Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/bocking-blackwater</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/bocking-blackwater#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bocking Blackwater</category>
+      <description>Bocking Blackwater ward projected shares: CON 47.0%, REF 23.5%, LAB 19.1%, GRN 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bocking Blackwater Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.0%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/bocking-blackwater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bocking North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/bocking-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/bocking-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bocking North</category>
+      <description>Bocking North ward projected shares: CON 39.0%, LAB 27.2%, REF 24.3%, GRN 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bocking North Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.0%</td></tr><tr><td>LAB</td><td>27.2%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/bocking-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bocking South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/bocking-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/bocking-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bocking South</category>
+      <description>Bocking South ward projected shares: CON 33.8%, LAB 31.2%, REF 24.1%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bocking South Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.8%</td></tr><tr><td>LAB</td><td>31.2%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/bocking-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Braintree Central &amp; Beckers Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/braintree-central-and-beckers-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/braintree-central-and-beckers-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Braintree Central &amp; Beckers Green</category>
+      <description>Braintree Central &amp; Beckers Green ward projected shares: LAB 43.4%, REF 24.3%, CON 20.5%, GRN 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Braintree Central &amp; Beckers Green Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.4%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/braintree-central-and-beckers-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Braintree South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/braintree-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/braintree-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Braintree South</category>
+      <description>Braintree South ward projected shares: CON 34.2%, LAB 31.3%, REF 23.2%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Braintree South Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.2%</td></tr><tr><td>LAB</td><td>31.3%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/braintree-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Braintree West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/braintree-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/braintree-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Braintree West</category>
+      <description>Braintree West ward projected shares: CON 51.0%, REF 22.5%, LAB 16.3%, GRN 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Braintree West Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.0%</td></tr><tr><td>REF</td><td>22.5%</td></tr><tr><td>LAB</td><td>16.3%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/braintree-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bumpstead Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/bumpstead</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/bumpstead#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bumpstead</category>
+      <description>Bumpstead ward projected shares: CON 51.6%, REF 22.1%, LAB 16.3%, GRN 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bumpstead Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.6%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>LAB</td><td>16.3%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/bumpstead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coggeshall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/coggeshall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/coggeshall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coggeshall</category>
+      <description>Coggeshall ward projected shares: REF 32.1%, CON 26.9%, LAB 15.8%, OTH 13.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Coggeshall Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>32.1%</td></tr><tr><td>CON</td><td>26.9%</td></tr><tr><td>LAB</td><td>15.8%</td></tr><tr><td>OTH</td><td>13.3%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/coggeshall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gosfield &amp; Greenstead Green Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/gosfield-and-greenstead-green</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/gosfield-and-greenstead-green#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gosfield &amp; Greenstead Green</category>
+      <description>Gosfield &amp; Greenstead Green ward projected shares: CON 53.4%, REF 23.1%, LAB 14.2%, GRN 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Gosfield &amp; Greenstead Green Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.4%</td></tr><tr><td>REF</td><td>23.1%</td></tr><tr><td>LAB</td><td>14.2%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/gosfield-and-greenstead-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Great Notley &amp; Black Notley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/braintree/great-notley-and-black-notley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/braintree/great-notley-and-black-notley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Great Notley &amp; Black Notley</category>
+      <description>Great Notley &amp; Black Notley ward projected shares: CON 50.1%, REF 21.4%, LAB 17.8%, GRN 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Great Notley &amp; Black Notley Ward (Braintree)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.1%</td></tr><tr><td>REF</td><td>21.4%</td></tr><tr><td>LAB</td><td>17.8%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/braintree/great-notley-and-black-notley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

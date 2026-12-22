@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Cotswold Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/cotswold</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Cotswold (32 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/cotswold.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cotswold Council: LD (34 Seats)</title>
+      <link>https://pollingdata.uk/local/cotswold</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Cotswold Council status: LD. Composition (34 total seats): Conservative: 10, Lib Dem: 22, Green: 1, Other: 1.</description>
+      <content:encoded><![CDATA[<p><strong>Cotswold Council (South West)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (34 seats):</strong> Conservative: 10, Lib Dem: 22, Green: 1, Other: 1</p><p><a href='https://pollingdata.uk/local/cotswold'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abbey Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/abbey</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/abbey#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Abbey</category>
+      <description>Abbey ward projected shares: LD 55.9%, CON 23.9%, REF 11.2%, GRN 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbey Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>55.9%</td></tr><tr><td>CON</td><td>23.9%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blockley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/blockley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/blockley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blockley</category>
+      <description>Blockley ward projected shares: GRN 31.9%, CON 25.5%, LD 17.7%, REF 14.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Blockley Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>31.9%</td></tr><tr><td>CON</td><td>25.5%</td></tr><tr><td>LD</td><td>17.7%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>LAB</td><td>10.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/blockley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bourton Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/bourton-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/bourton-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bourton Vale</category>
+      <description>Bourton Vale ward projected shares: CON 52.0%, LD 16.8%, REF 14.3%, LAB 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bourton Vale Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.0%</td></tr><tr><td>LD</td><td>16.8%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>LAB</td><td>9.4%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/bourton-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bourton Village Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/bourton-village</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/bourton-village#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bourton Village</category>
+      <description>Bourton Village ward projected shares: LD 41.8%, CON 25.5%, REF 14.8%, LAB 10.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bourton Village Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>41.8%</td></tr><tr><td>CON</td><td>25.5%</td></tr><tr><td>REF</td><td>14.8%</td></tr><tr><td>LAB</td><td>10.1%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/bourton-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Campden &amp; Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/campden-and-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/campden-and-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Campden &amp; Vale</category>
+      <description>Campden &amp; Vale ward projected shares: CON 51.9%, LD 17.0%, REF 14.2%, LAB 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Campden &amp; Vale Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.9%</td></tr><tr><td>LD</td><td>17.0%</td></tr><tr><td>REF</td><td>14.2%</td></tr><tr><td>LAB</td><td>9.9%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/campden-and-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chedworth &amp; Churn Valley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/chedworth-and-churn-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/chedworth-and-churn-valley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chedworth &amp; Churn Valley</category>
+      <description>Chedworth &amp; Churn Valley ward projected shares: LD 43.0%, CON 25.7%, REF 13.8%, LAB 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Chedworth &amp; Churn Valley Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.0%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>REF</td><td>13.8%</td></tr><tr><td>LAB</td><td>9.9%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/chedworth-and-churn-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chesterton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/chesterton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/chesterton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chesterton</category>
+      <description>Chesterton ward projected shares: LD 53.9%, CON 24.7%, REF 12.1%, LAB 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chesterton Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>53.9%</td></tr><tr><td>CON</td><td>24.7%</td></tr><tr><td>REF</td><td>12.1%</td></tr><tr><td>LAB</td><td>4.4%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/chesterton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coln Valley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/coln-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/coln-valley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coln Valley</category>
+      <description>Coln Valley ward projected shares: CON 51.1%, LD 17.6%, REF 13.9%, LAB 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Coln Valley Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.1%</td></tr><tr><td>LD</td><td>17.6%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>LAB</td><td>10.0%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/coln-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ermin Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/ermin</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/ermin#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ermin</category>
+      <description>Ermin ward projected shares: CON 49.3%, LD 19.1%, REF 13.2%, LAB 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Ermin Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.3%</td></tr><tr><td>LD</td><td>19.1%</td></tr><tr><td>REF</td><td>13.2%</td></tr><tr><td>LAB</td><td>10.5%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/ermin'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fairford North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/cotswold/fairford-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cotswold/fairford-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fairford North</category>
+      <description>Fairford North ward projected shares: LD 53.6%, CON 25.4%, REF 12.2%, LAB 4.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Fairford North Ward (Cotswold)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>53.6%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>REF</td><td>12.2%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cotswold/fairford-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

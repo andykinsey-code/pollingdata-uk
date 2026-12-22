@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Walsall Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/walsall</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Walsall (20 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/walsall.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Walsall Council: REF (60 Seats)</title>
+      <link>https://pollingdata.uk/local/walsall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Walsall Council status: REF. Composition (60 total seats): Labour: 1, Conservative: 10, Reform UK: 40, Other: 9.</description>
+      <content:encoded><![CDATA[<p><strong>Walsall Council (West Midlands)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (60 seats):</strong> Labour: 1, Conservative: 10, Reform UK: 40, Other: 9</p><p><a href='https://pollingdata.uk/local/walsall'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldridge Central and South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/aldridge-central-and-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/aldridge-central-and-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldridge Central and South</category>
+      <description>Aldridge Central and South ward projected shares: CON 45.5%, REF 31.1%, LAB 16.3%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldridge Central and South Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.5%</td></tr><tr><td>REF</td><td>31.1%</td></tr><tr><td>LAB</td><td>16.3%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/aldridge-central-and-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldridge North and Walsall Wood Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/aldridge-north-and-walsall-wood</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/aldridge-north-and-walsall-wood#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldridge North and Walsall Wood</category>
+      <description>Aldridge North and Walsall Wood ward projected shares: REF 42.3%, CON 34.1%, LAB 16.2%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldridge North and Walsall Wood Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>42.3%</td></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/aldridge-north-and-walsall-wood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bentley and Darlaston North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/bentley-and-darlaston-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/bentley-and-darlaston-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bentley and Darlaston North</category>
+      <description>Bentley and Darlaston North ward projected shares: REF 48.6%, LAB 30.8%, CON 11.2%, GRN 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bentley and Darlaston North Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.6%</td></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>CON</td><td>11.2%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/bentley-and-darlaston-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Birchills Leamore Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/birchills-leamore</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/birchills-leamore#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Birchills Leamore</category>
+      <description>Birchills Leamore ward projected shares: LAB 31.9%, CON 28.6%, REF 22.6%, OTH 9.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Birchills Leamore Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.9%</td></tr><tr><td>CON</td><td>28.6%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>OTH</td><td>9.0%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/birchills-leamore'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blakenall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/blakenall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/blakenall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blakenall</category>
+      <description>Blakenall ward projected shares: LAB 32.0%, REF 22.7%, CON 20.2%, OTH 16.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Blakenall Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>REF</td><td>22.7%</td></tr><tr><td>CON</td><td>20.2%</td></tr><tr><td>OTH</td><td>16.8%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/blakenall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bloxwich East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/bloxwich-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/bloxwich-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bloxwich East</category>
+      <description>Bloxwich East ward projected shares: CON 38.6%, REF 26.6%, LAB 21.4%, GRN 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bloxwich East Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.6%</td></tr><tr><td>REF</td><td>26.6%</td></tr><tr><td>LAB</td><td>21.4%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>5.9%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/bloxwich-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bloxwich West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/bloxwich-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/bloxwich-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bloxwich West</category>
+      <description>Bloxwich West ward projected shares: REF 50.7%, LAB 20.9%, CON 15.0%, GRN 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bloxwich West Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.7%</td></tr><tr><td>LAB</td><td>20.9%</td></tr><tr><td>CON</td><td>15.0%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>5.9%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/bloxwich-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brownhills Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/brownhills</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/brownhills#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brownhills</category>
+      <description>Brownhills ward projected shares: REF 52.6%, CON 22.6%, LAB 17.5%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Brownhills Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>52.6%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>LAB</td><td>17.5%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/brownhills'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Darlaston South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/darlaston-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/darlaston-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Darlaston South</category>
+      <description>Darlaston South ward projected shares: REF 48.6%, LAB 32.5%, CON 10.7%, GRN 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Darlaston South Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.6%</td></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>CON</td><td>10.7%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>LD</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/darlaston-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paddock Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/walsall/paddock</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/walsall/paddock#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Paddock</category>
+      <description>Paddock ward projected shares: CON 45.4%, LAB 21.7%, REF 16.8%, OTH 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Paddock Ward (Walsall)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.4%</td></tr><tr><td>LAB</td><td>21.7%</td></tr><tr><td>REF</td><td>16.8%</td></tr><tr><td>OTH</td><td>8.6%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/walsall/paddock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

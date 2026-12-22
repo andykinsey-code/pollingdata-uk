@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Wiltshire Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/wiltshire</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Wiltshire (98 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/wiltshire.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wiltshire Council: LD/IND (98 Seats)</title>
+      <link>https://pollingdata.uk/local/wiltshire</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Wiltshire Council status: LD/IND. Composition (98 total seats): Labour: 1, Conservative: 38, Lib Dem: 43, Reform UK: 10, Other: 6.</description>
+      <content:encoded><![CDATA[<p><strong>Wiltshire Council (South West)</strong></p><p><strong>Political Control:</strong> LD/IND</p><p><strong>Seat Distribution (98 seats):</strong> Labour: 1, Conservative: 38, Lib Dem: 43, Reform UK: 10, Other: 6</p><p><a href='https://pollingdata.uk/local/wiltshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldbourne &amp; Ramsbury Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/aldbourne-and-ramsbury</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/aldbourne-and-ramsbury#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldbourne &amp; Ramsbury</category>
+      <description>Aldbourne &amp; Ramsbury ward projected shares: CON 52.2%, REF 17.1%, LAB 15.1%, LD 10.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldbourne &amp; Ramsbury Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.2%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>LAB</td><td>15.1%</td></tr><tr><td>LD</td><td>10.7%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/aldbourne-and-ramsbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alderbury &amp; Whiteparish Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/alderbury-and-whiteparish</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/alderbury-and-whiteparish#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alderbury &amp; Whiteparish</category>
+      <description>Alderbury &amp; Whiteparish ward projected shares: CON 50.9%, LAB 15.8%, LD 15.6%, REF 12.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Alderbury &amp; Whiteparish Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.9%</td></tr><tr><td>LAB</td><td>15.8%</td></tr><tr><td>LD</td><td>15.6%</td></tr><tr><td>REF</td><td>12.1%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/alderbury-and-whiteparish'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amesbury East &amp; Bulford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/amesbury-east-and-bulford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/amesbury-east-and-bulford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Amesbury East &amp; Bulford</category>
+      <description>Amesbury East &amp; Bulford ward projected shares: REF 42.3%, CON 21.1%, LAB 19.1%, LD 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Amesbury East &amp; Bulford Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>42.3%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>LD</td><td>11.2%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/amesbury-east-and-bulford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amesbury South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/amesbury-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/amesbury-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Amesbury South</category>
+      <description>Amesbury South ward projected shares: LD 36.9%, CON 20.4%, LAB 19.2%, REF 17.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Amesbury South Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.9%</td></tr><tr><td>CON</td><td>20.4%</td></tr><tr><td>LAB</td><td>19.2%</td></tr><tr><td>REF</td><td>17.5%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/amesbury-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amesbury West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/amesbury-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/amesbury-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Amesbury West</category>
+      <description>Amesbury West ward projected shares: CON 53.4%, REF 18.3%, LAB 14.4%, LD 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Amesbury West Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.4%</td></tr><tr><td>REF</td><td>18.3%</td></tr><tr><td>LAB</td><td>14.4%</td></tr><tr><td>LD</td><td>9.3%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/amesbury-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Avon Valley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/avon-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/avon-valley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Avon Valley</category>
+      <description>Avon Valley ward projected shares: CON 46.2%, LAB 18.2%, REF 17.5%, LD 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Avon Valley Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.2%</td></tr><tr><td>LAB</td><td>18.2%</td></tr><tr><td>REF</td><td>17.5%</td></tr><tr><td>LD</td><td>11.5%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/avon-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bowerhill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/bowerhill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/bowerhill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bowerhill</category>
+      <description>Bowerhill ward projected shares: CON 49.8%, LD 25.3%, REF 14.5%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bowerhill Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.8%</td></tr><tr><td>LD</td><td>25.3%</td></tr><tr><td>REF</td><td>14.5%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LAB</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/bowerhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Box &amp; Colerne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/box-and-colerne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/box-and-colerne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Box &amp; Colerne</category>
+      <description>Box &amp; Colerne ward projected shares: LD 52.7%, CON 23.4%, REF 13.3%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Box &amp; Colerne Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>52.7%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LAB</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/box-and-colerne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradford-on-Avon North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/bradford-on-avon-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/bradford-on-avon-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradford-on-Avon North</category>
+      <description>Bradford-on-Avon North ward projected shares: LD 52.6%, CON 23.6%, REF 13.1%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradford-on-Avon North Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>52.6%</td></tr><tr><td>CON</td><td>23.6%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LAB</td><td>5.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/bradford-on-avon-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bradford-on-Avon South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wiltshire/bradford-on-avon-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wiltshire/bradford-on-avon-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bradford-on-Avon South</category>
+      <description>Bradford-on-Avon South ward projected shares: LD 51.0%, CON 24.8%, REF 13.4%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradford-on-Avon South Ward (Wiltshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.0%</td></tr><tr><td>CON</td><td>24.8%</td></tr><tr><td>REF</td><td>13.4%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LAB</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wiltshire/bradford-on-avon-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Chelmsford Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/chelmsford</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Chelmsford (24 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/chelmsford.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chelmsford Council: LD (57 Seats)</title>
+      <link>https://pollingdata.uk/local/chelmsford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Chelmsford Council status: LD. Composition (57 total seats): Conservative: 19, Lib Dem: 31, Reform UK: 2, Other: 5.</description>
+      <content:encoded><![CDATA[<p><strong>Chelmsford Council (East of England)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (57 seats):</strong> Conservative: 19, Lib Dem: 31, Reform UK: 2, Other: 5</p><p><a href='https://pollingdata.uk/local/chelmsford'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bicknacre and East and West Hanningfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/bicknacre-and-east-and-west-hanningfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/bicknacre-and-east-and-west-hanningfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bicknacre and East and West Hanningfield</category>
+      <description>Bicknacre and East and West Hanningfield ward projected shares: CON 39.4%, REF 24.8%, OTH 12.5%, LAB 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bicknacre and East and West Hanningfield Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.4%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>LAB</td><td>11.1%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/bicknacre-and-east-and-west-hanningfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boreham and The Leighs Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/boreham-and-the-leighs</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/boreham-and-the-leighs#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Boreham and The Leighs</category>
+      <description>Boreham and The Leighs ward projected shares: CON 49.8%, LAB 19.5%, REF 15.8%, LD 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Boreham and The Leighs Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.8%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>REF</td><td>15.8%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/boreham-and-the-leighs'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Broomfield and The Walthams Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/broomfield-and-the-walthams</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/broomfield-and-the-walthams#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Broomfield and The Walthams</category>
+      <description>Broomfield and The Walthams ward projected shares: CON 50.6%, LAB 20.1%, REF 14.5%, LD 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Broomfield and The Walthams Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.6%</td></tr><tr><td>LAB</td><td>20.1%</td></tr><tr><td>REF</td><td>14.5%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/broomfield-and-the-walthams'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chelmer Village and Beaulieu Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/chelmer-village-and-beaulieu-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/chelmer-village-and-beaulieu-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chelmer Village and Beaulieu Park</category>
+      <description>Chelmer Village and Beaulieu Park ward projected shares: LD 43.2%, CON 29.3%, REF 15.4%, LAB 7.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chelmer Village and Beaulieu Park Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.2%</td></tr><tr><td>CON</td><td>29.3%</td></tr><tr><td>REF</td><td>15.4%</td></tr><tr><td>LAB</td><td>7.4%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/chelmer-village-and-beaulieu-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chelmsford Rural West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/chelmsford-rural-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/chelmsford-rural-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chelmsford Rural West</category>
+      <description>Chelmsford Rural West ward projected shares: CON 52.5%, LAB 18.3%, REF 15.4%, LD 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Chelmsford Rural West Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.5%</td></tr><tr><td>LAB</td><td>18.3%</td></tr><tr><td>REF</td><td>15.4%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/chelmsford-rural-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Galleywood Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/galleywood</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/galleywood#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Galleywood</category>
+      <description>Galleywood ward projected shares: CON 38.8%, REF 24.3%, OTH 12.5%, LAB 12.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Galleywood Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.8%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>OTH</td><td>12.5%</td></tr><tr><td>LAB</td><td>12.2%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/galleywood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Goat Hall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/goat-hall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/goat-hall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Goat Hall</category>
+      <description>Goat Hall ward projected shares: LD 50.3%, CON 24.5%, REF 15.1%, LAB 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Goat Hall Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.3%</td></tr><tr><td>CON</td><td>24.5%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>LAB</td><td>6.0%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/goat-hall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Great Baddow East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/great-baddow-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/great-baddow-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Great Baddow East</category>
+      <description>Great Baddow East ward projected shares: LD 49.6%, CON 24.4%, REF 15.6%, LAB 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Great Baddow East Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>49.6%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>REF</td><td>15.6%</td></tr><tr><td>LAB</td><td>6.2%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/great-baddow-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Great Baddow West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/great-baddow-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/great-baddow-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Great Baddow West</category>
+      <description>Great Baddow West ward projected shares: LD 50.1%, CON 22.6%, REF 15.9%, LAB 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Great Baddow West Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.1%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>REF</td><td>15.9%</td></tr><tr><td>LAB</td><td>7.0%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/great-baddow-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Little Baddow, Danbury and Sandon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/chelmsford/little-baddow-danbury-and-sandon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/chelmsford/little-baddow-danbury-and-sandon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Little Baddow, Danbury and Sandon</category>
+      <description>Little Baddow, Danbury and Sandon ward projected shares: CON 45.6%, REF 31.0%, LAB 11.3%, LD 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Little Baddow, Danbury and Sandon Ward (Chelmsford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.6%</td></tr><tr><td>REF</td><td>31.0%</td></tr><tr><td>LAB</td><td>11.3%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/chelmsford/little-baddow-danbury-and-sandon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

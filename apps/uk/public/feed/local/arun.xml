@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Arun Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/arun</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Arun (23 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/arun.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arun Council: LD/LAB/GRN (54 Seats)</title>
+      <link>https://pollingdata.uk/local/arun</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Arun Council status: LD/LAB/GRN. Composition (54 total seats): Labour: 8, Conservative: 19, Lib Dem: 14, Green: 5, Reform UK: 2, Other: 6.</description>
+      <content:encoded><![CDATA[<p><strong>Arun Council (South East)</strong></p><p><strong>Political Control:</strong> LD/LAB/GRN</p><p><strong>Seat Distribution (54 seats):</strong> Labour: 8, Conservative: 19, Lib Dem: 14, Green: 5, Reform UK: 2, Other: 6</p><p><a href='https://pollingdata.uk/local/arun'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldwick East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/aldwick-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/aldwick-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldwick East</category>
+      <description>Aldwick East ward projected shares: CON 40.5%, REF 33.7%, LAB 14.7%, LD 6.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldwick East Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.5%</td></tr><tr><td>REF</td><td>33.7%</td></tr><tr><td>LAB</td><td>14.7%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/aldwick-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aldwick West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/aldwick-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/aldwick-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aldwick West</category>
+      <description>Aldwick West ward projected shares: CON 38.4%, REF 21.4%, LD 18.4%, LAB 15.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldwick West Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.4%</td></tr><tr><td>REF</td><td>21.4%</td></tr><tr><td>LD</td><td>18.4%</td></tr><tr><td>LAB</td><td>15.9%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/aldwick-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Angmering &amp; Findon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/angmering-and-findon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/angmering-and-findon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Angmering &amp; Findon</category>
+      <description>Angmering &amp; Findon ward projected shares: CON 40.8%, LAB 24.8%, REF 16.0%, LD 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Angmering &amp; Findon Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.8%</td></tr><tr><td>LAB</td><td>24.8%</td></tr><tr><td>REF</td><td>16.0%</td></tr><tr><td>LD</td><td>11.2%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/angmering-and-findon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Arundel &amp; Walberton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/arundel-and-walberton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/arundel-and-walberton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Arundel &amp; Walberton</category>
+      <description>Arundel &amp; Walberton ward projected shares: CON 29.0%, GRN 27.9%, REF 13.8%, LD 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Arundel &amp; Walberton Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.0%</td></tr><tr><td>GRN</td><td>27.9%</td></tr><tr><td>REF</td><td>13.8%</td></tr><tr><td>LD</td><td>10.9%</td></tr><tr><td>LAB</td><td>9.8%</td></tr><tr><td>OTH</td><td>8.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/arundel-and-walberton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barnham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/barnham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/barnham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barnham</category>
+      <description>Barnham ward projected shares: GRN 36.3%, CON 26.7%, REF 14.6%, LD 11.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnham Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>36.3%</td></tr><tr><td>CON</td><td>26.7%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>LD</td><td>11.4%</td></tr><tr><td>LAB</td><td>10.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/barnham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beach Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/beach</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/beach#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Beach</category>
+      <description>Beach ward projected shares: LD 31.4%, CON 24.4%, REF 21.6%, LAB 16.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Beach Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.4%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>REF</td><td>21.6%</td></tr><tr><td>LAB</td><td>16.9%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/beach'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bersted Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/bersted</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/bersted#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bersted</category>
+      <description>Bersted ward projected shares: LD 47.7%, CON 26.9%, REF 18.0%, GRN 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bersted Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.7%</td></tr><tr><td>CON</td><td>26.9%</td></tr><tr><td>REF</td><td>18.0%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LAB</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/bersted'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brookfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/brookfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/brookfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brookfield</category>
+      <description>Brookfield ward projected shares: LD 31.7%, REF 21.5%, CON 20.9%, LAB 19.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Brookfield Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.7%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>LAB</td><td>19.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/brookfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Courtwick with Toddington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/courtwick-with-toddington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/courtwick-with-toddington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Courtwick with Toddington</category>
+      <description>Courtwick with Toddington ward projected shares: LAB 46.0%, REF 22.4%, CON 18.7%, LD 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Courtwick with Toddington Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.0%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/courtwick-with-toddington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Preston Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/arun/east-preston</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/arun/east-preston#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Preston</category>
+      <description>East Preston ward projected shares: CON 52.5%, LAB 22.2%, REF 15.9%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>East Preston Ward (Arun)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.5%</td></tr><tr><td>LAB</td><td>22.2%</td></tr><tr><td>REF</td><td>15.9%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/arun/east-preston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

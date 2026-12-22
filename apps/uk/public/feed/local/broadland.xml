@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Broadland Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/broadland</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Broadland (27 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/broadland.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Broadland Council: LD/LAB/GRN (47 Seats)</title>
+      <link>https://pollingdata.uk/local/broadland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Broadland Council status: LD/LAB/GRN. Composition (47 total seats): Labour: 7, Conservative: 19, Lib Dem: 14, Green: 4, Reform UK: 1, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>Broadland Council (East of England)</strong></p><p><strong>Political Control:</strong> LD/LAB/GRN</p><p><strong>Seat Distribution (47 seats):</strong> Labour: 7, Conservative: 19, Lib Dem: 14, Green: 4, Reform UK: 1, Other: 2</p><p><a href='https://pollingdata.uk/local/broadland'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Acle Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/acle</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/acle#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Acle</category>
+      <description>Acle ward projected shares: REF 43.5%, CON 24.2%, LAB 18.7%, GRN 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Acle Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>43.5%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>LAB</td><td>18.7%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/acle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aylsham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/aylsham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/aylsham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aylsham</category>
+      <description>Aylsham ward projected shares: LD 31.7%, CON 23.5%, LAB 19.5%, REF 18.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Aylsham Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.7%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>REF</td><td>18.2%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/aylsham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blofield with South Walsham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/blofield-with-south-walsham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/blofield-with-south-walsham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blofield with South Walsham</category>
+      <description>Blofield with South Walsham ward projected shares: CON 48.1%, LAB 20.1%, REF 17.6%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Blofield with South Walsham Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.1%</td></tr><tr><td>LAB</td><td>20.1%</td></tr><tr><td>REF</td><td>17.6%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/blofield-with-south-walsham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brundall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/brundall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/brundall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brundall</category>
+      <description>Brundall ward projected shares: GRN 31.8%, CON 24.0%, LAB 20.1%, REF 17.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Brundall Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>31.8%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>LAB</td><td>20.1%</td></tr><tr><td>REF</td><td>17.4%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/brundall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burlingham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/burlingham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/burlingham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burlingham</category>
+      <description>Burlingham ward projected shares: GRN 32.2%, CON 22.9%, LAB 19.5%, REF 18.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Burlingham Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>32.2%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>REF</td><td>18.8%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/burlingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Buxton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/buxton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/buxton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Buxton</category>
+      <description>Buxton ward projected shares: LD 31.8%, CON 22.4%, LAB 20.0%, REF 18.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Buxton Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.8%</td></tr><tr><td>CON</td><td>22.4%</td></tr><tr><td>LAB</td><td>20.0%</td></tr><tr><td>REF</td><td>18.3%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/buxton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coltishall Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/coltishall</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/coltishall#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coltishall</category>
+      <description>Coltishall ward projected shares: CON 48.3%, LAB 19.7%, REF 18.2%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Coltishall Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.3%</td></tr><tr><td>LAB</td><td>19.7%</td></tr><tr><td>REF</td><td>18.2%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/coltishall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Drayton North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/drayton-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/drayton-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Drayton North</category>
+      <description>Drayton North ward projected shares: CON 39.5%, LAB 29.2%, REF 18.1%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Drayton North Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.5%</td></tr><tr><td>LAB</td><td>29.2%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/drayton-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Drayton South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/drayton-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/drayton-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Drayton South</category>
+      <description>Drayton South ward projected shares: LD 27.3%, LAB 24.7%, CON 20.5%, REF 19.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Drayton South Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>27.3%</td></tr><tr><td>LAB</td><td>24.7%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>REF</td><td>19.1%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/drayton-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eynesford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/broadland/eynesford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/broadland/eynesford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eynesford</category>
+      <description>Eynesford ward projected shares: LD 31.5%, CON 21.4%, LAB 20.5%, REF 18.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Eynesford Ward (Broadland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.5%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/broadland/eynesford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

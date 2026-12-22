@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Test Valley Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/test-valley</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Test Valley (20 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/test-valley.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Test Valley Council: CON (43 Seats)</title>
+      <link>https://pollingdata.uk/local/test-valley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Test Valley Council status: CON. Composition (43 total seats): Conservative: 25, Lib Dem: 17, Other: 1.</description>
+      <content:encoded><![CDATA[<p><strong>Test Valley Council (South East)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (43 seats):</strong> Conservative: 25, Lib Dem: 17, Other: 1</p><p><a href='https://pollingdata.uk/local/test-valley'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ampfield &amp; Braishfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/ampfield-and-braishfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/ampfield-and-braishfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ampfield &amp; Braishfield</category>
+      <description>Ampfield &amp; Braishfield ward projected shares: LD 47.1%, CON 32.3%, REF 12.1%, LAB 4.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Ampfield &amp; Braishfield Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.1%</td></tr><tr><td>CON</td><td>32.3%</td></tr><tr><td>REF</td><td>12.1%</td></tr><tr><td>LAB</td><td>4.3%</td></tr><tr><td>GRN</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/ampfield-and-braishfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andover Downlands Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/andover-downlands</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/andover-downlands#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Andover Downlands</category>
+      <description>Andover Downlands ward projected shares: CON 44.6%, LAB 21.6%, REF 15.7%, LD 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Andover Downlands Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.6%</td></tr><tr><td>LAB</td><td>21.6%</td></tr><tr><td>REF</td><td>15.7%</td></tr><tr><td>LD</td><td>10.0%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/andover-downlands'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andover Harroway Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/andover-harroway</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/andover-harroway#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Andover Harroway</category>
+      <description>Andover Harroway ward projected shares: CON 32.9%, LD 25.6%, LAB 17.7%, REF 16.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Andover Harroway Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.9%</td></tr><tr><td>LD</td><td>25.6%</td></tr><tr><td>LAB</td><td>17.7%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/andover-harroway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andover Millway Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/andover-millway</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/andover-millway#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Andover Millway</category>
+      <description>Andover Millway ward projected shares: CON 50.5%, LAB 17.6%, REF 16.3%, LD 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Andover Millway Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.5%</td></tr><tr><td>LAB</td><td>17.6%</td></tr><tr><td>REF</td><td>16.3%</td></tr><tr><td>LD</td><td>9.3%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/andover-millway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andover Romans Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/andover-romans</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/andover-romans#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Andover Romans</category>
+      <description>Andover Romans ward projected shares: CON 28.7%, LAB 20.0%, LD 18.0%, REF 16.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Andover Romans Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.7%</td></tr><tr><td>LAB</td><td>20.0%</td></tr><tr><td>LD</td><td>18.0%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>OTH</td><td>8.7%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/andover-romans'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andover St Mary&apos;s Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/andover-st-mary-s</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/andover-st-mary-s#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Andover St Mary&apos;s</category>
+      <description>Andover St Mary&apos;s ward projected shares: CON 50.1%, REF 17.6%, LAB 17.3%, LD 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Andover St Mary&apos;s Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.1%</td></tr><tr><td>REF</td><td>17.6%</td></tr><tr><td>LAB</td><td>17.3%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/andover-st-mary-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andover Winton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/andover-winton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/andover-winton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Andover Winton</category>
+      <description>Andover Winton ward projected shares: CON 51.8%, REF 16.7%, LAB 16.2%, LD 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Andover Winton Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.8%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/andover-winton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anna Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/anna</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/anna#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Anna</category>
+      <description>Anna ward projected shares: CON 56.2%, LD 21.5%, REF 13.5%, LAB 4.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Anna Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>56.2%</td></tr><tr><td>LD</td><td>21.5%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>LAB</td><td>4.3%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/anna'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bellinger Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/bellinger</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/bellinger#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bellinger</category>
+      <description>Bellinger ward projected shares: CON 56.1%, LD 21.2%, REF 13.7%, LAB 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bellinger Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>56.1%</td></tr><tr><td>LD</td><td>21.2%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>LAB</td><td>4.6%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/bellinger'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blackwater Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/test-valley/blackwater</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/test-valley/blackwater#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blackwater</category>
+      <description>Blackwater ward projected shares: CON 56.9%, LD 21.8%, REF 12.9%, LAB 4.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Blackwater Ward (Test Valley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>56.9%</td></tr><tr><td>LD</td><td>21.8%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>LAB</td><td>4.2%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/test-valley/blackwater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

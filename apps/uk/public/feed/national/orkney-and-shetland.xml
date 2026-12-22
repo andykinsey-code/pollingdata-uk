@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Orkney and Shetland Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/orkney-and-shetland</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Orkney and Shetland (Scotland).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/orkney-and-shetland.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Orkney and Shetland: LD HOLD: Projected to retain Orkney and Shetland with 46.9% (range 42.9–53.3%), ahead of SNP (18.6%) by 28.3 pts.</title>
+      <link>https://pollingdata.uk/constituency/orkney-and-shetland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/orkney-and-shetland#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LD HOLD: Projected to retain Orkney and Shetland with 46.9% (range 42.9–53.3%), ahead of SNP (18.6%) by 28.3 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Orkney and Shetland with 46.9% (range 42.9–53.3%), ahead of SNP (18.6%) by 28.3 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>46.9%</td><td>42.9% – 53.3%</td></tr><tr><td><strong>SNP</strong></td><td>18.6%</td><td>15.8% – 20.7%</td></tr><tr><td><strong>GRN</strong></td><td>15.1%</td><td>11.9% – 17.5%</td></tr><tr><td><strong>REF</strong></td><td>12.4%</td><td>10.0% – 15.7%</td></tr><tr><td><strong>LAB</strong></td><td>4.7%</td><td>0.1% – 7.7%</td></tr><tr><td><strong>CON</strong></td><td>2.2%</td><td>0.0% – 4.2%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/orkney-and-shetland'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: SNP needs a 14.1% swing to challenge LD in Orkney and Shetland</title>
+      <link>https://pollingdata.uk/constituency/orkney-and-shetland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/orkney-and-shetland#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Orkney and Shetland, LD leads on 46.9% followed by SNP on 18.6%. A swing of 14.1% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Orkney and Shetland, LD leads on 46.9% followed by SNP on 18.6%. A swing of 14.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/orkney-and-shetland'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

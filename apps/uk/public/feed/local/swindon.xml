@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Swindon Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/swindon</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Swindon (20 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/swindon.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Swindon Council: CON min (57 Seats)</title>
+      <link>https://pollingdata.uk/local/swindon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Swindon Council status: CON min. Composition (57 total seats): Labour: 19, Conservative: 23, Lib Dem: 1, Reform UK: 14.</description>
+      <content:encoded><![CDATA[<p><strong>Swindon Council (South West)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (57 seats):</strong> Labour: 19, Conservative: 23, Lib Dem: 1, Reform UK: 14</p><p><a href='https://pollingdata.uk/local/swindon'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blunsdon and Highworth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/blunsdon-and-highworth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/blunsdon-and-highworth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blunsdon and Highworth</category>
+      <description>Blunsdon and Highworth ward projected shares: CON 51.8%, LAB 22.0%, REF 18.0%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Blunsdon and Highworth Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>51.8%</td></tr><tr><td>LAB</td><td>22.0%</td></tr><tr><td>REF</td><td>18.0%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/blunsdon-and-highworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Central</category>
+      <description>Central ward projected shares: LAB 49.1%, CON 27.7%, REF 13.7%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.1%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chiseldon and Lawn Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/chiseldon-and-lawn</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/chiseldon-and-lawn#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chiseldon and Lawn</category>
+      <description>Chiseldon and Lawn ward projected shares: LAB 38.2%, CON 35.7%, REF 15.2%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Chiseldon and Lawn Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>CON</td><td>35.7%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/chiseldon-and-lawn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Covingham and Dorcan Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/covingham-and-dorcan</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/covingham-and-dorcan#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Covingham and Dorcan</category>
+      <description>Covingham and Dorcan ward projected shares: CON 47.2%, LAB 28.0%, REF 16.6%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Covingham and Dorcan Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.2%</td></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/covingham-and-dorcan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastcott Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/eastcott</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/eastcott#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastcott</category>
+      <description>Eastcott ward projected shares: LAB 60.0%, CON 16.9%, REF 13.6%, GRN 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastcott Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.0%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/eastcott'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gorse Hill and Pinehurst Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/gorse-hill-and-pinehurst</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/gorse-hill-and-pinehurst#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gorse Hill and Pinehurst</category>
+      <description>Gorse Hill and Pinehurst ward projected shares: LAB 49.5%, CON 21.7%, REF 18.3%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Gorse Hill and Pinehurst Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.5%</td></tr><tr><td>CON</td><td>21.7%</td></tr><tr><td>REF</td><td>18.3%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/gorse-hill-and-pinehurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Haydon Wick Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/haydon-wick</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/haydon-wick#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Haydon Wick</category>
+      <description>Haydon Wick ward projected shares: REF 34.5%, LAB 33.6%, CON 23.5%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Haydon Wick Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.5%</td></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/haydon-wick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Liden, Eldene and Park South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/liden-eldene-and-park-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/liden-eldene-and-park-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Liden, Eldene and Park South</category>
+      <description>Liden, Eldene and Park South ward projected shares: LAB 55.3%, CON 19.7%, REF 16.5%, GRN 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Liden, Eldene and Park South Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.3%</td></tr><tr><td>CON</td><td>19.7%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/liden-eldene-and-park-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lydiard and Freshbrook Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/lydiard-and-freshbrook</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/lydiard-and-freshbrook#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Lydiard and Freshbrook</category>
+      <description>Lydiard and Freshbrook ward projected shares: LAB 54.8%, CON 20.3%, REF 15.6%, GRN 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Lydiard and Freshbrook Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.8%</td></tr><tr><td>CON</td><td>20.3%</td></tr><tr><td>REF</td><td>15.6%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/lydiard-and-freshbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mannington and Western Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/swindon/mannington-and-western</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/swindon/mannington-and-western#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Mannington and Western</category>
+      <description>Mannington and Western ward projected shares: LAB 56.6%, CON 17.0%, REF 15.1%, GRN 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Mannington and Western Ward (Swindon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.6%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swindon/mannington-and-western'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

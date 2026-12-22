@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Newham Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/newham</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Newham (24 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/newham.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Newham Council: LAB Mayor (66 Seats)</title>
+      <link>https://pollingdata.uk/local/newham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Newham Council status: LAB Mayor. Composition (66 total seats): Labour: 26, Green: 16, Other: 24.</description>
+      <content:encoded><![CDATA[<p><strong>Newham Council (London)</strong></p><p><strong>Political Control:</strong> LAB Mayor</p><p><strong>Seat Distribution (66 seats):</strong> Labour: 26, Green: 16, Other: 24</p><p><a href='https://pollingdata.uk/local/newham'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beckton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/beckton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/beckton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Beckton</category>
+      <description>Beckton ward projected shares: LAB 54.7%, OTH 12.2%, GRN 11.8%, REF 10.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Beckton Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.7%</td></tr><tr><td>OTH</td><td>12.2%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>REF</td><td>10.2%</td></tr><tr><td>CON</td><td>8.3%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/beckton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boleyn Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/boleyn</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/boleyn#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Boleyn</category>
+      <description>Boleyn ward projected shares: LAB 36.7%, OTH 36.3%, GRN 13.2%, CON 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Boleyn Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.7%</td></tr><tr><td>OTH</td><td>36.3%</td></tr><tr><td>GRN</td><td>13.2%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>REF</td><td>5.2%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/boleyn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Canning Town North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/canning-town-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/canning-town-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Canning Town North</category>
+      <description>Canning Town North ward projected shares: LAB 48.7%, GRN 20.6%, OTH 12.7%, REF 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Canning Town North Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.7%</td></tr><tr><td>GRN</td><td>20.6%</td></tr><tr><td>OTH</td><td>12.7%</td></tr><tr><td>REF</td><td>9.1%</td></tr><tr><td>CON</td><td>6.5%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/canning-town-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Canning Town South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/canning-town-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/canning-town-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Canning Town South</category>
+      <description>Canning Town South ward projected shares: LAB 56.9%, GRN 13.3%, OTH 12.2%, REF 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Canning Town South Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.9%</td></tr><tr><td>GRN</td><td>13.3%</td></tr><tr><td>OTH</td><td>12.2%</td></tr><tr><td>REF</td><td>8.8%</td></tr><tr><td>CON</td><td>6.2%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/canning-town-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Custom House Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/custom-house</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/custom-house#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Custom House</category>
+      <description>Custom House ward projected shares: LAB 56.6%, GRN 11.3%, OTH 11.1%, REF 10.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Custom House Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.6%</td></tr><tr><td>GRN</td><td>11.3%</td></tr><tr><td>OTH</td><td>11.1%</td></tr><tr><td>REF</td><td>10.2%</td></tr><tr><td>CON</td><td>8.1%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/custom-house'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Ham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/east-ham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/east-ham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Ham</category>
+      <description>East Ham ward projected shares: OTH 36.9%, LAB 35.2%, GRN 12.5%, CON 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>East Ham Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>36.9%</td></tr><tr><td>LAB</td><td>35.2%</td></tr><tr><td>GRN</td><td>12.5%</td></tr><tr><td>CON</td><td>8.0%</td></tr><tr><td>REF</td><td>5.3%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/east-ham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Ham South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/east-ham-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/east-ham-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Ham South</category>
+      <description>East Ham South ward projected shares: LAB 62.3%, GRN 12.4%, OTH 10.0%, CON 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>East Ham South Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>62.3%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>OTH</td><td>10.0%</td></tr><tr><td>CON</td><td>7.7%</td></tr><tr><td>REF</td><td>5.7%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/east-ham-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Forest Gate North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/forest-gate-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/forest-gate-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Forest Gate North</category>
+      <description>Forest Gate North ward projected shares: LAB 41.8%, GRN 30.3%, OTH 12.2%, REF 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Forest Gate North Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.8%</td></tr><tr><td>GRN</td><td>30.3%</td></tr><tr><td>OTH</td><td>12.2%</td></tr><tr><td>REF</td><td>6.9%</td></tr><tr><td>CON</td><td>6.2%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/forest-gate-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Forest Gate South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/forest-gate-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/forest-gate-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Forest Gate South</category>
+      <description>Forest Gate South ward projected shares: GRN 41.3%, LAB 28.9%, OTH 14.8%, CON 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Forest Gate South Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>41.3%</td></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>OTH</td><td>14.8%</td></tr><tr><td>CON</td><td>6.3%</td></tr><tr><td>REF</td><td>6.2%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/forest-gate-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Green Street East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/newham/green-street-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/newham/green-street-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Green Street East</category>
+      <description>Green Street East ward projected shares: LAB 43.0%, OTH 29.4%, GRN 13.2%, CON 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Green Street East Ward (Newham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.0%</td></tr><tr><td>OTH</td><td>29.4%</td></tr><tr><td>GRN</td><td>13.2%</td></tr><tr><td>CON</td><td>7.6%</td></tr><tr><td>REF</td><td>4.9%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newham/green-street-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

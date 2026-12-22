@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Fenland Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/fenland</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Fenland (18 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/fenland.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fenland Council: CON (43 Seats)</title>
+      <link>https://pollingdata.uk/local/fenland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Fenland Council status: CON. Composition (43 total seats): Conservative: 35, Lib Dem: 2, Other: 6.</description>
+      <content:encoded><![CDATA[<p><strong>Fenland Council (East of England)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (43 seats):</strong> Conservative: 35, Lib Dem: 2, Other: 6</p><p><a href='https://pollingdata.uk/local/fenland'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chatteris North &amp; Manea Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/chatteris-north-and-manea</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/chatteris-north-and-manea#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chatteris North &amp; Manea</category>
+      <description>Chatteris North &amp; Manea ward projected shares: CON 62.2%, GRN 25.9%, LAB 11.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Chatteris North &amp; Manea Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>62.2%</td></tr><tr><td>GRN</td><td>25.9%</td></tr><tr><td>LAB</td><td>11.9%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/chatteris-north-and-manea'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chatteris South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/chatteris-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/chatteris-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chatteris South</category>
+      <description>Chatteris South ward projected shares: CON 52.9%, OTH 27.5%, LAB 10.1%, GRN 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chatteris South Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.9%</td></tr><tr><td>OTH</td><td>27.5%</td></tr><tr><td>LAB</td><td>10.1%</td></tr><tr><td>GRN</td><td>9.4%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/chatteris-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Doddington &amp; Wimblington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/doddington-and-wimblington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/doddington-and-wimblington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Doddington &amp; Wimblington</category>
+      <description>Doddington &amp; Wimblington ward projected shares: CON 54.2%, REF 22.1%, LAB 13.2%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Doddington &amp; Wimblington Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>54.2%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>LAB</td><td>13.2%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/doddington-and-wimblington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Elm &amp; Christchurch Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/elm-and-christchurch</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/elm-and-christchurch#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Elm &amp; Christchurch</category>
+      <description>Elm &amp; Christchurch ward projected shares: CON 29.3%, OTH 26.0%, REF 23.5%, LAB 11.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Elm &amp; Christchurch Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.3%</td></tr><tr><td>OTH</td><td>26.0%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>LAB</td><td>11.3%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/elm-and-christchurch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Leverington &amp; Wisbech Rural Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/leverington-and-wisbech-rural</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/leverington-and-wisbech-rural#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Leverington &amp; Wisbech Rural</category>
+      <description>Leverington &amp; Wisbech Rural ward projected shares: CON 72.5%, OTH 16.3%, LAB 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Leverington &amp; Wisbech Rural Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>72.5%</td></tr><tr><td>OTH</td><td>16.3%</td></tr><tr><td>LAB</td><td>11.2%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/leverington-and-wisbech-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>March East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/march-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/march-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: March East</category>
+      <description>March East ward projected shares: CON 45.2%, REF 23.2%, LAB 12.5%, OTH 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>March East Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.2%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>LAB</td><td>12.5%</td></tr><tr><td>OTH</td><td>9.5%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/march-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>March North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/march-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/march-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: March North</category>
+      <description>March North ward projected shares: CON 43.7%, REF 23.0%, LAB 13.5%, OTH 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>March North Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.7%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>LAB</td><td>13.5%</td></tr><tr><td>OTH</td><td>9.6%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/march-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>March South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/march-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/march-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: March South</category>
+      <description>March South ward projected shares: CON 56.2%, LAB 32.0%, GRN 11.8%.</description>
+      <content:encoded><![CDATA[<p><strong>March South Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>56.2%</td></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>GRN</td><td>11.8%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/march-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>March West &amp; Benwick Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/march-west-and-benwick</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/march-west-and-benwick#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: March West &amp; Benwick</category>
+      <description>March West &amp; Benwick ward projected shares: CON 75.1%, LAB 24.9%.</description>
+      <content:encoded><![CDATA[<p><strong>March West &amp; Benwick Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>75.1%</td></tr><tr><td>LAB</td><td>24.9%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/march-west-and-benwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Parson Drove &amp; Wisbech St Mary Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/fenland/parson-drove-and-wisbech-st-mary</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/fenland/parson-drove-and-wisbech-st-mary#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Parson Drove &amp; Wisbech St Mary</category>
+      <description>Parson Drove &amp; Wisbech St Mary ward projected shares: CON 37.3%, REF 22.8%, LD 20.5%, LAB 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Parson Drove &amp; Wisbech St Mary Ward (Fenland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.3%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>LD</td><td>20.5%</td></tr><tr><td>LAB</td><td>12.0%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fenland/parson-drove-and-wisbech-st-mary'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

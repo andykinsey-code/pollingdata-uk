@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Lambeth Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/lambeth</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Lambeth (25 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/lambeth.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lambeth Council: GRN min (63 Seats)</title>
+      <link>https://pollingdata.uk/local/lambeth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Lambeth Council status: GRN min. Composition (63 total seats): Labour: 26, Lib Dem: 8, Green: 29.</description>
+      <content:encoded><![CDATA[<p><strong>Lambeth Council (London)</strong></p><p><strong>Political Control:</strong> GRN min</p><p><strong>Seat Distribution (63 seats):</strong> Labour: 26, Lib Dem: 8, Green: 29</p><p><a href='https://pollingdata.uk/local/lambeth'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brixton Acre Lane Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/brixton-acre-lane</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/brixton-acre-lane#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brixton Acre Lane</category>
+      <description>Brixton Acre Lane ward projected shares: LAB 44.5%, GRN 34.0%, LD 8.9%, CON 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Brixton Acre Lane Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.5%</td></tr><tr><td>GRN</td><td>34.0%</td></tr><tr><td>LD</td><td>8.9%</td></tr><tr><td>CON</td><td>6.5%</td></tr><tr><td>REF</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/brixton-acre-lane'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brixton North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/brixton-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/brixton-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brixton North</category>
+      <description>Brixton North ward projected shares: LAB 58.5%, GRN 24.4%, CON 5.8%, LD 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Brixton North Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>58.5%</td></tr><tr><td>GRN</td><td>24.4%</td></tr><tr><td>CON</td><td>5.8%</td></tr><tr><td>LD</td><td>5.3%</td></tr><tr><td>REF</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/brixton-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brixton Rush Common Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/brixton-rush-common</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/brixton-rush-common#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brixton Rush Common</category>
+      <description>Brixton Rush Common ward projected shares: GRN 40.4%, LAB 37.7%, LD 8.6%, CON 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Brixton Rush Common Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>40.4%</td></tr><tr><td>LAB</td><td>37.7%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>CON</td><td>7.0%</td></tr><tr><td>REF</td><td>5.5%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/brixton-rush-common'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brixton Windrush Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/brixton-windrush</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/brixton-windrush#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brixton Windrush</category>
+      <description>Brixton Windrush ward projected shares: GRN 46.6%, LAB 41.1%, REF 4.7%, CON 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Brixton Windrush Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>46.6%</td></tr><tr><td>LAB</td><td>41.1%</td></tr><tr><td>REF</td><td>4.7%</td></tr><tr><td>CON</td><td>3.8%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/brixton-windrush'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clapham Common &amp; Abbeville Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/clapham-common-and-abbeville</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/clapham-common-and-abbeville#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clapham Common &amp; Abbeville</category>
+      <description>Clapham Common &amp; Abbeville ward projected shares: LD 35.9%, LAB 35.6%, GRN 14.8%, CON 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Clapham Common &amp; Abbeville Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>35.9%</td></tr><tr><td>LAB</td><td>35.6%</td></tr><tr><td>GRN</td><td>14.8%</td></tr><tr><td>CON</td><td>7.7%</td></tr><tr><td>REF</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/clapham-common-and-abbeville'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clapham East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/clapham-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/clapham-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clapham East</category>
+      <description>Clapham East ward projected shares: LAB 51.2%, GRN 26.9%, LD 9.3%, CON 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Clapham East Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.2%</td></tr><tr><td>GRN</td><td>26.9%</td></tr><tr><td>LD</td><td>9.3%</td></tr><tr><td>CON</td><td>6.3%</td></tr><tr><td>REF</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/clapham-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clapham Park Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/clapham-park</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/clapham-park#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clapham Park</category>
+      <description>Clapham Park ward projected shares: LAB 55.5%, GRN 22.9%, LD 8.4%, CON 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Clapham Park Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.5%</td></tr><tr><td>GRN</td><td>22.9%</td></tr><tr><td>LD</td><td>8.4%</td></tr><tr><td>CON</td><td>7.0%</td></tr><tr><td>REF</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/clapham-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clapham Town Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/clapham-town</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/clapham-town#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clapham Town</category>
+      <description>Clapham Town ward projected shares: LAB 54.3%, GRN 22.0%, LD 9.8%, CON 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Clapham Town Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.3%</td></tr><tr><td>GRN</td><td>22.0%</td></tr><tr><td>LD</td><td>9.8%</td></tr><tr><td>CON</td><td>7.7%</td></tr><tr><td>REF</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/clapham-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gipsy Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/gipsy-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/gipsy-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gipsy Hill</category>
+      <description>Gipsy Hill ward projected shares: GRN 44.2%, LAB 40.5%, CON 5.5%, REF 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Gipsy Hill Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>44.2%</td></tr><tr><td>LAB</td><td>40.5%</td></tr><tr><td>CON</td><td>5.5%</td></tr><tr><td>REF</td><td>5.4%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/gipsy-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Herne Hill &amp; Loughborough Junction Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/lambeth/herne-hill-and-loughborough-junction</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/lambeth/herne-hill-and-loughborough-junction#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Herne Hill &amp; Loughborough Junction</category>
+      <description>Herne Hill &amp; Loughborough Junction ward projected shares: GRN 47.4%, LAB 37.5%, CON 5.1%, REF 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Herne Hill &amp; Loughborough Junction Ward (Lambeth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>47.4%</td></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>REF</td><td>5.1%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lambeth/herne-hill-and-loughborough-junction'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

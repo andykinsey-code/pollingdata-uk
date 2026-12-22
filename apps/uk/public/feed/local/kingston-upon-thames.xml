@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Kingston upon Thames Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/kingston-upon-thames</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Kingston upon Thames (19 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/kingston-upon-thames.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kingston upon Thames Council: LD (48 Seats)</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Kingston upon Thames Council status: LD. Composition (48 total seats): Conservative: 2, Lib Dem: 44, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>Kingston upon Thames Council (London)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (48 seats):</strong> Conservative: 2, Lib Dem: 44, Other: 2</p><p><a href='https://pollingdata.uk/local/kingston-upon-thames'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alexandra Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/alexandra</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/alexandra#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alexandra</category>
+      <description>Alexandra ward projected shares: LD 59.0%, CON 14.4%, REF 11.2%, LAB 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Alexandra Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>59.0%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>LAB</td><td>6.9%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/alexandra'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Berrylands Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/berrylands</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/berrylands#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Berrylands</category>
+      <description>Berrylands ward projected shares: LD 60.4%, CON 13.2%, REF 11.0%, LAB 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Berrylands Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>60.4%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>LAB</td><td>7.5%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/berrylands'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Canbury Gardens Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/canbury-gardens</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/canbury-gardens#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Canbury Gardens</category>
+      <description>Canbury Gardens ward projected shares: LD 62.7%, CON 14.6%, GRN 8.5%, REF 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Canbury Gardens Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>62.7%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>REF</td><td>7.6%</td></tr><tr><td>LAB</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/canbury-gardens'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chessington South &amp; Malden Rushett Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/chessington-south-and-malden-rushett</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/chessington-south-and-malden-rushett#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chessington South &amp; Malden Rushett</category>
+      <description>Chessington South &amp; Malden Rushett ward projected shares: LD 56.8%, CON 14.3%, REF 12.4%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Chessington South &amp; Malden Rushett Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>56.8%</td></tr><tr><td>CON</td><td>14.3%</td></tr><tr><td>REF</td><td>12.4%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LAB</td><td>7.4%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/chessington-south-and-malden-rushett'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coombe Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/coombe-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/coombe-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coombe Hill</category>
+      <description>Coombe Hill ward projected shares: CON 43.0%, LD 35.0%, GRN 8.3%, REF 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Coombe Hill Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.0%</td></tr><tr><td>LD</td><td>35.0%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/coombe-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coombe Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/coombe-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/coombe-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Coombe Vale</category>
+      <description>Coombe Vale ward projected shares: LD 59.2%, CON 14.3%, REF 9.9%, LAB 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Coombe Vale Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>59.2%</td></tr><tr><td>CON</td><td>14.3%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>LAB</td><td>7.7%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/coombe-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Green Lane &amp; St James Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/green-lane-and-st-james</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/green-lane-and-st-james#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Green Lane &amp; St James</category>
+      <description>Green Lane &amp; St James ward projected shares: LD 30.8%, OTH 26.5%, CON 16.2%, LAB 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Green Lane &amp; St James Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>30.8%</td></tr><tr><td>OTH</td><td>26.5%</td></tr><tr><td>CON</td><td>16.2%</td></tr><tr><td>LAB</td><td>9.9%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/green-lane-and-st-james'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hook &amp; Chessington North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/hook-and-chessington-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/hook-and-chessington-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hook &amp; Chessington North</category>
+      <description>Hook &amp; Chessington North ward projected shares: LD 57.0%, CON 14.7%, REF 13.3%, LAB 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Hook &amp; Chessington North Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>57.0%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>LAB</td><td>7.2%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/hook-and-chessington-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>King George&apos;s &amp; Sunray Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/king-george-s-and-sunray</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/king-george-s-and-sunray#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: King George&apos;s &amp; Sunray</category>
+      <description>King George&apos;s &amp; Sunray ward projected shares: LD 57.1%, CON 15.2%, REF 11.8%, LAB 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>King George&apos;s &amp; Sunray Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>57.1%</td></tr><tr><td>CON</td><td>15.2%</td></tr><tr><td>REF</td><td>11.8%</td></tr><tr><td>LAB</td><td>7.5%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/king-george-s-and-sunray'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kingston Gate Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kingston-upon-thames/kingston-gate</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kingston-upon-thames/kingston-gate#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kingston Gate</category>
+      <description>Kingston Gate ward projected shares: LD 62.0%, CON 14.8%, GRN 8.8%, REF 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Kingston Gate Ward (Kingston upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>62.0%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>LAB</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kingston-upon-thames/kingston-gate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

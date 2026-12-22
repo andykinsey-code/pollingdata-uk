@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Thurrock Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/thurrock</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Thurrock (East of England).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/thurrock.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thurrock: LAB HOLD: Projected to retain Thurrock with 35.3% (range 32.7–39.0%), ahead of REF (34.9%) by 0.4 pts. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</title>
+      <link>https://pollingdata.uk/constituency/thurrock</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/thurrock#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Thurrock with 35.3% (range 32.7–39.0%), ahead of REF (34.9%) by 0.4 pts. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Thurrock with 35.3% (range 32.7–39.0%), ahead of REF (34.9%) by 0.4 pts. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>35.3%</td><td>32.7% – 39.0%</td></tr><tr><td><strong>REF</strong></td><td>34.9%</td><td>31.1% – 37.5%</td></tr><tr><td><strong>CON</strong></td><td>19.4%</td><td>17.6% – 21.4%</td></tr><tr><td><strong>GRN</strong></td><td>7.1%</td><td>5.1% – 9.6%</td></tr><tr><td><strong>LD</strong></td><td>1.7%</td><td>0.0% – 3.8%</td></tr><tr><td><strong>OTH</strong></td><td>1.4%</td><td>0.0% – 3.3%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/thurrock'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: REF needs a 0.2% swing to challenge LAB in Thurrock</title>
+      <link>https://pollingdata.uk/constituency/thurrock</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/thurrock#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Thurrock, LAB leads on 35.3% followed by REF on 34.9%. A swing of 0.2% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Thurrock, LAB leads on 35.3% followed by REF on 34.9%. A swing of 0.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/thurrock'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

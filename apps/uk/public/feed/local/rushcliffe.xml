@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Rushcliffe Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/rushcliffe</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Rushcliffe (24 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/rushcliffe.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rushcliffe Council: CON (44 Seats)</title>
+      <link>https://pollingdata.uk/local/rushcliffe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Rushcliffe Council status: CON. Composition (44 total seats): Labour: 9, Conservative: 23, Lib Dem: 1, Green: 2, Reform UK: 1, Other: 8.</description>
+      <content:encoded><![CDATA[<p><strong>Rushcliffe Council (East Midlands)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (44 seats):</strong> Labour: 9, Conservative: 23, Lib Dem: 1, Green: 2, Reform UK: 1, Other: 8</p><p><a href='https://pollingdata.uk/local/rushcliffe'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abbey Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/abbey</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/abbey#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Abbey</category>
+      <description>Abbey ward projected shares: LAB 54.7%, CON 32.8%, GRN 8.7%, LD 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbey Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.7%</td></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LD</td><td>3.8%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bingham North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/bingham-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/bingham-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bingham North</category>
+      <description>Bingham North ward projected shares: OTH 55.5%, CON 44.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bingham North Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>55.5%</td></tr><tr><td>CON</td><td>44.5%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/bingham-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bingham South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/bingham-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/bingham-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bingham South</category>
+      <description>Bingham South ward projected shares: OTH 54.3%, CON 25.4%, LAB 11.7%, LD 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bingham South Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>54.3%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>LAB</td><td>11.7%</td></tr><tr><td>LD</td><td>8.6%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/bingham-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bunny Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/bunny</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/bunny#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bunny</category>
+      <description>Bunny ward projected shares: LAB 26.6%, OTH 25.4%, CON 25.1%, REF 12.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bunny Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>26.6%</td></tr><tr><td>OTH</td><td>25.4%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>REF</td><td>12.2%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/bunny'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Compton Acres Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/compton-acres</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/compton-acres#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Compton Acres</category>
+      <description>Compton Acres ward projected shares: CON 34.7%, LAB 29.7%, OTH 13.1%, REF 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Compton Acres Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.7%</td></tr><tr><td>LAB</td><td>29.7%</td></tr><tr><td>OTH</td><td>13.1%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/compton-acres'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cotgrave Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/cotgrave</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/cotgrave#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cotgrave</category>
+      <description>Cotgrave ward projected shares: CON 37.5%, LAB 28.7%, REF 14.1%, OTH 8.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Cotgrave Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.5%</td></tr><tr><td>LAB</td><td>28.7%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>OTH</td><td>8.6%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/cotgrave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cranmer Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/cranmer</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/cranmer#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cranmer</category>
+      <description>Cranmer ward projected shares: LAB 45.9%, CON 27.2%, REF 17.1%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Cranmer Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.9%</td></tr><tr><td>CON</td><td>27.2%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/cranmer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cropwell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/cropwell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/cropwell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Cropwell</category>
+      <description>Cropwell ward projected shares: LAB 25.6%, OTH 25.3%, CON 25.1%, REF 13.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Cropwell Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>25.6%</td></tr><tr><td>OTH</td><td>25.3%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/cropwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Bridgford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/east-bridgford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/east-bridgford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Bridgford</category>
+      <description>East Bridgford ward projected shares: CON 52.6%, LAB 21.8%, REF 15.1%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>East Bridgford Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.6%</td></tr><tr><td>LAB</td><td>21.8%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/east-bridgford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Edwalton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rushcliffe/edwalton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rushcliffe/edwalton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Edwalton</category>
+      <description>Edwalton ward projected shares: CON 46.5%, LAB 29.4%, REF 11.6%, GRN 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Edwalton Ward (Rushcliffe)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.5%</td></tr><tr><td>LAB</td><td>29.4%</td></tr><tr><td>REF</td><td>11.6%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rushcliffe/edwalton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

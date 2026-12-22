@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - West Devon Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/west-devon</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for West Devon (18 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/west-devon.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>West Devon Council: IND/GRN/LD/LAB (31 Seats)</title>
+      <link>https://pollingdata.uk/local/west-devon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>West Devon Council status: IND/GRN/LD/LAB. Composition (31 total seats): Labour: 1, Conservative: 10, Lib Dem: 6, Green: 3, Other: 11.</description>
+      <content:encoded><![CDATA[<p><strong>West Devon Council (South West)</strong></p><p><strong>Political Control:</strong> IND/GRN/LD/LAB</p><p><strong>Seat Distribution (31 seats):</strong> Labour: 1, Conservative: 10, Lib Dem: 6, Green: 3, Other: 11</p><p><a href='https://pollingdata.uk/local/west-devon'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bere Ferrers Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/bere-ferrers</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/bere-ferrers#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bere Ferrers</category>
+      <description>Bere Ferrers ward projected shares: CON 35.5%, LAB 25.1%, REF 18.9%, LD 14.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bere Ferrers Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.5%</td></tr><tr><td>LAB</td><td>25.1%</td></tr><tr><td>REF</td><td>18.9%</td></tr><tr><td>LD</td><td>14.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/bere-ferrers'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridestowe Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/bridestowe</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/bridestowe#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridestowe</category>
+      <description>Bridestowe ward projected shares: CON 48.0%, REF 18.2%, LD 15.5%, LAB 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridestowe Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.0%</td></tr><tr><td>REF</td><td>18.2%</td></tr><tr><td>LD</td><td>15.5%</td></tr><tr><td>LAB</td><td>12.5%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/bridestowe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Buckland Monachorum Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/buckland-monachorum</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/buckland-monachorum#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Buckland Monachorum</category>
+      <description>Buckland Monachorum ward projected shares: CON 25.7%, OTH 25.3%, LAB 19.7%, REF 16.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Buckland Monachorum Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>OTH</td><td>25.3%</td></tr><tr><td>LAB</td><td>19.7%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/buckland-monachorum'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burrator Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/burrator</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/burrator#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burrator</category>
+      <description>Burrator ward projected shares: LD 31.1%, CON 25.4%, REF 18.8%, LAB 18.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Burrator Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.1%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>REF</td><td>18.8%</td></tr><tr><td>LAB</td><td>18.2%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/burrator'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chagford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/chagford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/chagford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chagford</category>
+      <description>Chagford ward projected shares: GRN 31.9%, CON 23.3%, LAB 20.4%, REF 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Chagford Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>31.9%</td></tr><tr><td>CON</td><td>23.3%</td></tr><tr><td>LAB</td><td>20.4%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>LD</td><td>9.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/chagford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dartmoor Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/dartmoor</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/dartmoor#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dartmoor</category>
+      <description>Dartmoor ward projected shares: OTH 25.3%, REF 19.8%, CON 19.3%, LD 15.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Dartmoor Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.3%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>CON</td><td>19.3%</td></tr><tr><td>LD</td><td>15.1%</td></tr><tr><td>LAB</td><td>14.2%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/dartmoor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Drewsteignton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/drewsteignton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/drewsteignton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Drewsteignton</category>
+      <description>Drewsteignton ward projected shares: GRN 32.0%, CON 23.4%, LAB 19.5%, REF 15.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Drewsteignton Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>32.0%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>LD</td><td>9.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/drewsteignton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Exbourne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/exbourne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/exbourne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Exbourne</category>
+      <description>Exbourne ward projected shares: CON 48.4%, LAB 19.1%, REF 15.5%, LD 9.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Exbourne Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.4%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>REF</td><td>15.5%</td></tr><tr><td>LD</td><td>9.7%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/exbourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hatherleigh Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/hatherleigh</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/hatherleigh#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hatherleigh</category>
+      <description>Hatherleigh ward projected shares: CON 47.9%, LAB 19.2%, REF 16.1%, LD 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Hatherleigh Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.9%</td></tr><tr><td>LAB</td><td>19.2%</td></tr><tr><td>REF</td><td>16.1%</td></tr><tr><td>LD</td><td>8.8%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/hatherleigh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mary Tavy Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-devon/mary-tavy</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-devon/mary-tavy#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Mary Tavy</category>
+      <description>Mary Tavy ward projected shares: OTH 25.3%, CON 24.2%, REF 17.4%, LD 15.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Mary Tavy Ward (West Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.3%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>REF</td><td>17.4%</td></tr><tr><td>LD</td><td>15.2%</td></tr><tr><td>LAB</td><td>12.5%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-devon/mary-tavy'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

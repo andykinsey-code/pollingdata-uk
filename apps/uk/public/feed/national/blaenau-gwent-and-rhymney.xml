@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Blaenau Gwent and Rhymney Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/blaenau-gwent-and-rhymney</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Blaenau Gwent and Rhymney (Wales).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/blaenau-gwent-and-rhymney.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Blaenau Gwent and Rhymney: LAB HOLD: Projected to retain Blaenau Gwent and Rhymney with 46.6% (range 44.2–50.0%), ahead of PC (19.5%) by 27.1 pts.</title>
+      <link>https://pollingdata.uk/constituency/blaenau-gwent-and-rhymney</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/blaenau-gwent-and-rhymney#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Blaenau Gwent and Rhymney with 46.6% (range 44.2–50.0%), ahead of PC (19.5%) by 27.1 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Blaenau Gwent and Rhymney with 46.6% (range 44.2–50.0%), ahead of PC (19.5%) by 27.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>46.6%</td><td>44.2% – 50.0%</td></tr><tr><td><strong>PC</strong></td><td>19.5%</td><td>12.0% – 24.0%</td></tr><tr><td><strong>CON</strong></td><td>11.7%</td><td>9.6% – 13.5%</td></tr><tr><td><strong>GRN</strong></td><td>9.4%</td><td>7.8% – 11.0%</td></tr><tr><td><strong>OTH</strong></td><td>7.6%</td><td>5.6% – 10.2%</td></tr><tr><td><strong>LD</strong></td><td>2.8%</td><td>0.2% – 4.9%</td></tr><tr><td><strong>REF</strong></td><td>2.3%</td><td>0.0% – 8.3%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/blaenau-gwent-and-rhymney'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: PC needs a 13.6% swing to challenge LAB in Blaenau Gwent and Rhymney</title>
+      <link>https://pollingdata.uk/constituency/blaenau-gwent-and-rhymney</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/blaenau-gwent-and-rhymney#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Blaenau Gwent and Rhymney, LAB leads on 46.6% followed by PC on 19.5%. A swing of 13.6% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Blaenau Gwent and Rhymney, LAB leads on 46.6% followed by PC on 19.5%. A swing of 13.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/blaenau-gwent-and-rhymney'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

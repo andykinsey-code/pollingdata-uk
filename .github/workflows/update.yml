@@ -31,10 +31,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r scripts/requirements.txt
 
-      - name: Run polling projection pipeline and SEO builder
+      - name: Run polling projection pipeline, SEO, and RSS builder
         run: |
           python scripts/run_pipeline.py
           python scripts/build_seo.py
+          python scripts/build_rss.py
 
       - name: Update static MP votes, Hansard speeches, and contacts
         run: |
@@ -44,9 +45,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ sitemap.xml robots.txt
+          git add data/ sitemap.xml robots.txt apps/uk/public/feed/
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update polling averages, parliament activity, and sitemap"
+            git commit -m "chore: update polling averages, parliament activity, sitemap, and RSS feeds"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           else

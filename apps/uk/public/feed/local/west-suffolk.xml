@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - West Suffolk Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/west-suffolk</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for West Suffolk (43 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/west-suffolk.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>West Suffolk Council: LAB/IND/GRN/LD (64 Seats)</title>
+      <link>https://pollingdata.uk/local/west-suffolk</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>West Suffolk Council status: LAB/IND/GRN/LD. Composition (64 total seats): Labour: 15, Conservative: 24, Lib Dem: 1, Green: 2, Reform UK: 3, Other: 19.</description>
+      <content:encoded><![CDATA[<p><strong>West Suffolk Council (East of England)</strong></p><p><strong>Political Control:</strong> LAB/IND/GRN/LD</p><p><strong>Seat Distribution (64 seats):</strong> Labour: 15, Conservative: 24, Lib Dem: 1, Green: 2, Reform UK: 3, Other: 19</p><p><a href='https://pollingdata.uk/local/west-suffolk'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abbeygate Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/abbeygate</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/abbeygate#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Abbeygate</category>
+      <description>Abbeygate ward projected shares: GRN 38.5%, LAB 22.8%, CON 17.8%, REF 16.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbeygate Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>38.5%</td></tr><tr><td>LAB</td><td>22.8%</td></tr><tr><td>CON</td><td>17.8%</td></tr><tr><td>REF</td><td>16.1%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/abbeygate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bardwell Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/bardwell</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/bardwell#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bardwell</category>
+      <description>Bardwell ward projected shares: CON 47.6%, LAB 19.9%, REF 17.1%, GRN 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bardwell Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.6%</td></tr><tr><td>LAB</td><td>19.9%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/bardwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barningham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/barningham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/barningham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barningham</category>
+      <description>Barningham ward projected shares: CON 48.9%, REF 18.6%, LAB 17.9%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Barningham Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.9%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>LAB</td><td>17.9%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/barningham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barrow Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/barrow</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/barrow#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barrow</category>
+      <description>Barrow ward projected shares: REF 45.0%, CON 26.5%, LAB 16.0%, GRN 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Barrow Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>45.0%</td></tr><tr><td>CON</td><td>26.5%</td></tr><tr><td>LAB</td><td>16.0%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/barrow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brandon Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/brandon-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/brandon-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brandon Central</category>
+      <description>Brandon Central ward projected shares: OTH 25.6%, CON 23.4%, REF 21.8%, LAB 16.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Brandon Central Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>25.6%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>LAB</td><td>16.8%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/brandon-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brandon East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/brandon-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/brandon-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brandon East</category>
+      <description>Brandon East ward projected shares: CON 28.1%, OTH 25.6%, REF 21.6%, LAB 13.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Brandon East Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>OTH</td><td>25.6%</td></tr><tr><td>REF</td><td>21.6%</td></tr><tr><td>LAB</td><td>13.6%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/brandon-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brandon West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/brandon-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/brandon-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brandon West</category>
+      <description>Brandon West ward projected shares: CON 25.6%, OTH 25.6%, REF 22.1%, LAB 15.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Brandon West Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>25.6%</td></tr><tr><td>OTH</td><td>25.6%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>LAB</td><td>15.0%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/brandon-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chedburgh &amp; Chevington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/chedburgh-and-chevington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/chedburgh-and-chevington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chedburgh &amp; Chevington</category>
+      <description>Chedburgh &amp; Chevington ward projected shares: CON 52.2%, REF 19.9%, LAB 15.3%, GRN 6.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Chedburgh &amp; Chevington Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.2%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>LAB</td><td>15.3%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/chedburgh-and-chevington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clare, Hundon &amp; Kedington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/clare-hundon-and-kedington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/clare-hundon-and-kedington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clare, Hundon &amp; Kedington</category>
+      <description>Clare, Hundon &amp; Kedington ward projected shares: CON 50.0%, REF 20.6%, LAB 16.4%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Clare, Hundon &amp; Kedington Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.0%</td></tr><tr><td>REF</td><td>20.6%</td></tr><tr><td>LAB</td><td>16.4%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/clare-hundon-and-kedington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eastgate Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/west-suffolk/eastgate</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/west-suffolk/eastgate#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Eastgate</category>
+      <description>Eastgate ward projected shares: LAB 46.0%, CON 20.3%, REF 17.0%, GRN 12.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Eastgate Ward (West Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.0%</td></tr><tr><td>CON</td><td>20.3%</td></tr><tr><td>REF</td><td>17.0%</td></tr><tr><td>GRN</td><td>12.2%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/west-suffolk/eastgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

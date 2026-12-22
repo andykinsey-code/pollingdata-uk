@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Hyndburn Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/hyndburn</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Hyndburn (16 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/hyndburn.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hyndburn Council: LAB min (35 Seats)</title>
+      <link>https://pollingdata.uk/local/hyndburn</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Hyndburn Council status: LAB min. Composition (35 total seats): Labour: 17, Conservative: 8, Green: 1, Reform UK: 8, Other: 1.</description>
+      <content:encoded><![CDATA[<p><strong>Hyndburn Council (North West)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (35 seats):</strong> Labour: 17, Conservative: 8, Green: 1, Reform UK: 8, Other: 1</p><p><a href='https://pollingdata.uk/local/hyndburn'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Altham Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/altham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/altham#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Altham</category>
+      <description>Altham ward projected shares: LAB 46.6%, REF 20.5%, CON 18.6%, GRN 12.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Altham Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.6%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>CON</td><td>18.6%</td></tr><tr><td>GRN</td><td>12.6%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/altham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barnfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/barnfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/barnfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barnfield</category>
+      <description>Barnfield ward projected shares: LAB 48.4%, REF 19.9%, CON 16.9%, GRN 13.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnfield Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.4%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>GRN</td><td>13.2%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/barnfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Baxenden Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/baxenden</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/baxenden#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Baxenden</category>
+      <description>Baxenden ward projected shares: CON 47.3%, REF 20.2%, LAB 18.6%, GRN 12.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Baxenden Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.3%</td></tr><tr><td>REF</td><td>20.2%</td></tr><tr><td>LAB</td><td>18.6%</td></tr><tr><td>GRN</td><td>12.1%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/baxenden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Central</category>
+      <description>Central ward projected shares: GRN 36.2%, CON 25.4%, LAB 21.9%, REF 14.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Central Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>36.2%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>LAB</td><td>21.9%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Church Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/church</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/church#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Church</category>
+      <description>Church ward projected shares: LAB 33.9%, CON 29.2%, REF 19.8%, GRN 15.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Church Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.9%</td></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>GRN</td><td>15.4%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/church'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clayton-le-Moors Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/clayton-le-moors</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/clayton-le-moors#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Clayton-le-Moors</category>
+      <description>Clayton-le-Moors ward projected shares: REF 33.4%, LAB 31.7%, CON 20.6%, GRN 12.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Clayton-le-Moors Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.4%</td></tr><tr><td>LAB</td><td>31.7%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>GRN</td><td>12.6%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/clayton-le-moors'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Huncoat Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/huncoat</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/huncoat#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Huncoat</category>
+      <description>Huncoat ward projected shares: REF 33.9%, LAB 32.4%, CON 20.1%, GRN 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Huncoat Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.9%</td></tr><tr><td>LAB</td><td>32.4%</td></tr><tr><td>CON</td><td>20.1%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/huncoat'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Immanuel Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/immanuel</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/immanuel#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Immanuel</category>
+      <description>Immanuel ward projected shares: CON 46.9%, REF 22.0%, LAB 17.9%, GRN 11.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Immanuel Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.9%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>LAB</td><td>17.9%</td></tr><tr><td>GRN</td><td>11.6%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/immanuel'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Milnshaw Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/milnshaw</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/milnshaw#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Milnshaw</category>
+      <description>Milnshaw ward projected shares: REF 33.3%, LAB 32.4%, CON 19.6%, GRN 13.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Milnshaw Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.3%</td></tr><tr><td>LAB</td><td>32.4%</td></tr><tr><td>CON</td><td>19.6%</td></tr><tr><td>GRN</td><td>13.2%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/milnshaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Netherton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/hyndburn/netherton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hyndburn/netherton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Netherton</category>
+      <description>Netherton ward projected shares: LAB 45.1%, REF 19.3%, CON 18.9%, GRN 15.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Netherton Ward (Hyndburn)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.1%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>CON</td><td>18.9%</td></tr><tr><td>GRN</td><td>15.1%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hyndburn/netherton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

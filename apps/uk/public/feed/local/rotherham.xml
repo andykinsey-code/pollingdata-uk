@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Rotherham Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/rotherham</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Rotherham (25 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/rotherham.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rotherham Council: LAB (59 Seats)</title>
+      <link>https://pollingdata.uk/local/rotherham</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Rotherham Council status: LAB. Composition (59 total seats): Labour: 31, Conservative: 13, Lib Dem: 3, Green: 1, Reform UK: 1, Other: 10.</description>
+      <content:encoded><![CDATA[<p><strong>Rotherham Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (59 seats):</strong> Labour: 31, Conservative: 13, Lib Dem: 3, Green: 1, Reform UK: 1, Other: 10</p><p><a href='https://pollingdata.uk/local/rotherham'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anston &amp; Woodsetts Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/anston-and-woodsetts</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/anston-and-woodsetts#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Anston &amp; Woodsetts</category>
+      <description>Anston &amp; Woodsetts ward projected shares: CON 43.5%, LAB 23.8%, REF 18.5%, LD 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Anston &amp; Woodsetts Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.5%</td></tr><tr><td>LAB</td><td>23.8%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>LD</td><td>9.6%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/anston-and-woodsetts'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aston &amp; Todwick Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/aston-and-todwick</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/aston-and-todwick#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aston &amp; Todwick</category>
+      <description>Aston &amp; Todwick ward projected shares: CON 38.6%, LAB 36.5%, REF 18.2%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Aston &amp; Todwick Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.6%</td></tr><tr><td>LAB</td><td>36.5%</td></tr><tr><td>REF</td><td>18.2%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/aston-and-todwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aughton &amp; Swallownest Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/aughton-and-swallownest</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/aughton-and-swallownest#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aughton &amp; Swallownest</category>
+      <description>Aughton &amp; Swallownest ward projected shares: LAB 49.0%, CON 25.0%, REF 19.1%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Aughton &amp; Swallownest Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.0%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>19.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/aughton-and-swallownest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boston Castle Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/boston-castle</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/boston-castle#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Boston Castle</category>
+      <description>Boston Castle ward projected shares: LAB 36.1%, OTH 25.6%, REF 24.5%, GRN 9.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Boston Castle Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.1%</td></tr><tr><td>OTH</td><td>25.6%</td></tr><tr><td>REF</td><td>24.5%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/boston-castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bramley &amp; Ravenfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/bramley-and-ravenfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/bramley-and-ravenfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bramley &amp; Ravenfield</category>
+      <description>Bramley &amp; Ravenfield ward projected shares: LAB 42.0%, REF 27.5%, CON 23.0%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bramley &amp; Ravenfield Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.0%</td></tr><tr><td>REF</td><td>27.5%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/bramley-and-ravenfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brinsworth Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/brinsworth</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/brinsworth#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brinsworth</category>
+      <description>Brinsworth ward projected shares: REF 31.9%, LD 29.3%, LAB 27.4%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Brinsworth Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.9%</td></tr><tr><td>LD</td><td>29.3%</td></tr><tr><td>LAB</td><td>27.4%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/brinsworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dalton &amp; Thrybergh Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/dalton-and-thrybergh</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/dalton-and-thrybergh#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dalton &amp; Thrybergh</category>
+      <description>Dalton &amp; Thrybergh ward projected shares: REF 31.4%, LAB 29.6%, OTH 28.1%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Dalton &amp; Thrybergh Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.4%</td></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>OTH</td><td>28.1%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/dalton-and-thrybergh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dinnington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/dinnington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/dinnington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dinnington</category>
+      <description>Dinnington ward projected shares: CON 40.1%, LAB 33.8%, REF 19.5%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Dinnington Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.1%</td></tr><tr><td>LAB</td><td>33.8%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/dinnington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Greasbrough Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/greasbrough</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/greasbrough#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Greasbrough</category>
+      <description>Greasbrough ward projected shares: LAB 40.7%, REF 32.5%, OTH 15.8%, GRN 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Greasbrough Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>REF</td><td>32.5%</td></tr><tr><td>OTH</td><td>15.8%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/greasbrough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hellaby &amp; Maltby West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/rotherham/hellaby-and-maltby-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rotherham/hellaby-and-maltby-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hellaby &amp; Maltby West</category>
+      <description>Hellaby &amp; Maltby West ward projected shares: CON 50.1%, LAB 23.5%, REF 20.3%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Hellaby &amp; Maltby West Ward (Rotherham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.1%</td></tr><tr><td>LAB</td><td>23.5%</td></tr><tr><td>REF</td><td>20.3%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rotherham/hellaby-and-maltby-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

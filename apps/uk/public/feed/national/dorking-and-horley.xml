@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Dorking and Horley Forecast &amp; Election Updates</title>
+    <link>https://pollingdata.uk/constituency/dorking-and-horley</link>
+    <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Dorking and Horley (South East).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/national/dorking-and-horley.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dorking and Horley: LD HOLD: Projected to retain Dorking and Horley with 35.5% (range 32.4–40.3%), ahead of CON (29.6%) by 5.9 pts.</title>
+      <link>https://pollingdata.uk/constituency/dorking-and-horley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dorking-and-horley#projection-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>LD HOLD: Projected to retain Dorking and Horley with 35.5% (range 32.4–40.3%), ahead of CON (29.6%) by 5.9 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Dorking and Horley with 35.5% (range 32.4–40.3%), ahead of CON (29.6%) by 5.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>35.5%</td><td>32.4% – 40.3%</td></tr><tr><td><strong>CON</strong></td><td>29.6%</td><td>27.6% – 31.4%</td></tr><tr><td><strong>REF</strong></td><td>20.7%</td><td>18.7% – 22.4%</td></tr><tr><td><strong>GRN</strong></td><td>8.4%</td><td>6.8% – 10.2%</td></tr><tr><td><strong>LAB</strong></td><td>5.5%</td><td>1.0% – 8.5%</td></tr><tr><td><strong>PC</strong></td><td>0.2%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/dorking-and-horley'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tactical Focus: CON needs a 2.9% swing to challenge LD in Dorking and Horley</title>
+      <link>https://pollingdata.uk/constituency/dorking-and-horley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dorking-and-horley#tactical-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>In Dorking and Horley, LD leads on 35.5% followed by CON on 29.6%. A swing of 2.9% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Dorking and Horley, LD leads on 35.5% followed by CON on 29.6%. A swing of 2.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/dorking-and-horley'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

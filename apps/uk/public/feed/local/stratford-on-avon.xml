@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Stratford-on-Avon Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/stratford-on-avon</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Stratford-on-Avon (39 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/stratford-on-avon.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stratford-on-Avon Council: LD (41 Seats)</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Stratford-on-Avon Council status: LD. Composition (41 total seats): Conservative: 9, Lib Dem: 25, Green: 3, Reform UK: 2, Other: 2.</description>
+      <content:encoded><![CDATA[<p><strong>Stratford-on-Avon Council (West Midlands)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (41 seats):</strong> Conservative: 9, Lib Dem: 25, Green: 3, Reform UK: 2, Other: 2</p><p><a href='https://pollingdata.uk/local/stratford-on-avon'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alcester East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/alcester-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/alcester-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alcester East</category>
+      <description>Alcester East ward projected shares: LD 66.7%, CON 23.6%, LAB 6.7%, GRN 3.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Alcester East Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>66.7%</td></tr><tr><td>CON</td><td>23.6%</td></tr><tr><td>LAB</td><td>6.7%</td></tr><tr><td>GRN</td><td>3.0%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/alcester-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alcester West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/alcester-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/alcester-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Alcester West</category>
+      <description>Alcester West ward projected shares: LD 32.9%, REF 22.7%, CON 21.7%, LAB 19.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Alcester West Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.9%</td></tr><tr><td>REF</td><td>22.7%</td></tr><tr><td>CON</td><td>21.7%</td></tr><tr><td>LAB</td><td>19.7%</td></tr><tr><td>GRN</td><td>3.0%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/alcester-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bidford East Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/bidford-east</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/bidford-east#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bidford East</category>
+      <description>Bidford East ward projected shares: CON 46.7%, LD 28.7%, REF 16.8%, LAB 4.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bidford East Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.7%</td></tr><tr><td>LD</td><td>28.7%</td></tr><tr><td>REF</td><td>16.8%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>GRN</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/bidford-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bidford West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/bidford-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/bidford-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bidford West</category>
+      <description>Bidford West ward projected shares: CON 45.5%, LD 27.1%, LAB 18.5%, GRN 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bidford West Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.5%</td></tr><tr><td>LD</td><td>27.1%</td></tr><tr><td>LAB</td><td>18.5%</td></tr><tr><td>GRN</td><td>8.9%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/bidford-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bishop&apos;s Itchington, Fenny Compton &amp; Napton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/bishop-s-itchington-fenny-compton-and-napton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/bishop-s-itchington-fenny-compton-and-napton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bishop&apos;s Itchington, Fenny Compton &amp; Napton</category>
+      <description>Bishop&apos;s Itchington, Fenny Compton &amp; Napton ward projected shares: LD 38.1%, REF 25.9%, CON 24.7%, GRN 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishop&apos;s Itchington, Fenny Compton &amp; Napton Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>38.1%</td></tr><tr><td>REF</td><td>25.9%</td></tr><tr><td>CON</td><td>24.7%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LAB</td><td>1.8%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/bishop-s-itchington-fenny-compton-and-napton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brailes &amp; Compton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/brailes-and-compton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/brailes-and-compton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brailes &amp; Compton</category>
+      <description>Brailes &amp; Compton ward projected shares: REF 41.1%, LD 29.1%, CON 22.9%, LAB 3.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Brailes &amp; Compton Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>41.1%</td></tr><tr><td>LD</td><td>29.1%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>LAB</td><td>3.4%</td></tr><tr><td>GRN</td><td>2.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/brailes-and-compton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claverdon &amp; Snitterfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/claverdon-and-snitterfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/claverdon-and-snitterfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Claverdon &amp; Snitterfield</category>
+      <description>Claverdon &amp; Snitterfield ward projected shares: GRN 62.1%, CON 30.3%, LD 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Claverdon &amp; Snitterfield Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>62.1%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>LD</td><td>7.7%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/claverdon-and-snitterfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gaydon, Kineton &amp; Upper Lighthorne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/gaydon-kineton-and-upper-lighthorne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/gaydon-kineton-and-upper-lighthorne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Gaydon, Kineton &amp; Upper Lighthorne</category>
+      <description>Gaydon, Kineton &amp; Upper Lighthorne ward projected shares: CON 57.3%, GRN 18.0%, LD 15.3%, LAB 9.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Gaydon, Kineton &amp; Upper Lighthorne Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>57.3%</td></tr><tr><td>GRN</td><td>18.0%</td></tr><tr><td>LD</td><td>15.3%</td></tr><tr><td>LAB</td><td>9.4%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/gaydon-kineton-and-upper-lighthorne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harbury Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/harbury</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/harbury#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Harbury</category>
+      <description>Harbury ward projected shares: LD 36.9%, CON 25.9%, LAB 15.3%, REF 14.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Harbury Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.9%</td></tr><tr><td>CON</td><td>25.9%</td></tr><tr><td>LAB</td><td>15.3%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/harbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Henley-in-Arden Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/stratford-on-avon/henley-in-arden</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/stratford-on-avon/henley-in-arden#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Henley-in-Arden</category>
+      <description>Henley-in-Arden ward projected shares: LD 53.3%, CON 23.1%, REF 16.5%, LAB 3.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Henley-in-Arden Ward (Stratford-on-Avon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>53.3%</td></tr><tr><td>CON</td><td>23.1%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>GRN</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stratford-on-avon/henley-in-arden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

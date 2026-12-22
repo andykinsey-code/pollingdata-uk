@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Wigan Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/wigan</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Wigan (25 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/wigan.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wigan Council: LAB (75 Seats)</title>
+      <link>https://pollingdata.uk/local/wigan</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Wigan Council status: LAB. Composition (75 total seats): Labour: 42, Reform UK: 25, Other: 8.</description>
+      <content:encoded><![CDATA[<p><strong>Wigan Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (75 seats):</strong> Labour: 42, Reform UK: 25, Other: 8</p><p><a href='https://pollingdata.uk/local/wigan'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abram Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/abram</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/abram#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Abram</category>
+      <description>Abram ward projected shares: LAB 45.6%, REF 38.9%, CON 6.1%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Abram Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.6%</td></tr><tr><td>REF</td><td>38.9%</td></tr><tr><td>CON</td><td>6.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/abram'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ashton-in-Makerfield South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/ashton-in-makerfield-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/ashton-in-makerfield-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ashton-in-Makerfield South</category>
+      <description>Ashton-in-Makerfield South ward projected shares: REF 46.4%, LAB 32.5%, GRN 12.7%, CON 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashton-in-Makerfield South Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.4%</td></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>GRN</td><td>12.7%</td></tr><tr><td>CON</td><td>8.4%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/ashton-in-makerfield-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aspull, New Springs &amp; Whelley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/aspull-new-springs-and-whelley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/aspull-new-springs-and-whelley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Aspull, New Springs &amp; Whelley</category>
+      <description>Aspull, New Springs &amp; Whelley ward projected shares: REF 49.6%, LAB 32.6%, GRN 9.6%, CON 4.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Aspull, New Springs &amp; Whelley Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>49.6%</td></tr><tr><td>LAB</td><td>32.6%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>LD</td><td>3.3%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/aspull-new-springs-and-whelley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Astley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/astley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/astley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Astley</category>
+      <description>Astley ward projected shares: REF 45.2%, LAB 20.3%, OTH 15.1%, GRN 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Astley Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>45.2%</td></tr><tr><td>LAB</td><td>20.3%</td></tr><tr><td>OTH</td><td>15.1%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>CON</td><td>8.4%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/astley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Atherton North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/atherton-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/atherton-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Atherton North</category>
+      <description>Atherton North ward projected shares: OTH 47.5%, REF 29.3%, LAB 11.8%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Atherton North Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>47.5%</td></tr><tr><td>REF</td><td>29.3%</td></tr><tr><td>LAB</td><td>11.8%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>CON</td><td>3.5%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/atherton-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Atherton South &amp; Lilford Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/atherton-south-and-lilford</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/atherton-south-and-lilford#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Atherton South &amp; Lilford</category>
+      <description>Atherton South &amp; Lilford ward projected shares: REF 50.9%, LAB 21.8%, OTH 11.5%, GRN 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Atherton South &amp; Lilford Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.9%</td></tr><tr><td>LAB</td><td>21.8%</td></tr><tr><td>OTH</td><td>11.5%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>CON</td><td>5.8%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/atherton-south-and-lilford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bryn with Ashton-in-Makerfield North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/bryn-with-ashton-in-makerfield-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/bryn-with-ashton-in-makerfield-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bryn with Ashton-in-Makerfield North</category>
+      <description>Bryn with Ashton-in-Makerfield North ward projected shares: REF 52.2%, LAB 24.1%, GRN 11.8%, CON 6.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bryn with Ashton-in-Makerfield North Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>52.2%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>CON</td><td>6.8%</td></tr><tr><td>LD</td><td>5.2%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/bryn-with-ashton-in-makerfield-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Douglas Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/douglas</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/douglas#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Douglas</category>
+      <description>Douglas ward projected shares: LAB 49.0%, REF 33.0%, CON 6.1%, OTH 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Douglas Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.0%</td></tr><tr><td>REF</td><td>33.0%</td></tr><tr><td>CON</td><td>6.1%</td></tr><tr><td>OTH</td><td>5.0%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/douglas'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Golborne &amp; Lowton West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/golborne-and-lowton-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/golborne-and-lowton-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Golborne &amp; Lowton West</category>
+      <description>Golborne &amp; Lowton West ward projected shares: LAB 46.5%, REF 35.8%, CON 10.9%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Golborne &amp; Lowton West Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.5%</td></tr><tr><td>REF</td><td>35.8%</td></tr><tr><td>CON</td><td>10.9%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/golborne-and-lowton-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hindley Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/wigan/hindley</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wigan/hindley#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hindley</category>
+      <description>Hindley ward projected shares: LAB 44.9%, REF 39.2%, CON 6.7%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Hindley Ward (Wigan)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.9%</td></tr><tr><td>REF</td><td>39.2%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wigan/hindley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

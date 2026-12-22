@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Richmond upon Thames Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/richmond-upon-thames</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Richmond upon Thames (18 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/richmond-upon-thames.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Richmond upon Thames Council: LD (54 Seats)</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Richmond upon Thames Council status: LD. Composition (54 total seats): Lib Dem: 54.</description>
+      <content:encoded><![CDATA[<p><strong>Richmond upon Thames Council (London)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (54 seats):</strong> Lib Dem: 54</p><p><a href='https://pollingdata.uk/local/richmond-upon-thames'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Barnes Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/barnes</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/barnes#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Barnes</category>
+      <description>Barnes ward projected shares: LD 61.1%, CON 17.3%, REF 8.1%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnes Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>61.1%</td></tr><tr><td>CON</td><td>17.3%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/barnes'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>East Sheen Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/east-sheen</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/east-sheen#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: East Sheen</category>
+      <description>East Sheen ward projected shares: LD 62.4%, CON 16.9%, REF 7.8%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>East Sheen Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>62.4%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LAB</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/east-sheen'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fulwell &amp; Hampton Hill Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/fulwell-and-hampton-hill</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/fulwell-and-hampton-hill#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Fulwell &amp; Hampton Hill</category>
+      <description>Fulwell &amp; Hampton Hill ward projected shares: LD 63.4%, CON 11.6%, REF 9.5%, GRN 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Fulwell &amp; Hampton Hill Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>63.4%</td></tr><tr><td>CON</td><td>11.6%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LAB</td><td>7.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/fulwell-and-hampton-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ham, Petersham &amp; Richmond Riverside Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/ham-petersham-and-richmond-riverside</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/ham-petersham-and-richmond-riverside#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Ham, Petersham &amp; Richmond Riverside</category>
+      <description>Ham, Petersham &amp; Richmond Riverside ward projected shares: LD 61.0%, CON 16.6%, REF 8.6%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Ham, Petersham &amp; Richmond Riverside Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>61.0%</td></tr><tr><td>CON</td><td>16.6%</td></tr><tr><td>REF</td><td>8.6%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LAB</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/ham-petersham-and-richmond-riverside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hampton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/hampton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/hampton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hampton</category>
+      <description>Hampton ward projected shares: LD 62.2%, CON 12.9%, REF 9.7%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Hampton Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>62.2%</td></tr><tr><td>CON</td><td>12.9%</td></tr><tr><td>REF</td><td>9.7%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LAB</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/hampton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hampton North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/hampton-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/hampton-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hampton North</category>
+      <description>Hampton North ward projected shares: LD 60.0%, CON 13.2%, REF 10.3%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Hampton North Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>60.0%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>REF</td><td>10.3%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LAB</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/hampton-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hampton Wick &amp; South Teddington Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/hampton-wick-and-south-teddington</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/hampton-wick-and-south-teddington#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Hampton Wick &amp; South Teddington</category>
+      <description>Hampton Wick &amp; South Teddington ward projected shares: LD 62.7%, CON 12.0%, REF 9.3%, LAB 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Hampton Wick &amp; South Teddington Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>62.7%</td></tr><tr><td>CON</td><td>12.0%</td></tr><tr><td>REF</td><td>9.3%</td></tr><tr><td>LAB</td><td>7.9%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/hampton-wick-and-south-teddington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Heathfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/heathfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/heathfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Heathfield</category>
+      <description>Heathfield ward projected shares: LD 58.9%, CON 14.6%, REF 9.7%, LAB 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Heathfield Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>58.9%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>REF</td><td>9.7%</td></tr><tr><td>LAB</td><td>8.2%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/heathfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kew Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/kew</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/kew#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Kew</category>
+      <description>Kew ward projected shares: LD 63.1%, CON 15.3%, REF 7.8%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Kew Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>63.1%</td></tr><tr><td>CON</td><td>15.3%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LAB</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/kew'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mortlake &amp; Barnes Common Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/richmond-upon-thames/mortlake-and-barnes-common</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/richmond-upon-thames/mortlake-and-barnes-common#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Mortlake &amp; Barnes Common</category>
+      <description>Mortlake &amp; Barnes Common ward projected shares: LD 61.7%, CON 15.7%, REF 8.1%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Mortlake &amp; Barnes Common Ward (Richmond upon Thames)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>61.7%</td></tr><tr><td>CON</td><td>15.7%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LAB</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/richmond-upon-thames/mortlake-and-barnes-common'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

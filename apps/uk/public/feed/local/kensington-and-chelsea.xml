@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Kensington and Chelsea Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/kensington-and-chelsea</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Kensington and Chelsea (18 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/kensington-and-chelsea.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kensington and Chelsea Council: CON (50 Seats)</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Kensington and Chelsea Council status: CON. Composition (50 total seats): Labour: 13, Conservative: 34, Lib Dem: 3.</description>
+      <content:encoded><![CDATA[<p><strong>Kensington and Chelsea Council (London)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (50 seats):</strong> Labour: 13, Conservative: 34, Lib Dem: 3</p><p><a href='https://pollingdata.uk/local/kensington-and-chelsea'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abingdon Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/abingdon</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/abingdon#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Abingdon</category>
+      <description>Abingdon ward projected shares: CON 52.1%, LAB 25.2%, GRN 7.8%, REF 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Abingdon Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.1%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>REF</td><td>7.2%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/abingdon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brompton &amp; Hans Town Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/brompton-and-hans-town</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/brompton-and-hans-town#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brompton &amp; Hans Town</category>
+      <description>Brompton &amp; Hans Town ward projected shares: CON 52.0%, LAB 25.3%, REF 7.5%, GRN 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Brompton &amp; Hans Town Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.0%</td></tr><tr><td>LAB</td><td>25.3%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/brompton-and-hans-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Campden Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/campden</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/campden#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Campden</category>
+      <description>Campden ward projected shares: CON 53.5%, LAB 25.1%, REF 7.5%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Campden Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>53.5%</td></tr><tr><td>LAB</td><td>25.1%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/campden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chelsea Riverside Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/chelsea-riverside</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/chelsea-riverside#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Chelsea Riverside</category>
+      <description>Chelsea Riverside ward projected shares: CON 55.6%, LAB 24.8%, REF 8.4%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Chelsea Riverside Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>55.6%</td></tr><tr><td>LAB</td><td>24.8%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/chelsea-riverside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Colville Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/colville</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/colville#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Colville</category>
+      <description>Colville ward projected shares: LAB 52.9%, CON 24.3%, REF 8.3%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Colville Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.9%</td></tr><tr><td>CON</td><td>24.3%</td></tr><tr><td>REF</td><td>8.3%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/colville'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Courtfield Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/courtfield</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/courtfield#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Courtfield</category>
+      <description>Courtfield ward projected shares: CON 50.2%, LAB 27.1%, GRN 7.6%, REF 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Courtfield Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.2%</td></tr><tr><td>LAB</td><td>27.1%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>OTH</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/courtfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dalgarno Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/dalgarno</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/dalgarno#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Dalgarno</category>
+      <description>Dalgarno ward projected shares: LAB 52.8%, CON 23.4%, REF 8.6%, GRN 7.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Dalgarno Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.8%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>REF</td><td>8.6%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>4.2%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/dalgarno'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Earl&apos;s Court Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/earl-s-court</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/earl-s-court#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Earl&apos;s Court</category>
+      <description>Earl&apos;s Court ward projected shares: LD 29.3%, LAB 28.6%, CON 23.2%, GRN 7.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Earl&apos;s Court Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>29.3%</td></tr><tr><td>LAB</td><td>28.6%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>REF</td><td>7.4%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/earl-s-court'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Golborne Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/golborne</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/golborne#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Golborne</category>
+      <description>Golborne ward projected shares: LAB 55.3%, CON 19.4%, GRN 9.3%, REF 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Golborne Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.3%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>REF</td><td>8.0%</td></tr><tr><td>OTH</td><td>4.9%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/golborne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Holland Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/kensington-and-chelsea/holland</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kensington-and-chelsea/holland#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Holland</category>
+      <description>Holland ward projected shares: CON 50.7%, LAB 26.5%, GRN 7.7%, REF 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Holland Ward (Kensington and Chelsea)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.7%</td></tr><tr><td>LAB</td><td>26.5%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>REF</td><td>7.3%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kensington-and-chelsea/holland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

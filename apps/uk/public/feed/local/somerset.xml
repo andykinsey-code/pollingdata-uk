@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Somerset Council &amp; Ward Local Election Updates</title>
+    <link>https://pollingdata.uk/local/somerset</link>
+    <description>Local council majority status, ward projections, by-election results, and May local election updates for Somerset (55 wards).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Tue, 22 Dec 2026 11:50:17 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/local/somerset.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Somerset Council: LD (110 Seats)</title>
+      <link>https://pollingdata.uk/local/somerset</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset#control-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <description>Somerset Council status: LD. Composition (110 total seats): Labour: 5, Conservative: 31, Lib Dem: 62, Green: 5, Reform UK: 3, Other: 4.</description>
+      <content:encoded><![CDATA[<p><strong>Somerset Council (South West)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (110 seats):</strong> Labour: 5, Conservative: 31, Lib Dem: 62, Green: 5, Reform UK: 3, Other: 4</p><p><a href='https://pollingdata.uk/local/somerset'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bishop&apos;s Hull &amp; Taunton West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/bishop-s-hull-and-taunton-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/bishop-s-hull-and-taunton-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bishop&apos;s Hull &amp; Taunton West</category>
+      <description>Bishop&apos;s Hull &amp; Taunton West ward projected shares: LD 44.6%, CON 17.8%, REF 16.6%, OTH 12.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishop&apos;s Hull &amp; Taunton West Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.6%</td></tr><tr><td>CON</td><td>17.8%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>OTH</td><td>12.6%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/bishop-s-hull-and-taunton-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blackdown &amp; Neroche Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/blackdown-and-neroche</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/blackdown-and-neroche#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blackdown &amp; Neroche</category>
+      <description>Blackdown &amp; Neroche ward projected shares: LD 55.8%, CON 19.1%, REF 17.3%, GRN 4.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Blackdown &amp; Neroche Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>55.8%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LAB</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/blackdown-and-neroche'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blackmoor Vale Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/blackmoor-vale</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/blackmoor-vale#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Blackmoor Vale</category>
+      <description>Blackmoor Vale ward projected shares: LD 39.6%, CON 33.6%, REF 17.3%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Blackmoor Vale Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>39.6%</td></tr><tr><td>CON</td><td>33.6%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LAB</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/blackmoor-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brent Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/brent</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/brent#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brent</category>
+      <description>Brent ward projected shares: CON 45.4%, LD 23.7%, REF 17.4%, LAB 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Brent Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.4%</td></tr><tr><td>LD</td><td>23.7%</td></tr><tr><td>REF</td><td>17.4%</td></tr><tr><td>LAB</td><td>7.0%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/brent'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridgwater East &amp; Bawdrip Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/bridgwater-east-and-bawdrip</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/bridgwater-east-and-bawdrip#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridgwater East &amp; Bawdrip</category>
+      <description>Bridgwater East &amp; Bawdrip ward projected shares: CON 45.8%, REF 22.3%, LAB 17.2%, LD 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridgwater East &amp; Bawdrip Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.8%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>LAB</td><td>17.2%</td></tr><tr><td>LD</td><td>8.8%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/bridgwater-east-and-bawdrip'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridgwater North &amp; Central Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/bridgwater-north-and-central</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/bridgwater-north-and-central#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridgwater North &amp; Central</category>
+      <description>Bridgwater North &amp; Central ward projected shares: LAB 43.8%, REF 23.8%, CON 17.6%, LD 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridgwater North &amp; Central Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.8%</td></tr><tr><td>REF</td><td>23.8%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/bridgwater-north-and-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridgwater South Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/bridgwater-south</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/bridgwater-south#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridgwater South</category>
+      <description>Bridgwater South ward projected shares: LAB 43.5%, REF 23.7%, CON 18.0%, LD 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridgwater South Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.5%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>CON</td><td>18.0%</td></tr><tr><td>LD</td><td>8.5%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/bridgwater-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bridgwater West Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/bridgwater-west</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/bridgwater-west#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Bridgwater West</category>
+      <description>Bridgwater West ward projected shares: CON 44.6%, REF 22.4%, LAB 17.7%, LD 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridgwater West Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.6%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>LAB</td><td>17.7%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/bridgwater-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brympton Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/brympton</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/brympton#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Brympton</category>
+      <description>Brympton ward projected shares: LD 58.3%, REF 16.2%, CON 14.8%, GRN 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Brympton Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>58.3%</td></tr><tr><td>REF</td><td>16.2%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LAB</td><td>3.3%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/brympton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Burnham on Sea North Ward: Local Election Forecast</title>
+      <link>https://pollingdata.uk/local/somerset/burnham-on-sea-north</link>
+      <guid isPermaLink="false">https://pollingdata.uk/local/somerset/burnham-on-sea-north#projection</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:17 +0000</pubDate>
+      <category>Ward: Burnham on Sea North</category>
+      <description>Burnham on Sea North ward projected shares: CON 37.2%, REF 22.1%, LD 20.9%, LAB 14.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Burnham on Sea North Ward (Somerset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.2%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>LD</td><td>20.9%</td></tr><tr><td>LAB</td><td>14.6%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/somerset/burnham-on-sea-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>
