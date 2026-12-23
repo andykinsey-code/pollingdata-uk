@@ -51,8 +51,8 @@ export async function renderCardPng(
       if (result instanceof Response) {
         if (!result.ok) {
           const errorText = await result.text().catch(() => "");
-          if ((result.status === 429 || errorText.includes("2001")) && attempts < 3) {
-            await new Promise((r) => setTimeout(r, attempts * 3000));
+          if ((result.status === 429 || errorText.includes("2001") || errorText.toLowerCase().includes("rate limit")) && attempts < 3) {
+            await new Promise((r) => setTimeout(r, attempts * 3500));
             continue;
           }
           throw new Error(`Browser Run screenshot failed with HTTP ${result.status}: ${errorText}`);
@@ -78,8 +78,8 @@ export async function renderCardPng(
       }
     } catch (err: any) {
       const msg = err instanceof Error ? err.message : String(err);
-      if ((msg.includes("429") || msg.includes("2001")) && attempts < 3) {
-        await new Promise((r) => setTimeout(r, attempts * 3000));
+      if ((msg.includes("429") || msg.includes("2001") || msg.toLowerCase().includes("rate limit")) && attempts < 3) {
+        await new Promise((r) => setTimeout(r, attempts * 3500));
         continue;
       }
       throw new Error(`Failed to render card for '${cleanPath}': ${msg}`);

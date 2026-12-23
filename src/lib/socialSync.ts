@@ -674,8 +674,8 @@ export async function runSocialSync(
           if (!slot && !immediate) break;
 
           if (i > 0 && !dryRun) {
-            // 2.5s pacing to avoid Browser Run concurrency burst limits (429)
-            await new Promise((r) => setTimeout(r, 2500));
+            // 3.5s pacing to allow Browser Run sessions to tear down cleanly and avoid 429 burst limits
+            await new Promise((r) => setTimeout(r, 3500));
           }
 
           const seat = item.seat;
