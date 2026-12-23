@@ -37,6 +37,7 @@ export interface SocialEnv {
     put: (key: string, value: string) => Promise<any>;
   };
   BUFFER_API_KEY?: string;
+  BUFFER_APP?: string;
   BUFFER_ORG_ID?: string;
   BUFFER_X_CHANNEL_ID?: string;
   BUFFER_FB_CHANNEL_ID?: string;
@@ -465,8 +466,9 @@ export async function runSocialSync(
   let activePollId: string | undefined;
 
   const origin = (env.SITE_ORIGIN || "https://pollingdata.uk").replace(/\/+$/, "");
+  const bufferApiKey = env.BUFFER_API_KEY || env.BUFFER_APP;
   const hasBufferKeys = Boolean(
-    env.BUFFER_API_KEY &&
+    bufferApiKey &&
       env.BUFFER_ORG_ID &&
       env.BUFFER_X_CHANNEL_ID &&
       env.BUFFER_FB_CHANNEL_ID
@@ -518,12 +520,12 @@ export async function runSocialSync(
             const cardBytes = await renderCardPng(env, { path: `poll/${pollId}`, origin });
             const assetId = await uploadPngToBuffer(
               cardBytes,
-              env.BUFFER_API_KEY!,
+              bufferApiKey!,
               env.BUFFER_ORG_ID!
             );
 
             // Post immediately to X
-            await createBufferPost(env.BUFFER_API_KEY!, {
+            await createBufferPost(bufferApiKey!, {
               channelId: env.BUFFER_X_CHANNEL_ID!,
               text: xText,
               mode: "shareNow",
@@ -531,7 +533,7 @@ export async function runSocialSync(
             });
 
             // Post immediately to Facebook
-            await createBufferPost(env.BUFFER_API_KEY!, {
+            await createBufferPost(bufferApiKey!, {
               channelId: env.BUFFER_FB_CHANNEL_ID!,
               text: fbText,
               mode: "shareNow",
@@ -558,11 +560,11 @@ export async function runSocialSync(
     if (Array.isArray(simData) && simData.length > 0) {
       let existingDueAtDates: Date[] = [];
 
-      if (!dryRun && env.BUFFER_API_KEY) {
+      if (!dryRun && bufferApiKey) {
         try {
           const [postsX, postsFB] = await Promise.all([
-            getScheduledPosts(env.BUFFER_API_KEY, env.BUFFER_X_CHANNEL_ID!),
-            getScheduledPosts(env.BUFFER_API_KEY, env.BUFFER_FB_CHANNEL_ID!)
+            getScheduledPosts(bufferApiKey, env.BUFFER_X_CHANNEL_ID!),
+            getScheduledPosts(bufferApiKey, env.BUFFER_FB_CHANNEL_ID!)
           ]);
           const maxCurrent = Math.max(postsX.length, postsFB.length);
           slotsRemaining = Math.max(0, 8 - maxCurrent);
@@ -678,7 +680,7 @@ export async function runSocialSync(
               });
               const assetId = await uploadPngToBuffer(
                 cardBytes,
-                env.BUFFER_API_KEY!,
+                bufferApiKey!,
                 env.BUFFER_ORG_ID!
               );
 
@@ -694,7 +696,7 @@ export async function runSocialSync(
               if (!immediate && slot) {
                 xPayload.dueAt = slot.toISOString();
               }
-              await createBufferPost(env.BUFFER_API_KEY!, xPayload);
+              await createBufferPost(bufferApiKey!, xPayload);
 
               // Post or schedule for Facebook
               const fbPayload: any = {
@@ -707,7 +709,7 @@ export async function runSocialSync(
               if (!immediate && slot) {
                 fbPayload.dueAt = slot.toISOString();
               }
-              await createBufferPost(env.BUFFER_API_KEY!, fbPayload);
+              await createBufferPost(bufferApiKey!, fbPayload);
 
               state.published_seats[seat.slug] = {
                 winner: item.projWinner,
