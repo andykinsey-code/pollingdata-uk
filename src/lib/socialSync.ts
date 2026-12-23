@@ -566,15 +566,15 @@ export async function runSocialSync(
 
       if (!dryRun && bufferApiKey) {
         try {
-          const [postsX, postsFB] = await Promise.all([
+          const [resX, resFB] = await Promise.all([
             getScheduledPosts(env.BUFFER_ORG_ID!, env.BUFFER_X_CHANNEL_ID!, bufferApiKey),
             getScheduledPosts(env.BUFFER_ORG_ID!, env.BUFFER_FB_CHANNEL_ID!, bufferApiKey)
           ]);
-          const maxCurrent = Math.max(postsX.length, postsFB.length);
+          const maxCurrent = Math.max(resX.count, resFB.count);
           slotsRemaining = Math.max(0, 8 - maxCurrent);
 
-          existingDueAtDates = [...postsX, ...postsFB]
-            .map((p) => new Date(p.dueAt))
+          existingDueAtDates = [...resX.dueAts, ...resFB.dueAts]
+            .map((dueAtStr) => new Date(dueAtStr))
             .filter((d) => !isNaN(d.getTime()));
         } catch (err) {
           errors.push(`Failed to fetch Buffer queue: ${err instanceof Error ? err.message : String(err)}`);
