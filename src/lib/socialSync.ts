@@ -520,25 +520,29 @@ export async function runSocialSync(
             const cardBytes = await renderCardPng(env, { path: `poll/${pollId}`, origin });
             const assetId = await uploadPngToBuffer(
               cardBytes,
-              bufferApiKey!,
-              env.BUFFER_ORG_ID!
+              `poll-${pollId}.png`,
+              env.BUFFER_ORG_ID!,
+              bufferApiKey!
             );
 
             // Post immediately to X
-            await createBufferPost(bufferApiKey!, {
+            await createBufferPost({
               channelId: env.BUFFER_X_CHANNEL_ID!,
               text: xText,
               mode: "shareNow",
-              assets: [{ id: assetId }]
+              assetId,
+              service: "twitter",
+              apiKey: bufferApiKey!
             });
 
             // Post immediately to Facebook
-            await createBufferPost(bufferApiKey!, {
+            await createBufferPost({
               channelId: env.BUFFER_FB_CHANNEL_ID!,
               text: fbText,
               mode: "shareNow",
-              assets: [{ id: assetId }],
-              metadata: { facebook: { type: "post" } }
+              assetId,
+              service: "facebook",
+              apiKey: bufferApiKey!
             });
 
             state.last_poll_id = pollId;
@@ -563,8 +567,8 @@ export async function runSocialSync(
       if (!dryRun && bufferApiKey) {
         try {
           const [postsX, postsFB] = await Promise.all([
-            getScheduledPosts(bufferApiKey, env.BUFFER_X_CHANNEL_ID!),
-            getScheduledPosts(bufferApiKey, env.BUFFER_FB_CHANNEL_ID!)
+            getScheduledPosts(env.BUFFER_ORG_ID!, env.BUFFER_X_CHANNEL_ID!, bufferApiKey),
+            getScheduledPosts(env.BUFFER_ORG_ID!, env.BUFFER_FB_CHANNEL_ID!, bufferApiKey)
           ]);
           const maxCurrent = Math.max(postsX.length, postsFB.length);
           slotsRemaining = Math.max(0, 8 - maxCurrent);
@@ -680,36 +684,34 @@ export async function runSocialSync(
               });
               const assetId = await uploadPngToBuffer(
                 cardBytes,
-                bufferApiKey!,
-                env.BUFFER_ORG_ID!
+                `seat-${seat.slug}.png`,
+                env.BUFFER_ORG_ID!,
+                bufferApiKey!
               );
 
               const mode = immediate ? "shareNow" : "customScheduled";
 
               // Post or schedule for X
-              const xPayload: any = {
+              await createBufferPost({
                 channelId: env.BUFFER_X_CHANNEL_ID!,
                 text: xText,
                 mode,
-                assets: [{ id: assetId }]
-              };
-              if (!immediate && slot) {
-                xPayload.dueAt = slot.toISOString();
-              }
-              await createBufferPost(bufferApiKey!, xPayload);
+                dueAt: !immediate && slot ? slot.toISOString() : undefined,
+                assetId,
+                service: "twitter",
+                apiKey: bufferApiKey!
+              });
 
               // Post or schedule for Facebook
-              const fbPayload: any = {
+              await createBufferPost({
                 channelId: env.BUFFER_FB_CHANNEL_ID!,
                 text: fbText,
                 mode,
-                assets: [{ id: assetId }],
-                metadata: { facebook: { type: "post" } }
-              };
-              if (!immediate && slot) {
-                fbPayload.dueAt = slot.toISOString();
-              }
-              await createBufferPost(bufferApiKey!, fbPayload);
+                dueAt: !immediate && slot ? slot.toISOString() : undefined,
+                assetId,
+                service: "facebook",
+                apiKey: bufferApiKey!
+              });
 
               state.published_seats[seat.slug] = {
                 winner: item.projWinner,
