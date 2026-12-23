@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/dorset</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Dorset (52 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/dorset.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Dorset Council: LD/GRN (82 Seats)</title>
       <link>https://pollingdata.uk/local/dorset</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Dorset Council status: LD/GRN. Composition (82 total seats): Labour: 2, Conservative: 29, Lib Dem: 41, Green: 4, Other: 6.</description>
       <content:encoded><![CDATA[<p><strong>Dorset Council (South West)</strong></p><p><strong>Political Control:</strong> LD/GRN</p><p><strong>Seat Distribution (82 seats):</strong> Labour: 2, Conservative: 29, Lib Dem: 41, Green: 4, Other: 6</p><p><a href='https://pollingdata.uk/local/dorset'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Beacon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/beacon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/beacon#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Beacon</category>
-      <description>Beacon ward projected shares: CON 36.8%, LD 28.8%, REF 21.2%, GRN 6.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Beacon Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.8%</td></tr><tr><td>LD</td><td>28.8%</td></tr><tr><td>REF</td><td>21.2%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LAB</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/beacon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Beacon ward projected shares: CON 36.6%, LD 29.3%, REF 21.3%, GRN 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Beacon Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.6%</td></tr><tr><td>LD</td><td>29.3%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LAB</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/beacon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Beaminster Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/beaminster</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/beaminster#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Beaminster</category>
-      <description>Beaminster ward projected shares: LD 46.3%, CON 39.1%, GRN 7.6%, LAB 3.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Beaminster Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.3%</td></tr><tr><td>CON</td><td>39.1%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LAB</td><td>3.7%</td></tr><tr><td>REF</td><td>2.0%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/beaminster'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Beaminster ward projected shares: LD 47.1%, CON 38.8%, GRN 7.3%, LAB 3.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Beaminster Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.1%</td></tr><tr><td>CON</td><td>38.8%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LAB</td><td>3.7%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/beaminster'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Blackmore Vale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/blackmore-vale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/blackmore-vale#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Blackmore Vale</category>
-      <description>Blackmore Vale ward projected shares: CON 36.2%, LD 28.1%, REF 22.6%, GRN 6.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Blackmore Vale Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.2%</td></tr><tr><td>LD</td><td>28.1%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LAB</td><td>5.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/blackmore-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Blackmore Vale ward projected shares: CON 36.0%, LD 28.6%, REF 22.8%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Blackmore Vale Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.0%</td></tr><tr><td>LD</td><td>28.6%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LAB</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/blackmore-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Blandford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/blandford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/blandford#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Blandford</category>
-      <description>Blandford ward projected shares: CON 32.4%, LD 29.3%, REF 23.4%, GRN 7.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Blandford Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.4%</td></tr><tr><td>LD</td><td>29.3%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LAB</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/blandford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Blandford ward projected shares: CON 32.2%, LD 29.8%, REF 23.6%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Blandford Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.2%</td></tr><tr><td>LD</td><td>29.8%</td></tr><tr><td>REF</td><td>23.6%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LAB</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/blandford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bridport Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/bridport</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/bridport#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bridport</category>
-      <description>Bridport ward projected shares: LD 47.3%, CON 37.9%, GRN 7.5%, LAB 4.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Bridport Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.3%</td></tr><tr><td>CON</td><td>37.9%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>REF</td><td>2.0%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/bridport'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bridport ward projected shares: LD 48.1%, CON 37.6%, GRN 7.2%, LAB 4.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridport Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.1%</td></tr><tr><td>CON</td><td>37.6%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/bridport'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chalk Valleys Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/chalk-valleys</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/chalk-valleys#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Chalk Valleys</category>
-      <description>Chalk Valleys ward projected shares: LD 47.5%, CON 38.0%, GRN 7.4%, LAB 3.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Chalk Valleys Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.5%</td></tr><tr><td>CON</td><td>38.0%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>REF</td><td>2.0%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/chalk-valleys'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chalk Valleys ward projected shares: LD 48.2%, CON 37.7%, GRN 7.1%, LAB 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Chalk Valleys Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.2%</td></tr><tr><td>CON</td><td>37.7%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/chalk-valleys'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Charminster St Mary&apos;s Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/charminster-st-mary-s</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/charminster-st-mary-s#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Charminster St Mary&apos;s</category>
-      <description>Charminster St Mary&apos;s ward projected shares: LD 48.4%, CON 36.5%, GRN 7.7%, LAB 4.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Charminster St Mary&apos;s Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.4%</td></tr><tr><td>CON</td><td>36.5%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>REF</td><td>2.0%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/charminster-st-mary-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Charminster St Mary&apos;s ward projected shares: LD 49.2%, CON 36.2%, GRN 7.4%, LAB 4.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Charminster St Mary&apos;s Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>49.2%</td></tr><tr><td>CON</td><td>36.2%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/charminster-st-mary-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chesil Bank Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/chesil-bank</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/chesil-bank#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Chesil Bank</category>
-      <description>Chesil Bank ward projected shares: LD 46.0%, CON 39.7%, GRN 7.4%, LAB 3.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Chesil Bank Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.0%</td></tr><tr><td>CON</td><td>39.7%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>REF</td><td>2.0%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/chesil-bank'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chesil Bank ward projected shares: LD 46.7%, CON 39.4%, GRN 7.1%, LAB 3.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Chesil Bank Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.7%</td></tr><tr><td>CON</td><td>39.4%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/chesil-bank'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chickerell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/chickerell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/chickerell#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Chickerell</category>
-      <description>Chickerell ward projected shares: CON 29.5%, LAB 25.5%, REF 23.4%, LD 13.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Chickerell Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.5%</td></tr><tr><td>LAB</td><td>25.5%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>LD</td><td>13.9%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/chickerell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chickerell ward projected shares: CON 29.4%, LAB 25.6%, REF 23.7%, LD 14.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Chickerell Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.4%</td></tr><tr><td>LAB</td><td>25.6%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>LD</td><td>14.2%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/chickerell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Colehill &amp; Wimborne Minster East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dorset/colehill-and-wimborne-minster-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dorset/colehill-and-wimborne-minster-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Colehill &amp; Wimborne Minster East</category>
-      <description>Colehill &amp; Wimborne Minster East ward projected shares: CON 43.0%, LD 39.2%, GRN 7.9%, LAB 6.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Colehill &amp; Wimborne Minster East Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.0%</td></tr><tr><td>LD</td><td>39.2%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LAB</td><td>6.5%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/colehill-and-wimborne-minster-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Colehill &amp; Wimborne Minster East ward projected shares: CON 42.7%, LD 39.9%, GRN 7.7%, LAB 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Colehill &amp; Wimborne Minster East Ward (Dorset)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.7%</td></tr><tr><td>LD</td><td>39.9%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LAB</td><td>6.5%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dorset/colehill-and-wimborne-minster-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

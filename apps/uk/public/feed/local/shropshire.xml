@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/shropshire</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Shropshire (63 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/shropshire.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Shropshire Council: LD (74 Seats)</title>
       <link>https://pollingdata.uk/local/shropshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Shropshire Council status: LD. Composition (74 total seats): Labour: 4, Conservative: 7, Lib Dem: 42, Green: 4, Reform UK: 15, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Shropshire Council (West Midlands)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (74 seats):</strong> Labour: 4, Conservative: 7, Lib Dem: 42, Green: 4, Reform UK: 15, Other: 2</p><p><a href='https://pollingdata.uk/local/shropshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/abbey#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Abbey</category>
-      <description>Abbey ward projected shares: LAB 38.2%, CON 22.9%, REF 19.8%, LD 11.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Abbey Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>LD</td><td>11.1%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Abbey ward projected shares: LAB 38.2%, CON 22.8%, REF 20.0%, LD 11.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbey Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>CON</td><td>22.8%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>LD</td><td>11.4%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Albrighton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/albrighton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/albrighton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Albrighton</category>
-      <description>Albrighton ward projected shares: CON 33.7%, REF 27.3%, LAB 23.5%, GRN 7.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Albrighton Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.7%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>LAB</td><td>23.5%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/albrighton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Albrighton ward projected shares: CON 33.7%, REF 27.6%, LAB 23.6%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Albrighton Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.7%</td></tr><tr><td>REF</td><td>27.6%</td></tr><tr><td>LAB</td><td>23.6%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LD</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/albrighton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Alveley and Claverley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/alveley-and-claverley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/alveley-and-claverley#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Alveley and Claverley</category>
-      <description>Alveley and Claverley ward projected shares: CON 34.4%, LD 25.7%, REF 24.1%, LAB 9.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Alveley and Claverley Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.4%</td></tr><tr><td>LD</td><td>25.7%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>LAB</td><td>9.9%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/alveley-and-claverley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Alveley and Claverley ward projected shares: CON 34.3%, LD 26.2%, REF 24.2%, LAB 9.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Alveley and Claverley Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.3%</td></tr><tr><td>LD</td><td>26.2%</td></tr><tr><td>REF</td><td>24.2%</td></tr><tr><td>LAB</td><td>9.8%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/alveley-and-claverley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bagley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/bagley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/bagley#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bagley</category>
-      <description>Bagley ward projected shares: LAB 38.5%, CON 21.3%, REF 21.1%, LD 11.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Bagley Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.5%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>21.1%</td></tr><tr><td>LD</td><td>11.0%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bagley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bagley ward projected shares: LAB 38.6%, CON 21.3%, REF 21.3%, LD 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Bagley Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.6%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>LD</td><td>11.2%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bagley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Battlefield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/battlefield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/battlefield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Battlefield</category>
-      <description>Battlefield ward projected shares: LAB 39.8%, REF 21.9%, CON 18.4%, LD 10.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Battlefield Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.8%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>CON</td><td>18.4%</td></tr><tr><td>LD</td><td>10.6%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/battlefield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Battlefield ward projected shares: LAB 39.8%, REF 22.1%, CON 18.3%, LD 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Battlefield Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.8%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>CON</td><td>18.3%</td></tr><tr><td>LD</td><td>10.9%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/battlefield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bayston Hill, Column and Sutton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/bayston-hill-column-and-sutton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/bayston-hill-column-and-sutton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bayston Hill, Column and Sutton</category>
-      <description>Bayston Hill, Column and Sutton ward projected shares: LAB 36.3%, CON 24.0%, REF 21.2%, LD 10.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Bayston Hill, Column and Sutton Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>21.2%</td></tr><tr><td>LD</td><td>10.6%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bayston-hill-column-and-sutton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bayston Hill, Column and Sutton ward projected shares: LAB 36.3%, CON 23.9%, REF 21.4%, LD 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bayston Hill, Column and Sutton Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>CON</td><td>23.9%</td></tr><tr><td>REF</td><td>21.4%</td></tr><tr><td>LD</td><td>10.9%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bayston-hill-column-and-sutton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Belle Vue Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/belle-vue</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/belle-vue#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Belle Vue</category>
-      <description>Belle Vue ward projected shares: LAB 40.0%, CON 21.0%, REF 19.4%, LD 11.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Belle Vue Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.0%</td></tr><tr><td>CON</td><td>21.0%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>LD</td><td>11.3%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/belle-vue'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Belle Vue ward projected shares: LAB 40.0%, CON 20.9%, REF 19.6%, LD 11.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Belle Vue Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.0%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>LD</td><td>11.6%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/belle-vue'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bishop&apos;s Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/bishop-s-castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/bishop-s-castle#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bishop&apos;s Castle</category>
-      <description>Bishop&apos;s Castle ward projected shares: CON 31.7%, LD 26.2%, REF 25.1%, LAB 10.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Bishop&apos;s Castle Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.7%</td></tr><tr><td>LD</td><td>26.2%</td></tr><tr><td>REF</td><td>25.1%</td></tr><tr><td>LAB</td><td>10.5%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bishop-s-castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bishop&apos;s Castle ward projected shares: CON 31.6%, LD 26.7%, REF 25.2%, LAB 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishop&apos;s Castle Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.6%</td></tr><tr><td>LD</td><td>26.7%</td></tr><tr><td>REF</td><td>25.2%</td></tr><tr><td>LAB</td><td>10.4%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bishop-s-castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bowbrook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/bowbrook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/bowbrook#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bowbrook</category>
-      <description>Bowbrook ward projected shares: LAB 39.6%, CON 20.9%, REF 20.1%, LD 10.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Bowbrook Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.6%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>REF</td><td>20.1%</td></tr><tr><td>LD</td><td>10.8%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bowbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bowbrook ward projected shares: LAB 39.6%, CON 20.8%, REF 20.3%, LD 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bowbrook Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.6%</td></tr><tr><td>CON</td><td>20.8%</td></tr><tr><td>REF</td><td>20.3%</td></tr><tr><td>LD</td><td>11.1%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bowbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bridgnorth East and Astley Abbotts Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shropshire/bridgnorth-east-and-astley-abbotts</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shropshire/bridgnorth-east-and-astley-abbotts#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bridgnorth East and Astley Abbotts</category>
-      <description>Bridgnorth East and Astley Abbotts ward projected shares: CON 32.2%, LD 25.8%, REF 25.3%, LAB 10.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Bridgnorth East and Astley Abbotts Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.2%</td></tr><tr><td>LD</td><td>25.8%</td></tr><tr><td>REF</td><td>25.3%</td></tr><tr><td>LAB</td><td>10.4%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bridgnorth-east-and-astley-abbotts'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bridgnorth East and Astley Abbotts ward projected shares: CON 32.1%, LD 26.3%, REF 25.4%, LAB 10.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridgnorth East and Astley Abbotts Ward (Shropshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.1%</td></tr><tr><td>LD</td><td>26.3%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>LAB</td><td>10.3%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/shropshire/bridgnorth-east-and-astley-abbotts'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

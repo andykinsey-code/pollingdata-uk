@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/fylde</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Fylde (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/fylde.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Fylde Council: CON (37 Seats)</title>
       <link>https://pollingdata.uk/local/fylde</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Fylde Council status: CON. Composition (37 total seats): Labour: 2, Conservative: 21, Lib Dem: 2, Other: 12.</description>
       <content:encoded><![CDATA[<p><strong>Fylde Council (North West)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (37 seats):</strong> Labour: 2, Conservative: 21, Lib Dem: 2, Other: 12</p><p><a href='https://pollingdata.uk/local/fylde'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Ansdell &amp; Fairhaven Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/ansdell-and-fairhaven</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/ansdell-and-fairhaven#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Ansdell &amp; Fairhaven</category>
       <description>Ansdell &amp; Fairhaven ward projected shares: CON 50.8%, OTH 23.3%, LAB 13.9%, GRN 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Ansdell &amp; Fairhaven Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.8%</td></tr><tr><td>OTH</td><td>23.3%</td></tr><tr><td>LAB</td><td>13.9%</td></tr><tr><td>GRN</td><td>12.0%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/ansdell-and-fairhaven'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Ashton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/ashton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/ashton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Ashton</category>
       <description>Ashton ward projected shares: CON 38.6%, OTH 28.9%, LAB 14.3%, LD 13.8%.</description>
       <content:encoded><![CDATA[<p><strong>Ashton Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.6%</td></tr><tr><td>OTH</td><td>28.9%</td></tr><tr><td>LAB</td><td>14.3%</td></tr><tr><td>LD</td><td>13.8%</td></tr><tr><td>REF</td><td>4.4%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/ashton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Carnegie Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/carnegie</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/carnegie#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Carnegie</category>
       <description>Carnegie ward projected shares: CON 55.4%, OTH 17.6%, LAB 15.0%, LD 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Carnegie Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>55.4%</td></tr><tr><td>OTH</td><td>17.6%</td></tr><tr><td>LAB</td><td>15.0%</td></tr><tr><td>LD</td><td>12.0%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/carnegie'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Freckleton Village Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/freckleton-village</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/freckleton-village#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Freckleton Village</category>
       <description>Freckleton Village ward projected shares: CON 49.6%, OTH 30.9%, LAB 19.5%.</description>
       <content:encoded><![CDATA[<p><strong>Freckleton Village Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.6%</td></tr><tr><td>OTH</td><td>30.9%</td></tr><tr><td>LAB</td><td>19.5%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/freckleton-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,16 +55,16 @@
       <title>Heyhouses Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/heyhouses</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/heyhouses#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Heyhouses</category>
-      <description>Heyhouses ward projected shares: CON 32.3%, LAB 27.0%, REF 24.6%, OTH 7.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Heyhouses Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.3%</td></tr><tr><td>LAB</td><td>27.0%</td></tr><tr><td>REF</td><td>24.6%</td></tr><tr><td>OTH</td><td>7.2%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/heyhouses'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Heyhouses ward projected shares: CON 32.4%, LAB 27.1%, REF 24.9%, OTH 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Heyhouses Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.4%</td></tr><tr><td>LAB</td><td>27.1%</td></tr><tr><td>REF</td><td>24.9%</td></tr><tr><td>OTH</td><td>6.9%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/heyhouses'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Kilgrimol Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/kilgrimol</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/kilgrimol#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Kilgrimol</category>
       <description>Kilgrimol ward projected shares: CON 46.1%, REF 27.6%, LD 14.6%, LAB 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Kilgrimol Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>46.1%</td></tr><tr><td>REF</td><td>27.6%</td></tr><tr><td>LD</td><td>14.6%</td></tr><tr><td>LAB</td><td>11.7%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/kilgrimol'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,16 +73,16 @@
       <title>Kilnhouse Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/kilnhouse</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/kilnhouse#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Kilnhouse</category>
-      <description>Kilnhouse ward projected shares: CON 32.6%, REF 26.3%, LAB 24.9%, OTH 7.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Kilnhouse Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.6%</td></tr><tr><td>REF</td><td>26.3%</td></tr><tr><td>LAB</td><td>24.9%</td></tr><tr><td>OTH</td><td>7.5%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/kilnhouse'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Kilnhouse ward projected shares: CON 32.6%, REF 26.6%, LAB 25.1%, OTH 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Kilnhouse Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.6%</td></tr><tr><td>REF</td><td>26.6%</td></tr><tr><td>LAB</td><td>25.1%</td></tr><tr><td>OTH</td><td>7.1%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/kilnhouse'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Kirkham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/kirkham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/kirkham#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Kirkham</category>
       <description>Kirkham ward projected shares: CON 60.6%, REF 27.3%, LAB 6.6%, LD 5.5%.</description>
       <content:encoded><![CDATA[<p><strong>Kirkham Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>60.6%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>LAB</td><td>6.6%</td></tr><tr><td>LD</td><td>5.5%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/kirkham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Lytham East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/lytham-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/lytham-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Lytham East</category>
       <description>Lytham East ward projected shares: OTH 64.5%, CON 25.7%, LAB 9.8%.</description>
       <content:encoded><![CDATA[<p><strong>Lytham East Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>64.5%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>LAB</td><td>9.8%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/lytham-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Lytham West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/fylde/lytham-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/fylde/lytham-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Lytham West</category>
       <description>Lytham West ward projected shares: CON 55.3%, OTH 27.6%, LAB 8.8%, GRN 8.4%.</description>
       <content:encoded><![CDATA[<p><strong>Lytham West Ward (Fylde)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>55.3%</td></tr><tr><td>OTH</td><td>27.6%</td></tr><tr><td>LAB</td><td>8.8%</td></tr><tr><td>GRN</td><td>8.4%</td></tr></table><p><a href='https://pollingdata.uk/local/fylde/lytham-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

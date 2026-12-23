@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/peterborough</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Peterborough (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/peterborough.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Peterborough: CON GAIN from LAB: Projected to win Peterborough with 30.7% (range 29.0–32.3%) vs LAB on 27.6%.</title>
+      <title>Peterborough: CON GAIN from LAB: Projected to win Peterborough with 31.0% (range 29.2–32.7%) vs LAB on 27.8%.</title>
       <link>https://pollingdata.uk/constituency/peterborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/peterborough#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>CON GAIN from LAB: Projected to win Peterborough with 30.7% (range 29.0–32.3%) vs LAB on 27.6%.</description>
-      <content:encoded><![CDATA[<p><strong>CON GAIN from LAB: Projected to win Peterborough with 30.7% (range 29.0–32.3%) vs LAB on 27.6%.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>30.7%</td><td>29.0% – 32.3%</td></tr><tr><td><strong>LAB</strong></td><td>27.6%</td><td>25.4% – 29.5%</td></tr><tr><td><strong>REF</strong></td><td>20.0%</td><td>18.4% – 21.6%</td></tr><tr><td><strong>GRN</strong></td><td>9.7%</td><td>8.1% – 11.2%</td></tr><tr><td><strong>OTH</strong></td><td>8.9%</td><td>6.5% – 12.1%</td></tr><tr><td><strong>LD</strong></td><td>3.0%</td><td>0.4% – 5.0%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/peterborough'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>CON GAIN from LAB: Projected to win Peterborough with 31.0% (range 29.2–32.7%) vs LAB on 27.8%.</description>
+      <content:encoded><![CDATA[<p><strong>CON GAIN from LAB: Projected to win Peterborough with 31.0% (range 29.2–32.7%) vs LAB on 27.8%.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>31.0%</td><td>29.2% – 32.7%</td></tr><tr><td><strong>LAB</strong></td><td>27.8%</td><td>25.5% – 29.7%</td></tr><tr><td><strong>REF</strong></td><td>20.0%</td><td>18.5% – 21.5%</td></tr><tr><td><strong>GRN</strong></td><td>9.6%</td><td>8.0% – 11.2%</td></tr><tr><td><strong>OTH</strong></td><td>8.4%</td><td>5.9% – 11.8%</td></tr><tr><td><strong>LD</strong></td><td>3.0%</td><td>0.4% – 5.1%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/peterborough'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: LAB needs a 1.5% swing to challenge CON in Peterborough</title>
+      <title>Tactical Focus: LAB needs a 1.6% swing to challenge CON in Peterborough</title>
       <link>https://pollingdata.uk/constituency/peterborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/peterborough#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>In Peterborough, CON leads on 30.7% followed by LAB on 27.6%. A swing of 1.5% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Peterborough, CON leads on 30.7% followed by LAB on 27.6%. A swing of 1.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/peterborough'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>In Peterborough, CON leads on 31.0% followed by LAB on 27.8%. A swing of 1.6% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Peterborough, CON leads on 31.0% followed by LAB on 27.8%. A swing of 1.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/peterborough'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

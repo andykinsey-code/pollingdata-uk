@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/waverley</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Waverley (24 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/waverley.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Waverley Council: LD/IND/GRN (50 Seats)</title>
       <link>https://pollingdata.uk/local/waverley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Waverley Council status: LD/IND/GRN. Composition (50 total seats): Conservative: 11, Lib Dem: 23, Green: 1, Other: 15.</description>
       <content:encoded><![CDATA[<p><strong>Waverley Council (South East)</strong></p><p><strong>Political Control:</strong> LD/IND/GRN</p><p><strong>Seat Distribution (50 seats):</strong> Conservative: 11, Lib Dem: 23, Green: 1, Other: 15</p><p><a href='https://pollingdata.uk/local/waverley'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Alfold, Dunsfold &amp; Hascombe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/alfold-dunsfold-and-hascombe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/alfold-dunsfold-and-hascombe#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Alfold, Dunsfold &amp; Hascombe</category>
       <description>Alfold, Dunsfold &amp; Hascombe ward projected shares: CON 57.0%, LD 22.3%, GRN 15.2%, LAB 5.5%.</description>
       <content:encoded><![CDATA[<p><strong>Alfold, Dunsfold &amp; Hascombe Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>57.0%</td></tr><tr><td>LD</td><td>22.3%</td></tr><tr><td>GRN</td><td>15.2%</td></tr><tr><td>LAB</td><td>5.5%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/alfold-dunsfold-and-hascombe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bramley &amp; Wonersh Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/bramley-and-wonersh</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/bramley-and-wonersh#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bramley &amp; Wonersh</category>
       <description>Bramley &amp; Wonersh ward projected shares: CON 56.1%, LD 26.7%, GRN 11.2%, LAB 5.9%.</description>
       <content:encoded><![CDATA[<p><strong>Bramley &amp; Wonersh Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>56.1%</td></tr><tr><td>LD</td><td>26.7%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>LAB</td><td>5.9%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/bramley-and-wonersh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Chiddingfold Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/chiddingfold</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/chiddingfold#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Chiddingfold</category>
       <description>Chiddingfold ward projected shares: LD 75.1%, CON 24.9%.</description>
       <content:encoded><![CDATA[<p><strong>Chiddingfold Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>75.1%</td></tr><tr><td>CON</td><td>24.9%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/chiddingfold'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,25 +46,25 @@
       <title>Cranleigh East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/cranleigh-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/cranleigh-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Cranleigh East</category>
-      <description>Cranleigh East ward projected shares: CON 44.5%, LD 34.0%, REF 14.3%, GRN 4.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Cranleigh East Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.5%</td></tr><tr><td>LD</td><td>34.0%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>LAB</td><td>2.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/cranleigh-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cranleigh East ward projected shares: CON 44.2%, LD 34.7%, REF 14.4%, GRN 3.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Cranleigh East Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.2%</td></tr><tr><td>LD</td><td>34.7%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LAB</td><td>2.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/cranleigh-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Cranleigh West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/cranleigh-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/cranleigh-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Cranleigh West</category>
-      <description>Cranleigh West ward projected shares: CON 44.3%, LD 34.9%, REF 13.5%, GRN 4.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Cranleigh West Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.3%</td></tr><tr><td>LD</td><td>34.9%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LAB</td><td>2.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/cranleigh-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cranleigh West ward projected shares: CON 44.0%, LD 35.6%, REF 13.6%, GRN 3.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Cranleigh West Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>44.0%</td></tr><tr><td>LD</td><td>35.6%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LAB</td><td>2.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/cranleigh-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Elstead &amp; Peper Harow Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/elstead-and-peper-harow</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/elstead-and-peper-harow#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Elstead &amp; Peper Harow</category>
       <description>Elstead &amp; Peper Harow ward projected shares: LD 60.9%, CON 39.1%.</description>
       <content:encoded><![CDATA[<p><strong>Elstead &amp; Peper Harow Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>60.9%</td></tr><tr><td>CON</td><td>39.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/elstead-and-peper-harow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Ewhurst &amp; Ellens Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/ewhurst-and-ellens-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/ewhurst-and-ellens-green#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Ewhurst &amp; Ellens Green</category>
       <description>Ewhurst &amp; Ellens Green ward projected shares: LD 51.2%, CON 41.8%, REF 3.8%, LAB 3.2%.</description>
       <content:encoded><![CDATA[<p><strong>Ewhurst &amp; Ellens Green Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.2%</td></tr><tr><td>CON</td><td>41.8%</td></tr><tr><td>REF</td><td>3.8%</td></tr><tr><td>LAB</td><td>3.2%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/ewhurst-and-ellens-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,28 +82,28 @@
       <title>Farnham Bourne Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/farnham-bourne</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/farnham-bourne#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Farnham Bourne</category>
-      <description>Farnham Bourne ward projected shares: CON 35.8%, LD 30.4%, REF 15.6%, LAB 10.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Farnham Bourne Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.8%</td></tr><tr><td>LD</td><td>30.4%</td></tr><tr><td>REF</td><td>15.6%</td></tr><tr><td>LAB</td><td>10.5%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/farnham-bourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Farnham Bourne ward projected shares: CON 35.5%, LD 30.9%, REF 15.7%, LAB 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Farnham Bourne Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.5%</td></tr><tr><td>LD</td><td>30.9%</td></tr><tr><td>REF</td><td>15.7%</td></tr><tr><td>LAB</td><td>10.5%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/farnham-bourne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Farnham Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/farnham-castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/farnham-castle#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Farnham Castle</category>
-      <description>Farnham Castle ward projected shares: CON 31.4%, LD 30.8%, REF 16.5%, LAB 12.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Farnham Castle Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.4%</td></tr><tr><td>LD</td><td>30.8%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LAB</td><td>12.0%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/farnham-castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Farnham Castle ward projected shares: LD 31.3%, CON 31.1%, REF 16.6%, LAB 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Farnham Castle Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>31.3%</td></tr><tr><td>CON</td><td>31.1%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>LAB</td><td>12.0%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/farnham-castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Farnham Firgrove Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/waverley/farnham-firgrove</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/waverley/farnham-firgrove#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Farnham Firgrove</category>
-      <description>Farnham Firgrove ward projected shares: CON 32.3%, LD 30.9%, REF 16.5%, LAB 11.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Farnham Firgrove Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.3%</td></tr><tr><td>LD</td><td>30.9%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LAB</td><td>11.7%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/farnham-firgrove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Farnham Firgrove ward projected shares: CON 32.0%, LD 31.4%, REF 16.6%, LAB 11.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Farnham Firgrove Ward (Waverley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.0%</td></tr><tr><td>LD</td><td>31.4%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>LAB</td><td>11.7%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/waverley/farnham-firgrove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

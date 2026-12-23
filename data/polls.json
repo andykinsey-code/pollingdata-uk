@@ -26,6 +26,19 @@
     "OTH": 1.0
   },
   {
+    "pollster": "More in Common",
+    "raw_date": "18–21 Dec",
+    "sample_size": 2150,
+    "LAB": 29.0,
+    "CON": 24.0,
+    "REF": 20.0,
+    "LD": 10.0,
+    "GRN": 8.0,
+    "SNP": 3.0,
+    "PC": 1.0,
+    "OTH": 1.0
+  },
+  {
     "pollster": "Find Out Now",
     "raw_date": "16–17 Dec",
     "sample_size": 2813,
@@ -2585,18 +2598,5 @@
     "SNP": 2.0,
     "PC": 1.0,
     "OTH": 4.0
-  },
-  {
-    "pollster": "YouGov",
-    "raw_date": "29–30 Mar",
-    "sample_size": 2368,
-    "LAB": 18.0,
-    "CON": 19.0,
-    "REF": 23.0,
-    "LD": 12.0,
-    "GRN": 19.0,
-    "SNP": 3.0,
-    "PC": 1.0,
-    "OTH": 5.0
   }
 ]

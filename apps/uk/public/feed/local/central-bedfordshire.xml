@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/central-bedfordshire</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Central Bedfordshire (31 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/central-bedfordshire.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Central Bedfordshire Council: IND min (63 Seats)</title>
       <link>https://pollingdata.uk/local/central-bedfordshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Central Bedfordshire Council status: IND min. Composition (63 total seats): Labour: 4, Conservative: 20, Lib Dem: 8, Green: 1, Reform UK: 2, Other: 28.</description>
       <content:encoded><![CDATA[<p><strong>Central Bedfordshire Council (East of England)</strong></p><p><strong>Political Control:</strong> IND min</p><p><strong>Seat Distribution (63 seats):</strong> Labour: 4, Conservative: 20, Lib Dem: 8, Green: 1, Reform UK: 2, Other: 28</p><p><a href='https://pollingdata.uk/local/central-bedfordshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,16 +19,16 @@
       <title>Ampthill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/ampthill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/ampthill#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Ampthill</category>
-      <description>Ampthill ward projected shares: CON 33.0%, LAB 26.0%, REF 24.0%, GRN 8.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Ampthill Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.0%</td></tr><tr><td>LAB</td><td>26.0%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/ampthill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ampthill ward projected shares: CON 33.0%, LAB 26.1%, REF 24.3%, GRN 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Ampthill Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.0%</td></tr><tr><td>LAB</td><td>26.1%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/ampthill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Arlesey &amp; Fairfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/arlesey-and-fairfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/arlesey-and-fairfield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Arlesey &amp; Fairfield</category>
       <description>Arlesey &amp; Fairfield ward projected shares: OTH 33.2%, LAB 28.9%, CON 22.3%, LD 15.5%.</description>
       <content:encoded><![CDATA[<p><strong>Arlesey &amp; Fairfield Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>33.2%</td></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>CON</td><td>22.3%</td></tr><tr><td>LD</td><td>15.5%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/arlesey-and-fairfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,16 +37,16 @@
       <title>Aspley &amp; Woburn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/aspley-and-woburn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/aspley-and-woburn#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Aspley &amp; Woburn</category>
-      <description>Aspley &amp; Woburn ward projected shares: CON 34.7%, LAB 25.6%, REF 24.0%, GRN 7.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Aspley &amp; Woburn Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.7%</td></tr><tr><td>LAB</td><td>25.6%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>6.2%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/aspley-and-woburn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aspley &amp; Woburn ward projected shares: CON 34.8%, LAB 25.7%, REF 24.3%, GRN 7.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Aspley &amp; Woburn Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.8%</td></tr><tr><td>LAB</td><td>25.7%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/aspley-and-woburn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barton-le-Clay &amp; Silsoe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/barton-le-clay-and-silsoe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/barton-le-clay-and-silsoe#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Barton-le-Clay &amp; Silsoe</category>
       <description>Barton-le-Clay &amp; Silsoe ward projected shares: OTH 40.5%, CON 26.9%, LAB 16.5%, LD 13.9%.</description>
       <content:encoded><![CDATA[<p><strong>Barton-le-Clay &amp; Silsoe Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>40.5%</td></tr><tr><td>CON</td><td>26.9%</td></tr><tr><td>LAB</td><td>16.5%</td></tr><tr><td>LD</td><td>13.9%</td></tr><tr><td>REF</td><td>2.2%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/barton-le-clay-and-silsoe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Biggleswade East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/biggleswade-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/biggleswade-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Biggleswade East</category>
       <description>Biggleswade East ward projected shares: CON 34.1%, OTH 32.7%, LAB 27.7%, GRN 3.6%.</description>
       <content:encoded><![CDATA[<p><strong>Biggleswade East Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>OTH</td><td>32.7%</td></tr><tr><td>LAB</td><td>27.7%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LD</td><td>1.9%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/biggleswade-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Biggleswade West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/biggleswade-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/biggleswade-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Biggleswade West</category>
       <description>Biggleswade West ward projected shares: OTH 54.4%, LAB 22.8%, CON 20.9%, LD 1.9%.</description>
       <content:encoded><![CDATA[<p><strong>Biggleswade West Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>54.4%</td></tr><tr><td>LAB</td><td>22.8%</td></tr><tr><td>CON</td><td>20.9%</td></tr><tr><td>LD</td><td>1.9%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/biggleswade-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,16 +73,16 @@
       <title>Caddington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/caddington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/caddington#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Caddington</category>
-      <description>Caddington ward projected shares: LAB 29.6%, CON 25.0%, REF 24.0%, OTH 7.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Caddington Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>OTH</td><td>7.9%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/caddington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Caddington ward projected shares: LAB 29.9%, CON 25.1%, REF 24.3%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Caddington Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>7.4%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/caddington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Clifton, Henlow &amp; Langford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/clifton-henlow-and-langford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/clifton-henlow-and-langford#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Clifton, Henlow &amp; Langford</category>
       <description>Clifton, Henlow &amp; Langford ward projected shares: CON 52.1%, LAB 33.3%, GRN 7.8%, LD 6.8%.</description>
       <content:encoded><![CDATA[<p><strong>Clifton, Henlow &amp; Langford Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>52.1%</td></tr><tr><td>LAB</td><td>33.3%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>6.8%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/clifton-henlow-and-langford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,19 +91,19 @@
       <title>Cranfield &amp; Marston Moretaine Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/cranfield-and-marston-moretaine</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/cranfield-and-marston-moretaine#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Cranfield &amp; Marston Moretaine</category>
-      <description>Cranfield &amp; Marston Moretaine ward projected shares: LAB 29.2%, CON 28.0%, REF 24.2%, GRN 8.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Cranfield &amp; Marston Moretaine Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.2%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>REF</td><td>24.2%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>OTH</td><td>2.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/cranfield-and-marston-moretaine'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cranfield &amp; Marston Moretaine ward projected shares: LAB 29.3%, CON 28.0%, REF 24.5%, GRN 8.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Cranfield &amp; Marston Moretaine Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>REF</td><td>24.5%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>7.2%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/cranfield-and-marston-moretaine'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dunstable Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/central-bedfordshire/dunstable-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/central-bedfordshire/dunstable-central#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Dunstable Central</category>
-      <description>Dunstable Central ward projected shares: CON 30.3%, LAB 26.4%, REF 24.5%, LD 11.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Dunstable Central Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>LAB</td><td>26.4%</td></tr><tr><td>REF</td><td>24.5%</td></tr><tr><td>LD</td><td>11.2%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/dunstable-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dunstable Central ward projected shares: CON 30.2%, LAB 26.4%, REF 24.7%, LD 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Dunstable Central Ward (Central Bedfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.2%</td></tr><tr><td>LAB</td><td>26.4%</td></tr><tr><td>REF</td><td>24.7%</td></tr><tr><td>LD</td><td>11.5%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/central-bedfordshire/dunstable-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

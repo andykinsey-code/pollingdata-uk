@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/blackburn</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Blackburn (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/blackburn.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Blackburn: OTH HOLD: Projected to retain Blackburn with 36.5% (range 31.2–45.7%), ahead of LAB (25.0%) by 11.5 pts.</title>
+      <title>Blackburn: OTH HOLD: Projected to retain Blackburn with 35.3% (range 29.4–45.5%), ahead of LAB (25.6%) by 9.7 pts.</title>
       <link>https://pollingdata.uk/constituency/blackburn</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/blackburn#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>OTH HOLD: Projected to retain Blackburn with 36.5% (range 31.2–45.7%), ahead of LAB (25.0%) by 11.5 pts.</description>
-      <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Blackburn with 36.5% (range 31.2–45.7%), ahead of LAB (25.0%) by 11.5 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>36.5%</td><td>31.2% – 45.7%</td></tr><tr><td><strong>LAB</strong></td><td>25.0%</td><td>19.8% – 28.3%</td></tr><tr><td><strong>REF</strong></td><td>21.3%</td><td>18.0% – 23.7%</td></tr><tr><td><strong>CON</strong></td><td>9.1%</td><td>5.8% – 11.5%</td></tr><tr><td><strong>GRN</strong></td><td>6.8%</td><td>5.2% – 8.6%</td></tr><tr><td><strong>LD</strong></td><td>1.1%</td><td>0.0% – 3.2%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/blackburn'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>OTH HOLD: Projected to retain Blackburn with 35.3% (range 29.4–45.5%), ahead of LAB (25.6%) by 9.7 pts.</description>
+      <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Blackburn with 35.3% (range 29.4–45.5%), ahead of LAB (25.6%) by 9.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>35.3%</td><td>29.4% – 45.5%</td></tr><tr><td><strong>LAB</strong></td><td>25.6%</td><td>20.0% – 29.1%</td></tr><tr><td><strong>REF</strong></td><td>21.6%</td><td>18.0% – 24.2%</td></tr><tr><td><strong>CON</strong></td><td>9.3%</td><td>5.9% – 11.8%</td></tr><tr><td><strong>GRN</strong></td><td>6.9%</td><td>5.3% – 8.5%</td></tr><tr><td><strong>LD</strong></td><td>1.2%</td><td>0.0% – 3.3%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/blackburn'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: LAB needs a 5.8% swing to challenge OTH in Blackburn</title>
+      <title>Tactical Focus: LAB needs a 4.8% swing to challenge OTH in Blackburn</title>
       <link>https://pollingdata.uk/constituency/blackburn</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/blackburn#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>In Blackburn, OTH leads on 36.5% followed by LAB on 25.0%. A swing of 5.8% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Blackburn, OTH leads on 36.5% followed by LAB on 25.0%. A swing of 5.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/blackburn'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>In Blackburn, OTH leads on 35.3% followed by LAB on 25.6%. A swing of 4.8% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Blackburn, OTH leads on 35.3% followed by LAB on 25.6%. A swing of 4.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/blackburn'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

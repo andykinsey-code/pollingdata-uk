@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/breckland</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Breckland (27 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/breckland.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Breckland Council: CON (49 Seats)</title>
       <link>https://pollingdata.uk/local/breckland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Breckland Council status: CON. Composition (49 total seats): Labour: 9, Conservative: 28, Green: 1, Reform UK: 5, Other: 6.</description>
       <content:encoded><![CDATA[<p><strong>Breckland Council (East of England)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (49 seats):</strong> Labour: 9, Conservative: 28, Green: 1, Reform UK: 5, Other: 6</p><p><a href='https://pollingdata.uk/local/breckland'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>All Saints &amp; Wayland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/all-saints-and-wayland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/all-saints-and-wayland#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: All Saints &amp; Wayland</category>
-      <description>All Saints &amp; Wayland ward projected shares: CON 32.1%, REF 27.9%, LAB 25.3%, GRN 9.4%.</description>
-      <content:encoded><![CDATA[<p><strong>All Saints &amp; Wayland Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.1%</td></tr><tr><td>REF</td><td>27.9%</td></tr><tr><td>LAB</td><td>25.3%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/all-saints-and-wayland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>All Saints &amp; Wayland ward projected shares: CON 31.9%, REF 28.2%, LAB 25.3%, GRN 9.1%.</description>
+      <content:encoded><![CDATA[<p><strong>All Saints &amp; Wayland Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.9%</td></tr><tr><td>REF</td><td>28.2%</td></tr><tr><td>LAB</td><td>25.3%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/all-saints-and-wayland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ashill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/ashill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/ashill#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Ashill</category>
-      <description>Ashill ward projected shares: REF 31.5%, CON 26.7%, LAB 20.4%, OTH 11.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Ashill Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.5%</td></tr><tr><td>CON</td><td>26.7%</td></tr><tr><td>LAB</td><td>20.4%</td></tr><tr><td>OTH</td><td>11.1%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/ashill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ashill ward projected shares: REF 32.0%, CON 26.8%, LAB 20.5%, OTH 10.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Ashill Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>32.0%</td></tr><tr><td>CON</td><td>26.8%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>OTH</td><td>10.6%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/ashill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Attleborough Burgh &amp; Haverscroft Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/attleborough-burgh-and-haverscroft</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/attleborough-burgh-and-haverscroft#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Attleborough Burgh &amp; Haverscroft</category>
-      <description>Attleborough Burgh &amp; Haverscroft ward projected shares: CON 34.3%, REF 27.5%, LAB 24.1%, GRN 9.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Attleborough Burgh &amp; Haverscroft Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.3%</td></tr><tr><td>REF</td><td>27.5%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/attleborough-burgh-and-haverscroft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Attleborough Burgh &amp; Haverscroft ward projected shares: CON 34.1%, REF 27.8%, LAB 24.1%, GRN 8.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Attleborough Burgh &amp; Haverscroft Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>REF</td><td>27.8%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/attleborough-burgh-and-haverscroft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Attleborough Queens &amp; Besthorpe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/attleborough-queens-and-besthorpe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/attleborough-queens-and-besthorpe#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Attleborough Queens &amp; Besthorpe</category>
-      <description>Attleborough Queens &amp; Besthorpe ward projected shares: CON 30.4%, LAB 27.3%, REF 26.2%, GRN 10.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Attleborough Queens &amp; Besthorpe Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>LAB</td><td>27.3%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/attleborough-queens-and-besthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Attleborough Queens &amp; Besthorpe ward projected shares: CON 30.3%, LAB 27.3%, REF 26.5%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Attleborough Queens &amp; Besthorpe Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>LAB</td><td>27.3%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/attleborough-queens-and-besthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bedingfeld Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/bedingfeld</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/bedingfeld#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Bedingfeld</category>
-      <description>Bedingfeld ward projected shares: REF 30.7%, CON 25.1%, LAB 21.8%, OTH 11.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Bedingfeld Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.7%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>LAB</td><td>21.8%</td></tr><tr><td>OTH</td><td>11.3%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/bedingfeld'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bedingfeld ward projected shares: REF 31.2%, CON 25.2%, LAB 21.9%, OTH 10.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bedingfeld Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.2%</td></tr><tr><td>CON</td><td>25.2%</td></tr><tr><td>LAB</td><td>21.9%</td></tr><tr><td>OTH</td><td>10.8%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/bedingfeld'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dereham Neatherd Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/dereham-neatherd</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/dereham-neatherd#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Dereham Neatherd</category>
-      <description>Dereham Neatherd ward projected shares: CON 33.3%, REF 27.3%, LAB 25.1%, GRN 9.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Dereham Neatherd Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.3%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>LAB</td><td>25.1%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/dereham-neatherd'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dereham Neatherd ward projected shares: CON 33.2%, REF 27.6%, LAB 25.1%, GRN 8.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Dereham Neatherd Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.2%</td></tr><tr><td>REF</td><td>27.6%</td></tr><tr><td>LAB</td><td>25.1%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/dereham-neatherd'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dereham Toftwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/dereham-toftwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/dereham-toftwood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Dereham Toftwood</category>
-      <description>Dereham Toftwood ward projected shares: CON 35.7%, REF 27.9%, LAB 21.5%, GRN 9.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Dereham Toftwood Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.7%</td></tr><tr><td>REF</td><td>27.9%</td></tr><tr><td>LAB</td><td>21.5%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/dereham-toftwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dereham Toftwood ward projected shares: CON 35.6%, REF 28.2%, LAB 21.5%, GRN 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Dereham Toftwood Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.6%</td></tr><tr><td>REF</td><td>28.2%</td></tr><tr><td>LAB</td><td>21.5%</td></tr><tr><td>GRN</td><td>9.5%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/dereham-toftwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dereham Withburga Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/dereham-withburga</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/dereham-withburga#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Dereham Withburga</category>
-      <description>Dereham Withburga ward projected shares: CON 29.1%, REF 28.6%, LAB 27.4%, GRN 9.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Dereham Withburga Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>REF</td><td>28.6%</td></tr><tr><td>LAB</td><td>27.4%</td></tr><tr><td>GRN</td><td>9.9%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/dereham-withburga'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dereham Withburga ward projected shares: CON 28.9%, REF 28.9%, LAB 27.5%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Dereham Withburga Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.9%</td></tr><tr><td>REF</td><td>28.9%</td></tr><tr><td>LAB</td><td>27.5%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/dereham-withburga'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Forest Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/forest</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/forest#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Forest</category>
-      <description>Forest ward projected shares: REF 30.8%, CON 24.2%, LAB 22.6%, OTH 11.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Forest Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.8%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>LAB</td><td>22.6%</td></tr><tr><td>OTH</td><td>11.0%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/forest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Forest ward projected shares: REF 31.3%, CON 24.3%, LAB 22.7%, OTH 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Forest Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.3%</td></tr><tr><td>CON</td><td>24.3%</td></tr><tr><td>LAB</td><td>22.7%</td></tr><tr><td>OTH</td><td>10.5%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/forest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Guiltcross Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/breckland/guiltcross</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/breckland/guiltcross#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Guiltcross</category>
-      <description>Guiltcross ward projected shares: REF 29.1%, CON 25.6%, LAB 22.1%, OTH 12.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Guiltcross Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>CON</td><td>25.6%</td></tr><tr><td>LAB</td><td>22.1%</td></tr><tr><td>OTH</td><td>12.1%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/guiltcross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Guiltcross ward projected shares: REF 29.6%, CON 25.7%, LAB 22.2%, OTH 11.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Guiltcross Ward (Breckland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>29.6%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>LAB</td><td>22.2%</td></tr><tr><td>OTH</td><td>11.6%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/breckland/guiltcross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

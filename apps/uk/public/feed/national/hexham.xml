@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/hexham</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Hexham (North East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/hexham.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Hexham: LAB HOLD: Projected to retain Hexham with 42.7% (range 39.8–44.9%), ahead of CON (39.9%) by 2.8 pts.</title>
+      <title>Hexham: LAB HOLD: Projected to retain Hexham with 42.8% (range 40.0–45.0%), ahead of CON (40.1%) by 2.7 pts.</title>
       <link>https://pollingdata.uk/constituency/hexham</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/hexham#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>LAB HOLD: Projected to retain Hexham with 42.7% (range 39.8–44.9%), ahead of CON (39.9%) by 2.8 pts.</description>
-      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Hexham with 42.7% (range 39.8–44.9%), ahead of CON (39.9%) by 2.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>42.7%</td><td>39.8% – 44.9%</td></tr><tr><td><strong>CON</strong></td><td>39.9%</td><td>36.5% – 42.3%</td></tr><tr><td><strong>GRN</strong></td><td>8.2%</td><td>6.7% – 9.8%</td></tr><tr><td><strong>LD</strong></td><td>3.6%</td><td>0.8% – 5.7%</td></tr><tr><td><strong>OTH</strong></td><td>3.2%</td><td>1.1% – 5.0%</td></tr><tr><td><strong>REF</strong></td><td>2.3%</td><td>0.0% – 8.5%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/hexham'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Hexham with 42.8% (range 40.0–45.0%), ahead of CON (40.1%) by 2.7 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Hexham with 42.8% (range 40.0–45.0%), ahead of CON (40.1%) by 2.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>42.8%</td><td>40.0% – 45.0%</td></tr><tr><td><strong>CON</strong></td><td>40.1%</td><td>36.7% – 42.5%</td></tr><tr><td><strong>GRN</strong></td><td>8.1%</td><td>6.6% – 9.7%</td></tr><tr><td><strong>LD</strong></td><td>3.6%</td><td>0.8% – 5.7%</td></tr><tr><td><strong>OTH</strong></td><td>2.9%</td><td>0.8% – 4.7%</td></tr><tr><td><strong>REF</strong></td><td>2.3%</td><td>0.0% – 8.4%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/hexham'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: CON needs a 1.4% swing to challenge LAB in Hexham</title>
+      <title>Tactical Focus: CON needs a 1.3% swing to challenge LAB in Hexham</title>
       <link>https://pollingdata.uk/constituency/hexham</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/hexham#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>In Hexham, LAB leads on 42.7% followed by CON on 39.9%. A swing of 1.4% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Hexham, LAB leads on 42.7% followed by CON on 39.9%. A swing of 1.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/hexham'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>In Hexham, LAB leads on 42.8% followed by CON on 40.1%. A swing of 1.3% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Hexham, LAB leads on 42.8% followed by CON on 40.1%. A swing of 1.3% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/hexham'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

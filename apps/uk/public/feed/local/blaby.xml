@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/blaby</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Blaby (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/blaby.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Blaby Council: CON min (36 Seats)</title>
       <link>https://pollingdata.uk/local/blaby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Blaby Council status: CON min. Composition (36 total seats): Labour: 5, Conservative: 18, Lib Dem: 8, Green: 2, Reform UK: 1, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Blaby Council (East Midlands)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (36 seats):</strong> Labour: 5, Conservative: 18, Lib Dem: 8, Green: 2, Reform UK: 1, Other: 2</p><p><a href='https://pollingdata.uk/local/blaby'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Blaby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/blaby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/blaby#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Blaby</category>
       <description>Blaby ward projected shares: LD 70.0%, CON 19.3%, LAB 10.8%.</description>
       <content:encoded><![CDATA[<p><strong>Blaby Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>70.0%</td></tr><tr><td>CON</td><td>19.3%</td></tr><tr><td>LAB</td><td>10.8%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/blaby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Braunstone Millfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/braunstone-millfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/braunstone-millfield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Braunstone Millfield</category>
       <description>Braunstone Millfield ward projected shares: LAB 82.4%, GRN 17.6%.</description>
       <content:encoded><![CDATA[<p><strong>Braunstone Millfield Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>82.4%</td></tr><tr><td>GRN</td><td>17.6%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/braunstone-millfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Braunstone Ravenhurst Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/braunstone-ravenhurst</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/braunstone-ravenhurst#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Braunstone Ravenhurst</category>
       <description>Braunstone Ravenhurst ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Braunstone Ravenhurst Ward (Blaby)</strong></p><p><a href='https://pollingdata.uk/local/blaby/braunstone-ravenhurst'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Cosby &amp; South Whetstone Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/cosby-and-south-whetstone</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/cosby-and-south-whetstone#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Cosby &amp; South Whetstone</category>
       <description>Cosby &amp; South Whetstone ward projected shares: CON 58.5%, LD 27.9%, GRN 13.7%.</description>
       <content:encoded><![CDATA[<p><strong>Cosby &amp; South Whetstone Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>58.5%</td></tr><tr><td>LD</td><td>27.9%</td></tr><tr><td>GRN</td><td>13.7%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/cosby-and-south-whetstone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,16 +55,16 @@
       <title>Countesthorpe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/countesthorpe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/countesthorpe#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Countesthorpe</category>
-      <description>Countesthorpe ward projected shares: CON 33.0%, REF 26.7%, LAB 20.5%, LD 12.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Countesthorpe Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.0%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>LD</td><td>12.3%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/countesthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Countesthorpe ward projected shares: CON 32.9%, REF 26.9%, LAB 20.5%, LD 12.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Countesthorpe Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.9%</td></tr><tr><td>REF</td><td>26.9%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>LD</td><td>12.6%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/countesthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Enderby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/enderby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/enderby#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Enderby</category>
       <description>Enderby ward projected shares: LD 40.2%, CON 35.8%, LAB 18.4%, GRN 5.6%.</description>
       <content:encoded><![CDATA[<p><strong>Enderby Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>40.2%</td></tr><tr><td>CON</td><td>35.8%</td></tr><tr><td>LAB</td><td>18.4%</td></tr><tr><td>GRN</td><td>5.6%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/enderby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Fosse Highcross Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/fosse-highcross</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/fosse-highcross#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Fosse Highcross</category>
       <description>Fosse Highcross ward projected shares: CON 62.5%, LAB 15.1%, LD 11.6%, GRN 10.8%.</description>
       <content:encoded><![CDATA[<p><strong>Fosse Highcross Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>62.5%</td></tr><tr><td>LAB</td><td>15.1%</td></tr><tr><td>LD</td><td>11.6%</td></tr><tr><td>GRN</td><td>10.8%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/fosse-highcross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Fosse Normanton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/fosse-normanton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/fosse-normanton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Fosse Normanton</category>
       <description>Fosse Normanton ward projected shares: CON 60.3%, LAB 27.0%, GRN 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Fosse Normanton Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>60.3%</td></tr><tr><td>LAB</td><td>27.0%</td></tr><tr><td>GRN</td><td>12.7%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/fosse-normanton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Fosse Stoney Cove Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/fosse-stoney-cove</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/fosse-stoney-cove#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Fosse Stoney Cove</category>
       <description>Fosse Stoney Cove ward projected shares: LD 48.1%, CON 43.8%, GRN 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Fosse Stoney Cove Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.1%</td></tr><tr><td>CON</td><td>43.8%</td></tr><tr><td>GRN</td><td>8.0%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/fosse-stoney-cove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Glen Parva Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/blaby/glen-parva</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/blaby/glen-parva#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Glen Parva</category>
       <description>Glen Parva ward projected shares: REF 43.2%, LD 34.8%, CON 11.0%, LAB 5.8%.</description>
       <content:encoded><![CDATA[<p><strong>Glen Parva Ward (Blaby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>43.2%</td></tr><tr><td>LD</td><td>34.8%</td></tr><tr><td>CON</td><td>11.0%</td></tr><tr><td>LAB</td><td>5.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr></table><p><a href='https://pollingdata.uk/local/blaby/glen-parva'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

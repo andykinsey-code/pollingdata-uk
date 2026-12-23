@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/gravesham</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Gravesham (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/gravesham.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Gravesham: LAB HOLD: Projected to retain Gravesham with 31.5% (range 29.5–34.0%), ahead of CON (29.3%) by 2.2 pts.</title>
+      <title>Gravesham: LAB HOLD: Projected to retain Gravesham with 31.6% (range 29.6–34.0%), ahead of CON (29.4%) by 2.2 pts.</title>
       <link>https://pollingdata.uk/constituency/gravesham</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/gravesham#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>LAB HOLD: Projected to retain Gravesham with 31.5% (range 29.5–34.0%), ahead of CON (29.3%) by 2.2 pts.</description>
-      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Gravesham with 31.5% (range 29.5–34.0%), ahead of CON (29.3%) by 2.2 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>31.5%</td><td>29.5% – 34.0%</td></tr><tr><td><strong>CON</strong></td><td>29.3%</td><td>27.4% – 31.6%</td></tr><tr><td><strong>REF</strong></td><td>28.8%</td><td>25.7% – 31.1%</td></tr><tr><td><strong>GRN</strong></td><td>8.0%</td><td>6.2% – 10.0%</td></tr><tr><td><strong>LD</strong></td><td>2.3%</td><td>0.0% – 4.3%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/gravesham'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Gravesham with 31.6% (range 29.6–34.0%), ahead of CON (29.4%) by 2.2 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Gravesham with 31.6% (range 29.6–34.0%), ahead of CON (29.4%) by 2.2 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>31.6%</td><td>29.6% – 34.0%</td></tr><tr><td><strong>CON</strong></td><td>29.4%</td><td>27.5% – 31.7%</td></tr><tr><td><strong>REF</strong></td><td>28.6%</td><td>25.6% – 30.9%</td></tr><tr><td><strong>GRN</strong></td><td>7.9%</td><td>6.1% – 9.9%</td></tr><tr><td><strong>LD</strong></td><td>2.3%</td><td>0.0% – 4.3%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/gravesham'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 1.1% swing to challenge LAB in Gravesham</title>
       <link>https://pollingdata.uk/constituency/gravesham</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/gravesham#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
-      <description>In Gravesham, LAB leads on 31.5% followed by CON on 29.3%. A swing of 1.1% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Gravesham, LAB leads on 31.5% followed by CON on 29.3%. A swing of 1.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/gravesham'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <description>In Gravesham, LAB leads on 31.6% followed by CON on 29.4%. A swing of 1.1% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Gravesham, LAB leads on 31.6% followed by CON on 29.4%. A swing of 1.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/gravesham'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

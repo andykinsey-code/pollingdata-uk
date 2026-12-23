@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/calderdale</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Calderdale (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/calderdale.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Calderdale Council: REF (54 Seats)</title>
       <link>https://pollingdata.uk/local/calderdale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <description>Calderdale Council status: REF. Composition (54 total seats): Labour: 8, Lib Dem: 2, Green: 7, Reform UK: 34, Other: 3.</description>
       <content:encoded><![CDATA[<p><strong>Calderdale Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (54 seats):</strong> Labour: 8, Lib Dem: 2, Green: 7, Reform UK: 34, Other: 3</p><p><a href='https://pollingdata.uk/local/calderdale'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Brighouse Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/brighouse</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/brighouse#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Brighouse</category>
-      <description>Brighouse ward projected shares: LAB 34.3%, CON 27.0%, REF 23.0%, GRN 11.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Brighouse Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.3%</td></tr><tr><td>CON</td><td>27.0%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/brighouse'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brighouse ward projected shares: LAB 34.4%, CON 27.0%, REF 23.3%, GRN 10.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Brighouse Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.4%</td></tr><tr><td>CON</td><td>27.0%</td></tr><tr><td>REF</td><td>23.3%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/brighouse'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Calder Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/calder</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/calder#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Calder</category>
-      <description>Calder ward projected shares: LAB 43.1%, CON 21.3%, REF 19.9%, GRN 10.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Calder Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.1%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/calder'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Calder ward projected shares: LAB 43.2%, CON 21.3%, REF 20.2%, GRN 10.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Calder Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.2%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>20.2%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/calder'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Elland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/elland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/elland#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Elland</category>
-      <description>Elland ward projected shares: LAB 37.2%, CON 24.0%, REF 22.6%, GRN 11.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Elland Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>GRN</td><td>11.7%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/elland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Elland ward projected shares: LAB 37.3%, CON 24.0%, REF 22.9%, GRN 11.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Elland Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.3%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>22.9%</td></tr><tr><td>GRN</td><td>11.4%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/elland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Greetland and Stainland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/greetland-and-stainland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/greetland-and-stainland#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Greetland and Stainland</category>
-      <description>Greetland and Stainland ward projected shares: LAB 35.8%, CON 25.8%, REF 23.4%, GRN 10.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Greetland and Stainland Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.8%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/greetland-and-stainland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Greetland and Stainland ward projected shares: LAB 35.9%, CON 25.8%, REF 23.7%, GRN 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Greetland and Stainland Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>GRN</td><td>9.9%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/greetland-and-stainland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hipperholme and Lightcliffe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/hipperholme-and-lightcliffe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/hipperholme-and-lightcliffe#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Hipperholme and Lightcliffe</category>
-      <description>Hipperholme and Lightcliffe ward projected shares: LAB 38.1%, CON 26.2%, REF 21.0%, GRN 9.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Hipperholme and Lightcliffe Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.1%</td></tr><tr><td>CON</td><td>26.2%</td></tr><tr><td>REF</td><td>21.0%</td></tr><tr><td>GRN</td><td>9.9%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/hipperholme-and-lightcliffe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hipperholme and Lightcliffe ward projected shares: LAB 38.2%, CON 26.2%, REF 21.3%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Hipperholme and Lightcliffe Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>CON</td><td>26.2%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/hipperholme-and-lightcliffe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Illingworth and Mixenden Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/illingworth-and-mixenden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/illingworth-and-mixenden#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Illingworth and Mixenden</category>
-      <description>Illingworth and Mixenden ward projected shares: REF 30.2%, LAB 29.3%, CON 19.5%, GRN 12.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Illingworth and Mixenden Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.2%</td></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>CON</td><td>19.5%</td></tr><tr><td>GRN</td><td>12.2%</td></tr><tr><td>OTH</td><td>4.4%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/illingworth-and-mixenden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Illingworth and Mixenden ward projected shares: REF 30.6%, LAB 29.6%, CON 19.4%, GRN 12.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Illingworth and Mixenden Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.6%</td></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>4.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/illingworth-and-mixenden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Luddendenfoot Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/luddendenfoot</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/luddendenfoot#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Luddendenfoot</category>
-      <description>Luddendenfoot ward projected shares: LAB 38.0%, CON 24.7%, REF 21.3%, GRN 11.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Luddendenfoot Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.0%</td></tr><tr><td>CON</td><td>24.7%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>11.5%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/luddendenfoot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Luddendenfoot ward projected shares: LAB 38.1%, CON 24.7%, REF 21.6%, GRN 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Luddendenfoot Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.1%</td></tr><tr><td>CON</td><td>24.7%</td></tr><tr><td>REF</td><td>21.6%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/luddendenfoot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Northowram and Shelf Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/northowram-and-shelf</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/northowram-and-shelf#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Northowram and Shelf</category>
-      <description>Northowram and Shelf ward projected shares: REF 27.8%, LAB 26.3%, CON 21.9%, GRN 15.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Northowram and Shelf Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>27.8%</td></tr><tr><td>LAB</td><td>26.3%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>GRN</td><td>15.6%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>3.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/northowram-and-shelf'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Northowram and Shelf ward projected shares: REF 28.1%, LAB 26.5%, CON 21.9%, GRN 15.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Northowram and Shelf Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>28.1%</td></tr><tr><td>LAB</td><td>26.5%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>GRN</td><td>15.4%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/northowram-and-shelf'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ovenden Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/ovenden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/ovenden#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Ovenden</category>
-      <description>Ovenden ward projected shares: LAB 31.6%, REF 29.9%, CON 16.8%, GRN 13.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Ovenden Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.6%</td></tr><tr><td>REF</td><td>29.9%</td></tr><tr><td>CON</td><td>16.8%</td></tr><tr><td>GRN</td><td>13.5%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>3.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/ovenden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ovenden ward projected shares: LAB 31.9%, REF 30.3%, CON 16.8%, GRN 13.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Ovenden Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.9%</td></tr><tr><td>REF</td><td>30.3%</td></tr><tr><td>CON</td><td>16.8%</td></tr><tr><td>GRN</td><td>13.3%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>3.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/ovenden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/calderdale/park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/calderdale/park#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
       <category>Ward: Park</category>
-      <description>Park ward projected shares: LAB 25.5%, OTH 22.4%, GRN 21.9%, REF 16.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Park Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>25.5%</td></tr><tr><td>OTH</td><td>22.4%</td></tr><tr><td>GRN</td><td>21.9%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>CON</td><td>10.0%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Park ward projected shares: LAB 25.8%, OTH 22.0%, GRN 21.7%, REF 17.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Park Ward (Calderdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>25.8%</td></tr><tr><td>OTH</td><td>22.0%</td></tr><tr><td>GRN</td><td>21.7%</td></tr><tr><td>REF</td><td>17.0%</td></tr><tr><td>CON</td><td>9.9%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/calderdale/park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
