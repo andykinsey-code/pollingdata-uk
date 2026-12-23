@@ -3,6 +3,10 @@ import { FAVICON_SVG, renderConstituencyOgSvg, renderSimOgSvg } from "./js/og.js
 import { renderEmbedSvg, computeSnapshotHash } from "./js/embed.js";
 import { runSocialSync } from "./src/lib/socialSync.ts";
 
+function sanitizeKey(k) {
+  return String(k || "").trim().replace(/^["']|["']$/g, "").trim();
+}
+
 function timingSafeEqual(a, b) {
   if (typeof a !== "string" || typeof b !== "string") return false;
   if (a.length !== b.length) return false;
@@ -197,8 +201,8 @@ ${summaryLine}
     }
 
     if (path.startsWith("/cards/")) {
-      const reqKey = url.searchParams.get("key") || "";
-      const expectedKey = env.CARD_RENDER_SECRET || "";
+      const reqKey = sanitizeKey(url.searchParams.get("key"));
+      const expectedKey = sanitizeKey(env.CARD_RENDER_SECRET);
       if (!expectedKey || !timingSafeEqual(reqKey, expectedKey)) {
         return new Response("Unauthorized", {
           status: 401,
@@ -228,12 +232,20 @@ ${summaryLine}
       }
 
       const authHeader = request.headers.get("Authorization") || "";
-      const expectedKey = env.CARD_RENDER_SECRET || "";
+      const queryKey = url.searchParams.get("key") || "";
       const match = authHeader.match(/^Bearer\s+(.+)$/i);
-      const token = match ? match[1] : "";
+      const token = sanitizeKey(match ? match[1] : (authHeader || queryKey));
+      const expectedKey = sanitizeKey(env.CARD_RENDER_SECRET);
 
       if (!expectedKey || !timingSafeEqual(token, expectedKey)) {
-        return new Response(JSON.stringify({ error: "Unauthorized" }), {
+        return new Response(JSON.stringify({
+          error: "Unauthorized",
+          detail: {
+            keyConfigured: Boolean(expectedKey),
+            tokenLength: token.length,
+            expectedKeyLength: expectedKey.length
+          }
+        }), {
           status: 401,
           headers: { "Content-Type": "application/json" }
         });

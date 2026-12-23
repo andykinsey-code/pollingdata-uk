@@ -65,7 +65,7 @@ jobs:
           echo "Dispatching request to https://pollingdata.uk/api/social-sync..."
           echo "Payload: $PAYLOAD"
 
-          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST https://pollingdata.uk/api/social-sync \
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST "https://pollingdata.uk/api/social-sync?key=${CARD_RENDER_SECRET}" \
             -H "Authorization: Bearer $CARD_RENDER_SECRET" \
             -H "Content-Type: application/json" \
             -d "$PAYLOAD")
