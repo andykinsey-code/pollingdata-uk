@@ -204,4 +204,23 @@ test("runSocialSync executes clean dry-run and respects deduplication cooldown",
       `Seat ${seat} should be cooled down and not immediately re-scheduled`
     );
   }
+
+  // Run 3 with manual target and specific constituencySlugs
+  const result3 = await runSocialSync(mockEnv, {
+    dryRun: true,
+    target: "constituencies",
+    constituencySlugs: ["manchester-central"]
+  });
+  assert.equal(result3.pollProcessed, false);
+  assert.equal(result3.seatsScheduled, 1);
+  assert.deepEqual(result3.scheduledSeats, ["manchester-central"]);
+
+  // Run 4 with force on national poll
+  const result4 = await runSocialSync(mockEnv, {
+    dryRun: true,
+    target: "national",
+    force: true
+  });
+  assert.equal(result4.pollProcessed, true, "force=true should re-trigger already published national poll");
+  assert.equal(result4.seatsScheduled, 0);
 });

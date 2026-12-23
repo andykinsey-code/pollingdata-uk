@@ -38,8 +38,28 @@ async function executeDryRun() {
     BUFFER_FB_CHANNEL_ID: "6b2bdeca01be4a856cc8db1a"
   };
 
-  console.log("1. EXECUTING DRY-RUN VIA runSocialSync(env, { dryRun: true })...");
-  const result = await runSocialSync(env, { dryRun: true });
+  const args = process.argv.slice(2);
+  const getArg = (name) => {
+    const prefix = `--${name}=`;
+    const found = args.find((a) => a.startsWith(prefix));
+    return found ? found.slice(prefix.length) : undefined;
+  };
+  const hasFlag = (name) => args.includes(`--${name}`);
+
+  const target = getArg("target") || "all";
+  const rawSlugs = getArg("slugs");
+  const constituencySlugs = rawSlugs ? rawSlugs.split(",").map((s) => s.trim().toLowerCase()) : undefined;
+  const force = hasFlag("force");
+  const immediate = hasFlag("immediate");
+
+  console.log("1. EXECUTING DRY-RUN VIA runSocialSync(env, { dryRun: true, target, slugs, force, immediate })...");
+  const result = await runSocialSync(env, {
+    dryRun: true,
+    target,
+    constituencySlugs,
+    force,
+    immediate
+  });
 
   console.log("\n📊 Dry-Run Execution Summary:");
   console.log(`   - Success: ${result.success ? "✅ Yes" : "❌ No"}`);

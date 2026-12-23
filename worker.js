@@ -239,9 +239,40 @@ ${summaryLine}
         });
       }
 
-      const dryRun = url.searchParams.get("dryRun") === "true";
+      let bodyOpts = {};
+      if (request.headers.get("content-type")?.includes("application/json")) {
+        try {
+          bodyOpts = (await request.json()) || {};
+        } catch {
+          // ignore
+        }
+      }
+
+      const dryRun = bodyOpts.dryRun ?? (url.searchParams.get("dryRun") === "true");
+      const force = bodyOpts.force ?? (url.searchParams.get("force") === "true");
+      const immediate = bodyOpts.immediate ?? (url.searchParams.get("immediate") === "true");
+      const target = bodyOpts.target || url.searchParams.get("target") || "all";
+      const rawSlugs =
+        bodyOpts.constituencySlugs ||
+        (url.searchParams.get("slugs") ? url.searchParams.get("slugs").split(",") : undefined);
+      const constituencySlugs = Array.isArray(rawSlugs)
+        ? rawSlugs.map((s) => String(s).trim().toLowerCase()).filter(Boolean)
+        : undefined;
+      const maxSeats = bodyOpts.maxSeats
+        ? Number(bodyOpts.maxSeats)
+        : url.searchParams.get("maxSeats")
+        ? Number(url.searchParams.get("maxSeats"))
+        : undefined;
+
       try {
-        const result = await runSocialSync(env, { dryRun });
+        const result = await runSocialSync(env, {
+          dryRun,
+          force,
+          immediate,
+          target,
+          constituencySlugs,
+          maxSeats
+        });
         return new Response(JSON.stringify(result, null, 2), {
           status: result.success ? 200 : 500,
           headers: { "Content-Type": "application/json; charset=utf-8" }

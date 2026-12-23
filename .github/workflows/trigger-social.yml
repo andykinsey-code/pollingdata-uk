@@ -1,0 +1,84 @@
+name: Trigger Social Media Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'What to publish / schedule'
+        required: true
+        type: choice
+        default: 'all'
+        options:
+          - all
+          - national
+          - constituencies
+      constituency_slugs:
+        description: 'Specific constituency slugs (comma-separated, e.g. manchester-central, bristol-east). Leave empty for auto-selected top swings.'
+        required: false
+        type: string
+        default: ''
+      force:
+        description: 'Force publish (bypass last-poll deduplication and 7-day seat cooldown)'
+        required: true
+        type: boolean
+        default: false
+      immediate:
+        description: 'Publish constituencies immediately (instead of scheduling starting 1h later, 30m apart)'
+        required: true
+        type: boolean
+        default: false
+      dry_run:
+        description: 'Dry run (simulate and log output without publishing to Buffer)'
+        required: true
+        type: boolean
+        default: false
+
+jobs:
+  trigger-social:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch Trigger to Cloudflare Worker
+        env:
+          CARD_RENDER_SECRET: ${{ secrets.CARD_RENDER_SECRET }}
+          TARGET: ${{ inputs.target }}
+          SLUGS: ${{ inputs.constituency_slugs }}
+          FORCE: ${{ inputs.force }}
+          IMMEDIATE: ${{ inputs.immediate }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ -z "$CARD_RENDER_SECRET" ]; then
+            echo "❌ CARD_RENDER_SECRET is not set in GitHub repository secrets."
+            exit 1
+          fi
+
+          PAYLOAD=$(node -e '
+            const slugs = process.env.SLUGS ? process.env.SLUGS.split(",").map(s => s.trim().toLowerCase()).filter(Boolean) : undefined;
+            console.log(JSON.stringify({
+              target: process.env.TARGET,
+              constituencySlugs: slugs,
+              force: process.env.FORCE === "true",
+              immediate: process.env.IMMEDIATE === "true",
+              dryRun: process.env.DRY_RUN === "true"
+            }));
+          ')
+
+          echo "Dispatching request to https://pollingdata.uk/api/social-sync..."
+          echo "Payload: $PAYLOAD"
+
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST https://pollingdata.uk/api/social-sync \
+            -H "Authorization: Bearer $CARD_RENDER_SECRET" \
+            -H "Content-Type: application/json" \
+            -d "$PAYLOAD")
+
+          HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
+          BODY=$(echo "$RESPONSE" | sed '$d')
+
+          echo "Response HTTP Status: $HTTP_CODE"
+          echo "Response Body:"
+          echo "$BODY"
+
+          if [ "$HTTP_CODE" -ne 200 ]; then
+            echo "❌ Worker returned error status $HTTP_CODE"
+            exit 1
+          fi
+          echo "✅ Social media pipeline executed successfully!"

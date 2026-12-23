@@ -13,6 +13,11 @@ export interface SocialState {
 
 export interface SocialSyncOptions {
   dryRun?: boolean;
+  target?: "all" | "national" | "constituencies";
+  constituencySlugs?: string[];
+  force?: boolean;
+  immediate?: boolean;
+  maxSeats?: number;
 }
 
 export interface SocialSyncResult {
@@ -449,6 +454,11 @@ export async function runSocialSync(
   options: SocialSyncOptions = {}
 ): Promise<SocialSyncResult> {
   const dryRun = Boolean(options.dryRun);
+  const target = options.target || "all";
+  const force = Boolean(options.force);
+  const immediate = Boolean(options.immediate);
+  const constituencySlugs = options.constituencySlugs?.map((s) => s.trim().toLowerCase());
+
   const errors: string[] = [];
   const scheduledSeats: string[] = [];
   let pollProcessed = false;
@@ -492,194 +502,225 @@ export async function runSocialSync(
   }
 
   // 2. National Poll Check
-  const nationalData = await loadJsonData(env, origin, "/data/output/national.json");
-  if (nationalData && (nationalData.latest_poll || nationalData.recent_polls?.[0])) {
-    const latestPoll = nationalData.latest_poll || nationalData.recent_polls[0];
-    const pollId = `${slugify(latestPoll.pollster)}-${slugify(latestPoll.raw_date)}`;
-    activePollId = pollId;
+  if (target === "all" || target === "national") {
+    const nationalData = await loadJsonData(env, origin, "/data/output/national.json");
+    if (nationalData && (nationalData.latest_poll || nationalData.recent_polls?.[0])) {
+      const latestPoll = nationalData.latest_poll || nationalData.recent_polls[0];
+      const pollId = `${slugify(latestPoll.pollster)}-${slugify(latestPoll.raw_date)}`;
+      activePollId = pollId;
 
-    if (pollId && pollId !== state.last_poll_id) {
-      try {
-        const { xText, fbText } = formatNationalPollPost(latestPoll, origin);
-
-        if (!dryRun) {
-          // Render PNG card
-          const cardBytes = await renderCardPng(env, { path: `poll/${pollId}`, origin });
-          const assetId = await uploadPngToBuffer(
-            cardBytes,
-            env.BUFFER_API_KEY!,
-            env.BUFFER_ORG_ID!
-          );
-
-          // Post immediately to X
-          await createBufferPost(env.BUFFER_API_KEY!, {
-            channelId: env.BUFFER_X_CHANNEL_ID!,
-            text: xText,
-            mode: "shareNow",
-            assets: [{ id: assetId }]
-          });
-
-          // Post immediately to Facebook
-          await createBufferPost(env.BUFFER_API_KEY!, {
-            channelId: env.BUFFER_FB_CHANNEL_ID!,
-            text: fbText,
-            mode: "shareNow",
-            assets: [{ id: assetId }],
-            metadata: { facebook: { type: "post" } }
-          });
-
-          state.last_poll_id = pollId;
-        }
-
-        pollProcessed = true;
-      } catch (err) {
-        errors.push(`National poll publish failed: ${err instanceof Error ? err.message : String(err)}`);
-      }
-    }
-  }
-
-  // 3. Constituency Swings Check & Scheduling
-  let slotsRemaining = 8;
-  const simData = await loadJsonData(env, origin, "/data/output/sim.json");
-
-  if (Array.isArray(simData) && simData.length > 0) {
-    let existingDueAtDates: Date[] = [];
-
-    if (!dryRun && env.BUFFER_API_KEY) {
-      try {
-        const [postsX, postsFB] = await Promise.all([
-          getScheduledPosts(env.BUFFER_API_KEY, env.BUFFER_X_CHANNEL_ID!),
-          getScheduledPosts(env.BUFFER_API_KEY, env.BUFFER_FB_CHANNEL_ID!)
-        ]);
-        const maxCurrent = Math.max(postsX.length, postsFB.length);
-        slotsRemaining = Math.max(0, 8 - maxCurrent);
-
-        existingDueAtDates = [...postsX, ...postsFB]
-          .map((p) => new Date(p.dueAt))
-          .filter((d) => !isNaN(d.getTime()));
-      } catch (err) {
-        errors.push(`Failed to fetch Buffer queue: ${err instanceof Error ? err.message : String(err)}`);
-        slotsRemaining = 0;
-      }
-    } else {
-      // In dry-run, assume 8 slots are available
-      slotsRemaining = 8;
-    }
-
-    if (slotsRemaining > 0) {
-      const sevenDaysAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
-
-      // Filter and score candidate seats
-      const candidates: Array<{
-        seat: any;
-        projWinner: string;
-        isGain: boolean;
-        isMarginal: boolean;
-        maxShift: number;
-      }> = [];
-
-      for (const seat of simData) {
-        const comboShares: Record<string, number> = seat.models?.COMBO?.shares || {};
-        const baselineShares: Record<string, number> = seat.baseline_2024 || {};
-
-        let maxShift = 0;
-        for (const [code, share] of Object.entries(comboShares)) {
-          const shift = Math.abs((Number(share) || 0) - (Number(baselineShares[code]) || 0));
-          if (shift > maxShift) maxShift = shift;
-        }
-
-        // Shift in any party >= 1.0 pt
-        if (maxShift < 1.0) continue;
-
-        const sorted = Object.entries(comboShares)
-          .map(([code, val]) => ({ code, val: Number(val || 0) }))
-          .sort((a, b) => b.val - a.val);
-
-        const projWinner = sorted[0]?.code || "OTH";
-        const margin = (sorted[0]?.val ?? 0) - (sorted[1]?.val ?? 0);
-        const isGain = projWinner !== seat.winner_2024;
-        const isMarginal = margin < 5.0;
-
-        // 7-day cooldown check
-        const hist = state.published_seats[seat.slug];
-        if (hist) {
-          const lastTime = new Date(hist.publishedAt).getTime();
-          const inCooldown = lastTime > sevenDaysAgo;
-          const flippedSince = hist.winner !== projWinner;
-          if (inCooldown && !flippedSince) {
-            continue;
-          }
-        }
-
-        candidates.push({
-          seat,
-          projWinner,
-          isGain,
-          isMarginal,
-          maxShift
-        });
-      }
-
-      // Prioritise: 1. Flips, 2. Marginals, 3. Max shift
-      candidates.sort((a, b) => {
-        if (a.isGain !== b.isGain) return a.isGain ? -1 : 1;
-        if (a.isMarginal !== b.isMarginal) return a.isMarginal ? -1 : 1;
-        return b.maxShift - a.maxShift;
-      });
-
-      const seatsToSchedule = candidates.slice(0, Math.min(5, slotsRemaining));
-      const slots = getNextWakingSlots(seatsToSchedule.length, existingDueAtDates);
-
-      for (let i = 0; i < seatsToSchedule.length; i++) {
-        const item = seatsToSchedule[i];
-        const slot = slots[i];
-        if (!slot) break;
-
-        const seat = item.seat;
+      if (pollId && (force || pollId !== state.last_poll_id)) {
         try {
-          const { xText, fbText } = formatConstituencyPost(seat, origin);
+          const { xText, fbText } = formatNationalPollPost(latestPoll, origin);
 
           if (!dryRun) {
-            const cardBytes = await renderCardPng(env, {
-              path: `constituency/${seat.slug}`,
-              origin
-            });
+            // Render PNG card
+            const cardBytes = await renderCardPng(env, { path: `poll/${pollId}`, origin });
             const assetId = await uploadPngToBuffer(
               cardBytes,
               env.BUFFER_API_KEY!,
               env.BUFFER_ORG_ID!
             );
 
-            // Schedule for X
+            // Post immediately to X
             await createBufferPost(env.BUFFER_API_KEY!, {
               channelId: env.BUFFER_X_CHANNEL_ID!,
               text: xText,
-              mode: "customScheduled",
-              dueAt: slot.toISOString(),
+              mode: "shareNow",
               assets: [{ id: assetId }]
             });
 
-            // Schedule for Facebook
+            // Post immediately to Facebook
             await createBufferPost(env.BUFFER_API_KEY!, {
               channelId: env.BUFFER_FB_CHANNEL_ID!,
               text: fbText,
-              mode: "customScheduled",
-              dueAt: slot.toISOString(),
+              mode: "shareNow",
               assets: [{ id: assetId }],
               metadata: { facebook: { type: "post" } }
             });
 
-            state.published_seats[seat.slug] = {
-              winner: item.projWinner,
-              publishedAt: new Date().toISOString()
-            };
+            state.last_poll_id = pollId;
           }
 
-          scheduledSeats.push(seat.slug);
+          pollProcessed = true;
         } catch (err) {
-          errors.push(
-            `Failed to schedule seat ${seat.slug}: ${err instanceof Error ? err.message : String(err)}`
-          );
+          errors.push(`National poll publish failed: ${err instanceof Error ? err.message : String(err)}`);
+        }
+      }
+    }
+  }
+
+  // 3. Constituency Swings Check & Scheduling
+  let slotsRemaining = 8;
+  if (target === "all" || target === "constituencies") {
+    const simData = await loadJsonData(env, origin, "/data/output/sim.json");
+
+    if (Array.isArray(simData) && simData.length > 0) {
+      let existingDueAtDates: Date[] = [];
+
+      if (!dryRun && env.BUFFER_API_KEY) {
+        try {
+          const [postsX, postsFB] = await Promise.all([
+            getScheduledPosts(env.BUFFER_API_KEY, env.BUFFER_X_CHANNEL_ID!),
+            getScheduledPosts(env.BUFFER_API_KEY, env.BUFFER_FB_CHANNEL_ID!)
+          ]);
+          const maxCurrent = Math.max(postsX.length, postsFB.length);
+          slotsRemaining = Math.max(0, 8 - maxCurrent);
+
+          existingDueAtDates = [...postsX, ...postsFB]
+            .map((p) => new Date(p.dueAt))
+            .filter((d) => !isNaN(d.getTime()));
+        } catch (err) {
+          errors.push(`Failed to fetch Buffer queue: ${err instanceof Error ? err.message : String(err)}`);
+          slotsRemaining = 0;
+        }
+      } else {
+        slotsRemaining = 8;
+      }
+
+      if (slotsRemaining > 0 || immediate) {
+        const effectiveSlots = immediate ? 8 : slotsRemaining;
+        const sevenDaysAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
+        const isManualSlugs = Array.isArray(constituencySlugs) && constituencySlugs.length > 0;
+
+        // Filter and score candidate seats
+        const candidates: Array<{
+          seat: any;
+          projWinner: string;
+          isGain: boolean;
+          isMarginal: boolean;
+          maxShift: number;
+        }> = [];
+
+        for (const seat of simData) {
+          if (isManualSlugs) {
+            if (!constituencySlugs.includes(seat.slug.toLowerCase())) {
+              continue;
+            }
+          }
+
+          const comboShares: Record<string, number> = seat.models?.COMBO?.shares || {};
+          const baselineShares: Record<string, number> = seat.baseline_2024 || {};
+
+          let maxShift = 0;
+          for (const [code, share] of Object.entries(comboShares)) {
+            const shift = Math.abs((Number(share) || 0) - (Number(baselineShares[code]) || 0));
+            if (shift > maxShift) maxShift = shift;
+          }
+
+          // If not manual selection, shift in any party must be >= 1.0 pt
+          if (!isManualSlugs && maxShift < 1.0) continue;
+
+          const sorted = Object.entries(comboShares)
+            .map(([code, val]) => ({ code, val: Number(val || 0) }))
+            .sort((a, b) => b.val - a.val);
+
+          const projWinner = sorted[0]?.code || "OTH";
+          const margin = (sorted[0]?.val ?? 0) - (sorted[1]?.val ?? 0);
+          const isGain = projWinner !== seat.winner_2024;
+          const isMarginal = margin < 5.0;
+
+          // 7-day cooldown check (bypassed if force or specific manual slugs)
+          if (!force && !isManualSlugs) {
+            const hist = state.published_seats[seat.slug];
+            if (hist) {
+              const lastTime = new Date(hist.publishedAt).getTime();
+              const inCooldown = lastTime > sevenDaysAgo;
+              const flippedSince = hist.winner !== projWinner;
+              if (inCooldown && !flippedSince) {
+                continue;
+              }
+            }
+          }
+
+          candidates.push({
+            seat,
+            projWinner,
+            isGain,
+            isMarginal,
+            maxShift
+          });
+        }
+
+        // Ordering: if manual slugs, preserve requested order; otherwise flips -> marginals -> max shift
+        if (!isManualSlugs) {
+          candidates.sort((a, b) => {
+            if (a.isGain !== b.isGain) return a.isGain ? -1 : 1;
+            if (a.isMarginal !== b.isMarginal) return a.isMarginal ? -1 : 1;
+            return b.maxShift - a.maxShift;
+          });
+        } else {
+          candidates.sort((a, b) => {
+            return (
+              constituencySlugs.indexOf(a.seat.slug.toLowerCase()) -
+              constituencySlugs.indexOf(b.seat.slug.toLowerCase())
+            );
+          });
+        }
+
+        const seatLimit = options.maxSeats || (isManualSlugs ? candidates.length : 5);
+        const seatsToSchedule = candidates.slice(0, Math.min(seatLimit, effectiveSlots));
+        const slots = getNextWakingSlots(seatsToSchedule.length, existingDueAtDates);
+
+        for (let i = 0; i < seatsToSchedule.length; i++) {
+          const item = seatsToSchedule[i];
+          const slot = slots[i];
+          if (!slot && !immediate) break;
+
+          const seat = item.seat;
+          try {
+            const { xText, fbText } = formatConstituencyPost(seat, origin);
+
+            if (!dryRun) {
+              const cardBytes = await renderCardPng(env, {
+                path: `constituency/${seat.slug}`,
+                origin
+              });
+              const assetId = await uploadPngToBuffer(
+                cardBytes,
+                env.BUFFER_API_KEY!,
+                env.BUFFER_ORG_ID!
+              );
+
+              const mode = immediate ? "shareNow" : "customScheduled";
+
+              // Post or schedule for X
+              const xPayload: any = {
+                channelId: env.BUFFER_X_CHANNEL_ID!,
+                text: xText,
+                mode,
+                assets: [{ id: assetId }]
+              };
+              if (!immediate && slot) {
+                xPayload.dueAt = slot.toISOString();
+              }
+              await createBufferPost(env.BUFFER_API_KEY!, xPayload);
+
+              // Post or schedule for Facebook
+              const fbPayload: any = {
+                channelId: env.BUFFER_FB_CHANNEL_ID!,
+                text: fbText,
+                mode,
+                assets: [{ id: assetId }],
+                metadata: { facebook: { type: "post" } }
+              };
+              if (!immediate && slot) {
+                fbPayload.dueAt = slot.toISOString();
+              }
+              await createBufferPost(env.BUFFER_API_KEY!, fbPayload);
+
+              state.published_seats[seat.slug] = {
+                winner: item.projWinner,
+                publishedAt: new Date().toISOString()
+              };
+            }
+
+            scheduledSeats.push(seat.slug);
+          } catch (err) {
+            errors.push(
+              `Failed to schedule seat ${seat.slug}: ${err instanceof Error ? err.message : String(err)}`
+            );
+          }
         }
       }
     }
