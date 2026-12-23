@@ -217,10 +217,46 @@ ${summaryLine}
       const headers = new Headers(assetRes.headers);
       headers.set("X-Robots-Tag", "noindex, nofollow");
       headers.set("Cache-Control", "private, no-cache, no-store, must-revalidate");
-      return new Response(assetRes.body, {
-        status: assetRes.status,
-        headers
-      });
+      headers.set(
+        "Content-Security-Policy",
+        "default-src 'self' 'unsafe-inline' data:; script-src 'none'; frame-src 'none'; connect-src 'none';"
+      );
+
+      const transformed = new HTMLRewriter()
+        .on("script", {
+          element(el) {
+            el.remove();
+          }
+        })
+        .on("head", {
+          element(el) {
+            el.append(
+              `\n<style>
+                #termly-code-snippet-support,
+                div[id*="termly"],
+                iframe[src*="termly"],
+                .termly-modal,
+                .termly-styles,
+                [class*="termly"],
+                #termly-consent-banner,
+                .termly-consent-banner {
+                  display: none !important;
+                  visibility: hidden !important;
+                  opacity: 0 !important;
+                  pointer-events: none !important;
+                  width: 0 !important;
+                  height: 0 !important;
+                  position: absolute !important;
+                  top: -99999px !important;
+                }
+              </style>\n`,
+              { html: true }
+            );
+          }
+        })
+        .transform(new Response(assetRes.body, { status: assetRes.status, headers }));
+
+      return transformed;
     }
 
     if (path === "/api/social-sync") {

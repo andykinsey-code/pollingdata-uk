@@ -71,6 +71,25 @@ if (isGain && prevWinnerCode in comboShares && projWinnerCode in comboShares) {
     <meta name="viewport" content="width=1200, height=675, initial-scale=1" />
     <title>{displayName} Seat Projection | Social Card | PollingData.uk</title>
     <style>
+      /* Suppress any cookie banners or injected modals */
+      :global(#termly-code-snippet-support),
+      :global(div[id*="termly"]),
+      :global(iframe[src*="termly"]),
+      :global(.termly-modal),
+      :global(.termly-styles),
+      :global([class*="termly"]),
+      :global(#termly-consent-banner),
+      :global(.termly-consent-banner) {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        width: 0 !important;
+        height: 0 !important;
+        position: absolute !important;
+        top: -99999px !important;
+      }
+
       * {
         box-sizing: border-box;
         margin: 0;
