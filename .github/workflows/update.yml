@@ -50,6 +50,20 @@ jobs:
             git commit -m "chore: update polling averages, parliament activity, sitemap, and RSS feeds"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
+            echo "NEW_DATA_PUSHED=true" >> "$GITHUB_ENV"
           else
             echo "No new polling or parliament changes detected."
+          fi
+
+      - name: Trigger Social Media Sync
+        if: env.NEW_DATA_PUSHED == 'true'
+        env:
+          CARD_RENDER_SECRET: ${{ secrets.CARD_RENDER_SECRET }}
+        run: |
+          if [ -n "$CARD_RENDER_SECRET" ]; then
+            echo "Triggering immediate social media sync..."
+            curl -s -X POST https://pollingdata.uk/api/social-sync \
+              -H "Authorization: Bearer $CARD_RENDER_SECRET" || true
+          else
+            echo "CARD_RENDER_SECRET not set; Cloudflare 30-min cron will handle social updates."
           fi

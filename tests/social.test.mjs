@@ -6,6 +6,7 @@ import {
   londonTimeToUtc,
   getLondonParts,
   getNextWakingSlots,
+  getConstituencyHashtags,
   formatNationalPollPost,
   formatConstituencyPost,
   runSocialSync
@@ -55,20 +56,38 @@ test("londonTimeToUtc correctly handles GMT and BST daylight saving time", () =>
   assert.equal(bstDate.toISOString(), "2026-07-24T07:30:00.000Z");
 });
 
-test("getNextWakingSlots calculates waking-hours slots avoiding collisions", () => {
+test("getNextWakingSlots schedules starting ~1h after poll with ~30m intervals", () => {
   const fromDate = new Date("2026-12-23T15:00:00.000Z"); // 3:00pm London
-  const existingPost = new Date("2026-12-23T17:30:00.000Z"); // clash with 17:30 slot
+  const existingPost = new Date("2026-12-23T16:00:00.000Z"); // clash with 16:00 slot
 
   const slots = getNextWakingSlots(3, [existingPost], fromDate);
   assert.equal(slots.length, 3);
 
-  // 17:30 collided with existingPost, so the next available slots should be:
-  // 1. 2026-12-23T20:00:00Z (20:00 London)
-  // 2. 2026-12-24T08:30:00Z (08:30 London)
-  // 3. 2026-12-24T11:30:00Z (11:30 London)
-  assert.equal(slots[0].toISOString(), "2026-12-23T20:00:00.000Z");
-  assert.equal(slots[1].toISOString(), "2026-12-24T08:30:00.000Z");
-  assert.equal(slots[2].toISOString(), "2026-12-24T11:30:00.000Z");
+  // 16:00 collided with existingPost, so the next available slots should be:
+  // 1. 16:30 London (16:30 UTC)
+  // 2. 17:00 London (17:00 UTC)
+  // 3. 17:30 London (17:30 UTC)
+  assert.equal(slots[0].toISOString(), "2026-12-23T16:30:00.000Z");
+  assert.equal(slots[1].toISOString(), "2026-12-23T17:00:00.000Z");
+  assert.equal(slots[2].toISOString(), "2026-12-23T17:30:00.000Z");
+});
+
+test("getNextWakingSlots rolls over to next morning when scheduled past 21:30", () => {
+  const lateNight = new Date("2026-12-23T21:00:00.000Z"); // 9:00pm London -> +1h is 22:00 (past 21:30)
+  const slots = getNextWakingSlots(2, [], lateNight);
+
+  assert.equal(slots.length, 2);
+  // Rolls to next day 08:30 London time
+  assert.equal(slots[0].toISOString(), "2026-12-24T08:30:00.000Z");
+  assert.equal(slots[1].toISOString(), "2026-12-24T09:00:00.000Z");
+});
+
+test("getConstituencyHashtags extracts relevant party and location hashtags", () => {
+  const tags = getConstituencyHashtags("Heywood and Middleton North", "REF", "LAB", true);
+  assert.deepEqual(tags, ["#Labour", "#Reform", "#Heywood", "#Middleton"]);
+
+  const bristolTags = getConstituencyHashtags("Bristol East", "GRN", "LAB", true);
+  assert.deepEqual(bristolTags, ["#Labour", "#Greens", "#Bristol"]);
 });
 
 test("formatNationalPollPost generates compliant British English copy <= 280 chars", () => {

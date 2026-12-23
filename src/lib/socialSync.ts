@@ -149,43 +149,71 @@ export function getLondonParts(date: Date): {
 }
 
 /**
- * Calculates upcoming waking-hours slots (08:30, 11:30, 14:30, 17:30, 20:00 Europe/London)
- * avoiding collisions with existing scheduled posts.
+ * Calculates scheduled constituency post slots:
+ * Starts ~1 hour after the poll, spaced ~30 minutes apart,
+ * strictly within UK waking hours (08:30–21:30 Europe/London)
+ * and avoiding collisions with existing scheduled posts.
  */
 export function getNextWakingSlots(
   count: number,
   existingDueAtDates: Date[] = [],
   fromDate: Date = new Date()
 ): Date[] {
-  const slotDefinitions: Array<[number, number]> = [
-    [8, 30],
-    [11, 30],
-    [14, 30],
-    [17, 30],
-    [20, 0]
-  ];
   const occupied = [...existingDueAtDates];
   const result: Date[] = [];
-  const minLeadMs = 15 * 60 * 1000; // at least 15 mins into the future
-  const separationMs = 30 * 60 * 1000; // 30 min separation
+  const separationMs = 25 * 60 * 1000; // at least 25-30 min separation
 
-  for (let dayOffset = 0; dayOffset < 10 && result.length < count; dayOffset++) {
-    const refDate = new Date(fromDate.getTime() + dayOffset * 24 * 60 * 60 * 1000);
-    const { year, month, day } = getLondonParts(refDate);
+  // Initial candidate time: ~60 minutes after fromDate, rounded up to next 5 minutes
+  let currentMs = fromDate.getTime() + 60 * 60 * 1000;
+  const remainderMs = currentMs % (5 * 60 * 1000);
+  if (remainderMs > 0) {
+    currentMs += 5 * 60 * 1000 - remainderMs;
+  }
 
-    for (const [h, m] of slotDefinitions) {
-      if (result.length >= count) break;
-      const slotUtc = londonTimeToUtc(year, month, day, h, m);
-      if (slotUtc.getTime() <= fromDate.getTime() + minLeadMs) continue;
+  const advanceToMorning = (date: Date): Date => {
+    // If night (e.g. 21:30 - 23:59), move to tomorrow at 08:30 London time
+    // If early morning (00:00 - 08:30), move to today at 08:30 London time
+    const { year, month, day, hour, minute } = getLondonParts(date);
+    const totalMinutes = hour * 60 + minute;
+    if (totalMinutes > 21 * 60 + 30) {
+      // Past 21:30 -> next day 08:30
+      const tomorrow = new Date(date.getTime() + 24 * 60 * 60 * 1000);
+      const tParts = getLondonParts(tomorrow);
+      return londonTimeToUtc(tParts.year, tParts.month, tParts.day, 8, 30);
+    } else if (totalMinutes < 8 * 60 + 30) {
+      // Before 08:30 -> today 08:30
+      return londonTimeToUtc(year, month, day, 8, 30);
+    }
+    return date;
+  };
+
+  let candidateDate = advanceToMorning(new Date(currentMs));
+
+  for (let i = 0; i < count; i++) {
+    // Check collision and adjust candidateDate
+    let attempts = 0;
+    while (attempts < 50) {
+      // Ensure candidateDate is inside waking hours
+      candidateDate = advanceToMorning(candidateDate);
 
       const hasCollision = occupied.some(
-        (d) => Math.abs(d.getTime() - slotUtc.getTime()) < separationMs
+        (d) => Math.abs(d.getTime() - candidateDate.getTime()) < separationMs
       );
-      if (hasCollision) continue;
 
-      result.push(slotUtc);
-      occupied.push(slotUtc);
+      if (!hasCollision) {
+        break;
+      }
+
+      // If collision, step forward by 30 mins
+      candidateDate = new Date(candidateDate.getTime() + 30 * 60 * 1000);
+      attempts++;
     }
+
+    result.push(candidateDate);
+    occupied.push(candidateDate);
+
+    // Next slot: 30 minutes later
+    candidateDate = new Date(candidateDate.getTime() + 30 * 60 * 1000);
   }
 
   return result;
@@ -249,6 +277,69 @@ export function formatNationalPollPost(
 }
 
 /**
+ * Extracts party and location hashtags for a constituency post.
+ * Examples:
+ *   "Heywood and Middleton North" -> ["#Labour", "#Reform", "#Heywood", "#Middleton"]
+ *   "Bristol East" -> ["#Labour", "#Greens", "#Bristol"]
+ */
+export function getConstituencyHashtags(
+  seatName: string,
+  projWinnerCode: string,
+  prevWinnerCode: string,
+  isGain: boolean
+): string[] {
+  const partyMap: Record<string, string[]> = {
+    LAB: ["#Labour"],
+    CON: ["#Conservatives"],
+    REF: ["#Reform"],
+    LD: ["#LibDems"],
+    GRN: ["#Greens"],
+    SNP: ["#SNP"],
+    PC: ["#PlaidCymru"]
+  };
+
+  const hashtags: string[] = [];
+
+  // 1. Party hashtags (both parties if a gain/flip)
+  if (isGain && partyMap[prevWinnerCode]) {
+    for (const t of partyMap[prevWinnerCode]) {
+      if (!hashtags.includes(t)) hashtags.push(t);
+    }
+  }
+  if (partyMap[projWinnerCode]) {
+    for (const t of partyMap[projWinnerCode]) {
+      if (!hashtags.includes(t)) hashtags.push(t);
+    }
+  }
+
+  // 2. Location hashtags
+  const stopWords = new Set([
+    "and", "with", "upon", "under", "on", "the", "of", "in", "at",
+    "north", "south", "east", "west", "central", "mid", "middle",
+    "great", "greater", "little", "city", "cities", "county", "borough",
+    "district", "vale", "islands", "isle"
+  ]);
+
+  const words = seatName
+    .replace(/[^\w\s-]/g, "")
+    .split(/[\s-]+/)
+    .filter(Boolean);
+
+  for (const raw of words) {
+    const lower = raw.toLowerCase();
+    if (stopWords.has(lower) || raw.length < 3) continue;
+
+    const capitalized = raw.charAt(0).toUpperCase() + raw.slice(1).toLowerCase();
+    const tag = `#${capitalized}`;
+    if (!hashtags.includes(tag)) {
+      hashtags.push(tag);
+    }
+  }
+
+  return hashtags;
+}
+
+/**
  * Formats X and Facebook post content for a constituency projection.
  */
 export function formatConstituencyPost(
@@ -287,22 +378,38 @@ export function formatConstituencyPost(
   }
 
   const url = `${origin}/constituency/${slug}`;
+  const hashtags = getConstituencyHashtags(name, projWinnerCode, prevWinnerCode, isGain);
 
-  const xRaw =
+  const baseHeaders =
     `Westminster Forecast: ${name}\n\n` +
     `${emoji} Projected: ${projWinnerName} ${outcomeText}\n` +
     `📊 Swing: ${swingSummary}\n\n` +
     `Full seat breakdown & demographic shift:\n` +
     `${url}`;
 
+  // Greedily append hashtags that fit within X 280 character limit
+  const fittedHashtags: string[] = [];
+  for (const tag of hashtags) {
+    const candidateTags = [...fittedHashtags, tag].join(" ");
+    const candidateText = `${baseHeaders}\n\n${candidateTags}`;
+    if (candidateText.length <= 280) {
+      fittedHashtags.push(tag);
+    }
+  }
+
+  const xRaw = fittedHashtags.length > 0
+    ? `${baseHeaders}\n\n${fittedHashtags.join(" ")}`
+    : baseHeaders;
   const xText = truncateForX(xRaw, 280);
 
+  const fbHashtags = hashtags.join(" ");
   const fbText =
     `Westminster Forecast: ${name} (${seat.region || "UK"})\n\n` +
     `Projected Outcome: ${projWinnerName} ${outcomeText}\n` +
     `Swing Analysis: ${swingSummary}\n\n` +
     `Explore the full 2024 baseline comparison, demographic crosstabs, and historical voting record:\n` +
-    `${url}`;
+    `${url}` +
+    (fbHashtags ? `\n\n${fbHashtags}` : "");
 
   return { xText, fbText };
 }
