@@ -16,6 +16,7 @@ export interface MayoralCombinedAuthority {
     firstElected: number;
     lastElected: number;
     nextElection: string;
+    notes?: string;
   };
   powers: string[];
   boroughSlugs: string[];
@@ -30,13 +31,14 @@ export const DEVOLVED_REGIONS: MayoralCombinedAuthority[] = [
     region: "North West",
     established: 2011,
     mayor: {
-      name: "Andy Burnham",
-      party: "Labour",
+      name: "Bev Craig",
+      party: "Labour & Co-operative",
       partyCode: "LAB",
       title: "Mayor of Greater Manchester",
-      firstElected: 2017,
-      lastElected: 2024,
+      firstElected: 2026,
+      lastElected: 2026,
       nextElection: "May 2028",
+      notes: "Elected at by-election in July 2026 after Andy Burnham was elected MP for Makerfield",
     },
     powers: [
       "Transport (Bee Network bus franchising, Metrolink tram network, active travel)",
@@ -397,15 +399,69 @@ export const DEVOLVED_REGIONS: MayoralCombinedAuthority[] = [
   },
 ];
 
+/**
+ * Synchronises live mayor details directly from constituent constituency context stores
+ * to guarantee that mayoral incumbents are always dynamically up to date with repository data.
+ */
+function syncLiveMayor(reg: MayoralCombinedAuthority, bySlug: Map<string, any>) {
+  for (const bSlug of reg.boroughSlugs) {
+    const b = bySlug.get(bSlug);
+    if (!b || !b.constituencies) continue;
+    for (const c of b.constituencies) {
+      if (!c || !c.slug) continue;
+      const ctxPath = `../../data/output/context/${c.slug}.json`;
+      if (fs.existsSync(ctxPath)) {
+        try {
+          const ctx = JSON.parse(fs.readFileSync(ctxPath, "utf8"));
+          if (ctx.mayor && ctx.mayor.name) {
+            reg.mayor.name = ctx.mayor.name;
+            if (ctx.mayor.title) reg.mayor.title = ctx.mayor.title;
+            if (ctx.mayor.party) {
+              reg.mayor.party = ctx.mayor.party;
+              const norm = (ctx.mayor.party || "").toUpperCase();
+              if (norm.includes("LAB")) reg.mayor.partyCode = "LAB";
+              else if (norm.includes("CON")) reg.mayor.partyCode = "CON";
+              else if (norm.includes("LIB") || norm.includes("LD")) reg.mayor.partyCode = "LD";
+              else if (norm.includes("GREEN") || norm.includes("GRN")) reg.mayor.partyCode = "GRN";
+              else if (norm.includes("REF")) reg.mayor.partyCode = "REF";
+            }
+            return;
+          }
+        } catch {
+          // ignore error
+        }
+      }
+    }
+  }
+}
+
+function ensureMayorsUpToDate() {
+  const bDataPath = "../../data/output/local/boroughs.json";
+  if (fs.existsSync(bDataPath)) {
+    try {
+      const bData = JSON.parse(fs.readFileSync(bDataPath, "utf8")).boroughs || [];
+      const bySlug = new Map(bData.map((b: any) => [b.borough_slug, b]));
+      for (const reg of DEVOLVED_REGIONS) {
+        syncLiveMayor(reg, bySlug);
+      }
+    } catch {
+      // ignore error
+    }
+  }
+}
+
 export function getAllDevolvedRegions() {
+  ensureMayorsUpToDate();
   return DEVOLVED_REGIONS;
 }
 
 export function getDevolvedRegionBySlug(slug: string) {
+  ensureMayorsUpToDate();
   return DEVOLVED_REGIONS.find((r) => r.slug === slug) || null;
 }
 
 export function getDevolvedRegionForBorough(boroughSlug: string) {
+  ensureMayorsUpToDate();
   return DEVOLVED_REGIONS.find((r) => r.boroughSlugs.includes(boroughSlug)) || null;
 }
 

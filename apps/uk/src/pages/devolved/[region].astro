@@ -67,7 +67,10 @@ const description = `${region.name} Combined Authority Mayoral forecast (${projL
 
 const lastUpdatedDate = "23 Dec 2026";
 
-const executiveSummary = `${region.name} is a devolved mayoral combined authority in the ${region.region} region comprising ${boroughSummaries.length} constituent councils, ${totalWards} wards, and an estimated population of ${totalPopulation.toLocaleString("en-GB")}. Democratic executive leadership is held by ${region.mayor.title} ${region.mayor.name} (${region.mayor.party}), who was first elected in ${region.mayor.firstElected} with the next mayoral election scheduled for ${region.mayor.nextElection}. Across the combined authority, ${projLeader} leads our regional voting projection on ${projLeaderPct}%, ahead of ${projSecond} on ${projSecondPct}%.`;
+const mayorTenureStr = region.mayor.notes
+  ? `who was ${region.mayor.notes.toLowerCase()}`
+  : `who was first elected in ${region.mayor.firstElected}`;
+const executiveSummary = `${region.name} is a devolved mayoral combined authority in the ${region.region} region comprising ${boroughSummaries.length} constituent councils, ${totalWards} wards, and an estimated population of ${totalPopulation.toLocaleString("en-GB")}. Democratic executive leadership is held by ${region.mayor.title} ${region.mayor.name} (${region.mayor.party}), ${mayorTenureStr}, with the next mayoral election scheduled for ${region.mayor.nextElection}. Across the combined authority, ${projLeader} leads our regional voting projection on ${projLeaderPct}%, ahead of ${projSecond} on ${projSecondPct}%.`;
 
 // Key battleground councils in this combined authority
 const battlegroundCouncils = boroughSummaries
@@ -79,7 +82,7 @@ const battlegroundCouncils = boroughSummaries
 const devolvedFaqs = [
   {
     question: `Who is the Mayor of ${region.name}?`,
-    answer: `${region.mayor.name} (${region.mayor.party}) is the democratically elected ${region.mayor.title}. They were first elected in ${region.mayor.firstElected} and re-elected in ${region.mayor.lastElected}. The next mayoral election is scheduled for ${region.mayor.nextElection}.`,
+    answer: `${region.mayor.name} (${region.mayor.party}) is the democratically elected ${region.mayor.title}.${region.mayor.notes ? ` ${region.mayor.notes}.` : ` They were first elected in ${region.mayor.firstElected} and re-elected in ${region.mayor.lastElected}.`} The next mayoral election is scheduled for ${region.mayor.nextElection}.`,
   },
   {
     question: `Which councils make up the ${region.authorityName}?`,
@@ -176,6 +179,11 @@ const regionJsonLd = {
           <div><span class="muted">Last Mandate:</span> <strong>{region.mayor.lastElected}</strong></div>
           <div><span class="muted">Next Election:</span> <strong>{region.mayor.nextElection}</strong></div>
         </div>
+        {region.mayor.notes && (
+          <div style="font-size:0.82rem; color:var(--pd-text-muted, #64748b); line-height:1.45; font-style:italic;">
+            Note: {region.mayor.notes}.
+          </div>
+        )}
 
         <div>
           <strong style="display:block; font-size:0.88rem; margin-bottom:0.35rem; color:var(--pd-text, #0f172a);">
