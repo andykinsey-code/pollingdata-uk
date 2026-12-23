@@ -4,7 +4,7 @@ import path from "node:path";
 const BASE = "https://pollingdata.uk";
 const DIST = "apps/uk/dist";
 const TODAY = new Date().toISOString().slice(0, 10);
-const SKIP_EMPTY = new Set(["/poll-archive/focaldata", "/poll-archive/savanta", "/canvass-lab"]);
+const SKIP_EMPTY = new Set(["/poll-archive/focaldata", "/poll-archive/savanta"]);
 
 function walk(dir) {
   let out = [];
