@@ -9,6 +9,7 @@
     "dry-run": "wrangler deploy --dry-run",
     "types": "wrangler types",
     "test": "node --test tests/*.test.mjs",
+    "social:dry-run": "node scripts/social-dry-run.mjs",
     "dev:uk": "pnpm --filter @pollingdata/uk dev",
     "build:uk": "pnpm --filter @pollingdata/uk build",
     "dry-run:uk": "pnpm --filter @pollingdata/uk dry-run"
