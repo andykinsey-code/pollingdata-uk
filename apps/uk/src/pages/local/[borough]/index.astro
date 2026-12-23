@@ -2,6 +2,10 @@
 import fs from "node:fs";
 import Layout from "@pollingdata/ui/Layout.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import FaqSection from "../../../components/FaqSection.astro";
+import { formatCouncilName } from "../../../utils/formatCouncilName";
+import { getDevolvedRegionForBorough } from "../../../lib/devolvedRegions";
 import { ukSiteConfig as site } from "../../../site.config";
 
 export function getStaticPaths() {
@@ -14,11 +18,13 @@ export function getStaticPaths() {
 }
 
 const { borough, wards } = Astro.props;
+const displayCouncilName = formatCouncilName(borough.borough_name);
 const history = borough.council_history || [];
 const currentControl = history[0] || null;
 const shares = Object.entries(borough.ge_2024_shares || {}).sort((a: any, b: any) => b[1] - a[1]);
 const may5Shares = Object.entries(borough.may5_projection?.shares || {}).sort((a: any, b: any) => b[1] - a[1]);
 const nextElectionLabel = borough.may5_projection?.date || wards[0]?.may5_projection?.date || "6 May 2027";
+const lastUpdatedDate = "23 Dec 2026";
 
 const partyMetaMap = Object.fromEntries(site.parties.map((p: any) => [p.code.toUpperCase(), p]));
 const normParty = (raw: string) => {
@@ -66,6 +72,121 @@ const constituencies = Array.from(
   ).values()
 );
 
+// SEO Metadata & Executive Summary (British English)
+const title = `${displayCouncilName} Council Election Forecast (2027), Wards & Polling | PollingData.uk`;
+const currentControlStr = currentControl?.majority ? `current control stands at ${currentControl.majority}` : "currently under No Overall Control";
+const forecastLeaderStr = may5Shares[0] ? `${partyName(may5Shares[0][0])} on ${may5Shares[0][1]}%` : "projected local election shares";
+const description = `${displayCouncilName} Council 2027 election forecast (${forecastLeaderStr}), ${currentControlStr}, and ward-by-ward breakdown across ${wards.length} wards.`;
+
+const execControlText = currentControl
+  ? `${displayCouncilName} Council is currently under ${currentControl.majority || "No Overall Control"} following 2026 council composition records (${currentControl.total} total seats).`
+  : `${displayCouncilName} Council currently operates under No Overall Control (NOC).`;
+
+const execForecastText = may5Shares.length > 0
+  ? `For the scheduled ${nextElectionLabel} local elections, our ward-level projection places ${partyName(may5Shares[0][0])} ahead on ${may5Shares[0][1]}%${may5Shares[1] ? `, followed by ${partyName(may5Shares[1][0])} on ${may5Shares[1][1]}%` : ""}.`
+  : `Local election projections are calculated from national polling swing calibrated against the 2024 General Election baseline.`;
+
+const execDemographicsText = `The local authority encompasses ${wards.length} ward${wards.length === 1 ? "" : "s"}${borough.population > 0 ? ` with an estimated resident population of ${borough.population.toLocaleString("en-GB")}` : ""}${borough.total_voters > 0 ? ` and ${borough.total_voters.toLocaleString("en-GB")} registered electors` : ""}.`;
+
+const executiveSummary = `${execControlText} ${execForecastText} ${execDemographicsText}`;
+
+// "Wards to Watch" Battleground Analysis
+const withProjWards = wards.filter((w: any) => w.may5_projection?.shares);
+const wardsToWatch = withProjWards
+  .map((w: any) => {
+    const s = Object.entries(w.may5_projection.shares).sort((a: any, b: any) => b[1] - a[1]);
+    const p1 = s[0] || ["OTH", 0];
+    const p2 = s[1] || ["OTH", 0];
+    const margin = Number((p1[1] - p2[1]).toFixed(1));
+    return {
+      ward_name: w.ward_name,
+      ward_slug: w.ward_slug,
+      p1Code: normParty(p1[0]),
+      p1Name: partyName(p1[0]),
+      p1Pct: p1[1],
+      p2Code: normParty(p2[0]),
+      p2Name: partyName(p2[0]),
+      p2Pct: p2[1],
+      margin,
+    };
+  })
+  .sort((a: any, b: any) => a.margin - b.margin)
+  .slice(0, 5);
+
+// Auto-generated summary sentence for Wards to Watch
+const wardLeadTally: Record<string, { count: number; bestWard: string; bestPct: number }> = {};
+for (const w of withProjWards) {
+  const s = Object.entries(w.may5_projection.shares).sort((a: any, b: any) => b[1] - a[1]);
+  const leader = s[0]?.[0] || "OTH";
+  const pct = s[0]?.[1] || 0;
+  if (!wardLeadTally[leader]) {
+    wardLeadTally[leader] = { count: 0, bestWard: w.ward_name, bestPct: pct };
+  }
+  wardLeadTally[leader].count += 1;
+  if (pct > wardLeadTally[leader].bestPct) {
+    wardLeadTally[leader].bestWard = w.ward_name;
+    wardLeadTally[leader].bestPct = pct;
+  }
+}
+const sortedLeadTally = Object.entries(wardLeadTally).sort((a, b) => b[1].count - a[1].count);
+let wardsToWatchSummary = "";
+if (sortedLeadTally.length > 1) {
+  const top1 = sortedLeadTally[0];
+  const top2 = sortedLeadTally[1];
+  wardsToWatchSummary = `In ${displayCouncilName}, ${partyName(top1[0])} is projected to lead in ${top1[1].count} wards, while ${partyName(top2[0])} leads in ${top2[1].count} wards, led by ${top2[1].bestWard} (${top2[1].bestPct}%).`;
+} else if (sortedLeadTally.length === 1) {
+  const top1 = sortedLeadTally[0];
+  wardsToWatchSummary = `In ${displayCouncilName}, ${partyName(top1[0])} is projected to lead in all ${top1[1].count} wards, led by ${top1[1].bestWard} (${top1[1].bestPct}%).`;
+}
+
+// 4 Dynamic FAQs for Local Council Page
+const localFaqs = [
+  {
+    question: `Who currently controls ${displayCouncilName} Council?`,
+    answer: currentControl && currentControl.total > 0
+      ? `Following 2026 council records, ${displayCouncilName} Council is under ${currentControl.majority || "No Overall Control"}, with ${seatParts.map(([, label, n]) => `${label} holding ${n}`).join(", ")} out of ${currentControl.total} total council seats.`
+      : `${displayCouncilName} Council currently operates under No Overall Control (NOC).`
+  },
+  {
+    question: `When is the next ${displayCouncilName} local election?`,
+    answer: `The next local council elections for ${displayCouncilName} are scheduled to take place on ${nextElectionLabel}.`
+  },
+  ...(wardsToWatch.length > 0
+    ? [
+        {
+          question: `Which wards in ${displayCouncilName} are the closest battlegrounds?`,
+          answer: `The closest projected battleground wards in ${displayCouncilName} are ${wardsToWatch.slice(0, 3).map((w: any) => `${w.ward_name} (${w.p1Name} leading ${w.p2Name} by ${w.margin} pts)`).join(", ")}.`
+        }
+      ]
+    : []),
+  ...(borough.population > 0
+    ? [
+        {
+          question: `What is the population of ${displayCouncilName}?`,
+          answer: `According to official ONS Census data, ${displayCouncilName} has an estimated usual resident population of ${borough.population.toLocaleString("en-GB")}${borough.total_voters > 0 ? ` and approximately ${borough.total_voters.toLocaleString("en-GB")} registered electors` : ""}.`
+        }
+      ]
+    : [])
+];
+
+const devolvedRegion = getDevolvedRegionForBorough(borough.borough_slug);
+if (devolvedRegion) {
+  localFaqs.push({
+    question: `Is ${displayCouncilName} part of a devolved mayoral authority?`,
+    answer: `Yes, ${displayCouncilName} is one of ${devolvedRegion.boroughSlugs.length} constituent local authorities in the ${devolvedRegion.authorityName} (${devolvedRegion.authorityShort}), led by ${devolvedRegion.mayor.title} ${devolvedRegion.mayor.name} (${devolvedRegion.mayor.party}).`
+  });
+}
+
+const localJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: `${displayCouncilName} Council Election Forecast & Ward Breakdown`,
+  description,
+  url: `${site.siteUrl}/local/${borough.borough_slug}`,
+  dateModified: new Date().toISOString(),
+  license: "https://creativecommons.org/licenses/by/4.0/",
+};
+
 // Build lightweight ward lookup for interactive OpenFreeMap coloring & click-through
 const wardSummaries = [...wards]
   .sort((a: any, b: any) => (a.ward_name || "").localeCompare(b.ward_name || ""))
@@ -91,10 +212,11 @@ const wardMapDataJson = JSON.stringify(wardSummaries).replace(/</g, "\\u003c");
 <Layout
   site={site}
   activeNav="local"
-  title={`${borough.borough_name} Local & Ward Breakdown | PollingData.uk`}
-  description={`Council composition, Census 2021 population, overlapping Westminster constituencies, and ward-by-ward estimates for ${borough.borough_name}.`}
+  title={title}
+  description={description}
   canonicalPath={`/local/${borough.borough_slug}`}
-  rssFeed={{ title: `${borough.borough_name} Council & Ward Updates`, href: `/feed/local/${borough.borough_slug}.xml` }}
+  rssFeed={{ title: `${displayCouncilName} Council & Ward Updates`, href: `/feed/local/${borough.borough_slug}.xml` }}
+  jsonLd={localJsonLd}
 >
   <main id="main-content" class="container" style="padding-bottom:3rem;">
     <nav aria-label="Breadcrumb" style="margin:1rem 0 0.75rem;">
@@ -107,85 +229,91 @@ const wardMapDataJson = JSON.stringify(wardSummaries).replace(/</g, "\\u003c");
             <li class="muted">&rsaquo;</li>
           </>
         )}
-        <li class="muted">{borough.borough_name}</li>
+        <li class="muted">{displayCouncilName}</li>
       </ol>
     </nav>
 
-    <article class="hero-split-card" style={`border-top:4px solid ${controlColor}; margin-bottom:1.25rem;`}>
-      <div class="hero-summary-pane" style="grid-column:1 / -1; padding:1.5rem;">
-        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.45rem;">
-          <span class="briefing-badge">
-            Council &amp; Ward Breakdown{borough.region ? ` · ${borough.region}` : ""}
-          </span>
-          <a href={`/feed/local/${borough.borough_slug}.xml`} target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.15rem 0.45rem;border-radius:4px;background:var(--pd-surface-muted);" title={`Subscribe to RSS feed for ${borough.borough_name} Council`}>
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
-            <span>RSS</span>
-          </a>
-        </div>
-        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:1rem;">
-          <div>
-            <h1 style="margin:0 0 0.35rem; font-size:clamp(1.6rem, 3vw, 2.2rem); line-height:1.15;">{borough.borough_name}</h1>
-            <small class="muted" style="display:block; font-size:0.9rem;">
-              {wards.length} ward{wards.length === 1 ? "" : "s"}
-              {borough.population > 0 ? ` · Pop: ${borough.population.toLocaleString("en-GB")}` : ""}
-              {borough.total_voters > 0 ? ` · Est. ${borough.total_voters.toLocaleString("en-GB")} voters` : ""}
-              {borough.borough_code ? ` · ${borough.borough_code}` : ""}
-            </small>
-          </div>
-          {currentControl && (
-            <div style="text-align:right;">
-              <span
-                class="party-badge"
-                style={`background-color:${controlColor};color:${controlText};padding:0.35rem 0.85rem;border-radius:999px;font-size:0.88rem;font-weight:700;display:inline-block;`}
-              >
-                {currentControl.majority || "NOC"} ({currentControl.year})
-              </span>
-              {currentControl.total > 0 && (
-                <small class="muted" style="display:block; margin-top:0.3rem; font-size:0.78rem;">
-                  {currentControl.total} council seats
-                </small>
-              )}
-            </div>
-          )}
-        </div>
-
-        {currentControl && seatParts.length > 0 && currentControl.total > 0 && (
-          <div style="margin-top:1.1rem;">
-            <strong class="eyebrow" style="display:block; margin-bottom:0.4rem;">
-              Council Composition ({currentControl.year} · {currentControl.total} seats)
-            </strong>
-            <div style="display:flex; height:14px; width:100%; border-radius:999px; overflow:hidden; margin-bottom:0.65rem; background:#e2e8f0;">
-              {seatParts.map(([code, label, n]: any) => (
-                <div
-                  title={`${label}: ${n}`}
-                  style={`width:${(n / currentControl.total) * 100}%; background:${partyColor(code)};`}
-                />
-              ))}
-            </div>
-            <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
-              {seatParts.map(([code, label, n]: any) => (
-                <span
-                  class="party-badge"
-                  style={`background-color:${partyColor(code)};color:${partyText(code)};padding:0.2rem 0.6rem;border-radius:999px;font-size:0.8rem;font-weight:700;`}
-                >
-                  {label} {n}
-                </span>
-              ))}
-            </div>
-          </div>
-        )}
+    <header style={`border-left:5px solid ${controlColor}; padding-left:1rem; margin-bottom:1.5rem;`}>
+      <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+        <span
+          class="party-badge"
+          style={`background-color:${controlColor};color:${controlText};padding:0.25rem 0.65rem;border-radius:999px;font-size:0.8rem;font-weight:700;display:inline-block;`}
+        >
+          {currentControl ? `${currentControl.majority || "NOC"} (${currentControl.year})` : "Local Authority"}
+        </span>
+        <h1 style="margin:0; font-size:clamp(1.6rem, 3vw, 2.2rem);">{displayCouncilName} Council Forecast &amp; Ward Breakdown</h1>
       </div>
-    </article>
+      <p class="executive-summary" style="margin:0.5rem 0 0.85rem; line-height:1.6; font-size:1.02rem; color:var(--pd-text-secondary, #334155);">
+        {executiveSummary}
+      </p>
+      <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:0.5rem;">
+        <ProvenanceBadge
+          status="Live"
+          updatedAt={nextElectionLabel}
+          modelVersion="COMBO"
+        />
+        <span class="muted" style="font-size:0.85rem;">Last updated: <strong>{lastUpdatedDate}</strong></span>
+        <a href={`/feed/local/${borough.borough_slug}.xml`} target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.15rem 0.45rem;border-radius:4px;background:var(--pd-surface-muted);" title={`Subscribe to RSS feed for ${displayCouncilName} Council`}>
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+          <span>RSS</span>
+        </a>
+      </div>
+    </header>
+
+    {devolvedRegion && (
+      <div style="margin-bottom: 1.25rem; padding: 0.85rem 1.15rem; background: var(--pd-surface, #ffffff); border: 1px solid var(--pd-border, #e2e8f0); border-left: 4px solid #6366f1; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
+        <div>
+          <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #6366f1; margin-bottom: 0.2rem;">
+            Devolved Mayoral Authority
+          </div>
+          <div style="font-size: 0.95rem; color: var(--pd-text, #0f172a);">
+            {displayCouncilName} is one of {devolvedRegion.boroughSlugs.length} constituent local authorities in the <strong>{devolvedRegion.authorityName}</strong>, led by <strong>Mayor {devolvedRegion.mayor.name}</strong> ({devolvedRegion.mayor.party}).
+          </div>
+        </div>
+        <a
+          href={`/devolved/${devolvedRegion.slug}`}
+          style="display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.45rem 0.85rem; background: var(--pd-surface-muted, #f1f5f9); color: var(--pd-text, #1e293b); font-weight: 600; font-size: 0.825rem; border-radius: 6px; text-decoration: none; border: 1px solid var(--pd-border, #cbd5e1); white-space: nowrap;"
+        >
+          View {devolvedRegion.name} Regional Forecast &rarr;
+        </a>
+      </div>
+    )}
+
+    {currentControl && seatParts.length > 0 && currentControl.total > 0 && (
+      <section class="card" style="padding:1rem 1.25rem; margin-bottom:1.25rem;">
+        <strong class="eyebrow" style="display:block; margin-bottom:0.4rem;">
+          Council Composition ({currentControl.year} · {currentControl.total} seats)
+        </strong>
+        <div style="display:flex; height:14px; width:100%; border-radius:999px; overflow:hidden; margin-bottom:0.65rem; background:#e2e8f0;">
+          {seatParts.map(([code, label, n]: any) => (
+            <div
+              title={`${label}: ${n}`}
+              style={`width:${(n / currentControl.total) * 100}%; background:${partyColor(code)};`}
+            />
+          ))}
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+          {seatParts.map(([code, label, n]: any) => (
+            <span
+              class="party-badge"
+              style={`background-color:${partyColor(code)};color:${partyText(code)};padding:0.2rem 0.6rem;border-radius:999px;font-size:0.8rem;font-weight:700;`}
+            >
+              {label} {n}
+            </span>
+          ))}
+        </div>
+      </section>
+    )}
 
     <!-- ROW 1: Borough Overview (Left) + Tabbed Projections & History (Right) -->
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
       <section class="card" style="padding:1.25rem; display:flex; flex-direction:column; gap:0.75rem;">
         <div>
           <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">About This Council</strong>
-          <h2 style="margin:0; font-size:1.15rem;">{borough.borough_name} Overview</h2>
+          <h2 style="margin:0; font-size:1.15rem;">{displayCouncilName} Overview</h2>
         </div>
         <p style="margin:0; line-height:1.6; font-size:0.95rem;">
-          {borough.borough_name} is a local authority{borough.region ? ` in the ${borough.region} region` : ""} comprising <strong>{wards.length}</strong> ward{wards.length === 1 ? "" : "s"}
+          {displayCouncilName} is a local authority{borough.region ? ` in the ${borough.region} region` : ""} comprising <strong>{wards.length}</strong> ward{wards.length === 1 ? "" : "s"}
           {borough.population > 0 ? ` and an estimated population of ${borough.population.toLocaleString("en-GB")}` : ""}.
           {currentControl ? ` Following the ${currentControl.year} council records, control stands at ${currentControl.majority || "No Overall Control"}.` : ""}
         </p>
@@ -288,11 +416,50 @@ const wardMapDataJson = JSON.stringify(wardSummaries).replace(/</g, "\\u003c");
       </section>
     </div>
 
+    <!-- "Wards to Watch" Battleground Callout -->
+    {wardsToWatch.length > 0 && (
+      <section class="card" style="padding:1.25rem; margin-bottom:1.5rem; border:1px solid var(--pd-accent-border, #bae6fd); background:var(--pd-accent-tint, #f0f9ff);">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.5rem; flex-wrap:wrap; gap:0.5rem;">
+          <div>
+            <strong class="eyebrow" style="color:var(--pd-accent, #0284c7); display:block; margin-bottom:0.15rem;">Key Battlegrounds</strong>
+            <h2 style="margin:0; font-size:1.2rem;">Wards to Watch in {displayCouncilName}</h2>
+          </div>
+          <span class="briefing-badge" style="background:var(--pd-accent-soft, #e0f2fe); color:var(--pd-accent-dark, #0369a1); border:1px solid var(--pd-accent-border, #bae6fd);">
+            Closest Projected Margins
+          </span>
+        </div>
+        {wardsToWatchSummary && (
+          <p style="margin:0 0 0.85rem; font-size:0.95rem; color:var(--pd-text-secondary, #334155); line-height:1.5;">
+            {wardsToWatchSummary}
+          </p>
+        )}
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.75rem;">
+          {wardsToWatch.map((w: any) => (
+            <a
+              href={`/local/${borough.borough_slug}/${w.ward_slug}`}
+              style="padding:0.75rem 0.9rem; border-radius:8px; border:1px solid var(--pd-border, #e2e8f0); background:var(--pd-surface, #ffffff); text-decoration:none; color:inherit; display:flex; flex-direction:column; gap:0.35rem; transition:border-color 0.15s ease, box-shadow 0.15s ease;"
+            >
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <strong style="font-size:0.92rem;">{w.ward_name}</strong>
+                <span style="font-size:0.78rem; font-weight:700; color:var(--pd-negative, #dc2626); background:#fee2e2; padding:0.1rem 0.4rem; border-radius:4px;">
+                  &plusmn;{w.margin} pts
+                </span>
+              </div>
+              <div style="display:flex; align-items:center; gap:0.4rem; font-size:0.82rem;">
+                <PartyBadge site={site} code={w.p1Code} />
+                <span>{w.p1Pct}% vs {w.p2Name} ({w.p2Pct}%)</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
     <!-- ROW 2: Interactive OpenFreeMap (Left) + Scrollable Ward Directory (Right) -->
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem;">
       <section class="card" style="padding:1.25rem; display:flex; flex-direction:column;">
         <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Interactive Ward Map</strong>
-        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">{borough.borough_name} Wards</h2>
+        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">{displayCouncilName} Wards</h2>
         <div
           id="borough-map-slot"
           data-borough-slug={borough.borough_slug}
@@ -346,6 +513,9 @@ const wardMapDataJson = JSON.stringify(wardSummaries).replace(/</g, "\\u003c");
         </div>
       </section>
     </div>
+
+    <!-- Local Council FAQs Section -->
+    <FaqSection items={localFaqs} />
   </main>
 
   <style>

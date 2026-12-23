@@ -3,9 +3,10 @@ import Layout from "@pollingdata/ui/Layout.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import CiteBox from "@pollingdata/ui/CiteBox.astro";
+import FaqSection from "../../components/FaqSection.astro";
 import { ukSiteConfig as site } from "../../site.config";
 import { getPartyLogoUrl } from "../../lib/logos";
-import { loadFullSeats, loadNational } from "../../lib/data";
+import { loadArchive, loadFullSeats, loadNational } from "../../lib/data";
 import {
   BORDERLINE_MARGIN_PTS,
   classifyPartySeats,
@@ -25,12 +26,103 @@ export function getStaticPaths() {
 const { party } = Astro.props;
 const slug = PARTY_SLUGS[party.code] ?? party.code.toLowerCase();
 const national = loadNational();
+const archive = loadArchive();
+const archivePolls = Array.isArray(archive) ? archive : (archive.polls || []);
 const seats = loadFullSeats();
 const stats = classifyPartySeats(seats, party.code, "COMBO");
 const partyLogoUrl = getPartyLogoUrl(slug);
 
-const title = `${party.name} Seats: Safe, OK, Unsafe, Borderline & Targets | ${site.brandPrefix}${site.brandTld}`;
-const description = `Projected seat breakdown for ${party.name} under the Combo Consensus model: ${stats.safe.length} safe, ${stats.ok.length} OK, ${stats.unsafe.length} unsafe, ${stats.borderline.length} borderline (≤${BORDERLINE_MARGIN_PTS} pts / ~50 votes), and ${stats.targets.length} target seats.`;
+const partyNameMap: Record<string, string> = Object.fromEntries(site.parties.map((p) => [p.code, p.name]));
+const pollAvg = national.polling_average?.[party.code] ?? 0;
+const netChange = stats.netChange;
+const netChangeStr = netChange >= 0 ? `+${netChange}` : `${netChange}`;
+
+// SEO & Titles (British English, 150-160 char description)
+const title = `${party.name} Polling Average, Seat Projection & Target Seats (2026) | PollingData.uk`;
+const description = `${party.name} is polling at ${pollAvg}% and projected to win ${stats.projectedCount} seats (${netChangeStr} vs 2024), with ${stats.borderline.length} borderline seats and ${stats.targets.length} target seats in our forecast.`;
+
+const lastUpdatedDate = national.updated_at
+  ? new Date(national.updated_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })
+  : "recently";
+
+// Party Polling Surveys & Range Callout
+const partyPolls = archivePolls.filter((p: any) => typeof p[party.code] === "number" && !isNaN(p[party.code]));
+const recentPartyPolls = partyPolls.slice(0, 30);
+const sortedPolls = [...recentPartyPolls].sort((a: any, b: any) => (b[party.code] || 0) - (a[party.code] || 0));
+const highestPoll = sortedPolls[0] || null;
+const lowestPoll = sortedPolls[sortedPolls.length - 1] || null;
+
+// Trend vs last month (comparing newest 12 polls to prior 12 polls)
+const newChunk = recentPartyPolls.slice(0, 12);
+const oldChunk = recentPartyPolls.slice(12, 24);
+const avgNew = newChunk.length ? newChunk.reduce((s: number, p: any) => s + (p[party.code] || 0), 0) / newChunk.length : pollAvg;
+const avgOld = oldChunk.length ? oldChunk.reduce((s: number, p: any) => s + (p[party.code] || 0), 0) / oldChunk.length : pollAvg;
+const monthDiff = Number((avgNew - avgOld).toFixed(1));
+const trendMonthStr = monthDiff > 0 ? `+${monthDiff} pts vs last month` : monthDiff < 0 ? `${monthDiff} pts vs last month` : `level (0.0 pts) vs last month`;
+
+// Target Seats Incumbent Breakdown
+const targetIncumbents: Record<string, number> = {};
+for (const t of stats.targets) {
+  const inc = t.winner2024 || "OTH";
+  targetIncumbents[inc] = (targetIncumbents[inc] || 0) + 1;
+}
+const incList = Object.entries(targetIncumbents).sort((a, b) => b[1] - a[1]);
+const targetBreakdownSentence = stats.targets.length === 0
+  ? `${party.name} currently has no seats within the 10.0-point target seat band.`
+  : `Of ${party.name}'s ${stats.targets.length} target seats, ${incList.map(([code, cnt]) => `${cnt} are currently ${partyNameMap[code] || code}-held`).join(" and ")}.`;
+
+// 4 Models Seat Range
+const unsSeats = national.seat_projections?.UNS?.[party.code] ?? stats.projectedCount;
+const rpsSeats = national.seat_projections?.RPS?.[party.code] ?? stats.projectedCount;
+const demSeats = national.seat_projections?.DEM?.[party.code] ?? stats.projectedCount;
+const comboSeats = national.seat_projections?.COMBO?.[party.code] ?? stats.projectedCount;
+const allModelCounts = [unsSeats, rpsSeats, demSeats, comboSeats];
+const minModelSeats = Math.min(...allModelCounts);
+const maxModelSeats = Math.max(...allModelCounts);
+
+// Top 3-5 target constituencies
+const topTargets = stats.targets.slice(0, 5);
+const topTargetsAnswer = topTargets.length === 0
+  ? `${party.name} is not currently projected as a runner-up within 10.0 points of winning any opposition constituencies.`
+  : `The top target seats for ${party.name} are ${topTargets.map((t) => `${t.seat.name} (held by ${partyNameMap[t.winner2024] || t.winner2024}, trailing by ${Math.abs(t.margin).toFixed(1)} pts)`).join(", ")}.`;
+
+// Dynamic FAQs for Party Page
+const partyFaqs = [
+  {
+    question: `What is ${party.name}'s current polling average?`,
+    answer: `${party.name} currently has a rolling polling average of ${pollAvg}%, which is ${trendMonthStr}. Across recent British Polling Council surveys, ${party.name}'s highest recent figure was ${highestPoll ? `${highestPoll[party.code]}% (${highestPoll.pollster}, ${highestPoll.raw_date})` : "—"} and its lowest was ${lowestPoll ? `${lowestPoll[party.code]}% (${lowestPoll.pollster}, ${lowestPoll.raw_date})` : "—"}.`
+  },
+  {
+    question: `How many seats is ${party.name} projected to win?`,
+    answer: `Under our central Combo Consensus model, ${party.name} is projected to win ${stats.projectedCount} seats—a net change of ${netChangeStr} seats compared to the 2024 General Election. Across all four projection models, seat estimates range from ${minModelSeats} to ${maxModelSeats} seats (Uniform National Swing: ${unsSeats}, Regional Proportional Swing: ${rpsSeats}, Demographic MRP-Lite: ${demSeats}, and Combo Consensus: ${comboSeats}).`
+  },
+  {
+    question: `Which seats are ${party.name}'s top targets?`,
+    answer: `${targetBreakdownSentence} ${topTargetsAnswer}`
+  },
+  {
+    question: `How many safe and borderline seats does ${party.name} have?`,
+    answer: `${party.name} is currently projected to have ${stats.safe.length} safe seats (lead of 10.0+ points), ${stats.ok.length} competitive seats (lead of 5.0–9.9 points), ${stats.unsafe.length} vulnerable seats (lead under 5.0 points), and ${stats.borderline.length} ultra-tight borderline seats where the margin is within ${BORDERLINE_MARGIN_PTS} points.`
+  }
+];
+
+// JSON-LD dataset with dateModified
+const partyJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: `${party.name} UK Seat Projection & Polling Analysis`,
+  description,
+  url: `${site.siteUrl}/party/${slug}`,
+  dateModified: national.updated_at || new Date().toISOString(),
+  license: "https://creativecommons.org/licenses/by/4.0/",
+};
+
+// Data payload for client-side chart and filtering
+const partyChartPayload = recentPartyPolls.slice(0, 30).reverse().map((p: any) => ({
+  date: (p.raw_date || "").split(",")[0].trim(),
+  pollster: p.pollster,
+  val: p[party.code] ?? 0
+}));
 
 const seatRowsPayload = seats
   .map((seat) => {
@@ -122,33 +214,17 @@ const sections: {
   },
 ];
 
-const partyFaqJsonLd = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: `What are ${party.name}'s top target seats?`,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: `Under the current COMBO projection, ${party.name} has ${stats.targets.length} target seats where a modest swing could flip the constituency.`
-      }
-    },
-    {
-      "@type": "Question",
-      name: `How many safe seats does ${party.name} currently hold?`,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: `${party.name} is currently projected to hold ${stats.safe.length} safe seats and ${stats.borderline.length} borderline or marginal seats.`
-      }
-    }
-  ]
-}).replace(/</g, "\\u003c");
-
 ---
 
-<script type="application/ld+json" set:html={partyFaqJsonLd} />
-<Layout site={site} title={title} description={description} canonicalPath={`/party/${slug}`} activeNav="party">
+<Layout
+  site={site}
+  title={title}
+  description={description}
+  canonicalPath={`/party/${slug}`}
+  activeNav="party"
+  needsChartJs={true}
+  jsonLd={partyJsonLd}
+>
   <main class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
     <nav class="pd-breadcrumbs" aria-label="Breadcrumb" style="display:flex; justify-content:flex-start; align-items:center; gap:0.45rem; margin-bottom:0.75rem; font-size:0.88rem;">
       <a href="/">Home</a> <span>/</span> <a href="/party">Parties</a> <span>/</span> <span>{party.name}</span>
@@ -158,18 +234,46 @@ const partyFaqJsonLd = JSON.stringify({
       <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
         {partyLogoUrl && <img src={partyLogoUrl} alt={party.name + " logo"} width="32" height="32" style="width:32px;height:32px;object-fit:contain;border-radius:4px;background:#fff;padding:2px;" />}
         <PartyBadge site={site} code={party.code} />
-        <h1 style="margin:0;">{party.name} Seat Breakdown</h1>
+        <h1 style="margin:0;">{party.name} Polling &amp; Seat Projection</h1>
       </div>
-      <p class="subtitle">{description}</p>
+      <p class="executive-summary" style="margin:0.5rem 0 0.85rem; line-height:1.6; font-size:1.02rem; color:var(--pd-text-secondary, #334155);">
+        Under our rolling polling average, {party.name} currently stands at <strong>{pollAvg}%</strong>. The Combo Consensus model projects {party.name} to win <strong>{stats.projectedCount} seats</strong> ({netChangeStr} seats compared to the 2024 General Election). Across the UK, {party.name} holds <strong>{stats.borderline.length} borderline seat{stats.borderline.length === 1 ? "" : "s"}</strong> (margin &le; {BORDERLINE_MARGIN_PTS} pts) and has <strong>{stats.targets.length} target seat{stats.targets.length === 1 ? "" : "s"}</strong> within striking distance.
+      </p>
       <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:0.5rem;">
         <ProvenanceBadge
           status="Live"
           updatedAt={national.updated_at?.slice?.(0, 10) ?? ""}
           modelVersion="COMBO"
         />
+        <span class="muted" style="font-size:0.85rem;">Last updated: <strong>{lastUpdatedDate}</strong></span>
         <a href={`/polls/${slug}`} style="font-size:0.9rem;">View {party.name} polling average &rarr;</a>
       </div>
     </header>
+
+    <!-- Polling Trajectory & Pollster Range Callout -->
+    <section class="card" style="padding:1.25rem; margin-bottom:1.5rem;">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.75rem; flex-wrap:wrap; gap:0.5rem;">
+        <div>
+          <strong class="eyebrow" style="display:block; margin-bottom:0.2rem;">Polling Trend &amp; Survey Range</strong>
+          <h2 style="margin:0; font-size:1.2rem;">{party.name} Polling Trajectory</h2>
+        </div>
+        <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+          {highestPoll && (
+            <span style="font-size:0.82rem; padding:0.25rem 0.65rem; border-radius:6px; background:var(--pd-surface-muted, #f8fafc); border:1px solid var(--pd-border, #e2e8f0);">
+              <strong style="color:var(--pd-positive, #059669);">Highest:</strong> {highestPoll[party.code]}% ({highestPoll.pollster}, {highestPoll.raw_date})
+            </span>
+          )}
+          {lowestPoll && (
+            <span style="font-size:0.82rem; padding:0.25rem 0.65rem; border-radius:6px; background:var(--pd-surface-muted, #f8fafc); border:1px solid var(--pd-border, #e2e8f0);">
+              <strong style="color:var(--pd-negative, #dc2626);">Lowest:</strong> {lowestPoll[party.code]}% ({lowestPoll.pollster}, {lowestPoll.raw_date})
+            </span>
+          )}
+        </div>
+      </div>
+      <div style="height:250px; position:relative;">
+        <canvas id="partyTrendChart"></canvas>
+      </div>
+    </section>
 
     <section
       class="card"
@@ -255,6 +359,37 @@ const partyFaqJsonLd = JSON.stringify({
         </div>
         <p class="muted" style="margin-top:0.35rem;">{section.blurb}</p>
 
+        {section.id === "targets" && (
+          <div style="margin:0.5rem 0 0.85rem;">
+            <p style="margin:0 0 0.6rem; font-size:0.95rem; font-weight:500; color:var(--pd-text-secondary, #334155);">
+              {targetBreakdownSentence}
+            </p>
+            {incList.length > 0 && (
+              <div id="targetFilterTabs" style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center;">
+                <span class="muted" style="font-size:0.8rem; margin-right:0.25rem;">Filter by incumbent:</span>
+                <button
+                  type="button"
+                  class="target-filter-tab"
+                  data-incumbent="ALL"
+                  style="width:auto; margin:0; padding:0.2rem 0.65rem; font-size:0.78rem; border-radius:999px; background:var(--pd-navy, #0f172a); color:#ffffff; border:1px solid transparent; cursor:pointer;"
+                >
+                  All ({section.rows.length})
+                </button>
+                {incList.map(([code, cnt]) => (
+                  <button
+                    type="button"
+                    class="target-filter-tab"
+                    data-incumbent={code}
+                    style="width:auto; margin:0; padding:0.2rem 0.65rem; font-size:0.78rem; border-radius:999px; background:var(--pd-surface-muted, #f8fafc); color:var(--pd-text, #0f172a); border:1px solid var(--pd-border, #e2e8f0); cursor:pointer;"
+                  >
+                    vs {partyNameMap[code] || code} ({cnt})
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
         <div id={`wrap-${section.id}`} style="overflow-x:auto;">
           {section.rows.length === 0 ? (
             <p class="muted"><em>{section.emptyText}</em></p>
@@ -296,15 +431,110 @@ const partyFaqJsonLd = JSON.stringify({
       </section>
     ))}
 
+    <FaqSection items={partyFaqs} />
+
     <CiteBox site={site} title={title} url={`${site.siteUrl}/party/${slug}`} />
   </main>
 
-  <script is:inline define:vars={{ seatRowsPayload, partyMetaPayload }}>
+  <script is:inline define:vars={{ seatRowsPayload, partyMetaPayload, partyChartPayload }}>
     (function () {
       const input = document.getElementById("borderlineInput");
       const resetBtn = document.getElementById("borderlineReset");
       const allCsvBtn = document.getElementById("downloadAllCsv");
       const hint = document.getElementById("borderlineHint");
+      let activeTargetIncumbent = "ALL";
+
+      // Initialize Party Polling Trajectory Trendline Chart
+      if (window.Chart && Array.isArray(partyChartPayload) && partyChartPayload.length) {
+        const canvas = document.getElementById("partyTrendChart");
+        if (canvas) {
+          const ctx = canvas.getContext("2d");
+          const labels = partyChartPayload.map(function (p) { return p.date; });
+          const rawVals = partyChartPayload.map(function (p) { return p.val; });
+          const pColor = (partyMetaPayload.parties[partyMetaPayload.code] || {}).color || "#0284c7";
+
+          // Weighted moving average smoothing
+          const smoothed = rawVals.map(function (_, idx) {
+            let wSum = 0;
+            let vSum = 0;
+            for (let j = idx; j >= Math.max(0, idx - 7); j--) {
+              const w = Math.pow(0.85, idx - j);
+              vSum += rawVals[j] * w;
+              wSum += w;
+            }
+            return Number((vSum / (wSum || 1)).toFixed(1));
+          });
+
+          new Chart(ctx, {
+            type: "line",
+            data: {
+              labels: labels,
+              datasets: [
+                {
+                  type: "line",
+                  label: partyMetaPayload.name + " Trend",
+                  data: smoothed,
+                  borderColor: pColor,
+                  backgroundColor: pColor,
+                  borderWidth: 2.8,
+                  pointRadius: 0,
+                  pointHoverRadius: 4,
+                  tension: 0.35,
+                  order: 1
+                },
+                {
+                  type: "scatter",
+                  label: partyMetaPayload.name + " Surveys",
+                  data: rawVals.map(function (v, i) { return { x: i, y: v }; }),
+                  backgroundColor: pColor + "40",
+                  borderColor: pColor,
+                  borderWidth: 1.2,
+                  pointRadius: 3.5,
+                  pointHoverRadius: 5,
+                  order: 2
+                }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              interaction: { mode: "index", intersect: false },
+              scales: {
+                y: {
+                  beginAtZero: false,
+                  grid: { color: "rgba(226, 232, 240, 0.7)" },
+                  title: { display: true, text: "Voting Intention (%)", font: { size: 11 } }
+                },
+                x: {
+                  grid: { display: false },
+                  ticks: { maxTicksLimit: 7 }
+                }
+              },
+              plugins: {
+                legend: {
+                  position: "bottom",
+                  labels: { boxWidth: 10, usePointStyle: true }
+                },
+                tooltip: {
+                  callbacks: {
+                    title: function (items) {
+                      const idx = items[0] ? items[0].dataIndex : 0;
+                      const p = partyChartPayload[idx];
+                      return p ? p.pollster + " (" + p.date + ")" : "";
+                    },
+                    label: function (c) {
+                      const val = typeof c.raw === "object" ? c.raw.y : c.raw;
+                      return c.dataset.type === "scatter"
+                        ? "Survey: " + val + "%"
+                        : "Trend: " + val + "%";
+                    }
+                  }
+                }
+              }
+            }
+          });
+        }
+      }
 
       const EMPTY_TEXT = {
         borderline: "No seats currently within the borderline threshold.",
@@ -391,7 +621,13 @@ const partyFaqJsonLd = JSON.stringify({
           document.getElementById("stat-" + key).textContent = String(b[key].length);
           document.getElementById("count-" + key).textContent = String(b[key].length);
           const wrap = document.getElementById("wrap-" + key);
-          const rows = b[key];
+          let rows = b[key];
+
+          if (key === "targets" && activeTargetIncumbent !== "ALL") {
+            rows = rows.filter(function (r) {
+              return r.winner2024 === activeTargetIncumbent;
+            });
+          }
 
           if (rows.length === 0) {
             wrap.innerHTML = '<p class="muted"><em>' + esc(EMPTY_TEXT[key]) + "</em></p>";
@@ -485,6 +721,24 @@ const partyFaqJsonLd = JSON.stringify({
           .concat(res.buckets.ok)
           .concat(res.buckets.safe);
         downloadCsv(partyMetaPayload.slug + "-tables-borderline-" + t.toFixed(1) + "pts.csv", combined, t);
+      });
+
+      document.querySelectorAll(".target-filter-tab").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeTargetIncumbent = btn.getAttribute("data-incumbent") || "ALL";
+          document.querySelectorAll(".target-filter-tab").forEach(function (b) {
+            if (b.getAttribute("data-incumbent") === activeTargetIncumbent) {
+              b.style.background = "var(--pd-navy, #0f172a)";
+              b.style.color = "#ffffff";
+              b.style.borderColor = "transparent";
+            } else {
+              b.style.background = "var(--pd-surface-muted, #f8fafc)";
+              b.style.color = "var(--pd-text, #0f172a)";
+              b.style.borderColor = "var(--pd-border, #e2e8f0)";
+            }
+          });
+          render(getThreshold());
+        });
       });
 
       document.querySelectorAll("[data-download-bucket]").forEach(function (btn) {

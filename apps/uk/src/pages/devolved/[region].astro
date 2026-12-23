@@ -1,0 +1,387 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
+import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
+import CiteBox from "@pollingdata/ui/CiteBox.astro";
+import FaqSection from "../../components/FaqSection.astro";
+import { ukSiteConfig as site } from "../../site.config";
+import {
+  getAllDevolvedRegions,
+  loadDevolvedRegionData,
+  type MayoralCombinedAuthority,
+} from "../../lib/devolvedRegions";
+
+export function getStaticPaths() {
+  return getAllDevolvedRegions().map((region) => ({
+    params: { region: region.slug },
+    props: { region },
+  }));
+}
+
+interface Props {
+  region: MayoralCombinedAuthority;
+}
+
+const { region } = Astro.props;
+const data = loadDevolvedRegionData(region);
+const {
+  boroughSummaries,
+  totalPopulation,
+  totalVoters,
+  totalWards,
+  geShares,
+  projShares,
+  overlappingConstituencies,
+} = data;
+
+const partyMetaMap = Object.fromEntries(site.parties.map((p: any) => [p.code.toUpperCase(), p]));
+const normParty = (raw: string) => {
+  const k = (raw || "").trim().toUpperCase();
+  if (k.includes("LABOUR") || k === "LAB") return "LAB";
+  if (k.includes("CONSERVATIVE") || k === "CON") return "CON";
+  if (k.includes("LIBERAL DEM") || k === "LD" || k === "LIB DEM") return "LD";
+  if (k.includes("GREEN") || k === "GRN") return "GRN";
+  if (k.includes("REFORM") || k === "REF") return "REF";
+  if (k.includes("SCOTTISH NATIONAL") || k === "SNP") return "SNP";
+  if (k.includes("PLAID") || k === "PC") return "PC";
+  return "OTH";
+};
+const partyColor = (raw: string) => partyMetaMap[normParty(raw)]?.color || "#64748b";
+const partyText = (raw: string) => partyMetaMap[normParty(raw)]?.textColor || "#ffffff";
+const partyName = (raw: string) => partyMetaMap[normParty(raw)]?.name || raw;
+
+const mayorColor = partyColor(region.mayor.partyCode);
+const mayorText = partyText(region.mayor.partyCode);
+
+const rankedProjShares = Object.entries(projShares).sort((a: any, b: any) => b[1] - a[1]);
+const rankedGeShares = Object.entries(geShares).sort((a: any, b: any) => b[1] - a[1]);
+
+const projLeader = rankedProjShares[0] ? partyName(rankedProjShares[0][0]) : "Labour";
+const projLeaderPct = rankedProjShares[0] ? rankedProjShares[0][1] : 0;
+const projSecond = rankedProjShares[1] ? partyName(rankedProjShares[1][0]) : "Reform UK";
+const projSecondPct = rankedProjShares[1] ? rankedProjShares[1][1] : 0;
+
+// SEO Metadata (British English)
+const title = `${region.name} Devolved Region & Mayor Election Forecast (2028), Councils & Polling | PollingData.uk`;
+const description = `${region.name} Combined Authority Mayoral forecast (${projLeader} leading on ${projLeaderPct}%), Mayor ${region.mayor.name} (${region.mayor.party}), and profiles for all ${boroughSummaries.length} constituent councils.`;
+
+const lastUpdatedDate = "23 Dec 2026";
+
+const executiveSummary = `${region.name} is a devolved mayoral combined authority in the ${region.region} region comprising ${boroughSummaries.length} constituent councils, ${totalWards} wards, and an estimated population of ${totalPopulation.toLocaleString("en-GB")}. Democratic executive leadership is held by ${region.mayor.title} ${region.mayor.name} (${region.mayor.party}), who was first elected in ${region.mayor.firstElected} with the next mayoral election scheduled for ${region.mayor.nextElection}. Across the combined authority, ${projLeader} leads our regional voting projection on ${projLeaderPct}%, ahead of ${projSecond} on ${projSecondPct}%.`;
+
+// Key battleground councils in this combined authority
+const battlegroundCouncils = boroughSummaries
+  .filter((b) => b.projectedShare != null)
+  .sort((a, b) => (a.projectedShare ?? 0) - (b.projectedShare ?? 0))
+  .slice(0, 4);
+
+// Dynamic FAQs
+const devolvedFaqs = [
+  {
+    question: `Who is the Mayor of ${region.name}?`,
+    answer: `${region.mayor.name} (${region.mayor.party}) is the democratically elected ${region.mayor.title}. They were first elected in ${region.mayor.firstElected} and re-elected in ${region.mayor.lastElected}. The next mayoral election is scheduled for ${region.mayor.nextElection}.`,
+  },
+  {
+    question: `Which councils make up the ${region.authorityName}?`,
+    answer: `The ${region.authorityName} (${region.authorityShort}) is composed of ${boroughSummaries.length} local authority councils: ${boroughSummaries.map((b) => b.name).join(", ")}.`,
+  },
+  {
+    question: `What powers are devolved to ${region.name}?`,
+    answer: `Key devolved powers exercised by the Mayor and ${region.authorityShort} include: ${region.powers.join("; ")}.`,
+  },
+  {
+    question: `What is the population and voter base of ${region.name}?`,
+    answer: `According to official ONS Census data, ${region.name} has an estimated usual resident population of ${totalPopulation.toLocaleString("en-GB")}, spanning ${totalWards} council wards and approximately ${totalVoters.toLocaleString("en-GB")} registered parliamentary electors.`,
+  },
+];
+
+const regionJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: `${region.name} Devolved Region & Mayoral Election Forecast`,
+  description,
+  url: `${site.siteUrl}/devolved/${region.slug}`,
+  dateModified: new Date().toISOString(),
+  license: "https://creativecommons.org/licenses/by/4.0/",
+};
+---
+
+<Layout
+  site={site}
+  activeNav="local"
+  title={title}
+  description={description}
+  canonicalPath={`/devolved/${region.slug}`}
+  jsonLd={regionJsonLd}
+>
+  <main id="main-content" class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
+    <!-- Breadcrumbs -->
+    <nav aria-label="Breadcrumb" style="margin-bottom:0.75rem;">
+      <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.88rem;">
+        <li><a href="/">Home</a></li>
+        <li class="muted">&rsaquo;</li>
+        <li><a href="/local">Local</a></li>
+        <li class="muted">&rsaquo;</li>
+        <li><a href="/devolved">Devolved Regions</a></li>
+        <li class="muted">&rsaquo;</li>
+        <li class="muted">{region.name}</li>
+      </ol>
+    </nav>
+
+    <!-- Top-of-page Card / Header -->
+    <header style={`border-left:5px solid ${mayorColor}; padding-left:1rem; margin-bottom:1.5rem;`}>
+      <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+        <span
+          class="party-badge"
+          style={`background-color:${mayorColor};color:${mayorText};padding:0.25rem 0.65rem;border-radius:999px;font-size:0.8rem;font-weight:700;display:inline-block;`}
+        >
+          {region.mayor.party} Mayor
+        </span>
+        <h1 style="margin:0; font-size:clamp(1.6rem, 3vw, 2.2rem);">{region.name} Devolved Region &amp; Mayoral Forecast</h1>
+      </div>
+      <p class="executive-summary" style="margin:0.5rem 0 0.85rem; line-height:1.6; font-size:1.02rem; color:var(--pd-text-secondary, #334155);">
+        {executiveSummary}
+      </p>
+      <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:0.5rem;">
+        <ProvenanceBadge
+          status="Live"
+          updatedAt={region.mayor.nextElection}
+          modelVersion="COMBO"
+        />
+        <span class="muted" style="font-size:0.85rem;">Last updated: <strong>{lastUpdatedDate}</strong></span>
+        <span class="muted" style="font-size:0.85rem;">Combined Authority: <strong>{region.authorityShort}</strong></span>
+      </div>
+    </header>
+
+    <!-- ROW 1: Democratic Mayoral Leadership & Powers (Left) + Aggregated Regional Forecast (Right) -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:1.25rem; margin-bottom:1.5rem;">
+      <!-- Mayor & Devolved Powers Card -->
+      <section class="card" style="padding:1.25rem; display:flex; flex-direction:column; gap:0.75rem;">
+        <div>
+          <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Democratic Leadership</strong>
+          <h2 style="margin:0 0 0.35rem; font-size:1.2rem;">{region.mayor.title}</h2>
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-top:0.35rem;">
+            <strong style="font-size:1.1rem;">{region.mayor.name}</strong>
+            <span
+              class="party-badge"
+              style={`background-color:${mayorColor};color:${mayorText};padding:0.15rem 0.55rem;border-radius:999px;font-size:0.78rem;font-weight:700;`}
+            >
+              {region.mayor.party}
+            </span>
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:0.5rem; padding:0.65rem 0.85rem; border-radius:6px; background:var(--pd-surface-muted, #f8fafc); border:1px solid var(--pd-border, #e2e8f0); font-size:0.85rem;">
+          <div><span class="muted">First Elected:</span> <strong>{region.mayor.firstElected}</strong></div>
+          <div><span class="muted">Last Mandate:</span> <strong>{region.mayor.lastElected}</strong></div>
+          <div><span class="muted">Next Election:</span> <strong>{region.mayor.nextElection}</strong></div>
+        </div>
+
+        <div>
+          <strong style="display:block; font-size:0.88rem; margin-bottom:0.35rem; color:var(--pd-text, #0f172a);">
+            Key Devolved Responsibilities
+          </strong>
+          <ul style="margin:0; padding-left:1.2rem; font-size:0.88rem; line-height:1.55; color:var(--pd-text-secondary, #475569);">
+            {region.powers.map((p) => (
+              <li>{p}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <!-- Aggregated Regional Voting Trajectory Card -->
+      <section class="card" style="padding:1.25rem; display:flex; flex-direction:column;">
+        <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:1rem; border-bottom:1px solid var(--pd-border, #e2e8f0); padding-bottom:0.65rem;" role="tablist" aria-label="Regional projection views">
+          <button type="button" class="ward-tab-btn active" data-tab="tab-proj" role="tab" aria-selected="true">Regional Forecast</button>
+          <button type="button" class="ward-tab-btn" data-tab="tab-ge" role="tab" aria-selected="false">2024 GE Baseline</button>
+        </div>
+
+        <div id="tab-proj" class="ward-tab-panel" role="tabpanel">
+          <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Electorate-Weighted Projection</strong>
+          <p class="muted" style="font-size:0.8rem; margin:0 0 0.75rem;">Aggregated across all {totalWards} wards in {region.name}:</p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            {rankedProjShares.map(([code, pct]: any) => (
+              <div style="display:grid; grid-template-columns:130px 1fr 50px; align-items:center; gap:0.5rem;">
+                <PartyBadge site={site} code={normParty(code)} />
+                <div style="height:9px; border-radius:999px; background:var(--pd-surface-muted, #f1f5f9); overflow:hidden;">
+                  <div style={`height:100%; width:${Math.min(100, Number(pct))}%; background:${partyColor(code)};`}></div>
+                </div>
+                <strong class="mono" style="text-align:right; font-size:0.88rem;">{pct}%</strong>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div id="tab-ge" class="ward-tab-panel hidden" role="tabpanel">
+          <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">July 2024 General Election Votes</strong>
+          <p class="muted" style="font-size:0.8rem; margin:0 0 0.75rem;">Total valid votes cast: {data.totalGeVotes.toLocaleString("en-GB")}</p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            {rankedGeShares.map(([code, pct]: any) => (
+              <div style="display:grid; grid-template-columns:130px 1fr 50px; align-items:center; gap:0.5rem;">
+                <PartyBadge site={site} code={normParty(code)} />
+                <div style="height:9px; border-radius:999px; background:var(--pd-surface-muted, #f1f5f9); overflow:hidden;">
+                  <div style={`height:100%; width:${Math.min(100, Number(pct))}%; background:${partyColor(code)};`}></div>
+                </div>
+                <strong class="mono" style="text-align:right; font-size:0.88rem;">{pct}%</strong>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Battlegrounds Callout Card -->
+    {battlegroundCouncils.length > 0 && (
+      <section class="card" style="padding:1.25rem; margin-bottom:1.5rem; border:1px solid var(--pd-accent-border, #bae6fd); background:var(--pd-accent-tint, #f0f9ff);">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.5rem; flex-wrap:wrap; gap:0.5rem;">
+          <div>
+            <strong class="eyebrow" style="color:var(--pd-accent, #0284c7); display:block; margin-bottom:0.15rem;">Key Regional Battlegrounds</strong>
+            <h2 style="margin:0; font-size:1.2rem;">Competitive Councils to Watch</h2>
+          </div>
+          <span class="briefing-badge" style="background:var(--pd-accent-soft, #e0f2fe); color:var(--pd-accent-dark, #0369a1); border:1px solid var(--pd-accent-border, #bae6fd);">
+            Toughest Margins
+          </span>
+        </div>
+        <p style="margin:0 0 0.85rem; font-size:0.95rem; color:var(--pd-text-secondary, #334155); line-height:1.5;">
+          Within {region.name}, council control and local election projections show the tightest contests in the following constituent boroughs:
+        </p>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.75rem;">
+          {battlegroundCouncils.map((b) => (
+            <a
+              href={`/local/${b.slug}`}
+              style="padding:0.75rem 0.9rem; border-radius:8px; border:1px solid var(--pd-border, #e2e8f0); background:var(--pd-surface, #ffffff); text-decoration:none; color:inherit; display:flex; flex-direction:column; gap:0.35rem;"
+            >
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <strong style="font-size:0.92rem;">{b.name}</strong>
+                <span style="font-size:0.75rem; font-weight:700; color:var(--pd-text-muted, #64748b);">
+                  {b.control}
+                </span>
+              </div>
+              <div style="display:flex; align-items:center; gap:0.4rem; font-size:0.82rem;">
+                <PartyBadge site={site} code={normParty(b.projectedLeader)} />
+                <span>Projected {b.projectedShare}%</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Constituent Councils Table -->
+    <section class="card" style="padding:1.25rem; margin-bottom:1.5rem;">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.75rem; flex-wrap:wrap; gap:0.5rem;">
+        <div>
+          <strong class="eyebrow" style="display:block; margin-bottom:0.15rem;">Local Governance</strong>
+          <h2 style="margin:0; font-size:1.2rem;">Constituent Councils ({boroughSummaries.length})</h2>
+        </div>
+        <small class="muted">All boroughs in the {region.authorityShort}</small>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
+          <thead>
+            <tr style="border-bottom:2px solid var(--pd-border, #e2e8f0); text-align:left;">
+              <th style="padding:0.5rem;">Council</th>
+              <th style="padding:0.5rem;">Current Control</th>
+              <th style="padding:0.5rem;">Wards</th>
+              <th style="padding:0.5rem;">Population</th>
+              <th style="padding:0.5rem;">Projected Leader</th>
+              <th style="padding:0.5rem; text-align:right;">Profile</th>
+            </tr>
+          </thead>
+          <tbody>
+            {boroughSummaries.map((b) => (
+              <tr style="border-bottom:1px solid var(--pd-border, #f1f5f9);">
+                <td style="padding:0.5rem;">
+                  <a href={`/local/${b.slug}`} style="font-weight:600; text-decoration:none; color:var(--pd-accent, #0284c7);">
+                    {b.name}
+                  </a>
+                </td>
+                <td style="padding:0.5rem;">
+                  <span style="font-weight:600;">{b.control}</span>
+                  {b.totalSeats > 0 && <span class="muted" style="font-size:0.8rem;"> ({b.totalSeats} seats)</span>}
+                </td>
+                <td style="padding:0.5rem;" class="mono">{b.wardCount}</td>
+                <td style="padding:0.5rem;" class="mono">{b.population > 0 ? b.population.toLocaleString("en-GB") : "—"}</td>
+                <td style="padding:0.5rem;">
+                  <PartyBadge site={site} code={normParty(b.projectedLeader)} />
+                  {b.projectedShare && <span class="mono" style="font-size:0.85rem; margin-left:0.25rem;">{b.projectedShare}%</span>}
+                </td>
+                <td style="padding:0.5rem; text-align:right;">
+                  <a href={`/local/${b.slug}`} style="font-size:0.82rem; font-weight:600;">View &rarr;</a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Overlapping Westminster Constituencies -->
+    {overlappingConstituencies.length > 0 && (
+      <section class="card" style="padding:1.25rem; margin-bottom:1.5rem;">
+        <div style="margin-bottom:0.75rem;">
+          <strong class="eyebrow" style="display:block; margin-bottom:0.15rem;">Parliamentary Representation</strong>
+          <h2 style="margin:0 0 0.25rem; font-size:1.2rem;">Westminster Constituencies in {region.name}</h2>
+          <small class="muted">All parliamentary seats overlapping this combined authority</small>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+          {overlappingConstituencies.map((c) => (
+            <a
+              href={`/constituency/${c.slug}`}
+              style="font-size:0.84rem; padding:0.25rem 0.65rem; border-radius:999px; border:1px solid var(--pd-border, #cbd5e1); text-decoration:none; color:inherit; background:var(--pd-surface-muted, #f8fafc);"
+            >
+              {c.name}
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Dynamic FAQs Section -->
+    <FaqSection items={devolvedFaqs} />
+
+    <CiteBox site={site} title={title} url={`${site.siteUrl}/devolved/${region.slug}`} />
+  </main>
+
+  <style>
+    .ward-tab-btn {
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid var(--pd-border, #cbd5e1);
+      background: #f1f5f9;
+      color: #0f172a;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ward-tab-btn.active {
+      background: var(--pd-navy, #0f172a);
+      color: #ffffff;
+      border-color: var(--pd-navy, #0f172a);
+    }
+    .hidden {
+      display: none !important;
+    }
+  </style>
+
+  <script is:inline>
+    (function () {
+      const tabBtns = document.querySelectorAll(".ward-tab-btn");
+      tabBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.dataset.tab;
+          tabBtns.forEach(b => {
+            b.classList.remove("active");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("active");
+          btn.setAttribute("aria-selected", "true");
+          document.querySelectorAll(".ward-tab-panel").forEach(p => p.classList.add("hidden"));
+          const activePanel = document.getElementById(targetId);
+          if (activePanel) activePanel.classList.remove("hidden");
+        });
+      });
+    })();
+  </script>
+</Layout>

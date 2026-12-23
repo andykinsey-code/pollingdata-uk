@@ -1,0 +1,107 @@
+---
+import Layout from "@pollingdata/ui/Layout.astro";
+import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
+import { ukSiteConfig as site } from "../../site.config";
+import { getAllDevolvedRegions, loadDevolvedRegionData } from "../../lib/devolvedRegions";
+
+const regions = getAllDevolvedRegions();
+const regionSummaries = regions.map((r) => {
+  const d = loadDevolvedRegionData(r);
+  return {
+    ...r,
+    totalPopulation: d.totalPopulation,
+    totalVoters: d.totalVoters,
+    totalWards: d.totalWards,
+    councilCount: d.boroughSummaries.length,
+    projLeader: Object.entries(d.projShares)[0]?.[0] || "LAB",
+    projShare: Object.entries(d.projShares)[0]?.[1] || 0,
+  };
+});
+
+const partyMetaMap = Object.fromEntries(site.parties.map((p: any) => [p.code.toUpperCase(), p]));
+const partyColor = (code: string) => partyMetaMap[code]?.color || "#64748b";
+const partyText = (code: string) => partyMetaMap[code]?.textColor || "#ffffff";
+---
+
+<Layout
+  site={site}
+  activeNav="local"
+  title="Devolved Mayoral Regions & Combined Authorities | PollingData.uk"
+  description="Explore UK devolved regions and mayoral combined authorities, including Greater Manchester, Liverpool City Region, West Midlands, West Yorkshire, and more."
+  canonicalPath="/devolved"
+>
+  <main class="container" style="padding:1.5rem 0 3rem; max-width:980px;">
+    <!-- Breadcrumbs -->
+    <nav aria-label="Breadcrumb" style="margin-bottom:0.75rem;">
+      <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.88rem;">
+        <li><a href="/">Home</a></li>
+        <li class="muted">&rsaquo;</li>
+        <li><a href="/local">Local</a></li>
+        <li class="muted">&rsaquo;</li>
+        <li class="muted">Devolved Regions</li>
+      </ol>
+    </nav>
+
+    <!-- Header Card -->
+    <section class="card" style="margin-bottom:1.5rem; border-top:3px solid var(--pd-accent, #0284c7);">
+      <h1 style="margin:0 0 0.4rem;">Devolved Regions &amp; Mayoral Combined Authorities</h1>
+      <p class="muted" style="margin:0 0 1rem; line-height:1.6;">
+        Explore regional governance, democratic mandates, and aggregated voting projections across England's Mayoral Combined Authorities (MCAs), where executive powers over transport, housing, policing, and skills are devolved to directly elected mayors.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
+        <span class="mono" style="padding:0.3rem 0.7rem; border-radius:6px; background:var(--pd-surface-muted, #f1f5f9); font-size:0.85rem;">
+          <strong>{regions.length}</strong> Mayoral Authorities
+        </span>
+        <span class="mono" style="padding:0.3rem 0.7rem; border-radius:6px; background:var(--pd-surface-muted, #f1f5f9); font-size:0.85rem;">
+          Next Mayoral Elections: <strong>May 2028</strong>
+        </span>
+      </div>
+    </section>
+
+    <!-- Devolved Regions Grid -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:1.25rem;">
+      {regionSummaries.map((r) => (
+        <a
+          href={`/devolved/${r.slug}`}
+          style="padding:1.25rem; border-radius:8px; border:1px solid var(--pd-border, #e2e8f0); background:var(--pd-surface, #ffffff); text-decoration:none; color:inherit; display:flex; flex-direction:column; justify-content:space-between; transition:border-color 0.15s ease, box-shadow 0.15s ease;"
+        >
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem; margin-bottom:0.5rem;">
+              <div>
+                <strong class="eyebrow" style="color:var(--pd-accent, #0284c7);">{r.authorityShort}</strong>
+                <h2 style="margin:0.2rem 0; font-size:1.25rem;">{r.name}</h2>
+              </div>
+              <span
+                class="party-badge"
+                style={`background-color:${partyColor(r.mayor.partyCode)};color:${partyText(r.mayor.partyCode)};padding:0.2rem 0.6rem;border-radius:999px;font-size:0.75rem;font-weight:700;`}
+              >
+                {r.mayor.party}
+              </span>
+            </div>
+
+            <p style="margin:0 0 0.75rem; font-size:0.92rem; color:var(--pd-text-secondary, #475569);">
+              <strong>Mayor:</strong> {r.mayor.name} ({r.mayor.title})
+            </p>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.4rem; padding:0.6rem 0.8rem; border-radius:6px; background:var(--pd-surface-muted, #f8fafc); font-size:0.82rem; margin-bottom:0.85rem;">
+              <div><span class="muted">Councils:</span> <strong>{r.councilCount}</strong></div>
+              <div><span class="muted">Wards:</span> <strong>{r.totalWards}</strong></div>
+              <div style="grid-column:1 / -1;"><span class="muted">Population:</span> <strong>{r.totalPopulation.toLocaleString("en-GB")}</strong></div>
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--pd-border, #f1f5f9); padding-top:0.65rem;">
+            <div style="display:flex; align-items:center; gap:0.35rem; font-size:0.82rem;">
+              <span class="muted">Projected Lead:</span>
+              <PartyBadge site={site} code={r.projLeader} />
+              <strong class="mono">{r.projShare}%</strong>
+            </div>
+            <span style="font-weight:600; font-size:0.85rem; color:var(--pd-accent, #0284c7);">
+              Explore &rarr;
+            </span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </main>
+</Layout>

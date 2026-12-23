@@ -6,6 +6,7 @@ import ModelSelect from "@pollingdata/ui/ModelSelect.astro";
 import ProvenanceBadge from "@pollingdata/ui/ProvenanceBadge.astro";
 import CiteBox from "@pollingdata/ui/CiteBox.astro";
 import { buildUnitGraphJsonLd } from "@pollingdata/schema";
+import { formatCouncilName } from "../../utils/formatCouncilName";
 import { ukSiteConfig as site } from "../../site.config";
 import { loadMpActivityBySlug, loadSeatBySlug, loadSeatIndex } from "../../lib/data";
 import { PARTY_SLUGS } from "../../lib/party";
@@ -92,16 +93,40 @@ const multiBorough = new Set(constituencyWards.map((w) => w.borough_slug)).size 
 
 import fs from "node:fs";
 import path from "node:path";
+import { getDevolvedRegionForBorough } from "../../lib/devolvedRegions";
 
 const ctxFile = path.resolve(`public/data/output/context/${seat.slug}.json`);
 const seatContext = seat.context ?? (fs.existsSync(ctxFile) ? JSON.parse(fs.readFileSync(ctxFile, "utf8")) : null);
+
+// Borough data for cross-linking to /local/[borough_slug]
+const bDataPath = "../../data/output/local/boroughs.json";
+const allBoroughs = fs.existsSync(bDataPath) ? (JSON.parse(fs.readFileSync(bDataPath, "utf8")).boroughs || []) : [];
+const boroughByCode = new Map(allBoroughs.map((b: any) => [b.borough_code, b]));
+const boroughByName = new Map(allBoroughs.map((b: any) => [(b.borough_name || "").toLowerCase(), b]));
+
+// Match devolved mayoral region from constituent boroughs
+const constituentBoroughSlugs = Array.from(new Set([
+  ...constituencyWards.map((w) => w.borough_slug),
+  ...(seatContext?.councils || []).map((c: any) => {
+    const bMatch = (c.ons_code && boroughByCode.get(c.ons_code)) || boroughByName.get((c.name || "").toLowerCase());
+    return bMatch?.borough_slug;
+  }).filter(Boolean)
+]));
+let matchedDevolvedRegion = null;
+for (const bSlug of constituentBoroughSlugs) {
+  const reg = getDevolvedRegionForBorough(bSlug);
+  if (reg) {
+    matchedDevolvedRegion = reg;
+    break;
+  }
+}
 
 const mpSince = seat.mp?.mp_since || "";
 const mpSinceYear = mpSince ? Number(mpSince.slice(0, 4)) : null;
 const isFirstTermRecent = mpSinceYear !== null && mpSinceYear >= 2022;
 const mpRoles: string[] = Array.isArray(seat.mp?.official_roles) ? seat.mp.official_roles : [];
 const councilNames: string[] = Array.isArray(seatContext?.councils)
-  ? seatContext.councils.map((c: any) => c.name).filter(Boolean)
+  ? seatContext.councils.map((c: any) => formatCouncilName(c.name)).filter(Boolean)
   : [];
 const councilListText = councilNames.length === 0
   ? ""
@@ -541,22 +566,56 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
 
       {(seatContext?.councils?.length > 0 || seatContext?.mayor || seatContext?.london_assembly) && (
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.75rem; margin-top:0.5rem;">
-          {seatContext?.councils?.map((c: any) => (
-            <div style="padding:0.7rem 0.85rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:8px; background:var(--pd-surface-subtle, #f8fafc);">
-              <small class="muted" style="display:block; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em;">Local Council</small>
-              <strong>{c.url ? <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a> : c.name}</strong>
-              <div style="font-size:0.86rem; margin-top:0.2rem;">
-                {c.control && <span>Control: <strong>{c.control}</strong></span>}
-                {c.total_seats && <span> • {c.total_seats} seats</span>}
+          {seatContext?.councils?.map((c: any) => {
+            const cName = formatCouncilName(c.name);
+            const bMatch = (c.ons_code && boroughByCode.get(c.ons_code)) || boroughByName.get((c.name || "").toLowerCase()) || boroughByName.get(cName.toLowerCase());
+            return (
+              <div style="padding:0.7rem 0.85rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:8px; background:var(--pd-surface-subtle, #f8fafc);">
+                <small class="muted" style="display:block; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em;">Local Council</small>
+                <strong>
+                  {bMatch ? (
+                    <a href={`/local/${bMatch.borough_slug}`}>{cName} Council 2027 Forecast &rarr;</a>
+                  ) : c.url ? (
+                    <a href={c.url} target="_blank" rel="noopener noreferrer">{cName}</a>
+                  ) : (
+                    cName
+                  )}
+                </strong>
+                <div style="font-size:0.86rem; margin-top:0.2rem;">
+                  {c.control && <span>Control: <strong>{c.control}</strong></span>}
+                  {c.total_seats && <span> • {c.total_seats} seats</span>}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
 
           {seatContext?.mayor && (
             <div style="padding:0.7rem 0.85rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:8px; background:var(--pd-surface-subtle, #f8fafc);">
               <small class="muted" style="display:block; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em;">{seatContext.mayor.title || "Devolved Mayor"}</small>
               <strong>{seatContext.mayor.name}</strong>
               {seatContext.mayor.party && <div style="font-size:0.86rem; margin-top:0.2rem;">{seatContext.mayor.party}</div>}
+              {matchedDevolvedRegion && (
+                <div style="margin-top:0.4rem; padding-top:0.35rem; border-top:1px dashed var(--pd-border, #e2e8f0);">
+                  <a href={`/devolved/${matchedDevolvedRegion.slug}`} style="font-size:0.78rem; font-weight:600; text-decoration:none; color:var(--pd-accent, #2563eb);">
+                    {matchedDevolvedRegion.name} Regional Forecast &rarr;
+                  </a>
+                </div>
+              )}
+            </div>
+          )}
+
+          {matchedDevolvedRegion && !seatContext?.mayor && (
+            <div style="padding:0.7rem 0.85rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:8px; background:var(--pd-surface-subtle, #f8fafc);">
+              <small class="muted" style="display:block; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em;">Devolved Mayoral Authority</small>
+              <strong>{matchedDevolvedRegion.authorityName}</strong>
+              <div style="font-size:0.86rem; margin-top:0.2rem;">
+                {matchedDevolvedRegion.mayor.title}: {matchedDevolvedRegion.mayor.name} ({matchedDevolvedRegion.mayor.party})
+              </div>
+              <div style="margin-top:0.4rem; padding-top:0.35rem; border-top:1px dashed var(--pd-border, #e2e8f0);">
+                <a href={`/devolved/${matchedDevolvedRegion.slug}`} style="font-size:0.78rem; font-weight:600; text-decoration:none; color:var(--pd-accent, #2563eb);">
+                  {matchedDevolvedRegion.name} Regional Forecast &rarr;
+                </a>
+              </div>
             </div>
           )}
 
@@ -586,7 +645,7 @@ const prevSeatEntry = Array.isArray(seat.timeline) && seat.timeline.length > 1
               class="filter-pill-btn"
               style="text-decoration:none;"
             >
-              {w.ward_name}{multiBorough ? ` (${w.borough_name})` : ""}
+              {w.ward_name}{multiBorough ? ` (${formatCouncilName(w.borough_name)})` : ""}
             </a>
           ))}
         </div>

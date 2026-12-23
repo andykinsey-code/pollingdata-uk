@@ -1,0 +1,92 @@
+---
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  title?: string;
+  items: FaqItem[];
+  class?: string;
+}
+
+const {
+  title = "Frequently Asked Questions",
+  items = [],
+  class: className = "",
+} = Astro.props;
+
+const hasItems = Array.isArray(items) && items.length > 0;
+
+// Generate valid FAQPage JSON-LD schema
+const faqJsonLd = hasItems
+  ? JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: items.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(),
+        },
+      })),
+    }).replace(/</g, "\\u003c")
+  : null;
+---
+
+{hasItems && (
+  <>
+    {faqJsonLd && <script type="application/ld+json" set:html={faqJsonLd} />}
+    <section class={`faq-section ${className}`.trim()} aria-labelledby="faq-section-heading">
+      <div class="card" style="padding:1.5rem; margin-top:2rem; margin-bottom:1.5rem; border:1px solid var(--pd-border, #e2e8f0); border-radius:var(--pd-radius-md, 0.45rem); background:var(--pd-surface, #ffffff);">
+        <h2 id="faq-section-heading" style="margin:0 0 1rem; font-size:1.35rem; font-weight:700; color:var(--pd-text, #0f172a);">
+          {title}
+        </h2>
+        <div class="faq-accordion-group" style="display:flex; flex-direction:column; gap:0.75rem;">
+          {items.map((item, index) => (
+            <details
+              class="faq-item"
+              style="border:1px solid var(--pd-border, #e2e8f0); border-radius:var(--pd-radius-sm, 0.35rem); background:var(--pd-surface-muted, #f8fafc); overflow:hidden; transition:border-color 0.15s ease;"
+            >
+              <summary
+                style="padding:0.85rem 1.1rem; font-weight:600; font-size:1rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; color:var(--pd-text, #0f172a); outline:none;"
+              >
+                <span>{item.question}</span>
+                <span class="faq-chevron" aria-hidden="true" style="font-size:0.85rem; color:var(--pd-text-muted, #64748b); margin-left:0.75rem; transition:transform 0.2s ease;">
+                  ▾
+                </span>
+              </summary>
+              <div
+                class="faq-answer"
+                style="padding:0.25rem 1.1rem 1rem; color:var(--pd-text-secondary, #475569); line-height:1.6; font-size:0.95rem; border-top:1px solid var(--pd-border, #e2e8f0);"
+              >
+                <p style="margin:0.5rem 0 0;">{item.answer}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .faq-item summary::-webkit-details-marker {
+        display: none;
+      }
+      .faq-item[open] summary .faq-chevron {
+        transform: rotate(180deg);
+      }
+      .faq-item[open] {
+        border-color: var(--pd-border-strong, #cbd5e1);
+        background: var(--pd-surface, #ffffff);
+      }
+      .faq-item summary:hover {
+        color: var(--pd-accent, #0284c7);
+      }
+      .faq-item summary:focus-visible {
+        outline: 2px solid var(--pd-accent, #0284c7);
+        outline-offset: -2px;
+      }
+    </style>
+  </>
+)}

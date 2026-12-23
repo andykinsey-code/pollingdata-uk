@@ -18,6 +18,7 @@
     "./styles/simulator.css": "./src/styles/simulator.css",
     "./ProvenanceBadge.astro": "./src/components/ProvenanceBadge.astro",
     "./CiteBox.astro": "./src/components/CiteBox.astro",
+    "./FaqSection.astro": "./src/components/FaqSection.astro",
     "./JsonLd.astro": "./src/components/JsonLd.astro",
     "./SharePredictionModal.astro": "./src/components/SharePredictionModal.astro"
   },

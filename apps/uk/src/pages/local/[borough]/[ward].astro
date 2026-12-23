@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import Layout from "@pollingdata/ui/Layout.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
+import { formatCouncilName } from "../../../utils/formatCouncilName";
 import { ukSiteConfig as site } from "../../../site.config";
 
 export function getStaticPaths() {
@@ -17,6 +18,7 @@ export function getStaticPaths() {
 }
 
 const { ward } = Astro.props;
+const displayBoroughName = formatCouncilName(ward.borough_name);
 const details = ward.ge_2024_estimate?.details || null;
 const sortedDetails = details
   ? Object.entries(details).sort((a: any, b: any) => b[1].share_pct - a[1].share_pct)
@@ -64,7 +66,7 @@ const getCouncilEmail = (c: any): string | null => {
 };
 
 const fallbackSummary = [
-  `${ward.ward_name} is a local government ward in ${ward.borough_name}${ward.region ? ` (${ward.region})` : ""}`,
+  `${ward.ward_name} is a local government ward in ${displayBoroughName}${ward.region ? ` (${ward.region})` : ""}`,
   ward.constituency_name ? `, situated within the ${ward.constituency_name} parliamentary constituency.` : ".",
   demo?.population ? ` It has an estimated usual resident population of ${Number(demo.population).toLocaleString("en-GB")}.` : "",
   nextElectionLabel ? ` The next scheduled local election is ${nextElectionLabel}.` : "",
@@ -75,8 +77,8 @@ const overviewText = ward.summary || fallbackSummary;
 <Layout
   site={site}
   activeNav="local"
-  title={`${ward.ward_name}, ${ward.borough_name} | PollingData.uk`}
-  description={`Next local election projection (${nextElectionLabel}), sitting councillors, Census 2021 profile, and 2024 General Election baseline for ${ward.ward_name} in ${ward.borough_name}.`}
+  title={`${ward.ward_name}, ${displayBoroughName} | PollingData.uk`}
+  description={`Next local election projection (${nextElectionLabel}), sitting councillors, Census 2021 profile, and 2024 General Election baseline for ${ward.ward_name} in ${displayBoroughName}.`}
   canonicalPath={`/local/${ward.borough_slug}/${ward.ward_slug}`}
 >
   <main id="main-content" class="container" style="padding-bottom:3rem;">
@@ -84,7 +86,7 @@ const overviewText = ward.summary || fallbackSummary;
       <ol style="display:flex; flex-wrap:wrap; gap:0.4rem; list-style:none; padding:0; margin:0; font-size:0.88rem;">
         <li><a href="/local">Local</a></li>
         <li class="muted">&rsaquo;</li>
-        <li><a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></li>
+        <li><a href={`/local/${ward.borough_slug}`}>{displayBoroughName}</a></li>
         <li class="muted">&rsaquo;</li>
         <li class="muted">{ward.ward_name}</li>
       </ol>
@@ -99,7 +101,7 @@ const overviewText = ward.summary || fallbackSummary;
             </span>
             <h1 style="margin:0 0 0.35rem; font-size:clamp(1.6rem, 3vw, 2.2rem); line-height:1.15;">{ward.ward_name}</h1>
             <small class="muted" style="display:block; font-size:0.9rem;">
-              <a href={`/local/${ward.borough_slug}`} style="font-weight:600; color:inherit;">{ward.borough_name}</a>
+              <a href={`/local/${ward.borough_slug}`} style="font-weight:600; color:inherit;">{displayBoroughName}</a>
               {ward.region ? ` · ${ward.region}` : ""}
               · Ward code: <span class="mono">{ward.ward_code || "—"}</span>
             </small>
@@ -130,7 +132,7 @@ const overviewText = ward.summary || fallbackSummary;
         </div>
         <p style="margin:0; line-height:1.6; font-size:0.95rem;">{overviewText}</p>
         <div style="margin-top:auto; padding-top:0.75rem; border-top:1px solid var(--border, #e2e8f0); display:flex; flex-wrap:wrap; gap:0.5rem 1.25rem; font-size:0.85rem;">
-          <span><strong>Borough:</strong> <a href={`/local/${ward.borough_slug}`}>{ward.borough_name}</a></span>
+          <span><strong>Borough:</strong> <a href={`/local/${ward.borough_slug}`}>{displayBoroughName}</a></span>
           {ward.constituency_name && (
             <span>
               <strong>Constituency:</strong>{" "}
@@ -249,7 +251,7 @@ const overviewText = ward.summary || fallbackSummary;
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; margin-bottom:1.25rem;">
       <section class="card" style="padding:1.25rem; display:flex; flex-direction:column;">
         <strong class="eyebrow" style="display:block; margin-bottom:0.25rem;">Location Map</strong>
-        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">{ward.ward_name} in {ward.borough_name}</h2>
+        <h2 style="margin:0 0 0.75rem; font-size:1.15rem;">{ward.ward_name} in {displayBoroughName}</h2>
         <div
           id="ward-map-slot"
           data-borough-slug={ward.borough_slug}
@@ -259,7 +261,7 @@ const overviewText = ward.summary || fallbackSummary;
         >
           <div>
             <p style="margin:0 0 0.25rem; font-weight:600; font-size:0.92rem;">Boundary Map Coming Soon</p>
-            <p class="muted" style="margin:0; font-size:0.82rem;">Will highlight {ward.ward_name} inside the {ward.borough_name} boundary.</p>
+            <p class="muted" style="margin:0; font-size:0.82rem;">Will highlight {ward.ward_name} inside the {displayBoroughName} boundary.</p>
           </div>
         </div>
       </section>

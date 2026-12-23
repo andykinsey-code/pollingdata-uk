@@ -1,12 +1,20 @@
 ---
 import fs from "node:fs";
 import Layout from "@pollingdata/ui/Layout.astro";
+import { formatCouncilName } from "../../utils/formatCouncilName";
+import { getAllDevolvedRegions } from "../../lib/devolvedRegions";
 import { ukSiteConfig as site } from "../../site.config";
 
 const bData = JSON.parse(fs.readFileSync("../../data/output/local/boroughs.json", "utf8"));
 const boroughs = bData.boroughs || [];
+const devolvedRegions = getAllDevolvedRegions();
 const searchIndex = JSON.parse(fs.readFileSync("../../data/output/local/search-index.json", "utf8"));
-const wards = searchIndex.filter((x: any) => x.type === "Ward");
+const normalisedSearchIndex = searchIndex.map((x: any) => ({
+  ...x,
+  name: x.type === "Borough" ? formatCouncilName(x.name) : x.name,
+  sub: x.type === "Ward" && x.sub ? formatCouncilName(x.sub) : x.sub,
+}));
+const wards = normalisedSearchIndex.filter((x: any) => x.type === "Ward");
 ---
 <Layout
   site={site}
@@ -48,6 +56,39 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
       </div>
     </section>
 
+    <section class="card" style="margin-bottom:1.25rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <div>
+          <h2 style="margin:0; font-size:1.15rem;">Devolved Mayoral Authorities</h2>
+          <p class="muted" style="margin:0.2rem 0 0; font-size:0.85rem;">Combined authorities with democratically elected metro mayors and strategic devolved powers.</p>
+        </div>
+        <a href="/devolved" style="font-size:0.85rem; font-weight:600; text-decoration:none; color:var(--accent, #2563eb);">
+          View all {devolvedRegions.length} regions &rarr;
+        </a>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:0.75rem;">
+        {devolvedRegions.slice(0, 6).map((reg) => (
+          <a
+            href={`/devolved/${reg.slug}`}
+            style="display:block; padding:0.85rem 1rem; border-radius:8px; border:1px solid var(--border, #e2e8f0); text-decoration:none; color:inherit; background:var(--surface, #fff); transition:border-color 0.15s ease;"
+          >
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:0.25rem;">
+              <strong style="font-size:0.95rem;">{reg.name}</strong>
+              <span class="mono" style="font-size:0.72rem; padding:0.15rem 0.45rem; border-radius:4px; background:var(--surface-2, #f1f5f9); font-weight:600;">
+                {reg.authorityShort}
+              </span>
+            </div>
+            <div class="muted" style="font-size:0.82rem; margin-bottom:0.35rem;">
+              {reg.mayor.title}: <strong>{reg.mayor.name}</strong> ({reg.mayor.party})
+            </div>
+            <div class="muted" style="font-size:0.78rem;">
+              {reg.boroughSlugs.length} constituent local authorities
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
     <section class="card">
       <label for="local-search-main" style="display:block; font-weight:600; margin-bottom:0.5rem;">Find a borough or ward</label>
       <input
@@ -61,7 +102,7 @@ const wards = searchIndex.filter((x: any) => x.type === "Ward");
     </section>
   </main>
 
-  <script define:vars={{ searchIndex }}>
+  <script define:vars={{ searchIndex: normalisedSearchIndex }}>
     const headerInput = document.getElementById("local-search");
     const mainInput = document.getElementById("local-search-main");
     const resultsEl = document.getElementById("local-results");

@@ -2,6 +2,7 @@
 import Layout from "@pollingdata/ui/Layout.astro";
 import PartyBadge from "@pollingdata/ui/PartyBadge.astro";
 import ModelSelect from "@pollingdata/ui/ModelSelect.astro";
+import FaqSection from "../components/FaqSection.astro";
 import { ukSiteConfig as site } from "../site.config";
 import { loadNational, loadSeatIndex } from "../lib/data";
 
@@ -47,36 +48,43 @@ const jsonLd = [
         license: "https://creativecommons.org/licenses/by/4.0/"
       }
     ]
+  }
+];
+
+// Dynamic Homepage FAQs
+const partyNameMap: Record<string, string> = Object.fromEntries(site.parties.map((p) => [p.code, p.name]));
+const rankedAvg = Object.entries(national.polling_average || {}).sort((a: any, b: any) => b[1] - a[1]);
+const [leadPartyCode, leadPartyPct] = rankedAvg[0] || ["LAB", 0];
+const [secondPartyCode, secondPartyPct] = rankedAvg[1] || ["CON", 0];
+const leadName = partyNameMap[leadPartyCode] || leadPartyCode;
+const secondName = partyNameMap[secondPartyCode] || secondPartyCode;
+const leadPts = (leadPartyPct - secondPartyPct).toFixed(1);
+const thirdPartyText = rankedAvg[2] ? ` ${partyNameMap[rankedAvg[2][0]] || rankedAvg[2][0]} is in third place on ${rankedAvg[2][1]}%.` : "";
+
+const rankedComboSeats = Object.entries(national.seat_projections?.COMBO || {}).sort((a: any, b: any) => b[1] - a[1]);
+const topSeatsStr = rankedComboSeats.slice(0, 3).map(([code, count]) => `${partyNameMap[code] || code} (${count} seats)`).join(", ");
+const macroOutcome = national.macro_outcome || "Our Combo Consensus model projects the leading party to win the most seats.";
+
+const latestPoll = national.latest_poll;
+const latestPollInfo = latestPoll ? `The most recent poll included was conducted by ${latestPoll.pollster} (${latestPoll.raw_date}, sample size ${Number(latestPoll.sample_size || 0).toLocaleString("en-GB")}).` : "";
+const updatedDate = national.updated_at ? new Date(national.updated_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "recently";
+
+const homepageFaqs = [
+  {
+    question: "Who is leading in the UK polls right now?",
+    answer: `${leadName} is currently leading in the UK polls with a rolling average of ${leadPartyPct}%, followed by ${secondName} in second place on ${secondPartyPct}%, giving ${leadName} a lead of ${leadPts} percentage points.${thirdPartyText}`
   },
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "How does the PollingData.uk Seat Projection Model work?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "PollingData.uk combines a recency-weighted rolling average of British Polling Council (BPC) Westminster voting intention polls with four constituency-level models: Uniform National Swing (UNS), Regional Proportional Swing (RPS), Demographic MRP-Lite (DEM), and the blended Combo Consensus."
-        }
-      },
-      {
-        "@type": "Question",
-        name: "How many seats are needed for a majority in the UK House of Commons?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "There are 650 seats in the House of Commons, requiring 326 seats for a formal majority (or approximately 320 seats for an effective working majority accounting for Sinn Féin abstentionism and the Speaker)."
-        }
-      },
-      {
-        "@type": "Question",
-        name: "Can I cite or reuse PollingData.uk charts and datasets?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. PollingData.uk's original seat projections, interactive maps, commentary, and JSON datasets are licensed under Creative Commons Attribution 4.0 (CC BY 4.0)."
-        }
-      }
-    ]
+    question: "Who would win a UK General Election if it were held today?",
+    answer: `If a UK General Election were held today, our Combo Consensus model projects: ${macroOutcome} The projected seat counts for the leading parties are: ${topSeatsStr}.`
+  },
+  {
+    question: "How does PollingData.uk calculate seat projections?",
+    answer: "PollingData.uk models every constituency using four distinct projection models: Uniform National Swing (UNS), which applies national vote swings uniformly across all 650 seats; Regional Proportional Swing (RPS), which scales swings regionally and proportionally to prior party strength; Demographic / MRP-Lite (DEM), which accounts for local educational attainment, age profiles, and 2016 EU referendum alignment; and the Combo Consensus model, a recency-weighted ensemble synthesising all models into a single calibrated central forecast."
+  },
+  {
+    question: "How often is the polling average updated?",
+    answer: `Our polling average is updated continuously whenever a new British Polling Council (BPC) poll is published—typically multiple times per week. ${latestPollInfo} All constituency projections and national averages were last updated on ${updatedDate}.`
   }
 ];
 
@@ -305,31 +313,8 @@ const initialSpotlightSlugs = JSON.stringify(site.spotlightSlugs);
         </div>
       </article>
 
-      <!-- Methodology & Frequently Asked Questions -->
-      <article style="margin-top:1.5rem;">
-        <header style="margin-bottom:0.6rem;">
-          <h3 style="margin:0;">Methodology &amp; Frequently Asked Questions</h3>
-          <small class="muted">How PollingData.uk aggregates British Polling Council surveys and models all 650 Westminster seats</small>
-        </header>
-        <details open>
-          <summary><strong>How does the PollingData.uk Seat Projection Model work?</strong></summary>
-          <p class="faq-answer">
-            PollingData.uk combines a recency-weighted rolling average of British Polling Council (BPC) Westminster voting intention polls with four constituency-level projection models: <strong>Uniform National Swing (UNS)</strong>, <strong>Regional Proportional Swing (RPS)</strong>, <strong>Demographic / MRP-Lite (DEM)</strong>, and our headline <strong>Combo Consensus (COMBO)</strong> blend.
-          </p>
-        </details>
-        <details>
-          <summary><strong>How many seats are needed for a majority in the UK House of Commons?</strong></summary>
-          <p class="faq-answer">
-            There are <strong>650 seats</strong> in the House of Commons, making <strong>326 seats</strong> the formal threshold for an overall majority. In practice, because Sinn Féin MPs do not take their seats at Westminster and the Speaker and Deputy Speakers do not vote, an effective working majority is typically around <strong>320 seats</strong>.
-          </p>
-        </details>
-        <details>
-          <summary><strong>Can I cite or reuse PollingData.uk charts and datasets?</strong></summary>
-          <p class="faq-answer">
-            Yes. Underlying poll figures are public factual releases from BPC-accredited pollsters, while PollingData.uk's original seat projections, interactive maps, commentary, and JSON datasets are licensed under <strong>Creative Commons Attribution 4.0 (CC BY 4.0)</strong> with attribution to <code>PollingData.uk</code>.
-          </p>
-        </details>
-      </article>
+      <!-- Dynamic FAQs Section -->
+      <FaqSection items={homepageFaqs} />
     </div>
   </main>
 
