@@ -61,6 +61,9 @@ if (isGain && prevWinnerCode in comboShares && projWinnerCode in comboShares) {
 } else {
   swingText = `${projWinner.short} lead: +${margin}%`;
 }
+const outcomeBg = isGain ? (projWinner.color || "#06b6d4") : (prevWinner.color || "#1e293b");
+const outcomeFg = (projWinnerCode === "REF" || projWinnerCode === "LD" || projWinnerCode === "SNP") ? "#0f172a" : "#ffffff";
+const outcomeBadgeText = isGain ? `${projWinner.short.toUpperCase()} GAIN FROM ${prevWinner.short.toUpperCase()}` : `${prevWinner.short.toUpperCase()} HOLD`;
 ---
 
 <!doctype html>
@@ -157,13 +160,56 @@ if (isGain && prevWinnerCode in comboShares && projWinnerCode in comboShares) {
       .outcome-badge {
         display: flex;
         align-items: center;
-        gap: 8px;
-        padding: 8px 22px;
-        border-radius: 9999px;
-        font-size: 16px;
+        gap: 12px;
+        padding: 10px 24px;
+        border-radius: 12px;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", system-ui, sans-serif;
+        font-size: 26px;
         font-weight: 800;
-        letter-spacing: 0.03em;
-        border: 1px solid rgba(255, 255, 255, 0.2);
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+      }
+      .source-stamp {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        background: rgba(30, 41, 59, 0.85);
+        border: 1px solid #334155;
+        padding: 8px 18px;
+        border-radius: 10px;
+        flex-shrink: 0;
+      }
+      .source-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #94a3b8;
+        font-weight: 700;
+      }
+      .source-domain {
+        font-size: 20px;
+        font-weight: 900;
+        color: #38bdf8;
+        letter-spacing: -0.01em;
+      }
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #0284c7;
+        color: #ffffff;
+        font-weight: 800;
+        font-size: 14px;
+        padding: 6px 14px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(2, 132, 199, 0.4);
+      }
+      .pill-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #ffffff;
       }
       .main {
         position: relative;
@@ -369,24 +415,26 @@ if (isGain && prevWinnerCode in comboShares && projWinnerCode in comboShares) {
 
       <div
         class="outcome-badge"
-        style={`background-color: ${projWinner.color}22; color: ${projWinner.color === "#06b6d4" ? "#38bdf8" : projWinner.color}; border-color: ${projWinner.color}55;`}
+        style={`background-color: ${outcomeBg}; color: ${outcomeFg}; box-shadow: 0 6px 22px rgba(0,0,0,0.4), 0 0 20px ${outcomeBg}88;`}
       >
-        {isGain ? (
-          <span>{projWinner.name.toUpperCase()} GAIN FROM {prevWinner.name.toUpperCase()}</span>
-        ) : (
-          <span>{projWinner.name.toUpperCase()} HOLD (+{margin}% MARGIN)</span>
-        )}
+        <span>{outcomeBadgeText}</span>
       </div>
     </header>
 
     <!-- Main Content -->
     <main class="main">
       <div class="title-row">
-        <h1 class="seat-name">{displayName}</h1>
-        <div class="model-meta">
-          <span>Model: <strong>Combo Consensus</strong></span>
-          <span>•</span>
-          <span>Baseline: <strong>2024 Election</strong></span>
+        <div class="title-col">
+          <h1 class="seat-name">{displayName}</h1>
+          <div class="model-meta">
+            <span>Model: <strong>Combo Consensus</strong></span>
+            <span>•</span>
+            <span>Baseline: <strong>2024 Election</strong></span>
+          </div>
+        </div>
+        <div class="source-stamp">
+          <span class="source-label">Independent Forecast</span>
+          <span class="source-domain">pollingdata.uk</span>
         </div>
       </div>
 
@@ -452,12 +500,14 @@ if (isGain && prevWinnerCode in comboShares && projWinnerCode in comboShares) {
       <div class="swing-callout">
         <span>Projection Summary:</span>
         <span class="swing-badge">{swingText}</span>
-        {isGain && <span style="color: #cbd5e1; font-weight: 600;">FLIP</span>}
+        {isGain && <span style="color: #cbd5e1; font-weight: 800; letter-spacing: 0.05em;">FLIP</span>}
       </div>
       <div class="watermark">
-        <span>pollingdata.uk/constituency/{seat.slug}</span>
-        <span class="dot"></span>
-        <span style="color: #94a3b8; font-weight: 500;">Live Forecast</span>
+        <div class="brand-pill">
+          <span class="pill-dot"></span>
+          <span>pollingdata.uk</span>
+        </div>
+        <span style="color: #94a3b8; font-weight: 600; font-size: 14px;">Live Forecast</span>
       </div>
     </footer>
   </body>

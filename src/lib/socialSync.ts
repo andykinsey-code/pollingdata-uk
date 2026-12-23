@@ -673,6 +673,11 @@ export async function runSocialSync(
           const slot = slots[i];
           if (!slot && !immediate) break;
 
+          if (i > 0 && !dryRun) {
+            // 2.5s pacing to avoid Browser Run concurrency burst limits (429)
+            await new Promise((r) => setTimeout(r, 2500));
+          }
+
           const seat = item.seat;
           try {
             const { xText, fbText } = formatConstituencyPost(seat, origin);

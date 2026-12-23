@@ -70,6 +70,9 @@ const top1 = pollParties[0];
 const top2 = pollParties[1];
 const leadMargin = top1 && top2 ? Number((top1.share - top2.share).toFixed(1)) : 0;
 const isTie = leadMargin === 0;
+const leadBg = isTie ? "#475569" : (top1.meta.color || "#0284c7");
+const leadFg = (top1.code === "REF" || top1.code === "LD" || top1.code === "SNP") ? "#0f172a" : "#ffffff";
+const leadText = isTie ? `LEVEL TIE (${leadMargin}%)` : `${top1.meta.short.toUpperCase()} LEAD +${leadMargin}%`;
 
 const sampleStr = poll.sample_size ? `${Number(poll.sample_size).toLocaleString("en-GB")} adults` : "Nationally representative";
 const comparisonLabel = hasPrev ? `vs previous ${poll.pollster}` : "vs rolling average";
@@ -169,13 +172,56 @@ const comparisonLabel = hasPrev ? `vs previous ${poll.pollster}` : "vs rolling a
       .lead-badge {
         display: flex;
         align-items: center;
-        gap: 10px;
-        padding: 8px 20px;
-        border-radius: 9999px;
-        font-size: 17px;
+        gap: 12px;
+        padding: 10px 24px;
+        border-radius: 12px;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", system-ui, sans-serif;
+        font-size: 26px;
         font-weight: 800;
-        letter-spacing: 0.02em;
-        border: 1px solid rgba(255, 255, 255, 0.2);
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+      }
+      .source-stamp {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        background: rgba(30, 41, 59, 0.85);
+        border: 1px solid #334155;
+        padding: 8px 18px;
+        border-radius: 10px;
+        flex-shrink: 0;
+      }
+      .source-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #94a3b8;
+        font-weight: 700;
+      }
+      .source-domain {
+        font-size: 20px;
+        font-weight: 900;
+        color: #38bdf8;
+        letter-spacing: -0.01em;
+      }
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #0284c7;
+        color: #ffffff;
+        font-weight: 800;
+        font-size: 14px;
+        padding: 6px 14px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(2, 132, 199, 0.4);
+      }
+      .pill-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #ffffff;
       }
       .main {
         position: relative;
@@ -327,26 +373,28 @@ const comparisonLabel = hasPrev ? `vs previous ${poll.pollster}` : "vs rolling a
 
       <div
         class="lead-badge"
-        style={`background-color: ${top1.meta.color}22; color: ${top1.meta.color === "#06b6d4" ? "#38bdf8" : top1.meta.color}; border-color: ${top1.meta.color}55;`}
+        style={`background-color: ${leadBg}; color: ${leadFg}; box-shadow: 0 6px 22px rgba(0,0,0,0.4), 0 0 20px ${leadBg}88;`}
       >
-        {isTie ? (
-          <span>LEVEL TIE ({leadMargin}%)</span>
-        ) : (
-          <span>{top1.meta.name.toUpperCase()} LEAD +{leadMargin}%</span>
-        )}
+        <span>{leadText}</span>
       </div>
     </header>
 
     <!-- Main Content -->
     <main class="main">
       <div class="pollster-row">
-        <h1 class="pollster-name">{poll.pollster}</h1>
-        <div class="poll-meta">
-          <div class="poll-meta-item">Dates: <strong>{poll.raw_date}</strong></div>
-          <span>•</span>
-          <div class="poll-meta-item">Sample: <strong>{sampleStr}</strong></div>
-          <span>•</span>
-          <div class="poll-meta-item">{comparisonLabel}</div>
+        <div class="pollster-col">
+          <h1 class="pollster-name">{poll.pollster}</h1>
+          <div class="poll-meta">
+            <div class="poll-meta-item">Dates: <strong>{poll.raw_date}</strong></div>
+            <span>•</span>
+            <div class="poll-meta-item">Sample: <strong>{sampleStr}</strong></div>
+            <span>•</span>
+            <div class="poll-meta-item">{comparisonLabel}</div>
+          </div>
+        </div>
+        <div class="source-stamp">
+          <span class="source-label">Independent Forecast</span>
+          <span class="source-domain">pollingdata.uk</span>
         </div>
       </div>
 
@@ -385,9 +433,11 @@ const comparisonLabel = hasPrev ? `vs previous ${poll.pollster}` : "vs rolling a
         Rolling Polling Average: <strong>LAB {national.polling_average?.LAB ?? "-"}%</strong> • <strong>CON {national.polling_average?.CON ?? "-"}%</strong> • <strong>REF {national.polling_average?.REF ?? "-"}%</strong> • <strong>LD {national.polling_average?.LD ?? "-"}%</strong> • <strong>GRN {national.polling_average?.GRN ?? "-"}%</strong>
       </div>
       <div class="watermark">
-        <span>pollingdata.uk</span>
-        <span class="dot"></span>
-        <span style="color: #94a3b8; font-weight: 500;">All 650 Seat Projections</span>
+        <div class="brand-pill">
+          <span class="pill-dot"></span>
+          <span>pollingdata.uk</span>
+        </div>
+        <span style="color: #94a3b8; font-weight: 600; font-size: 14px;">All 650 Seat Projections</span>
       </div>
     </footer>
   </body>
