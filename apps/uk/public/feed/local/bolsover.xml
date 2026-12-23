@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/bolsover</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Bolsover (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/bolsover.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bolsover Council: LAB (37 Seats)</title>
       <link>https://pollingdata.uk/local/bolsover</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Bolsover Council status: LAB. Composition (37 total seats): Labour: 22, Conservative: 1, Reform UK: 2, Other: 12.</description>
       <content:encoded><![CDATA[<p><strong>Bolsover Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (37 seats):</strong> Labour: 22, Conservative: 1, Reform UK: 2, Other: 12</p><p><a href='https://pollingdata.uk/local/bolsover'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Ault Hucknall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/ault-hucknall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/ault-hucknall#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Ault Hucknall</category>
       <description>Ault Hucknall ward projected shares: LAB 33.0%, REF 28.3%, CON 24.5%, GRN 11.8%.</description>
       <content:encoded><![CDATA[<p><strong>Ault Hucknall Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.0%</td></tr><tr><td>REF</td><td>28.3%</td></tr><tr><td>CON</td><td>24.5%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/ault-hucknall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Barlborough Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/barlborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/barlborough#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Barlborough</category>
       <description>Barlborough ward projected shares: LAB 33.5%, REF 26.2%, CON 25.3%, GRN 12.4%.</description>
       <content:encoded><![CDATA[<p><strong>Barlborough Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.5%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>CON</td><td>25.3%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/barlborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Blackwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/blackwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/blackwell#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Blackwell</category>
       <description>Blackwell ward projected shares: LAB 33.0%, REF 29.1%, CON 23.8%, GRN 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Blackwell Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.0%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>CON</td><td>23.8%</td></tr><tr><td>GRN</td><td>11.7%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/blackwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bolsover East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/bolsover-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/bolsover-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bolsover East</category>
       <description>Bolsover East ward projected shares: LAB 33.1%, REF 28.5%, CON 24.1%, GRN 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bolsover East Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.1%</td></tr><tr><td>REF</td><td>28.5%</td></tr><tr><td>CON</td><td>24.1%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/bolsover-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bolsover North &amp; Shuttlewood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/bolsover-north-and-shuttlewood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/bolsover-north-and-shuttlewood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bolsover North &amp; Shuttlewood</category>
       <description>Bolsover North &amp; Shuttlewood ward projected shares: LAB 33.8%, REF 28.5%, CON 22.5%, GRN 12.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bolsover North &amp; Shuttlewood Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.8%</td></tr><tr><td>REF</td><td>28.5%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>GRN</td><td>12.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/bolsover-north-and-shuttlewood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Bolsover South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/bolsover-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/bolsover-south#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bolsover South</category>
       <description>Bolsover South ward projected shares: LAB 32.4%, REF 28.5%, CON 23.9%, GRN 12.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bolsover South Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.4%</td></tr><tr><td>REF</td><td>28.5%</td></tr><tr><td>CON</td><td>23.9%</td></tr><tr><td>GRN</td><td>12.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/bolsover-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Clowne East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/clowne-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/clowne-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Clowne East</category>
       <description>Clowne East ward projected shares: LAB 31.2%, REF 27.8%, CON 25.8%, GRN 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Clowne East Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.2%</td></tr><tr><td>REF</td><td>27.8%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>GRN</td><td>12.7%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/clowne-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Clowne West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/clowne-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/clowne-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Clowne West</category>
       <description>Clowne West ward projected shares: LAB 33.8%, REF 27.3%, CON 24.0%, GRN 12.3%.</description>
       <content:encoded><![CDATA[<p><strong>Clowne West Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.8%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>GRN</td><td>12.3%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/clowne-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Elmton-with-Creswell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/elmton-with-creswell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/elmton-with-creswell#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Elmton-with-Creswell</category>
       <description>Elmton-with-Creswell ward projected shares: LAB 34.8%, REF 29.0%, CON 21.2%, GRN 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Elmton-with-Creswell Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.8%</td></tr><tr><td>REF</td><td>29.0%</td></tr><tr><td>CON</td><td>21.2%</td></tr><tr><td>GRN</td><td>12.7%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/elmton-with-creswell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Langwith Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolsover/langwith</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolsover/langwith#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Langwith</category>
       <description>Langwith ward projected shares: LAB 34.6%, REF 29.7%, CON 20.3%, GRN 13.2%.</description>
       <content:encoded><![CDATA[<p><strong>Langwith Ward (Bolsover)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>REF</td><td>29.7%</td></tr><tr><td>CON</td><td>20.3%</td></tr><tr><td>GRN</td><td>13.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolsover/langwith'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

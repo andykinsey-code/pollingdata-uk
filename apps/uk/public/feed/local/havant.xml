@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/havant</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Havant (12 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/havant.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Havant Council: LAB/LD/GRN (36 Seats)</title>
       <link>https://pollingdata.uk/local/havant</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Havant Council status: LAB/LD/GRN. Composition (36 total seats): Labour: 7, Conservative: 5, Lib Dem: 5, Green: 6, Reform UK: 10, Other: 3.</description>
       <content:encoded><![CDATA[<p><strong>Havant Council (South East)</strong></p><p><strong>Political Control:</strong> LAB/LD/GRN</p><p><strong>Seat Distribution (36 seats):</strong> Labour: 7, Conservative: 5, Lib Dem: 5, Green: 6, Reform UK: 10, Other: 3</p><p><a href='https://pollingdata.uk/local/havant'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bedhampton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/bedhampton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/bedhampton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bedhampton</category>
       <description>Bedhampton ward projected shares: REF 30.7%, CON 28.4%, LAB 24.9%, GRN 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Bedhampton Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.7%</td></tr><tr><td>CON</td><td>28.4%</td></tr><tr><td>LAB</td><td>24.9%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>LD</td><td>5.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/bedhampton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Cowplain Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/cowplain</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/cowplain#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Cowplain</category>
       <description>Cowplain ward projected shares: CON 33.1%, REF 25.6%, LAB 19.1%, LD 15.2%.</description>
       <content:encoded><![CDATA[<p><strong>Cowplain Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.1%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>LD</td><td>15.2%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/cowplain'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Emsworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/emsworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/emsworth#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Emsworth</category>
       <description>Emsworth ward projected shares: CON 32.4%, REF 28.7%, LAB 22.6%, GRN 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Emsworth Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.4%</td></tr><tr><td>REF</td><td>28.7%</td></tr><tr><td>LAB</td><td>22.6%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/emsworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Hart Plain Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/hart-plain</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/hart-plain#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Hart Plain</category>
       <description>Hart Plain ward projected shares: CON 31.9%, REF 26.5%, LAB 19.1%, LD 15.1%.</description>
       <content:encoded><![CDATA[<p><strong>Hart Plain Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.9%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>LD</td><td>15.1%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/hart-plain'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Havant St Faith&apos;s Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/havant-st-faith-s</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/havant-st-faith-s#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Havant St Faith&apos;s</category>
       <description>Havant St Faith&apos;s ward projected shares: LAB 37.1%, REF 31.9%, CON 31.1%.</description>
       <content:encoded><![CDATA[<p><strong>Havant St Faith&apos;s Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>REF</td><td>31.9%</td></tr><tr><td>CON</td><td>31.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/havant-st-faith-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Hayling East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/hayling-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/hayling-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Hayling East</category>
       <description>Hayling East ward projected shares: REF 32.4%, CON 32.0%, LAB 21.5%, GRN 8.1%.</description>
       <content:encoded><![CDATA[<p><strong>Hayling East Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>32.4%</td></tr><tr><td>CON</td><td>32.0%</td></tr><tr><td>LAB</td><td>21.5%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/hayling-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Hayling West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/hayling-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/hayling-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Hayling West</category>
       <description>Hayling West ward projected shares: CON 33.9%, REF 29.5%, LAB 22.2%, GRN 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Hayling West Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.9%</td></tr><tr><td>REF</td><td>29.5%</td></tr><tr><td>LAB</td><td>22.2%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/hayling-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Leigh Park Central &amp; West Leigh Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/leigh-park-central-and-west-leigh</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/leigh-park-central-and-west-leigh#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Leigh Park Central &amp; West Leigh</category>
       <description>Leigh Park Central &amp; West Leigh ward projected shares: REF 57.9%, LAB 24.1%, CON 18.0%.</description>
       <content:encoded><![CDATA[<p><strong>Leigh Park Central &amp; West Leigh Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>57.9%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>CON</td><td>18.0%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/leigh-park-central-and-west-leigh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Leigh Park Hermitage Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/leigh-park-hermitage</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/leigh-park-hermitage#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Leigh Park Hermitage</category>
       <description>Leigh Park Hermitage ward projected shares: REF 57.8%, GRN 25.7%, CON 16.5%.</description>
       <content:encoded><![CDATA[<p><strong>Leigh Park Hermitage Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>57.8%</td></tr><tr><td>GRN</td><td>25.7%</td></tr><tr><td>CON</td><td>16.5%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/leigh-park-hermitage'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Purbrook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/havant/purbrook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/havant/purbrook#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Purbrook</category>
       <description>Purbrook ward projected shares: REF 31.2%, CON 29.6%, LAB 23.1%, GRN 9.2%.</description>
       <content:encoded><![CDATA[<p><strong>Purbrook Ward (Havant)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.2%</td></tr><tr><td>CON</td><td>29.6%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/havant/purbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

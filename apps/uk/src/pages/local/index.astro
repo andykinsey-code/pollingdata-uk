@@ -22,6 +22,7 @@ const wards = normalisedSearchIndex.filter((x: any) => x.type === "Ward");
   title="Local Election Results by Borough & Ward | PollingData.uk"
   description="Search UK boroughs and wards for local election results, council seat histories, Census 2021 profiles, and 2024 General Election MRP estimates."
   canonicalPath="/local"
+  rssFeed={{ title: "PollingData.uk - UK Local Council & Election Updates", href: "/feed/rss.xml" }}
 >
   <div class="header-controls" slot="header-controls">
     <div class="search-wrap">
@@ -53,6 +54,10 @@ const wards = normalisedSearchIndex.filter((x: any) => x.type === "Ward");
         <span class="mono" style="padding:0.3rem 0.7rem; border-radius:6px; background:var(--surface-2, #f1f5f9); font-size:0.85rem;">
           England · Wales · Scotland · NI
         </span>
+        <a href="/feed/rss.xml" target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.2rem 0.5rem;border-radius:4px;background:var(--pd-surface-muted);" title="Subscribe to RSS feed for UK Local & National updates">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+          <span>RSS Feed</span>
+        </a>
       </div>
     </section>
 

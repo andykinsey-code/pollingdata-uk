@@ -344,12 +344,370 @@ def build_borough_feed(borough: dict, by_borough_dir: str, now: datetime) -> str
     feed_desc = f"Local council majority status, ward projections, by-election results, and May local election updates for {b_name} ({ward_count} wards)."
     return build_rss_channel(feed_title, borough_url, feed_url, feed_desc, pub_rfc, "\n".join(items))
 
+DEVOLVED_REGIONS = [
+    {
+        "slug": "greater-manchester",
+        "name": "Greater Manchester",
+        "authority_name": "Greater Manchester Combined Authority",
+        "authority_short": "GMCA",
+        "region": "North West",
+        "mayor": {
+            "name": "Bev Craig",
+            "party": "Labour & Co-operative",
+            "title": "Mayor of Greater Manchester",
+            "last_elected": "July 2026",
+            "next_election": "May 2028",
+            "notes": "Elected at by-election in July 2026 after Andy Burnham was elected MP for Makerfield",
+        },
+        "powers": [
+            "Transport (Bee Network bus franchising, Metrolink tram network, active travel)",
+            "Policing and Fire oversight",
+            "Spatial Development Strategy and housing investment",
+            "Adult Education Budget and regional workforce skills",
+            "Trailblazer single departmental capital funding settlement",
+        ],
+        "borough_slugs": ["bolton", "bury", "manchester", "oldham", "rochdale", "salford", "stockport", "tameside", "trafford", "wigan"],
+    },
+    {
+        "slug": "liverpool-city-region",
+        "name": "Liverpool City Region",
+        "authority_name": "Liverpool City Region Combined Authority",
+        "authority_short": "LCRCA",
+        "region": "North West",
+        "mayor": {
+            "name": "Steve Rotheram",
+            "party": "Labour",
+            "title": "Metro Mayor of Liverpool City Region",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Transport (Merseyrail network, public bus franchising, Mersey Ferries & Tunnels)",
+            "Economic Development and Freeport",
+            "Spatial Development Strategy",
+            "Adult Education Budget",
+            "Devolved capital investment",
+        ],
+        "borough_slugs": ["halton", "knowsley", "liverpool", "sefton", "st-helens", "wirral"],
+    },
+    {
+        "slug": "west-midlands",
+        "name": "West Midlands",
+        "authority_name": "West Midlands Combined Authority",
+        "authority_short": "WMCA",
+        "region": "West Midlands",
+        "mayor": {
+            "name": "Richard Parker",
+            "party": "Labour",
+            "title": "Mayor of the West Midlands",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Transport for West Midlands (West Midlands Metro, bus franchising)",
+            "Housing Delivery and spatial investment",
+            "Adult Education Budget",
+            "Devolved single funding settlement",
+        ],
+        "borough_slugs": ["birmingham", "coventry", "dudley", "sandwell", "solihull", "walsall", "wolverhampton"],
+    },
+    {
+        "slug": "greater-london",
+        "name": "Greater London",
+        "authority_name": "Greater London Authority",
+        "authority_short": "GLA",
+        "region": "London",
+        "mayor": {
+            "name": "Sadiq Khan",
+            "party": "Labour",
+            "title": "Mayor of London",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Transport for London (TfL: Tube, Elizabeth Line, buses, Overground)",
+            "Policing and Crime (MOPAC oversight)",
+            "London Fire Brigade strategic direction",
+            "Statutory London Plan and housing targets",
+        ],
+        "borough_slugs": [
+            "barking-and-dagenham", "barnet", "bexley", "brent", "bromley", "camden", "city-of-london",
+            "croydon", "ealing", "enfield", "greenwich", "hackney", "hammersmith-and-fulham",
+            "haringey", "harrow", "havering", "hillingdon", "hounslow", "islington",
+            "kensington-and-chelsea", "kingston-upon-thames", "lambeth", "lewisham", "merton",
+            "newham", "redbridge", "richmond-upon-thames", "southwark", "sutton", "tower-hamlets",
+            "waltham-forest", "wandsworth", "westminster"
+        ],
+    },
+    {
+        "slug": "west-yorkshire",
+        "name": "West Yorkshire",
+        "authority_name": "West Yorkshire Combined Authority",
+        "authority_short": "WYCA",
+        "region": "Yorkshire and The Humber",
+        "mayor": {
+            "name": "Tracy Brabin",
+            "party": "Labour",
+            "title": "Mayor of West Yorkshire",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Transport (West Yorkshire bus franchising, West Yorkshire Mass Transit)",
+            "Policing and Crime Commissioner functions",
+            "Adult Education Budget and regional skills",
+        ],
+        "borough_slugs": ["bradford", "calderdale", "kirklees", "leeds", "wakefield"],
+    },
+    {
+        "slug": "south-yorkshire",
+        "name": "South Yorkshire",
+        "authority_name": "South Yorkshire Mayoral Combined Authority",
+        "authority_short": "SYMCA",
+        "region": "Yorkshire and The Humber",
+        "mayor": {
+            "name": "Oliver Coppard",
+            "party": "Labour",
+            "title": "Mayor of South Yorkshire",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Public transit (South Yorkshire Supertram municipal ownership, buses)",
+            "Policing and Crime Commissioner oversight",
+            "Economic regeneration and South Yorkshire Investment Zone",
+        ],
+        "borough_slugs": ["barnsley", "doncaster", "rotherham", "sheffield"],
+    },
+    {
+        "slug": "north-east",
+        "name": "North East",
+        "authority_name": "North East Mayoral Combined Authority",
+        "authority_short": "NEMCA",
+        "region": "North East",
+        "mayor": {
+            "name": "Kim McGuinness",
+            "party": "Labour",
+            "title": "North East Mayor",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Integrated regional transit (Tyne and Wear Metro, bus franchising)",
+            "Strategic economic investment and clean energy",
+            "Devolved housing and skills funding",
+        ],
+        "borough_slugs": ["county-durham", "gateshead", "newcastle-upon-tyne", "north-tyneside", "northumberland", "south-tyneside", "sunderland"],
+    },
+    {
+        "slug": "tees-valley",
+        "name": "Tees Valley",
+        "authority_name": "Tees Valley Combined Authority",
+        "authority_short": "TVCA",
+        "region": "North East",
+        "mayor": {
+            "name": "Ben Houchen",
+            "party": "Conservative",
+            "title": "Tees Valley Mayor",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Teesside International Airport ownership and operations",
+            "Teesside Freeport and clean-tech investment",
+            "Adult Education Budget and transport connectivity",
+        ],
+        "borough_slugs": ["darlington", "hartlepool", "middlesbrough", "redcar-and-cleveland", "stockton-on-tees"],
+    },
+    {
+        "slug": "east-midlands",
+        "name": "East Midlands",
+        "authority_name": "East Midlands Combined County Authority",
+        "authority_short": "EMCCA",
+        "region": "East Midlands",
+        "mayor": {
+            "name": "Claire Ward",
+            "party": "Labour",
+            "title": "Mayor of the East Midlands",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Devolved regional transport network and bus franchising",
+            "Strategic economic development and clean tech manufacturing",
+            "Devolved adult education and skills funding",
+        ],
+        "borough_slugs": [
+            "amber-valley", "ashfield", "bassetlaw", "bolsover", "broxtowe", "chesterfield",
+            "derby", "derbyshire-dales", "erewash", "gedling", "high-peak", "mansfield",
+            "newark-and-sherwood", "north-east-derbyshire", "nottingham", "rushcliffe", "south-derbyshire"
+        ],
+    },
+    {
+        "slug": "york-and-north-yorkshire",
+        "name": "York and North Yorkshire",
+        "authority_name": "York and North Yorkshire Combined Authority",
+        "authority_short": "YNYCA",
+        "region": "Yorkshire and The Humber",
+        "mayor": {
+            "name": "David Skaith",
+            "party": "Labour",
+            "title": "Mayor of York and North Yorkshire",
+            "last_elected": "May 2024",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Net Zero and bioeconomy innovation fund",
+            "Housing and spatial investment strategy",
+            "Police, Fire and Crime Commissioner oversight",
+        ],
+        "borough_slugs": ["north-yorkshire", "york"],
+    },
+    {
+        "slug": "west-of-england",
+        "name": "West of England",
+        "authority_name": "West of England Combined Authority",
+        "authority_short": "WECA",
+        "region": "South West",
+        "mayor": {
+            "name": "Dan Norris",
+            "party": "Labour",
+            "title": "Mayor of the West of England",
+            "last_elected": "May 2021",
+            "next_election": "May 2028",
+        },
+        "powers": [
+            "Regional bus network and WESTlink demand-responsive transit",
+            "Adult Education Budget and green skills academy",
+            "Spatial development and infrastructure strategy",
+        ],
+        "borough_slugs": ["bath-and-north-east-somerset", "bristol-city-of", "south-gloucestershire"],
+    },
+]
+
+def build_devolved_feed(reg: dict, borough_map: dict, now: datetime) -> str:
+    slug = reg["slug"]
+    name = reg["name"]
+    auth_name = reg["authority_name"]
+    auth_short = reg["authority_short"]
+    mayor = reg["mayor"]
+    pub_rfc = format_rfc822(now)
+    reg_url = f"{SITE_URL}/devolved/{slug}"
+    feed_url = f"{SITE_URL}/feed/devolved/{slug}.xml"
+
+    councils = [borough_map.get(s) for s in reg["borough_slugs"] if borough_map.get(s)]
+    total_pop = sum(c.get("population", 0) for c in councils)
+    total_wards = sum(c.get("ward_count", 0) for c in councils)
+
+    items = []
+
+    m_name = mayor["name"]
+    m_party = mayor["party"]
+    m_title = mayor["title"]
+    m_last = mayor["last_elected"]
+    m_next = mayor["next_election"]
+    m_notes = mayor.get("notes", "")
+
+    m_item_title = f"{name}: {m_title} {m_name} ({m_party})"
+    m_desc = f"{m_title} {m_name} ({m_party}). Mandate: {m_last}, next election: {m_next}."
+    if m_notes:
+        m_desc += f" {m_notes}."
+
+    m_html = f"<p><strong>{xml_escape(auth_name)} ({auth_short})</strong></p>"
+    m_html += f"<p><strong>Democratic Executive:</strong> {xml_escape(m_title)} {xml_escape(m_name)} ({xml_escape(m_party)})</p>"
+    m_html += f"<p><strong>Elected:</strong> {xml_escape(m_last)} · <strong>Next Election:</strong> {xml_escape(m_next)}</p>"
+    if m_notes:
+        m_html += f"<p><em>{xml_escape(m_notes)}</em></p>"
+    m_html += f"<p><strong>Devolved Powers:</strong></p><ul>"
+    for p in reg.get("powers", []):
+        m_html += f"<li>{xml_escape(p)}</li>"
+    m_html += f"</ul>"
+    m_html += f"<p><a href='{reg_url}'>View full devolved regional forecast and council breakdown</a></p>"
+
+    items.append(f"""    <item>
+      <title>{xml_escape(m_item_title)}</title>
+      <link>{reg_url}</link>
+      <guid isPermaLink="false">{reg_url}#mayor-{now.strftime('%Y%m%d')}</guid>
+      <pubDate>{pub_rfc}</pubDate>
+      <description>{xml_escape(m_desc)}</description>
+      <content:encoded>{cdata(m_html)}</content:encoded>
+    </item>""")
+
+    council_summaries = []
+    for c in councils:
+        b_name = c.get("borough_name", "")
+        hist = c.get("council_history", [])
+        ctrl = hist[0].get("majority", "NOC") if hist else "NOC"
+        council_summaries.append(f"{b_name} ({ctrl})")
+    
+    c_title = f"{name}: {len(councils)} Constituent Councils & Local Control"
+    c_desc = f"{name} Combined Authority encompasses {len(councils)} councils and {total_wards} wards (pop. {total_pop:,}): {', '.join(council_summaries)}."
+    
+    c_html = f"<p><strong>Constituent Local Authorities ({len(councils)} councils, {total_wards} wards):</strong></p><ul>"
+    for c in councils:
+        b_name = c.get("borough_name", "")
+        b_slug = c.get("borough_slug", "")
+        hist = c.get("council_history", [])
+        ctrl = hist[0].get("majority", "NOC") if hist else "NOC"
+        c_html += f"<li><a href='{SITE_URL}/local/{b_slug}'>{xml_escape(b_name)}</a> — Control: {xml_escape(ctrl)}</li>"
+    c_html += "</ul>"
+    c_html += f"<p><a href='{reg_url}'>View complete regional election forecast</a></p>"
+
+    items.append(f"""    <item>
+      <title>{xml_escape(c_title)}</title>
+      <link>{reg_url}</link>
+      <guid isPermaLink="false">{reg_url}#councils</guid>
+      <pubDate>{pub_rfc}</pubDate>
+      <description>{xml_escape(c_desc)}</description>
+      <content:encoded>{cdata(c_html)}</content:encoded>
+    </item>""")
+
+    feed_title = f"PollingData.uk - {name} Mayoral & Regional Election Updates"
+    feed_desc = f"Mayoral democratic leadership, constituent council forecasts, and devolved policy updates for {name} ({auth_short})."
+    return build_rss_channel(feed_title, reg_url, feed_url, feed_desc, pub_rfc, "\n".join(items))
+
+def build_all_devolved_feed(regions: list, borough_map: dict, now: datetime) -> str:
+    pub_rfc = format_rfc822(now)
+    feed_url = f"{SITE_URL}/feed/devolved.xml"
+    master_url = f"{SITE_URL}/devolved"
+    items = []
+
+    for reg in regions:
+        slug = reg["slug"]
+        name = reg["name"]
+        auth_name = reg["authority_name"]
+        auth_short = reg["authority_short"]
+        mayor = reg["mayor"]
+        reg_url = f"{SITE_URL}/devolved/{slug}"
+        councils = [borough_map.get(s) for s in reg["borough_slugs"] if borough_map.get(s)]
+
+        it_title = f"{name} ({auth_short}): {mayor['title']} {mayor['name']} ({mayor['party']})"
+        it_desc = f"{name} Combined Authority: {len(councils)} councils. Mayor: {mayor['name']} ({mayor['party']}). Next election: {mayor['next_election']}."
+        it_html = f"<p><strong>{xml_escape(auth_name)}</strong></p>"
+        it_html += f"<p>Mayor: <strong>{xml_escape(mayor['name'])}</strong> ({xml_escape(mayor['party'])})</p>"
+        it_html += f"<p>Constituent authorities: {len(councils)} councils.</p>"
+        it_html += f"<p><a href='{reg_url}'>View full {xml_escape(name)} regional profile and projections</a></p>"
+
+        items.append(f"""    <item>
+      <title>{xml_escape(it_title)}</title>
+      <link>{reg_url}</link>
+      <guid isPermaLink="false">{reg_url}#update-{now.strftime('%Y%m%d')}</guid>
+      <pubDate>{pub_rfc}</pubDate>
+      <description>{xml_escape(it_desc)}</description>
+      <content:encoded>{cdata(it_html)}</content:encoded>
+    </item>""")
+
+    feed_title = "PollingData.uk - UK Devolved Mayoral Regions & Combined Authorities"
+    feed_desc = "Mayoral leadership, democratic mandates, and aggregated voting projections across England's Mayoral Combined Authorities."
+    return build_rss_channel(feed_title, master_url, feed_url, feed_desc, pub_rfc, "\n".join(items))
+
 def main():
     start_time = time.time()
     now = datetime.now(timezone.utc)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     os.makedirs(os.path.join(OUTPUT_DIR, "national"), exist_ok=True)
     os.makedirs(os.path.join(OUTPUT_DIR, "local"), exist_ok=True)
+    os.makedirs(os.path.join(OUTPUT_DIR, "devolved"), exist_ok=True)
 
     count = 0
 
@@ -407,6 +765,23 @@ def main():
                 f.write(borough_xml)
             count += 1
         print(f"✓ Built {len(boroughs)} local council feeds in /feed/local/<borough>.xml")
+
+    # 4. Devolved Mayoral Regional Feeds
+    b_map = {b.get("borough_slug"): b for b in boroughs} if boroughs else {}
+    for reg in DEVOLVED_REGIONS:
+        r_slug = reg["slug"]
+        r_xml = build_devolved_feed(reg, b_map, now)
+        r_path = os.path.join(OUTPUT_DIR, "devolved", f"{r_slug}.xml")
+        with open(r_path, "w", encoding="utf-8") as f:
+            f.write(r_xml)
+        count += 1
+    
+    # Master devolved feed
+    all_dev_xml = build_all_devolved_feed(DEVOLVED_REGIONS, b_map, now)
+    with open(os.path.join(OUTPUT_DIR, "devolved.xml"), "w", encoding="utf-8") as f:
+        f.write(all_dev_xml)
+    count += 1
+    print(f"✓ Built {len(DEVOLVED_REGIONS)} regional feeds in /feed/devolved/<region>.xml + /feed/devolved.xml")
 
     elapsed = time.time() - start_time
     print(f"\nSUCCESS: Generated {count} total RSS XML feeds in {elapsed:.2f}s into {OUTPUT_DIR}")

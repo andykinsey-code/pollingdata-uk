@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/leigh-and-atherton</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Leigh and Atherton (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/leigh-and-atherton.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Leigh and Atherton: LAB HOLD: Projected to retain Leigh and Atherton with 40.0% (range 37.1–44.3%), ahead of REF (36.6%) by 3.4 pts.</title>
       <link>https://pollingdata.uk/constituency/leigh-and-atherton</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/leigh-and-atherton#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Leigh and Atherton with 40.0% (range 37.1–44.3%), ahead of REF (36.6%) by 3.4 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Leigh and Atherton with 40.0% (range 37.1–44.3%), ahead of REF (36.6%) by 3.4 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>40.0%</td><td>37.1% – 44.3%</td></tr><tr><td><strong>REF</strong></td><td>36.6%</td><td>32.2% – 39.6%</td></tr><tr><td><strong>CON</strong></td><td>13.9%</td><td>12.4% – 15.5%</td></tr><tr><td><strong>GRN</strong></td><td>6.4%</td><td>4.4% – 8.9%</td></tr><tr><td><strong>LD</strong></td><td>2.5%</td><td>0.1% – 4.5%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/leigh-and-atherton'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 1.7% swing to challenge LAB in Leigh and Atherton</title>
       <link>https://pollingdata.uk/constituency/leigh-and-atherton</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/leigh-and-atherton#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Leigh and Atherton, LAB leads on 40.0% followed by REF on 36.6%. A swing of 1.7% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Leigh and Atherton, LAB leads on 40.0% followed by REF on 36.6%. A swing of 1.7% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/leigh-and-atherton'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

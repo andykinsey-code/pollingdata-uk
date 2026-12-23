@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/leicester</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Leicester (21 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/leicester.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Leicester Council: LAB Mayor (54 Seats)</title>
       <link>https://pollingdata.uk/local/leicester</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Leicester Council status: LAB Mayor. Composition (54 total seats): Labour: 30, Conservative: 15, Lib Dem: 3, Green: 4, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Leicester Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB Mayor</p><p><strong>Seat Distribution (54 seats):</strong> Labour: 30, Conservative: 15, Lib Dem: 3, Green: 4, Other: 2</p><p><a href='https://pollingdata.uk/local/leicester'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/abbey#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Abbey</category>
       <description>Abbey ward projected shares: LAB 36.9%, CON 21.5%, REF 20.7%, GRN 15.4%.</description>
       <content:encoded><![CDATA[<p><strong>Abbey Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.9%</td></tr><tr><td>CON</td><td>21.5%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>GRN</td><td>15.4%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Aylestone Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/aylestone</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/aylestone#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Aylestone</category>
       <description>Aylestone ward projected shares: LAB 35.5%, REF 23.2%, CON 20.5%, GRN 14.6%.</description>
       <content:encoded><![CDATA[<p><strong>Aylestone Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.5%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>14.6%</td></tr><tr><td>LD</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/aylestone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Beaumont Leys Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/beaumont-leys</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/beaumont-leys#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Beaumont Leys</category>
       <description>Beaumont Leys ward projected shares: LAB 38.5%, REF 20.8%, CON 18.7%, GRN 17.0%.</description>
       <content:encoded><![CDATA[<p><strong>Beaumont Leys Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.5%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>GRN</td><td>17.0%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/beaumont-leys'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Belgrave Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/belgrave</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/belgrave#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Belgrave</category>
       <description>Belgrave ward projected shares: CON 39.4%, LAB 19.1%, OTH 13.9%, LD 10.0%.</description>
       <content:encoded><![CDATA[<p><strong>Belgrave Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.4%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>OTH</td><td>13.9%</td></tr><tr><td>LD</td><td>10.0%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/belgrave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Braunstone Park &amp; Rowley Fields Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/braunstone-park-and-rowley-fields</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/braunstone-park-and-rowley-fields#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Braunstone Park &amp; Rowley Fields</category>
       <description>Braunstone Park &amp; Rowley Fields ward projected shares: LAB 37.9%, REF 23.9%, CON 17.7%, GRN 15.5%.</description>
       <content:encoded><![CDATA[<p><strong>Braunstone Park &amp; Rowley Fields Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.9%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>CON</td><td>17.7%</td></tr><tr><td>GRN</td><td>15.5%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/braunstone-park-and-rowley-fields'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/castle#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Castle</category>
       <description>Castle ward projected shares: LAB 37.2%, OTH 23.0%, GRN 18.7%, REF 9.6%.</description>
       <content:encoded><![CDATA[<p><strong>Castle Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>OTH</td><td>23.0%</td></tr><tr><td>GRN</td><td>18.7%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>CON</td><td>7.9%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Evington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/evington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/evington#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Evington</category>
       <description>Evington ward projected shares: CON 26.3%, OTH 23.8%, LAB 19.5%, LD 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Evington Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>26.3%</td></tr><tr><td>OTH</td><td>23.8%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>LD</td><td>11.1%</td></tr><tr><td>REF</td><td>9.7%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/evington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Eyres Monsell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/eyres-monsell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/eyres-monsell#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Eyres Monsell</category>
       <description>Eyres Monsell ward projected shares: LAB 34.6%, OTH 17.9%, REF 16.9%, CON 14.7%.</description>
       <content:encoded><![CDATA[<p><strong>Eyres Monsell Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>OTH</td><td>17.9%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>GRN</td><td>13.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/eyres-monsell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Fosse Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/fosse</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/fosse#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Fosse</category>
       <description>Fosse ward projected shares: LAB 37.9%, REF 21.7%, GRN 17.9%, CON 17.1%.</description>
       <content:encoded><![CDATA[<p><strong>Fosse Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.9%</td></tr><tr><td>REF</td><td>21.7%</td></tr><tr><td>GRN</td><td>17.9%</td></tr><tr><td>CON</td><td>17.1%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/fosse'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Humberstone &amp; Hamilton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leicester/humberstone-and-hamilton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leicester/humberstone-and-hamilton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Humberstone &amp; Hamilton</category>
       <description>Humberstone &amp; Hamilton ward projected shares: CON 27.6%, LAB 20.7%, OTH 18.9%, LD 13.6%.</description>
       <content:encoded><![CDATA[<p><strong>Humberstone &amp; Hamilton Ward (Leicester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>27.6%</td></tr><tr><td>LAB</td><td>20.7%</td></tr><tr><td>OTH</td><td>18.9%</td></tr><tr><td>LD</td><td>13.6%</td></tr><tr><td>REF</td><td>9.7%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leicester/humberstone-and-hamilton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

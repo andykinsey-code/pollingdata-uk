@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/dartford</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Dartford (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/dartford.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Dartford: REF GAIN from LAB: Projected to win Dartford with 29.5% (range 26.5–31.7%) vs CON on 28.8%. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).</title>
       <link>https://pollingdata.uk/constituency/dartford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/dartford#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>REF GAIN from LAB: Projected to win Dartford with 29.5% (range 26.5–31.7%) vs CON on 28.8%. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).</description>
       <content:encoded><![CDATA[<p><strong>REF GAIN from LAB: Projected to win Dartford with 29.5% (range 26.5–31.7%) vs CON on 28.8%. Battleground alert: models diverge (UNS: CON, RPS: REF, DEM: REF).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>REF</strong></td><td>29.5%</td><td>26.5% – 31.7%</td></tr><tr><td><strong>CON</strong></td><td>28.8%</td><td>26.7% – 31.4%</td></tr><tr><td><strong>LAB</strong></td><td>27.8%</td><td>25.9% – 30.2%</td></tr><tr><td><strong>GRN</strong></td><td>10.4%</td><td>8.9% – 11.9%</td></tr><tr><td><strong>LD</strong></td><td>3.4%</td><td>1.1% – 5.3%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/dartford'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 0.3% swing to challenge REF in Dartford</title>
       <link>https://pollingdata.uk/constituency/dartford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/dartford#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Dartford, REF leads on 29.5% followed by CON on 28.8%. A swing of 0.3% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Dartford, REF leads on 29.5% followed by CON on 28.8%. A swing of 0.3% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/dartford'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

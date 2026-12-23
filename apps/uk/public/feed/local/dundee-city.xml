@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/dundee-city</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Dundee City (8 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/dundee-city.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Dundee City Council: SNP (29 Seats)</title>
       <link>https://pollingdata.uk/local/dundee-city</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Dundee City Council status: SNP. Composition (29 total seats): Labour: 8, Conservative: 1, Lib Dem: 4, SNP: 15, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Dundee City Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP</p><p><strong>Seat Distribution (29 seats):</strong> Labour: 8, Conservative: 1, Lib Dem: 4, SNP: 15, Other: 1</p><p><a href='https://pollingdata.uk/local/dundee-city'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Coldside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/coldside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/coldside#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Coldside</category>
       <description>Coldside ward projected shares: SNP 44.6%, LAB 32.5%, REF 10.2%, LD 4.4%.</description>
       <content:encoded><![CDATA[<p><strong>Coldside Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>44.6%</td></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>REF</td><td>10.2%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>CON</td><td>3.6%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/coldside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>East End Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/east-end</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/east-end#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: East End</category>
       <description>East End ward projected shares: SNP 44.0%, LAB 28.9%, REF 12.4%, CON 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>East End Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>44.0%</td></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>REF</td><td>12.4%</td></tr><tr><td>CON</td><td>8.0%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/east-end'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Lochee Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/lochee</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/lochee#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Lochee</category>
       <description>Lochee ward projected shares: SNP 42.6%, LAB 32.7%, REF 11.1%, LD 4.5%.</description>
       <content:encoded><![CDATA[<p><strong>Lochee Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>42.6%</td></tr><tr><td>LAB</td><td>32.7%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>CON</td><td>4.4%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/lochee'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Maryfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/maryfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/maryfield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Maryfield</category>
       <description>Maryfield ward projected shares: SNP 44.6%, LAB 33.6%, REF 9.2%, LD 4.8%.</description>
       <content:encoded><![CDATA[<p><strong>Maryfield Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>44.6%</td></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>REF</td><td>9.2%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>OTH</td><td>3.9%</td></tr><tr><td>CON</td><td>2.8%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/maryfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>North East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/north-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/north-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: North East</category>
       <description>North East ward projected shares: SNP 40.7%, LAB 29.1%, REF 13.9%, CON 11.0%.</description>
       <content:encoded><![CDATA[<p><strong>North East Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>40.7%</td></tr><tr><td>LAB</td><td>29.1%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>CON</td><td>11.0%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/north-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Strathmartine Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/strathmartine</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/strathmartine#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Strathmartine</category>
       <description>Strathmartine ward projected shares: SNP 41.4%, LAB 33.4%, REF 11.9%, CON 4.6%.</description>
       <content:encoded><![CDATA[<p><strong>Strathmartine Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>41.4%</td></tr><tr><td>LAB</td><td>33.4%</td></tr><tr><td>REF</td><td>11.9%</td></tr><tr><td>CON</td><td>4.6%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/strathmartine'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>The Ferry Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/the-ferry</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/the-ferry#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: The Ferry</category>
       <description>The Ferry ward projected shares: SNP 36.3%, LAB 28.9%, CON 16.4%, REF 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>The Ferry Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>36.3%</td></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>CON</td><td>16.4%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/the-ferry'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>West End Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dundee-city/west-end</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dundee-city/west-end#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: West End</category>
       <description>West End ward projected shares: SNP 42.2%, LAB 36.4%, REF 8.1%, LD 5.6%.</description>
       <content:encoded><![CDATA[<p><strong>West End Ward (Dundee City)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>42.2%</td></tr><tr><td>LAB</td><td>36.4%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>OTH</td><td>4.0%</td></tr><tr><td>CON</td><td>2.5%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/dundee-city/west-end'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

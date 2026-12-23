@@ -29,6 +29,7 @@ const partyText = (code: string) => partyMetaMap[code]?.textColor || "#ffffff";
   title="Devolved Mayoral Regions & Combined Authorities | PollingData.uk"
   description="Explore UK devolved regions and mayoral combined authorities, including Greater Manchester, Liverpool City Region, West Midlands, West Yorkshire, and more."
   canonicalPath="/devolved"
+  rssFeed={{ title: "PollingData.uk - UK Devolved Mayoral Regions", href: "/feed/devolved.xml" }}
 >
   <main class="container" style="padding:1.5rem 0 3rem; max-width:980px;">
     <!-- Breadcrumbs -->
@@ -55,6 +56,10 @@ const partyText = (code: string) => partyMetaMap[code]?.textColor || "#ffffff";
         <span class="mono" style="padding:0.3rem 0.7rem; border-radius:6px; background:var(--pd-surface-muted, #f1f5f9); font-size:0.85rem;">
           Next Mayoral Elections: <strong>May 2028</strong>
         </span>
+        <a href="/feed/devolved.xml" target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.2rem 0.5rem;border-radius:4px;background:var(--pd-surface-muted);" title="Subscribe to RSS feed for all Devolved Regions">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+          <span>RSS Feed</span>
+        </a>
       </div>
     </section>
 

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/west-bromwich</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for West Bromwich (West Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/west-bromwich.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>West Bromwich: LAB HOLD: Projected to retain West Bromwich with 39.4% (range 36.9–42.8%), ahead of REF (28.1%) by 11.3 pts.</title>
       <link>https://pollingdata.uk/constituency/west-bromwich</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/west-bromwich#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>LAB HOLD: Projected to retain West Bromwich with 39.4% (range 36.9–42.8%), ahead of REF (28.1%) by 11.3 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain West Bromwich with 39.4% (range 36.9–42.8%), ahead of REF (28.1%) by 11.3 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>39.4%</td><td>36.9% – 42.8%</td></tr><tr><td><strong>REF</strong></td><td>28.1%</td><td>25.3% – 30.2%</td></tr><tr><td><strong>CON</strong></td><td>18.5%</td><td>17.0% – 20.1%</td></tr><tr><td><strong>GRN</strong></td><td>8.7%</td><td>7.0% – 10.6%</td></tr><tr><td><strong>OTH</strong></td><td>2.7%</td><td>0.9% – 4.4%</td></tr><tr><td><strong>LD</strong></td><td>2.4%</td><td>0.0% – 4.4%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/west-bromwich'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 5.6% swing to challenge LAB in West Bromwich</title>
       <link>https://pollingdata.uk/constituency/west-bromwich</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/west-bromwich#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In West Bromwich, LAB leads on 39.4% followed by REF on 28.1%. A swing of 5.6% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In West Bromwich, LAB leads on 39.4% followed by REF on 28.1%. A swing of 5.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/west-bromwich'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

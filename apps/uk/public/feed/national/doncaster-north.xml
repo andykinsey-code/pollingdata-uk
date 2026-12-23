@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/doncaster-north</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Doncaster North (Yorkshire and The Humber).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/doncaster-north.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Doncaster North: LAB HOLD: Projected to retain Doncaster North with 49.8% (range 46.0–52.5%), ahead of CON (23.8%) by 26.0 pts.</title>
       <link>https://pollingdata.uk/constituency/doncaster-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/doncaster-north#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Doncaster North with 49.8% (range 46.0–52.5%), ahead of CON (23.8%) by 26.0 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Doncaster North with 49.8% (range 46.0–52.5%), ahead of CON (23.8%) by 26.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>49.8%</td><td>46.0% – 52.5%</td></tr><tr><td><strong>CON</strong></td><td>23.8%</td><td>20.0% – 26.4%</td></tr><tr><td><strong>OTH</strong></td><td>11.5%</td><td>9.2% – 14.6%</td></tr><tr><td><strong>GRN</strong></td><td>10.0%</td><td>7.8% – 11.8%</td></tr><tr><td><strong>LD</strong></td><td>2.5%</td><td>0.0% – 4.7%</td></tr><tr><td><strong>REF</strong></td><td>2.3%</td><td>0.0% – 8.5%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/doncaster-north'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 13.0% swing to challenge LAB in Doncaster North</title>
       <link>https://pollingdata.uk/constituency/doncaster-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/doncaster-north#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Doncaster North, LAB leads on 49.8% followed by CON on 23.8%. A swing of 13.0% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Doncaster North, LAB leads on 49.8% followed by CON on 23.8%. A swing of 13.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/doncaster-north'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

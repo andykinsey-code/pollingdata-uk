@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/vale-of-glamorgan</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Vale of Glamorgan (Wales).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/vale-of-glamorgan.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Vale of Glamorgan: LAB HOLD: Projected to retain Vale of Glamorgan with 31.9% (range 29.7–34.8%), ahead of CON (26.9%) by 5.0 pts.</title>
       <link>https://pollingdata.uk/constituency/vale-of-glamorgan</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/vale-of-glamorgan#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Vale of Glamorgan with 31.9% (range 29.7–34.8%), ahead of CON (26.9%) by 5.0 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Vale of Glamorgan with 31.9% (range 29.7–34.8%), ahead of CON (26.9%) by 5.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>31.9%</td><td>29.7% – 34.8%</td></tr><tr><td><strong>CON</strong></td><td>26.9%</td><td>24.9% – 29.5%</td></tr><tr><td><strong>REF</strong></td><td>22.0%</td><td>20.3% – 23.8%</td></tr><tr><td><strong>PC</strong></td><td>9.6%</td><td>6.0% – 12.2%</td></tr><tr><td><strong>GRN</strong></td><td>6.6%</td><td>4.6% – 9.0%</td></tr><tr><td><strong>LD</strong></td><td>2.3%</td><td>0.0% – 4.3%</td></tr><tr><td><strong>OTH</strong></td><td>0.7%</td><td>0.0% – 2.5%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/vale-of-glamorgan'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 2.5% swing to challenge LAB in Vale of Glamorgan</title>
       <link>https://pollingdata.uk/constituency/vale-of-glamorgan</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/vale-of-glamorgan#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Vale of Glamorgan, LAB leads on 31.9% followed by CON on 26.9%. A swing of 2.5% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Vale of Glamorgan, LAB leads on 31.9% followed by CON on 26.9%. A swing of 2.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/vale-of-glamorgan'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

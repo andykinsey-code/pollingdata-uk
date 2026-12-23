@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/lancaster-and-wyre</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Lancaster and Wyre (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/lancaster-and-wyre.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Lancaster and Wyre: LAB HOLD: Projected to retain Lancaster and Wyre with 36.9% (range 34.4–40.3%), ahead of REF (22.7%) by 14.2 pts.</title>
       <link>https://pollingdata.uk/constituency/lancaster-and-wyre</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/lancaster-and-wyre#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Lancaster and Wyre with 36.9% (range 34.4–40.3%), ahead of REF (22.7%) by 14.2 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Lancaster and Wyre with 36.9% (range 34.4–40.3%), ahead of REF (22.7%) by 14.2 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>36.9%</td><td>34.4% – 40.3%</td></tr><tr><td><strong>REF</strong></td><td>22.7%</td><td>21.1% – 24.2%</td></tr><tr><td><strong>CON</strong></td><td>21.0%</td><td>19.3% – 22.9%</td></tr><tr><td><strong>GRN</strong></td><td>17.1%</td><td>13.9% – 19.4%</td></tr><tr><td><strong>LD</strong></td><td>2.3%</td><td>0.0% – 4.3%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/lancaster-and-wyre'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 7.1% swing to challenge LAB in Lancaster and Wyre</title>
       <link>https://pollingdata.uk/constituency/lancaster-and-wyre</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/lancaster-and-wyre#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Lancaster and Wyre, LAB leads on 36.9% followed by REF on 22.7%. A swing of 7.1% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Lancaster and Wyre, LAB leads on 36.9% followed by REF on 22.7%. A swing of 7.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/lancaster-and-wyre'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

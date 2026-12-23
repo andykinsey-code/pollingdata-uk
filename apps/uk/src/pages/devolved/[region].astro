@@ -116,6 +116,7 @@ const regionJsonLd = {
   description={description}
   canonicalPath={`/devolved/${region.slug}`}
   jsonLd={regionJsonLd}
+  rssFeed={{ title: `${region.name} Mayoral & Regional Updates`, href: `/feed/devolved/${region.slug}.xml` }}
 >
   <main id="main-content" class="container" style="padding-top:1.5rem; padding-bottom:3rem;">
     <!-- Breadcrumbs -->
@@ -153,6 +154,10 @@ const regionJsonLd = {
         />
         <span class="muted" style="font-size:0.85rem;">Last updated: <strong>{lastUpdatedDate}</strong></span>
         <span class="muted" style="font-size:0.85rem;">Combined Authority: <strong>{region.authorityShort}</strong></span>
+        <a href={`/feed/devolved/${region.slug}.xml`} target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.15rem 0.45rem;border-radius:4px;background:var(--pd-surface-muted);" title={`Subscribe to RSS feed for ${region.name}`}>
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+          <span>RSS</span>
+        </a>
       </div>
     </header>
 

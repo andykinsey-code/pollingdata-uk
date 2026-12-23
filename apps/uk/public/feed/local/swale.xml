@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/swale</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Swale (24 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/swale.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Swale Council: LAB/IND/GRN (47 Seats)</title>
       <link>https://pollingdata.uk/local/swale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Swale Council status: LAB/IND/GRN. Composition (47 total seats): Labour: 15, Conservative: 10, Lib Dem: 5, Green: 2, Reform UK: 4, Other: 11.</description>
       <content:encoded><![CDATA[<p><strong>Swale Council (South East)</strong></p><p><strong>Political Control:</strong> LAB/IND/GRN</p><p><strong>Seat Distribution (47 seats):</strong> Labour: 15, Conservative: 10, Lib Dem: 5, Green: 2, Reform UK: 4, Other: 11</p><p><a href='https://pollingdata.uk/local/swale'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/abbey#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Abbey</category>
       <description>Abbey ward projected shares: CON 28.0%, REF 26.7%, LAB 24.0%, GRN 13.6%.</description>
       <content:encoded><![CDATA[<p><strong>Abbey Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>LAB</td><td>24.0%</td></tr><tr><td>GRN</td><td>13.6%</td></tr><tr><td>LD</td><td>7.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bobbing, Iwade and Lower Halstow Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/bobbing-iwade-and-lower-halstow</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/bobbing-iwade-and-lower-halstow#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bobbing, Iwade and Lower Halstow</category>
       <description>Bobbing, Iwade and Lower Halstow ward projected shares: REF 31.9%, LAB 26.7%, CON 25.3%, OTH 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bobbing, Iwade and Lower Halstow Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.9%</td></tr><tr><td>LAB</td><td>26.7%</td></tr><tr><td>CON</td><td>25.3%</td></tr><tr><td>OTH</td><td>7.0%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/bobbing-iwade-and-lower-halstow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Borden and Grove Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/borden-and-grove-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/borden-and-grove-park#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Borden and Grove Park</category>
       <description>Borden and Grove Park ward projected shares: REF 33.8%, CON 29.2%, LAB 21.9%, OTH 6.7%.</description>
       <content:encoded><![CDATA[<p><strong>Borden and Grove Park Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.8%</td></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>LAB</td><td>21.9%</td></tr><tr><td>OTH</td><td>6.7%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/borden-and-grove-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Boughton and Courtenay Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/boughton-and-courtenay</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/boughton-and-courtenay#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Boughton and Courtenay</category>
       <description>Boughton and Courtenay ward projected shares: CON 29.7%, REF 28.8%, LAB 21.5%, GRN 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Boughton and Courtenay Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.7%</td></tr><tr><td>REF</td><td>28.8%</td></tr><tr><td>LAB</td><td>21.5%</td></tr><tr><td>GRN</td><td>12.9%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/boughton-and-courtenay'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Chalkwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/chalkwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/chalkwell#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Chalkwell</category>
       <description>Chalkwell ward projected shares: REF 31.8%, LAB 27.4%, CON 23.4%, GRN 7.5%.</description>
       <content:encoded><![CDATA[<p><strong>Chalkwell Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.8%</td></tr><tr><td>LAB</td><td>27.4%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>7.3%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/chalkwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>East Downs Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/east-downs</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/east-downs#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: East Downs</category>
       <description>East Downs ward projected shares: CON 30.7%, REF 27.8%, LAB 22.0%, GRN 12.2%.</description>
       <content:encoded><![CDATA[<p><strong>East Downs Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.7%</td></tr><tr><td>REF</td><td>27.8%</td></tr><tr><td>LAB</td><td>22.0%</td></tr><tr><td>GRN</td><td>12.2%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/east-downs'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Hartlip, Newington and Upchurch Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/hartlip-newington-and-upchurch</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/hartlip-newington-and-upchurch#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Hartlip, Newington and Upchurch</category>
       <description>Hartlip, Newington and Upchurch ward projected shares: REF 33.3%, CON 28.0%, LAB 23.4%, OTH 6.7%.</description>
       <content:encoded><![CDATA[<p><strong>Hartlip, Newington and Upchurch Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.3%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>LAB</td><td>23.4%</td></tr><tr><td>OTH</td><td>6.7%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/hartlip-newington-and-upchurch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Homewood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/homewood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/homewood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Homewood</category>
       <description>Homewood ward projected shares: REF 35.5%, CON 25.7%, LAB 23.7%, GRN 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Homewood Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>35.5%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>LAB</td><td>23.7%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>OTH</td><td>6.0%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/homewood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Kemsley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/kemsley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/kemsley#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Kemsley</category>
       <description>Kemsley ward projected shares: REF 33.4%, LAB 26.5%, CON 23.8%, OTH 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Kemsley Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.4%</td></tr><tr><td>LAB</td><td>26.5%</td></tr><tr><td>CON</td><td>23.8%</td></tr><tr><td>OTH</td><td>7.0%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/kemsley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Milton Regis Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/swale/milton-regis</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/swale/milton-regis#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Milton Regis</category>
       <description>Milton Regis ward projected shares: REF 35.3%, LAB 25.2%, CON 24.1%, GRN 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Milton Regis Ward (Swale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>35.3%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>CON</td><td>24.1%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>OTH</td><td>6.5%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/swale/milton-regis'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

@@ -80,6 +80,7 @@ const overviewText = ward.summary || fallbackSummary;
   title={`${ward.ward_name}, ${displayBoroughName} | PollingData.uk`}
   description={`Next local election projection (${nextElectionLabel}), sitting councillors, Census 2021 profile, and 2024 General Election baseline for ${ward.ward_name} in ${displayBoroughName}.`}
   canonicalPath={`/local/${ward.borough_slug}/${ward.ward_slug}`}
+  rssFeed={{ title: `${displayBoroughName} Council & Ward Updates`, href: `/feed/local/${ward.borough_slug}.xml` }}
 >
   <main id="main-content" class="container" style="padding-bottom:3rem;">
     <nav aria-label="Breadcrumb" style="margin:1rem 0 0.75rem;">
@@ -100,10 +101,14 @@ const overviewText = ward.summary || fallbackSummary;
               Ward Profile · Next Election {nextElectionLabel}
             </span>
             <h1 style="margin:0 0 0.35rem; font-size:clamp(1.6rem, 3vw, 2.2rem); line-height:1.15;">{ward.ward_name}</h1>
-            <small class="muted" style="display:block; font-size:0.9rem;">
-              <a href={`/local/${ward.borough_slug}`} style="font-weight:600; color:inherit;">{displayBoroughName}</a>
-              {ward.region ? ` · ${ward.region}` : ""}
-              · Ward code: <span class="mono">{ward.ward_code || "—"}</span>
+            <small class="muted" style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap; font-size:0.9rem; margin-top:0.25rem;">
+              <span><a href={`/local/${ward.borough_slug}`} style="font-weight:600; color:inherit;">{displayBoroughName}</a></span>
+              {ward.region ? <span>· {ward.region}</span> : ""}
+              <span>· Ward code: <span class="mono">{ward.ward_code || "—"}</span></span>
+              <a href={`/feed/local/${ward.borough_slug}.xml`} target="_blank" rel="noopener" style="font-size:0.75rem;display:inline-flex;align-items:center;gap:0.25rem;text-decoration:none;color:var(--pd-text-muted);border:1px solid var(--pd-border);padding:0.1rem 0.4rem;border-radius:4px;background:var(--pd-surface-muted);" title={`Subscribe to RSS feed for ${displayBoroughName} Council & Wards`}>
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+                <span>RSS</span>
+              </a>
             </small>
           </div>
           {projTopPct != null && (

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/maidstone</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Maidstone (22 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/maidstone.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Maidstone Council: LD/GRN/IND min (49 Seats)</title>
       <link>https://pollingdata.uk/local/maidstone</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Maidstone Council status: LD/GRN/IND min. Composition (49 total seats): Labour: 6, Conservative: 13, Lib Dem: 12, Green: 10, Reform UK: 3, Other: 5.</description>
       <content:encoded><![CDATA[<p><strong>Maidstone Council (South East)</strong></p><p><strong>Political Control:</strong> LD/GRN/IND min</p><p><strong>Seat Distribution (49 seats):</strong> Labour: 6, Conservative: 13, Lib Dem: 12, Green: 10, Reform UK: 3, Other: 5</p><p><a href='https://pollingdata.uk/local/maidstone'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Allington &amp; Bridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/allington-and-bridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/allington-and-bridge#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Allington &amp; Bridge</category>
       <description>Allington &amp; Bridge ward projected shares: GRN 57.0%, CON 21.3%, LD 15.1%, LAB 6.7%.</description>
       <content:encoded><![CDATA[<p><strong>Allington &amp; Bridge Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>57.0%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>LD</td><td>15.1%</td></tr><tr><td>LAB</td><td>6.7%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/allington-and-bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Barming Heath &amp; Teston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/barming-heath-and-teston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/barming-heath-and-teston#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Barming Heath &amp; Teston</category>
       <description>Barming Heath &amp; Teston ward projected shares: GRN 32.8%, LD 27.6%, OTH 18.9%, CON 13.8%.</description>
       <content:encoded><![CDATA[<p><strong>Barming Heath &amp; Teston Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>32.8%</td></tr><tr><td>LD</td><td>27.6%</td></tr><tr><td>OTH</td><td>18.9%</td></tr><tr><td>CON</td><td>13.8%</td></tr><tr><td>LAB</td><td>6.9%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/barming-heath-and-teston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bearsted &amp; Downswood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/bearsted-and-downswood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/bearsted-and-downswood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bearsted &amp; Downswood</category>
       <description>Bearsted &amp; Downswood ward projected shares: CON 43.2%, GRN 33.3%, OTH 7.0%, REF 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Bearsted &amp; Downswood Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.2%</td></tr><tr><td>GRN</td><td>33.3%</td></tr><tr><td>OTH</td><td>7.0%</td></tr><tr><td>REF</td><td>6.5%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>LAB</td><td>4.6%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/bearsted-and-downswood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Boughton Monchelsea &amp; Chart Sutton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/boughton-monchelsea-and-chart-sutton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/boughton-monchelsea-and-chart-sutton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Boughton Monchelsea &amp; Chart Sutton</category>
       <description>Boughton Monchelsea &amp; Chart Sutton ward projected shares: CON 36.0%, REF 26.5%, LAB 18.8%, GRN 12.6%.</description>
       <content:encoded><![CDATA[<p><strong>Boughton Monchelsea &amp; Chart Sutton Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.0%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>LAB</td><td>18.8%</td></tr><tr><td>GRN</td><td>12.6%</td></tr><tr><td>LD</td><td>5.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/boughton-monchelsea-and-chart-sutton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Boxley Downs Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/boxley-downs</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/boxley-downs#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Boxley Downs</category>
       <description>Boxley Downs ward projected shares: OTH 32.5%, GRN 25.6%, CON 25.1%, LAB 8.8%.</description>
       <content:encoded><![CDATA[<p><strong>Boxley Downs Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>32.5%</td></tr><tr><td>GRN</td><td>25.6%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>LAB</td><td>8.8%</td></tr><tr><td>REF</td><td>7.9%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/boxley-downs'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Coxheath &amp; Farleigh Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/coxheath-and-farleigh</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/coxheath-and-farleigh#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Coxheath &amp; Farleigh</category>
       <description>Coxheath &amp; Farleigh ward projected shares: GRN 45.2%, CON 42.4%, LAB 6.5%, LD 5.8%.</description>
       <content:encoded><![CDATA[<p><strong>Coxheath &amp; Farleigh Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>45.2%</td></tr><tr><td>CON</td><td>42.4%</td></tr><tr><td>LAB</td><td>6.5%</td></tr><tr><td>LD</td><td>5.8%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/coxheath-and-farleigh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Fant &amp; Oakwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/fant-and-oakwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/fant-and-oakwood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Fant &amp; Oakwood</category>
       <description>Fant &amp; Oakwood ward projected shares: OTH 37.6%, LAB 19.1%, LD 15.3%, GRN 14.0%.</description>
       <content:encoded><![CDATA[<p><strong>Fant &amp; Oakwood Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>37.6%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>LD</td><td>15.3%</td></tr><tr><td>GRN</td><td>14.0%</td></tr><tr><td>CON</td><td>10.3%</td></tr><tr><td>REF</td><td>3.8%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/fant-and-oakwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Grove Green &amp; Vinters Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/grove-green-and-vinters-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/grove-green-and-vinters-park#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Grove Green &amp; Vinters Park</category>
       <description>Grove Green &amp; Vinters Park ward projected shares: LD 36.2%, CON 33.6%, GRN 15.6%, OTH 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Grove Green &amp; Vinters Park Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.2%</td></tr><tr><td>CON</td><td>33.6%</td></tr><tr><td>GRN</td><td>15.6%</td></tr><tr><td>OTH</td><td>9.7%</td></tr><tr><td>LAB</td><td>5.0%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/grove-green-and-vinters-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Harrietsham, Lenham &amp; North Downs Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/harrietsham-lenham-and-north-downs</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/harrietsham-lenham-and-north-downs#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Harrietsham, Lenham &amp; North Downs</category>
       <description>Harrietsham, Lenham &amp; North Downs ward projected shares: REF 55.0%, GRN 20.4%, CON 13.1%, LD 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Harrietsham, Lenham &amp; North Downs Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>55.0%</td></tr><tr><td>GRN</td><td>20.4%</td></tr><tr><td>CON</td><td>13.1%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>OTH</td><td>3.7%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/harrietsham-lenham-and-north-downs'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Headcorn &amp; Sutton Valence Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/maidstone/headcorn-and-sutton-valence</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/maidstone/headcorn-and-sutton-valence#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Headcorn &amp; Sutton Valence</category>
       <description>Headcorn &amp; Sutton Valence ward projected shares: CON 48.3%, GRN 39.7%, LAB 7.2%, LD 4.9%.</description>
       <content:encoded><![CDATA[<p><strong>Headcorn &amp; Sutton Valence Ward (Maidstone)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>48.3%</td></tr><tr><td>GRN</td><td>39.7%</td></tr><tr><td>LAB</td><td>7.2%</td></tr><tr><td>LD</td><td>4.9%</td></tr></table><p><a href='https://pollingdata.uk/local/maidstone/headcorn-and-sutton-valence'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

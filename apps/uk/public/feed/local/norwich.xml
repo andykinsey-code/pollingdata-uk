@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/norwich</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Norwich (13 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/norwich.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Norwich Council: GRN (39 Seats)</title>
       <link>https://pollingdata.uk/local/norwich</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Norwich Council status: GRN. Composition (39 total seats): Labour: 12, Lib Dem: 3, Green: 21, Reform UK: 2, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Norwich Council (East of England)</strong></p><p><strong>Political Control:</strong> GRN</p><p><strong>Seat Distribution (39 seats):</strong> Labour: 12, Lib Dem: 3, Green: 21, Reform UK: 2, Other: 1</p><p><a href='https://pollingdata.uk/local/norwich'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bowthorpe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/bowthorpe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/bowthorpe#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bowthorpe</category>
       <description>Bowthorpe ward projected shares: LAB 40.5%, GRN 24.1%, REF 17.1%, CON 11.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bowthorpe Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.5%</td></tr><tr><td>GRN</td><td>24.1%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>CON</td><td>11.8%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/bowthorpe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Catton Grove Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/catton-grove</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/catton-grove#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Catton Grove</category>
       <description>Catton Grove ward projected shares: LAB 44.2%, REF 23.0%, CON 15.6%, GRN 13.9%.</description>
       <content:encoded><![CDATA[<p><strong>Catton Grove Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.2%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>CON</td><td>15.6%</td></tr><tr><td>GRN</td><td>13.9%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/catton-grove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Crome Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/crome</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/crome#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Crome</category>
       <description>Crome ward projected shares: LAB 40.1%, REF 26.1%, CON 16.7%, GRN 13.7%.</description>
       <content:encoded><![CDATA[<p><strong>Crome Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.1%</td></tr><tr><td>REF</td><td>26.1%</td></tr><tr><td>CON</td><td>16.7%</td></tr><tr><td>GRN</td><td>13.7%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/crome'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Eaton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/eaton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/eaton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Eaton</category>
       <description>Eaton ward projected shares: LAB 37.8%, GRN 20.6%, CON 17.0%, REF 16.8%.</description>
       <content:encoded><![CDATA[<p><strong>Eaton Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>GRN</td><td>20.6%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>REF</td><td>16.8%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/eaton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Lakenham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/lakenham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/lakenham#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Lakenham</category>
       <description>Lakenham ward projected shares: LAB 39.2%, GRN 23.3%, REF 19.4%, CON 12.2%.</description>
       <content:encoded><![CDATA[<p><strong>Lakenham Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.2%</td></tr><tr><td>GRN</td><td>23.3%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>CON</td><td>12.2%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/lakenham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Mancroft Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/mancroft</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/mancroft#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Mancroft</category>
       <description>Mancroft ward projected shares: LAB 40.3%, GRN 27.5%, REF 17.0%, CON 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>Mancroft Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.3%</td></tr><tr><td>GRN</td><td>27.5%</td></tr><tr><td>REF</td><td>17.0%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/mancroft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Mile Cross Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/mile-cross</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/mile-cross#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Mile Cross</category>
       <description>Mile Cross ward projected shares: LAB 42.4%, REF 24.4%, GRN 16.1%, CON 13.9%.</description>
       <content:encoded><![CDATA[<p><strong>Mile Cross Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.4%</td></tr><tr><td>REF</td><td>24.4%</td></tr><tr><td>GRN</td><td>16.1%</td></tr><tr><td>CON</td><td>13.9%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/mile-cross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Nelson Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/nelson</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/nelson#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Nelson</category>
       <description>Nelson ward projected shares: LAB 43.0%, GRN 25.9%, REF 13.9%, CON 9.6%.</description>
       <content:encoded><![CDATA[<p><strong>Nelson Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.0%</td></tr><tr><td>GRN</td><td>25.9%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>CON</td><td>9.6%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/nelson'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Sewell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/sewell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/sewell#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Sewell</category>
       <description>Sewell ward projected shares: LAB 44.6%, REF 20.9%, GRN 17.0%, CON 13.5%.</description>
       <content:encoded><![CDATA[<p><strong>Sewell Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.6%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>GRN</td><td>17.0%</td></tr><tr><td>CON</td><td>13.5%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/sewell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Thorpe Hamlet Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/norwich/thorpe-hamlet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/norwich/thorpe-hamlet#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Thorpe Hamlet</category>
       <description>Thorpe Hamlet ward projected shares: LAB 41.2%, GRN 25.5%, REF 15.8%, CON 10.4%.</description>
       <content:encoded><![CDATA[<p><strong>Thorpe Hamlet Ward (Norwich)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.2%</td></tr><tr><td>GRN</td><td>25.5%</td></tr><tr><td>REF</td><td>15.8%</td></tr><tr><td>CON</td><td>10.4%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/norwich/thorpe-hamlet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

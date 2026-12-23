@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/newry-and-armagh</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Newry and Armagh (Northern Ireland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/newry-and-armagh.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Newry and Armagh: OTH HOLD: Projected to retain Newry and Armagh with 96.5% (range 88.5–100.0%), ahead of REF (2.1%) by 94.4 pts.</title>
       <link>https://pollingdata.uk/constituency/newry-and-armagh</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/newry-and-armagh#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>OTH HOLD: Projected to retain Newry and Armagh with 96.5% (range 88.5–100.0%), ahead of REF (2.1%) by 94.4 pts.</description>
       <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Newry and Armagh with 96.5% (range 88.5–100.0%), ahead of REF (2.1%) by 94.4 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>96.5%</td><td>88.5% – 100.0%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.9%</td></tr><tr><td><strong>GRN</strong></td><td>1.1%</td><td>0.0% – 4.7%</td></tr><tr><td><strong>CON</strong></td><td>0.2%</td><td>0.0% – 1.8%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/newry-and-armagh'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 47.2% swing to challenge OTH in Newry and Armagh</title>
       <link>https://pollingdata.uk/constituency/newry-and-armagh</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/newry-and-armagh#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Newry and Armagh, OTH leads on 96.5% followed by REF on 2.1%. A swing of 47.2% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Newry and Armagh, OTH leads on 96.5% followed by REF on 2.1%. A swing of 47.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/newry-and-armagh'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

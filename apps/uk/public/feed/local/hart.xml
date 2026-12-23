@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/hart</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Hart (11 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/hart.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hart Council: LD/IND (33 Seats)</title>
       <link>https://pollingdata.uk/local/hart</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Hart Council status: LD/IND. Composition (33 total seats): Conservative: 8, Lib Dem: 13, Other: 12.</description>
       <content:encoded><![CDATA[<p><strong>Hart Council (South East)</strong></p><p><strong>Political Control:</strong> LD/IND</p><p><strong>Seat Distribution (33 seats):</strong> Conservative: 8, Lib Dem: 13, Other: 12</p><p><a href='https://pollingdata.uk/local/hart'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Blackwater and Hawley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/blackwater-and-hawley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/blackwater-and-hawley#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Blackwater and Hawley</category>
       <description>Blackwater and Hawley ward projected shares: LAB 32.2%, CON 29.3%, REF 24.2%, LD 6.9%.</description>
       <content:encoded><![CDATA[<p><strong>Blackwater and Hawley Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.2%</td></tr><tr><td>CON</td><td>29.3%</td></tr><tr><td>REF</td><td>24.2%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/blackwater-and-hawley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Crookham East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/crookham-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/crookham-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Crookham East</category>
       <description>Crookham East ward projected shares: CON 37.3%, LD 33.4%, REF 18.0%, LAB 6.1%.</description>
       <content:encoded><![CDATA[<p><strong>Crookham East Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.3%</td></tr><tr><td>LD</td><td>33.4%</td></tr><tr><td>REF</td><td>18.0%</td></tr><tr><td>LAB</td><td>6.1%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/crookham-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Crookham West and Ewshot Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/crookham-west-and-ewshot</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/crookham-west-and-ewshot#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Crookham West and Ewshot</category>
       <description>Crookham West and Ewshot ward projected shares: CON 34.8%, LD 34.7%, REF 17.4%, LAB 7.5%.</description>
       <content:encoded><![CDATA[<p><strong>Crookham West and Ewshot Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.8%</td></tr><tr><td>LD</td><td>34.7%</td></tr><tr><td>REF</td><td>17.4%</td></tr><tr><td>LAB</td><td>7.5%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/crookham-west-and-ewshot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Fleet Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/fleet-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/fleet-central#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Fleet Central</category>
       <description>Fleet Central ward projected shares: CON 38.7%, LD 31.1%, REF 18.3%, LAB 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Fleet Central Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.7%</td></tr><tr><td>LD</td><td>31.1%</td></tr><tr><td>REF</td><td>18.3%</td></tr><tr><td>LAB</td><td>6.5%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/fleet-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Fleet East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/fleet-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/fleet-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Fleet East</category>
       <description>Fleet East ward projected shares: CON 35.5%, LD 35.0%, REF 17.0%, LAB 6.8%.</description>
       <content:encoded><![CDATA[<p><strong>Fleet East Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.5%</td></tr><tr><td>LD</td><td>35.0%</td></tr><tr><td>REF</td><td>17.0%</td></tr><tr><td>LAB</td><td>6.8%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/fleet-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Fleet West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/fleet-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/fleet-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Fleet West</category>
       <description>Fleet West ward projected shares: LD 37.0%, CON 32.8%, REF 16.6%, LAB 7.6%.</description>
       <content:encoded><![CDATA[<p><strong>Fleet West Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.0%</td></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>LAB</td><td>7.6%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/fleet-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Hartley Wintney Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/hartley-wintney</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/hartley-wintney#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Hartley Wintney</category>
       <description>Hartley Wintney ward projected shares: CON 37.7%, LD 32.5%, REF 18.4%, LAB 6.1%.</description>
       <content:encoded><![CDATA[<p><strong>Hartley Wintney Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.7%</td></tr><tr><td>LD</td><td>32.5%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>LAB</td><td>6.1%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/hartley-wintney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Hook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/hook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/hook#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Hook</category>
       <description>Hook ward projected shares: CON 35.4%, LD 33.9%, REF 17.5%, LAB 7.3%.</description>
       <content:encoded><![CDATA[<p><strong>Hook Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.4%</td></tr><tr><td>LD</td><td>33.9%</td></tr><tr><td>REF</td><td>17.5%</td></tr><tr><td>LAB</td><td>7.3%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/hook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Odiham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/odiham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/odiham#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Odiham</category>
       <description>Odiham ward projected shares: CON 34.3%, LD 34.3%, REF 18.9%, LAB 7.1%.</description>
       <content:encoded><![CDATA[<p><strong>Odiham Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.3%</td></tr><tr><td>LD</td><td>34.3%</td></tr><tr><td>REF</td><td>18.9%</td></tr><tr><td>LAB</td><td>7.1%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/odiham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Yateley East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hart/yateley-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hart/yateley-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Yateley East</category>
       <description>Yateley East ward projected shares: LAB 31.8%, CON 30.5%, REF 24.0%, LD 6.8%.</description>
       <content:encoded><![CDATA[<p><strong>Yateley East Ward (Hart)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.8%</td></tr><tr><td>CON</td><td>30.5%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>LD</td><td>6.8%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hart/yateley-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/halton</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Halton (18 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/halton.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Halton Council: LAB (54 Seats)</title>
       <link>https://pollingdata.uk/local/halton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Halton Council status: LAB. Composition (54 total seats): Labour: 32, Lib Dem: 3, Reform UK: 16, Other: 3.</description>
       <content:encoded><![CDATA[<p><strong>Halton Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (54 seats):</strong> Labour: 32, Lib Dem: 3, Reform UK: 16, Other: 3</p><p><a href='https://pollingdata.uk/local/halton'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Appleton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/appleton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/appleton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Appleton</category>
       <description>Appleton ward projected shares: LAB 53.1%, REF 26.9%, GRN 8.7%, CON 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Appleton Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.1%</td></tr><tr><td>REF</td><td>26.9%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>CON</td><td>7.8%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/appleton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bankfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/bankfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/bankfield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bankfield</category>
       <description>Bankfield ward projected shares: LAB 52.0%, REF 27.5%, CON 8.7%, GRN 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Bankfield Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.0%</td></tr><tr><td>REF</td><td>27.5%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/bankfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Beechwood &amp; Heath Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/beechwood-and-heath</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/beechwood-and-heath#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Beechwood &amp; Heath</category>
       <description>Beechwood &amp; Heath ward projected shares: LAB 42.4%, REF 25.6%, CON 18.7%, GRN 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Beechwood &amp; Heath Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.4%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/beechwood-and-heath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Birchfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/birchfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/birchfield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Birchfield</category>
       <description>Birchfield ward projected shares: LAB 55.6%, REF 22.8%, CON 8.7%, GRN 8.6%.</description>
       <content:encoded><![CDATA[<p><strong>Birchfield Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.6%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/birchfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bridgewater Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/bridgewater</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/bridgewater#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bridgewater</category>
       <description>Bridgewater ward projected shares: LAB 47.0%, REF 26.2%, CON 12.7%, GRN 9.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bridgewater Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.0%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>CON</td><td>12.7%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/bridgewater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Central &amp; West Bank Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/central-and-west-bank</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/central-and-west-bank#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Central &amp; West Bank</category>
       <description>Central &amp; West Bank ward projected shares: LAB 56.0%, REF 26.5%, GRN 8.8%, CON 5.9%.</description>
       <content:encoded><![CDATA[<p><strong>Central &amp; West Bank Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.0%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>CON</td><td>5.9%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/central-and-west-bank'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Daresbury, Moore &amp; Sandymoor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/daresbury-moore-and-sandymoor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/daresbury-moore-and-sandymoor#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Daresbury, Moore &amp; Sandymoor</category>
       <description>Daresbury, Moore &amp; Sandymoor ward projected shares: LAB 46.5%, REF 22.1%, CON 15.8%, GRN 10.3%.</description>
       <content:encoded><![CDATA[<p><strong>Daresbury, Moore &amp; Sandymoor Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.5%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/daresbury-moore-and-sandymoor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Ditton, Hale Village &amp; Halebank Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/ditton-hale-village-and-halebank</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/ditton-hale-village-and-halebank#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Ditton, Hale Village &amp; Halebank</category>
       <description>Ditton, Hale Village &amp; Halebank ward projected shares: LAB 52.4%, REF 27.6%, GRN 8.3%, CON 8.1%.</description>
       <content:encoded><![CDATA[<p><strong>Ditton, Hale Village &amp; Halebank Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.4%</td></tr><tr><td>REF</td><td>27.6%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>CON</td><td>8.1%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/ditton-hale-village-and-halebank'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Farnworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/farnworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/farnworth#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Farnworth</category>
       <description>Farnworth ward projected shares: LAB 56.2%, REF 23.3%, CON 8.7%, GRN 7.9%.</description>
       <content:encoded><![CDATA[<p><strong>Farnworth Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.2%</td></tr><tr><td>REF</td><td>23.3%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/farnworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Grange Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/halton/grange</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/halton/grange#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Grange</category>
       <description>Grange ward projected shares: LAB 45.0%, REF 26.8%, CON 13.6%, GRN 10.5%.</description>
       <content:encoded><![CDATA[<p><strong>Grange Ward (Halton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.0%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>CON</td><td>13.6%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/halton/grange'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

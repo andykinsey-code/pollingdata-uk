@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/grantham-and-bourne</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Grantham and Bourne (East Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/grantham-and-bourne.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Grantham and Bourne: CON HOLD: Projected to retain Grantham and Bourne with 33.7% (range 31.5–36.7%), ahead of REF (29.0%) by 4.7 pts.</title>
       <link>https://pollingdata.uk/constituency/grantham-and-bourne</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/grantham-and-bourne#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>CON HOLD: Projected to retain Grantham and Bourne with 33.7% (range 31.5–36.7%), ahead of REF (29.0%) by 4.7 pts.</description>
       <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Grantham and Bourne with 33.7% (range 31.5–36.7%), ahead of REF (29.0%) by 4.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>33.7%</td><td>31.5% – 36.7%</td></tr><tr><td><strong>REF</strong></td><td>29.0%</td><td>26.2% – 31.1%</td></tr><tr><td><strong>LAB</strong></td><td>21.6%</td><td>19.8% – 23.2%</td></tr><tr><td><strong>GRN</strong></td><td>8.6%</td><td>6.9% – 10.6%</td></tr><tr><td><strong>OTH</strong></td><td>3.9%</td><td>2.3% – 5.6%</td></tr><tr><td><strong>LD</strong></td><td>3.0%</td><td>0.6% – 5.0%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/grantham-and-bourne'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 2.4% swing to challenge CON in Grantham and Bourne</title>
       <link>https://pollingdata.uk/constituency/grantham-and-bourne</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/grantham-and-bourne#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Grantham and Bourne, CON leads on 33.7% followed by REF on 29.0%. A swing of 2.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Grantham and Bourne, CON leads on 33.7% followed by REF on 29.0%. A swing of 2.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/grantham-and-bourne'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

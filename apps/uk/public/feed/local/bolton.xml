@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/bolton</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Bolton (20 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/bolton.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bolton Council: LAB min (60 Seats)</title>
       <link>https://pollingdata.uk/local/bolton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>Bolton Council status: LAB min. Composition (60 total seats): Labour: 20, Conservative: 11, Lib Dem: 5, Green: 3, Reform UK: 10, Other: 11.</description>
       <content:encoded><![CDATA[<p><strong>Bolton Council (North West)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (60 seats):</strong> Labour: 20, Conservative: 11, Lib Dem: 5, Green: 3, Reform UK: 10, Other: 11</p><p><a href='https://pollingdata.uk/local/bolton'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Astley Bridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/astley-bridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/astley-bridge#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Astley Bridge</category>
       <description>Astley Bridge ward projected shares: LAB 29.7%, REF 28.8%, CON 21.0%, GRN 15.0%.</description>
       <content:encoded><![CDATA[<p><strong>Astley Bridge Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.7%</td></tr><tr><td>REF</td><td>28.8%</td></tr><tr><td>CON</td><td>21.0%</td></tr><tr><td>GRN</td><td>15.0%</td></tr><tr><td>OTH</td><td>3.0%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/astley-bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bradshaw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/bradshaw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/bradshaw#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bradshaw</category>
       <description>Bradshaw ward projected shares: REF 31.1%, LAB 28.5%, CON 24.3%, GRN 11.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bradshaw Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.1%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>CON</td><td>24.3%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/bradshaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Breightmet Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/breightmet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/breightmet#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Breightmet</category>
       <description>Breightmet ward projected shares: REF 34.3%, LAB 30.9%, CON 18.3%, GRN 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Breightmet Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.3%</td></tr><tr><td>LAB</td><td>30.9%</td></tr><tr><td>CON</td><td>18.3%</td></tr><tr><td>GRN</td><td>12.9%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/breightmet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bromley Cross Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/bromley-cross</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/bromley-cross#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Bromley Cross</category>
       <description>Bromley Cross ward projected shares: LAB 29.5%, REF 28.2%, CON 22.9%, GRN 14.9%.</description>
       <content:encoded><![CDATA[<p><strong>Bromley Cross Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.5%</td></tr><tr><td>REF</td><td>28.2%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>GRN</td><td>14.9%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/bromley-cross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Farnworth North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/farnworth-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/farnworth-north#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Farnworth North</category>
       <description>Farnworth North ward projected shares: LAB 29.0%, REF 28.4%, OTH 22.5%, GRN 16.6%.</description>
       <content:encoded><![CDATA[<p><strong>Farnworth North Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.0%</td></tr><tr><td>REF</td><td>28.4%</td></tr><tr><td>OTH</td><td>22.5%</td></tr><tr><td>GRN</td><td>16.6%</td></tr><tr><td>CON</td><td>2.6%</td></tr><tr><td>LD</td><td>0.9%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/farnworth-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Farnworth South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/farnworth-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/farnworth-south#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Farnworth South</category>
       <description>Farnworth South ward projected shares: REF 41.3%, OTH 32.3%, LAB 11.6%, GRN 11.4%.</description>
       <content:encoded><![CDATA[<p><strong>Farnworth South Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>41.3%</td></tr><tr><td>OTH</td><td>32.3%</td></tr><tr><td>LAB</td><td>11.6%</td></tr><tr><td>GRN</td><td>11.4%</td></tr><tr><td>CON</td><td>2.0%</td></tr><tr><td>LD</td><td>1.4%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/farnworth-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Great Lever Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/great-lever</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/great-lever#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Great Lever</category>
       <description>Great Lever ward projected shares: LAB 33.1%, REF 23.4%, OTH 19.4%, GRN 13.9%.</description>
       <content:encoded><![CDATA[<p><strong>Great Lever Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.1%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>OTH</td><td>19.4%</td></tr><tr><td>GRN</td><td>13.9%</td></tr><tr><td>CON</td><td>7.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/great-lever'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Halliwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/halliwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/halliwell#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Halliwell</category>
       <description>Halliwell ward projected shares: LAB 34.6%, REF 23.2%, GRN 21.2%, CON 13.2%.</description>
       <content:encoded><![CDATA[<p><strong>Halliwell Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>GRN</td><td>21.2%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>OTH</td><td>5.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/halliwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Heaton, Lostock &amp; Chew Moor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/heaton-lostock-and-chew-moor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/heaton-lostock-and-chew-moor#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Heaton, Lostock &amp; Chew Moor</category>
       <description>Heaton, Lostock &amp; Chew Moor ward projected shares: CON 37.6%, REF 24.5%, LAB 19.0%, GRN 13.5%.</description>
       <content:encoded><![CDATA[<p><strong>Heaton, Lostock &amp; Chew Moor Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.6%</td></tr><tr><td>REF</td><td>24.5%</td></tr><tr><td>LAB</td><td>19.0%</td></tr><tr><td>GRN</td><td>13.5%</td></tr><tr><td>LD</td><td>5.3%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/heaton-lostock-and-chew-moor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Horwich North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bolton/horwich-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bolton/horwich-north#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <category>Ward: Horwich North</category>
       <description>Horwich North ward projected shares: OTH 50.6%, REF 22.8%, LAB 14.5%, GRN 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Horwich North Ward (Bolton)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>50.6%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>LAB</td><td>14.5%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>CON</td><td>3.0%</td></tr><tr><td>LD</td><td>1.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bolton/horwich-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

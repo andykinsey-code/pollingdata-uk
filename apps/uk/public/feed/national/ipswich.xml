@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/ipswich</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Ipswich (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/ipswich.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Ipswich: LAB HOLD: Projected to retain Ipswich with 36.2% (range 34.0–39.1%), ahead of CON (24.4%) by 11.8 pts.</title>
       <link>https://pollingdata.uk/constituency/ipswich</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/ipswich#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Ipswich with 36.2% (range 34.0–39.1%), ahead of CON (24.4%) by 11.8 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Ipswich with 36.2% (range 34.0–39.1%), ahead of CON (24.4%) by 11.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>36.2%</td><td>34.0% – 39.1%</td></tr><tr><td><strong>CON</strong></td><td>24.4%</td><td>22.7% – 26.2%</td></tr><tr><td><strong>REF</strong></td><td>23.1%</td><td>21.3% – 24.7%</td></tr><tr><td><strong>GRN</strong></td><td>12.2%</td><td>10.1% – 14.0%</td></tr><tr><td><strong>LD</strong></td><td>3.7%</td><td>1.3% – 5.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/ipswich'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 5.9% swing to challenge LAB in Ipswich</title>
       <link>https://pollingdata.uk/constituency/ipswich</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/ipswich#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
       <description>In Ipswich, LAB leads on 36.2% followed by CON on 24.4%. A swing of 5.9% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Ipswich, LAB leads on 36.2% followed by CON on 24.4%. A swing of 5.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/ipswich'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

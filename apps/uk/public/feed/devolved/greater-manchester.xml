@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PollingData.uk - Greater Manchester Mayoral &amp; Regional Election Updates</title>
+    <link>https://pollingdata.uk/devolved/greater-manchester</link>
+    <description>Mayoral democratic leadership, constituent council forecasts, and devolved policy updates for Greater Manchester (GMCA).</description>
+    <language>en-GB</language>
+    <lastBuildDate>Wed, 23 Dec 2026 12:46:10 +0000</lastBuildDate>
+    <atom:link href="https://pollingdata.uk/feed/devolved/greater-manchester.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Greater Manchester: Mayor of Greater Manchester Bev Craig (Labour &amp; Co-operative)</title>
+      <link>https://pollingdata.uk/devolved/greater-manchester</link>
+      <guid isPermaLink="false">https://pollingdata.uk/devolved/greater-manchester#mayor-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <description>Mayor of Greater Manchester Bev Craig (Labour &amp; Co-operative). Mandate: July 2026, next election: May 2028. Elected at by-election in July 2026 after Andy Burnham was elected MP for Makerfield.</description>
+      <content:encoded><![CDATA[<p><strong>Greater Manchester Combined Authority (GMCA)</strong></p><p><strong>Democratic Executive:</strong> Mayor of Greater Manchester Bev Craig (Labour &amp; Co-operative)</p><p><strong>Elected:</strong> July 2026 · <strong>Next Election:</strong> May 2028</p><p><em>Elected at by-election in July 2026 after Andy Burnham was elected MP for Makerfield</em></p><p><strong>Devolved Powers:</strong></p><ul><li>Transport (Bee Network bus franchising, Metrolink tram network, active travel)</li><li>Policing and Fire oversight</li><li>Spatial Development Strategy and housing investment</li><li>Adult Education Budget and regional workforce skills</li><li>Trailblazer single departmental capital funding settlement</li></ul><p><a href='https://pollingdata.uk/devolved/greater-manchester'>View full devolved regional forecast and council breakdown</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Greater Manchester: 10 Constituent Councils &amp; Local Control</title>
+      <link>https://pollingdata.uk/devolved/greater-manchester</link>
+      <guid isPermaLink="false">https://pollingdata.uk/devolved/greater-manchester#councils</guid>
+      <pubDate>Wed, 23 Dec 2026 12:46:10 +0000</pubDate>
+      <description>Greater Manchester Combined Authority encompasses 10 councils and 215 wards (pop. 2,296,351): Bolton (LAB min), Bury (LAB), Manchester (LAB), Oldham (NOC), Rochdale (LAB), Salford (LAB Mayor), Stockport (LD), Tameside (LAB min), Trafford (LAB), Wigan (LAB).</description>
+      <content:encoded><![CDATA[<p><strong>Constituent Local Authorities (10 councils, 215 wards):</strong></p><ul><li><a href='https://pollingdata.uk/local/bolton'>Bolton</a> — Control: LAB min</li><li><a href='https://pollingdata.uk/local/bury'>Bury</a> — Control: LAB</li><li><a href='https://pollingdata.uk/local/manchester'>Manchester</a> — Control: LAB</li><li><a href='https://pollingdata.uk/local/oldham'>Oldham</a> — Control: NOC</li><li><a href='https://pollingdata.uk/local/rochdale'>Rochdale</a> — Control: LAB</li><li><a href='https://pollingdata.uk/local/salford'>Salford</a> — Control: LAB Mayor</li><li><a href='https://pollingdata.uk/local/stockport'>Stockport</a> — Control: LD</li><li><a href='https://pollingdata.uk/local/tameside'>Tameside</a> — Control: LAB min</li><li><a href='https://pollingdata.uk/local/trafford'>Trafford</a> — Control: LAB</li><li><a href='https://pollingdata.uk/local/wigan'>Wigan</a> — Control: LAB</li></ul><p><a href='https://pollingdata.uk/devolved/greater-manchester'>View complete regional election forecast</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>
