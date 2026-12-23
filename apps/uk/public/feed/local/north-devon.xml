@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/north-devon</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for North Devon (25 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/north-devon.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>North Devon Council: LD (42 Seats)</title>
       <link>https://pollingdata.uk/local/north-devon</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/north-devon#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/north-devon#control-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>North Devon Council status: LD. Composition (42 total seats): Conservative: 7, Lib Dem: 24, Green: 3, Other: 8.</description>
       <content:encoded><![CDATA[<p><strong>North Devon Council (South West)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (42 seats):</strong> Conservative: 7, Lib Dem: 24, Green: 3, Other: 8</p><p><a href='https://pollingdata.uk/local/north-devon'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Barnstaple Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/barnstaple-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/barnstaple-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Barnstaple Central</category>
       <description>Barnstaple Central ward projected shares: LD 37.9%, REF 24.1%, CON 23.2%, GRN 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>Barnstaple Central Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.9%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LAB</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/barnstaple-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Barnstaple with Pilton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/barnstaple-with-pilton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/barnstaple-with-pilton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Barnstaple with Pilton</category>
       <description>Barnstaple with Pilton ward projected shares: LD 37.6%, CON 25.6%, REF 23.2%, GRN 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Barnstaple with Pilton Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.6%</td></tr><tr><td>CON</td><td>25.6%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LAB</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/barnstaple-with-pilton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Barnstaple with Westacott Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/barnstaple-with-westacott</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/barnstaple-with-westacott#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Barnstaple with Westacott</category>
       <description>Barnstaple with Westacott ward projected shares: LD 36.3%, CON 24.6%, REF 24.6%, GRN 8.8%.</description>
       <content:encoded><![CDATA[<p><strong>Barnstaple with Westacott Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.3%</td></tr><tr><td>CON</td><td>24.6%</td></tr><tr><td>REF</td><td>24.6%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LAB</td><td>4.7%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/barnstaple-with-westacott'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bickington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/bickington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/bickington#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bickington</category>
       <description>Bickington ward projected shares: LD 37.6%, CON 26.9%, REF 22.6%, GRN 7.6%.</description>
       <content:encoded><![CDATA[<p><strong>Bickington Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.6%</td></tr><tr><td>CON</td><td>26.9%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/bickington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bishop&apos;s Nympton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/bishop-s-nympton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/bishop-s-nympton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bishop&apos;s Nympton</category>
       <description>Bishop&apos;s Nympton ward projected shares: LD 35.8%, CON 30.3%, REF 22.3%, GRN 6.9%.</description>
       <content:encoded><![CDATA[<p><strong>Bishop&apos;s Nympton Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>35.8%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LAB</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/bishop-s-nympton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Bratton Fleming Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/bratton-fleming</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/bratton-fleming#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bratton Fleming</category>
       <description>Bratton Fleming ward projected shares: LD 36.7%, CON 29.1%, REF 22.3%, GRN 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bratton Fleming Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.7%</td></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LAB</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/bratton-fleming'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Braunton East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/braunton-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/braunton-east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Braunton East</category>
       <description>Braunton East ward projected shares: LD 37.0%, CON 30.1%, REF 21.3%, GRN 7.1%.</description>
       <content:encoded><![CDATA[<p><strong>Braunton East Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.0%</td></tr><tr><td>CON</td><td>30.1%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/braunton-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Braunton West &amp; Georgeham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/braunton-west-and-georgeham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/braunton-west-and-georgeham#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Braunton West &amp; Georgeham</category>
       <description>Braunton West &amp; Georgeham ward projected shares: LD 36.4%, CON 29.4%, REF 22.5%, GRN 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Braunton West &amp; Georgeham Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.4%</td></tr><tr><td>CON</td><td>29.4%</td></tr><tr><td>REF</td><td>22.5%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LAB</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/braunton-west-and-georgeham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Chittlehampton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/chittlehampton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/chittlehampton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Chittlehampton</category>
       <description>Chittlehampton ward projected shares: LD 36.3%, CON 30.4%, REF 22.0%, GRN 6.6%.</description>
       <content:encoded><![CDATA[<p><strong>Chittlehampton Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.3%</td></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LAB</td><td>3.6%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/chittlehampton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Chulmleigh Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-devon/chulmleigh</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-devon/chulmleigh#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Chulmleigh</category>
       <description>Chulmleigh ward projected shares: LD 34.6%, CON 30.6%, REF 23.1%, GRN 7.3%.</description>
       <content:encoded><![CDATA[<p><strong>Chulmleigh Ward (North Devon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>34.6%</td></tr><tr><td>CON</td><td>30.6%</td></tr><tr><td>REF</td><td>23.1%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LAB</td><td>3.5%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-devon/chulmleigh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

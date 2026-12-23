@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/aylesbury</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Aylesbury (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/aylesbury.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Aylesbury: CON GAIN from LAB: Projected to win Aylesbury with 27.4% (range 25.8–29.0%) vs LAB on 25.4%.</title>
       <link>https://pollingdata.uk/constituency/aylesbury</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/aylesbury#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/aylesbury#projection-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>CON GAIN from LAB: Projected to win Aylesbury with 27.4% (range 25.8–29.0%) vs LAB on 25.4%.</description>
       <content:encoded><![CDATA[<p><strong>CON GAIN from LAB: Projected to win Aylesbury with 27.4% (range 25.8–29.0%) vs LAB on 25.4%.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>27.4%</td><td>25.8% – 29.0%</td></tr><tr><td><strong>LAB</strong></td><td>25.4%</td><td>23.1% – 27.3%</td></tr><tr><td><strong>REF</strong></td><td>20.5%</td><td>18.9% – 22.0%</td></tr><tr><td><strong>LD</strong></td><td>17.8%</td><td>15.9% – 20.1%</td></tr><tr><td><strong>GRN</strong></td><td>8.3%</td><td>6.6% – 10.1%</td></tr><tr><td><strong>OTH</strong></td><td>0.5%</td><td>0.0% – 2.2%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/aylesbury'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 1.0% swing to challenge CON in Aylesbury</title>
       <link>https://pollingdata.uk/constituency/aylesbury</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/aylesbury#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/aylesbury#tactical-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>In Aylesbury, CON leads on 27.4% followed by LAB on 25.4%. A swing of 1.0% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Aylesbury, CON leads on 27.4% followed by LAB on 25.4%. A swing of 1.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/aylesbury'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

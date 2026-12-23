@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/battersea</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Battersea (London).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/battersea.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Battersea: LAB HOLD: Projected to retain Battersea with 43.2% (range 41.4–45.4%), ahead of CON (22.4%) by 20.8 pts.</title>
       <link>https://pollingdata.uk/constituency/battersea</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/battersea#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/battersea#projection-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Battersea with 43.2% (range 41.4–45.4%), ahead of CON (22.4%) by 20.8 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Battersea with 43.2% (range 41.4–45.4%), ahead of CON (22.4%) by 20.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>43.2%</td><td>41.4% – 45.4%</td></tr><tr><td><strong>CON</strong></td><td>22.4%</td><td>20.4% – 24.2%</td></tr><tr><td><strong>GRN</strong></td><td>13.9%</td><td>11.1% – 16.0%</td></tr><tr><td><strong>REF</strong></td><td>10.6%</td><td>7.9% – 14.6%</td></tr><tr><td><strong>LD</strong></td><td>8.6%</td><td>6.6% – 10.3%</td></tr><tr><td><strong>OTH</strong></td><td>1.1%</td><td>0.0% – 3.2%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/battersea'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 10.4% swing to challenge LAB in Battersea</title>
       <link>https://pollingdata.uk/constituency/battersea</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/battersea#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/battersea#tactical-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>In Battersea, LAB leads on 43.2% followed by CON on 22.4%. A swing of 10.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Battersea, LAB leads on 43.2% followed by CON on 22.4%. A swing of 10.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/battersea'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

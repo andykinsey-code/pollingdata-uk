@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/glasgow-north</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Glasgow North (Scotland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/glasgow-north.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Glasgow North: LAB HOLD: Projected to retain Glasgow North with 35.4% (range 33.2–38.3%), ahead of SNP (32.6%) by 2.8 pts.</title>
       <link>https://pollingdata.uk/constituency/glasgow-north</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/glasgow-north#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/glasgow-north#projection-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Glasgow North with 35.4% (range 33.2–38.3%), ahead of SNP (32.6%) by 2.8 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Glasgow North with 35.4% (range 33.2–38.3%), ahead of SNP (32.6%) by 2.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>35.4%</td><td>33.2% – 38.3%</td></tr><tr><td><strong>SNP</strong></td><td>32.6%</td><td>30.7% – 34.3%</td></tr><tr><td><strong>GRN</strong></td><td>17.5%</td><td>14.2% – 19.9%</td></tr><tr><td><strong>REF</strong></td><td>8.6%</td><td>5.5% – 13.2%</td></tr><tr><td><strong>CON</strong></td><td>3.1%</td><td>0.7% – 5.1%</td></tr><tr><td><strong>LD</strong></td><td>2.1%</td><td>0.0% – 4.1%</td></tr><tr><td><strong>OTH</strong></td><td>0.6%</td><td>0.0% – 2.4%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/glasgow-north'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: SNP needs a 1.4% swing to challenge LAB in Glasgow North</title>
       <link>https://pollingdata.uk/constituency/glasgow-north</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/glasgow-north#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/glasgow-north#tactical-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>In Glasgow North, LAB leads on 35.4% followed by SNP on 32.6%. A swing of 1.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Glasgow North, LAB leads on 35.4% followed by SNP on 32.6%. A swing of 1.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/glasgow-north'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

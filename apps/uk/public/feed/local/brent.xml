@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/brent</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Brent (22 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/brent.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Brent Council: LAB min (57 Seats)</title>
       <link>https://pollingdata.uk/local/brent</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/brent#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/brent#control-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>Brent Council status: LAB min. Composition (57 total seats): Labour: 26, Conservative: 11, Lib Dem: 11, Green: 9.</description>
       <content:encoded><![CDATA[<p><strong>Brent Council (London)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (57 seats):</strong> Labour: 26, Conservative: 11, Lib Dem: 11, Green: 9</p><p><a href='https://pollingdata.uk/local/brent'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Alperton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/alperton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/alperton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Alperton</category>
       <description>Alperton ward projected shares: LAB 37.7%, CON 34.7%, GRN 9.8%, REF 8.8%.</description>
       <content:encoded><![CDATA[<p><strong>Alperton Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.7%</td></tr><tr><td>CON</td><td>34.7%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>REF</td><td>8.8%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>OTH</td><td>3.9%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/alperton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Barnhill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/barnhill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/barnhill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Barnhill</category>
       <description>Barnhill ward projected shares: LAB 39.2%, CON 26.9%, GRN 12.5%, REF 8.6%.</description>
       <content:encoded><![CDATA[<p><strong>Barnhill Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.2%</td></tr><tr><td>CON</td><td>26.9%</td></tr><tr><td>GRN</td><td>12.5%</td></tr><tr><td>REF</td><td>8.6%</td></tr><tr><td>OTH</td><td>6.4%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/barnhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Brondesbury Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/brondesbury-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/brondesbury-park#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Brondesbury Park</category>
       <description>Brondesbury Park ward projected shares: LAB 46.3%, CON 16.4%, GRN 15.0%, REF 9.3%.</description>
       <content:encoded><![CDATA[<p><strong>Brondesbury Park Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.3%</td></tr><tr><td>CON</td><td>16.4%</td></tr><tr><td>GRN</td><td>15.0%</td></tr><tr><td>REF</td><td>9.3%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>OTH</td><td>6.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/brondesbury-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Cricklewood &amp; Mapesbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/cricklewood-and-mapesbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/cricklewood-and-mapesbury#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Cricklewood &amp; Mapesbury</category>
       <description>Cricklewood &amp; Mapesbury ward projected shares: LAB 47.7%, GRN 15.2%, CON 14.9%, REF 9.5%.</description>
       <content:encoded><![CDATA[<p><strong>Cricklewood &amp; Mapesbury Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.7%</td></tr><tr><td>GRN</td><td>15.2%</td></tr><tr><td>CON</td><td>14.9%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>OTH</td><td>6.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/cricklewood-and-mapesbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Dollis Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/dollis-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/dollis-hill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Dollis Hill</category>
       <description>Dollis Hill ward projected shares: LAB 43.3%, CON 17.0%, GRN 15.5%, REF 9.5%.</description>
       <content:encoded><![CDATA[<p><strong>Dollis Hill Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.3%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>GRN</td><td>15.5%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>OTH</td><td>8.8%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/dollis-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Harlesden &amp; Kensal Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/harlesden-and-kensal-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/harlesden-and-kensal-green#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Harlesden &amp; Kensal Green</category>
       <description>Harlesden &amp; Kensal Green ward projected shares: LAB 39.4%, GRN 36.5%, CON 8.5%, LD 7.7%.</description>
       <content:encoded><![CDATA[<p><strong>Harlesden &amp; Kensal Green Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.4%</td></tr><tr><td>GRN</td><td>36.5%</td></tr><tr><td>CON</td><td>8.5%</td></tr><tr><td>LD</td><td>7.7%</td></tr><tr><td>REF</td><td>6.8%</td></tr><tr><td>OTH</td><td>1.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/harlesden-and-kensal-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Kenton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/kenton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/kenton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Kenton</category>
       <description>Kenton ward projected shares: CON 36.6%, LAB 34.5%, GRN 9.6%, REF 8.9%.</description>
       <content:encoded><![CDATA[<p><strong>Kenton Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.6%</td></tr><tr><td>LAB</td><td>34.5%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>OTH</td><td>4.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/kenton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Kilburn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/kilburn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/kilburn#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Kilburn</category>
       <description>Kilburn ward projected shares: GRN 40.9%, LAB 33.3%, REF 9.1%, CON 8.4%.</description>
       <content:encoded><![CDATA[<p><strong>Kilburn Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>40.9%</td></tr><tr><td>LAB</td><td>33.3%</td></tr><tr><td>REF</td><td>9.1%</td></tr><tr><td>CON</td><td>8.4%</td></tr><tr><td>LD</td><td>8.3%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/kilburn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Kingsbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/kingsbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/kingsbury#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Kingsbury</category>
       <description>Kingsbury ward projected shares: LAB 43.3%, CON 19.0%, GRN 15.3%, REF 9.1%.</description>
       <content:encoded><![CDATA[<p><strong>Kingsbury Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.3%</td></tr><tr><td>CON</td><td>19.0%</td></tr><tr><td>GRN</td><td>15.3%</td></tr><tr><td>REF</td><td>9.1%</td></tr><tr><td>OTH</td><td>7.4%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/kingsbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Northwick Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/brent/northwick-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/brent/northwick-park#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Northwick Park</category>
       <description>Northwick Park ward projected shares: LAB 36.2%, CON 33.5%, GRN 10.7%, REF 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Northwick Park Ward (Brent)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>CON</td><td>33.5%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>REF</td><td>8.3%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>OTH</td><td>5.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/brent/northwick-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

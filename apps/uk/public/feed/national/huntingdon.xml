@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/huntingdon</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Huntingdon (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/huntingdon.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Huntingdon: CON HOLD: Projected to retain Huntingdon with 32.9% (range 31.0–35.2%), ahead of LAB (26.8%) by 6.1 pts.</title>
       <link>https://pollingdata.uk/constituency/huntingdon</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/huntingdon#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/huntingdon#projection-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>CON HOLD: Projected to retain Huntingdon with 32.9% (range 31.0–35.2%), ahead of LAB (26.8%) by 6.1 pts.</description>
       <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Huntingdon with 32.9% (range 31.0–35.2%), ahead of LAB (26.8%) by 6.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>32.9%</td><td>31.0% – 35.2%</td></tr><tr><td><strong>LAB</strong></td><td>26.8%</td><td>25.3% – 28.4%</td></tr><tr><td><strong>REF</strong></td><td>22.8%</td><td>21.1% – 24.4%</td></tr><tr><td><strong>GRN</strong></td><td>9.1%</td><td>7.5% – 10.8%</td></tr><tr><td><strong>LD</strong></td><td>7.3%</td><td>5.5% – 9.0%</td></tr><tr><td><strong>OTH</strong></td><td>0.9%</td><td>0.0% – 2.8%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/huntingdon'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 3.0% swing to challenge CON in Huntingdon</title>
       <link>https://pollingdata.uk/constituency/huntingdon</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/huntingdon#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/huntingdon#tactical-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>In Huntingdon, CON leads on 32.9% followed by LAB on 26.8%. A swing of 3.0% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Huntingdon, CON leads on 32.9% followed by LAB on 26.8%. A swing of 3.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/huntingdon'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

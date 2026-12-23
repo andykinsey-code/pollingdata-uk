@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/stroud</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Stroud (South West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/stroud.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Stroud: LAB HOLD: Projected to retain Stroud with 39.3% (range 37.1–42.1%), ahead of CON (23.9%) by 15.4 pts.</title>
       <link>https://pollingdata.uk/constituency/stroud</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/stroud#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/stroud#projection-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Stroud with 39.3% (range 37.1–42.1%), ahead of CON (23.9%) by 15.4 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Stroud with 39.3% (range 37.1–42.1%), ahead of CON (23.9%) by 15.4 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>39.3%</td><td>37.1% – 42.1%</td></tr><tr><td><strong>CON</strong></td><td>23.9%</td><td>22.4% – 25.4%</td></tr><tr><td><strong>REF</strong></td><td>17.4%</td><td>15.5% – 19.8%</td></tr><tr><td><strong>GRN</strong></td><td>15.2%</td><td>12.2% – 17.4%</td></tr><tr><td><strong>LD</strong></td><td>3.9%</td><td>1.5% – 5.8%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/stroud'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 7.7% swing to challenge LAB in Stroud</title>
       <link>https://pollingdata.uk/constituency/stroud</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/stroud#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/stroud#tactical-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>In Stroud, LAB leads on 39.3% followed by CON on 23.9%. A swing of 7.7% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Stroud, LAB leads on 39.3% followed by CON on 23.9%. A swing of 7.7% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/stroud'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

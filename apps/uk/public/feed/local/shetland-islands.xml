@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/shetland-islands</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Shetland Islands (7 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/shetland-islands.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Shetland Islands Council: IND (23 Seats)</title>
       <link>https://pollingdata.uk/local/shetland-islands</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands#control-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>Shetland Islands Council status: IND. Composition (23 total seats): SNP: 1, Green: 1, Other: 21.</description>
       <content:encoded><![CDATA[<p><strong>Shetland Islands Council (Scotland)</strong></p><p><strong>Political Control:</strong> IND</p><p><strong>Seat Distribution (23 seats):</strong> SNP: 1, Green: 1, Other: 21</p><p><a href='https://pollingdata.uk/local/shetland-islands'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Lerwick North and Bressay Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shetland-islands/lerwick-north-and-bressay</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands/lerwick-north-and-bressay#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Lerwick North and Bressay</category>
       <description>Lerwick North and Bressay ward projected shares: LD 43.5%, SNP 20.2%, GRN 17.1%, REF 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Lerwick North and Bressay Ward (Shetland Islands)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>43.5%</td></tr><tr><td>SNP</td><td>20.2%</td></tr><tr><td>GRN</td><td>17.1%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>LAB</td><td>5.3%</td></tr><tr><td>CON</td><td>1.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/shetland-islands/lerwick-north-and-bressay'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Lerwick South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shetland-islands/lerwick-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands/lerwick-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Lerwick South</category>
       <description>Lerwick South ward projected shares: LD 46.1%, SNP 19.9%, GRN 14.7%, REF 11.8%.</description>
       <content:encoded><![CDATA[<p><strong>Lerwick South Ward (Shetland Islands)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.1%</td></tr><tr><td>SNP</td><td>19.9%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>REF</td><td>11.8%</td></tr><tr><td>LAB</td><td>5.2%</td></tr><tr><td>CON</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/shetland-islands/lerwick-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>North Isles Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shetland-islands/north-isles</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands/north-isles#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: North Isles</category>
       <description>North Isles ward projected shares: LD 48.1%, SNP 18.2%, GRN 13.5%, REF 12.6%.</description>
       <content:encoded><![CDATA[<p><strong>North Isles Ward (Shetland Islands)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.1%</td></tr><tr><td>SNP</td><td>18.2%</td></tr><tr><td>GRN</td><td>13.5%</td></tr><tr><td>REF</td><td>12.6%</td></tr><tr><td>LAB</td><td>4.7%</td></tr><tr><td>CON</td><td>2.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/shetland-islands/north-isles'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Shetland Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shetland-islands/shetland-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands/shetland-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Shetland Central</category>
       <description>Shetland Central ward projected shares: LD 48.0%, SNP 18.5%, GRN 14.8%, REF 11.5%.</description>
       <content:encoded><![CDATA[<p><strong>Shetland Central Ward (Shetland Islands)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.0%</td></tr><tr><td>SNP</td><td>18.5%</td></tr><tr><td>GRN</td><td>14.8%</td></tr><tr><td>REF</td><td>11.5%</td></tr><tr><td>LAB</td><td>5.0%</td></tr><tr><td>CON</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/shetland-islands/shetland-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Shetland North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shetland-islands/shetland-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands/shetland-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Shetland North</category>
       <description>Shetland North ward projected shares: LD 44.7%, SNP 18.6%, GRN 18.1%, REF 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Shetland North Ward (Shetland Islands)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.7%</td></tr><tr><td>SNP</td><td>18.6%</td></tr><tr><td>GRN</td><td>18.1%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>LAB</td><td>4.7%</td></tr><tr><td>CON</td><td>2.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/shetland-islands/shetland-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Shetland South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shetland-islands/shetland-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands/shetland-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Shetland South</category>
       <description>Shetland South ward projected shares: LD 49.1%, SNP 18.0%, GRN 14.4%, REF 11.2%.</description>
       <content:encoded><![CDATA[<p><strong>Shetland South Ward (Shetland Islands)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>49.1%</td></tr><tr><td>SNP</td><td>18.0%</td></tr><tr><td>GRN</td><td>14.4%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>LAB</td><td>5.0%</td></tr><tr><td>CON</td><td>2.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/shetland-islands/shetland-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Shetland West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/shetland-islands/shetland-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/shetland-islands/shetland-west#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Shetland West</category>
       <description>Shetland West ward projected shares: LD 48.9%, SNP 17.6%, GRN 14.7%, REF 11.5%.</description>
       <content:encoded><![CDATA[<p><strong>Shetland West Ward (Shetland Islands)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.9%</td></tr><tr><td>SNP</td><td>17.6%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>REF</td><td>11.5%</td></tr><tr><td>LAB</td><td>4.9%</td></tr><tr><td>CON</td><td>2.3%</td></tr><tr><td>PC</td><td>0.2%</td></tr></table><p><a href='https://pollingdata.uk/local/shetland-islands/shetland-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

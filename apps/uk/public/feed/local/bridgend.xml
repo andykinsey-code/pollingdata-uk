@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/bridgend</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Bridgend (28 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/bridgend.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bridgend Council: LAB (51 Seats)</title>
       <link>https://pollingdata.uk/local/bridgend</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/bridgend#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bridgend#control-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>Bridgend Council status: LAB. Composition (51 total seats): Labour: 26, Plaid Cymru: 1, Other: 24.</description>
       <content:encoded><![CDATA[<p><strong>Bridgend Council (Wales)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 26, Plaid Cymru: 1, Other: 24</p><p><a href='https://pollingdata.uk/local/bridgend'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Aberkenfig Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/aberkenfig</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/aberkenfig#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Aberkenfig</category>
       <description>Aberkenfig ward projected shares: LAB 33.1%, REF 26.1%, CON 14.4%, PC 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Aberkenfig Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.1%</td></tr><tr><td>REF</td><td>26.1%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>PC</td><td>12.0%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>OTH</td><td>5.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/aberkenfig'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Blackmill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/blackmill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/blackmill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Blackmill</category>
       <description>Blackmill ward projected shares: LAB 38.8%, REF 32.1%, PC 18.5%, GRN 5.1%.</description>
       <content:encoded><![CDATA[<p><strong>Blackmill Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.8%</td></tr><tr><td>REF</td><td>32.1%</td></tr><tr><td>PC</td><td>18.5%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>CON</td><td>4.2%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/blackmill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Brackla East and Coychurch Lower Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/brackla-east-and-coychurch-lower</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/brackla-east-and-coychurch-lower#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Brackla East and Coychurch Lower</category>
       <description>Brackla East and Coychurch Lower ward projected shares: LAB 32.9%, REF 25.6%, CON 15.2%, PC 11.9%.</description>
       <content:encoded><![CDATA[<p><strong>Brackla East and Coychurch Lower Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>CON</td><td>15.2%</td></tr><tr><td>PC</td><td>11.9%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>5.7%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/brackla-east-and-coychurch-lower'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Brackla East Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/brackla-east-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/brackla-east-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Brackla East Central</category>
       <description>Brackla East Central ward projected shares: LAB 34.4%, REF 24.9%, CON 13.7%, PC 12.5%.</description>
       <content:encoded><![CDATA[<p><strong>Brackla East Central Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.4%</td></tr><tr><td>REF</td><td>24.9%</td></tr><tr><td>CON</td><td>13.7%</td></tr><tr><td>PC</td><td>12.5%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>OTH</td><td>5.3%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/brackla-east-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Brackla West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/brackla-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/brackla-west#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Brackla West</category>
       <description>Brackla West ward projected shares: LAB 36.2%, REF 26.7%, PC 11.8%, CON 10.4%.</description>
       <content:encoded><![CDATA[<p><strong>Brackla West Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>PC</td><td>11.8%</td></tr><tr><td>CON</td><td>10.4%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>5.8%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/brackla-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Brackla West Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/brackla-west-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/brackla-west-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Brackla West Central</category>
       <description>Brackla West Central ward projected shares: LAB 32.6%, REF 25.2%, CON 14.2%, PC 13.5%.</description>
       <content:encoded><![CDATA[<p><strong>Brackla West Central Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.6%</td></tr><tr><td>REF</td><td>25.2%</td></tr><tr><td>CON</td><td>14.2%</td></tr><tr><td>PC</td><td>13.5%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>5.6%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/brackla-west-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Bridgend Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/bridgend-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/bridgend-central#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bridgend Central</category>
       <description>Bridgend Central ward projected shares: LAB 34.0%, REF 27.1%, CON 13.8%, PC 11.3%.</description>
       <content:encoded><![CDATA[<p><strong>Bridgend Central Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.0%</td></tr><tr><td>REF</td><td>27.1%</td></tr><tr><td>CON</td><td>13.8%</td></tr><tr><td>PC</td><td>11.3%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>5.0%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/bridgend-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Bryntirion, Laleston and Merthyr Mawr Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/bryntirion-laleston-and-merthyr-mawr</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/bryntirion-laleston-and-merthyr-mawr#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bryntirion, Laleston and Merthyr Mawr</category>
       <description>Bryntirion, Laleston and Merthyr Mawr ward projected shares: LAB 36.8%, REF 23.4%, CON 13.6%, PC 11.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bryntirion, Laleston and Merthyr Mawr Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.8%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>CON</td><td>13.6%</td></tr><tr><td>PC</td><td>11.8%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>OTH</td><td>5.2%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/bryntirion-laleston-and-merthyr-mawr'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Caerau Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/caerau</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/caerau#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Caerau</category>
       <description>Caerau ward projected shares: LAB 39.6%, REF 29.3%, PC 17.0%, CON 6.4%.</description>
       <content:encoded><![CDATA[<p><strong>Caerau Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.6%</td></tr><tr><td>REF</td><td>29.3%</td></tr><tr><td>PC</td><td>17.0%</td></tr><tr><td>CON</td><td>6.4%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/caerau'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Cefn-glas Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bridgend/cefn-glas</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bridgend/cefn-glas#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Cefn-glas</category>
       <description>Cefn-glas ward projected shares: LAB 32.7%, REF 27.2%, CON 14.7%, PC 11.5%.</description>
       <content:encoded><![CDATA[<p><strong>Cefn-glas Ward (Bridgend)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.7%</td></tr><tr><td>REF</td><td>27.2%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>PC</td><td>11.5%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>OTH</td><td>5.5%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bridgend/cefn-glas'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

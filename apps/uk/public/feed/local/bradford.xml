@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/bradford</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Bradford (30 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/bradford.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bradford Council: REF min (90 Seats)</title>
       <link>https://pollingdata.uk/local/bradford</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/bradford#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bradford#control-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>Bradford Council status: REF min. Composition (90 total seats): Labour: 17, Conservative: 18, Lib Dem: 1, Green: 9, Reform UK: 29, Other: 16.</description>
       <content:encoded><![CDATA[<p><strong>Bradford Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> REF min</p><p><strong>Seat Distribution (90 seats):</strong> Labour: 17, Conservative: 18, Lib Dem: 1, Green: 9, Reform UK: 29, Other: 16</p><p><a href='https://pollingdata.uk/local/bradford'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Baildon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/baildon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/baildon#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Baildon</category>
       <description>Baildon ward projected shares: LAB 35.9%, CON 29.0%, REF 22.6%, GRN 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Baildon Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>CON</td><td>29.0%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/baildon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bingley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/bingley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/bingley#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bingley</category>
       <description>Bingley ward projected shares: LAB 38.7%, CON 26.5%, REF 21.9%, GRN 10.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bingley Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.7%</td></tr><tr><td>CON</td><td>26.5%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/bingley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bingley Rural Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/bingley-rural</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/bingley-rural#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bingley Rural</category>
       <description>Bingley Rural ward projected shares: LAB 38.0%, CON 26.4%, REF 21.3%, GRN 11.3%.</description>
       <content:encoded><![CDATA[<p><strong>Bingley Rural Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.0%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>11.3%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/bingley-rural'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bolton and Undercliffe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/bolton-and-undercliffe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/bolton-and-undercliffe#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bolton and Undercliffe</category>
       <description>Bolton and Undercliffe ward projected shares: LAB 34.5%, REF 20.9%, OTH 18.9%, GRN 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Bolton and Undercliffe Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.5%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>OTH</td><td>18.9%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>CON</td><td>10.4%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/bolton-and-undercliffe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bowling and Barkerend Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/bowling-and-barkerend</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/bowling-and-barkerend#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bowling and Barkerend</category>
       <description>Bowling and Barkerend ward projected shares: LAB 32.0%, OTH 25.2%, REF 18.7%, GRN 12.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bowling and Barkerend Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>OTH</td><td>25.2%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>GRN</td><td>12.8%</td></tr><tr><td>CON</td><td>7.7%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/bowling-and-barkerend'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Bradford Moor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/bradford-moor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/bradford-moor#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Bradford Moor</category>
       <description>Bradford Moor ward projected shares: OTH 37.9%, LAB 27.1%, REF 13.9%, GRN 11.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bradford Moor Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>37.9%</td></tr><tr><td>LAB</td><td>27.1%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>CON</td><td>5.7%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/bradford-moor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>City Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/city</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/city#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: City</category>
       <description>City ward projected shares: OTH 32.3%, LAB 30.4%, GRN 17.7%, REF 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>City Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>32.3%</td></tr><tr><td>LAB</td><td>30.4%</td></tr><tr><td>GRN</td><td>17.7%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>CON</td><td>6.2%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/city'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Clayton and Fairweather Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/clayton-and-fairweather-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/clayton-and-fairweather-green#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Clayton and Fairweather Green</category>
       <description>Clayton and Fairweather Green ward projected shares: LAB 33.0%, OTH 22.5%, REF 16.9%, GRN 13.8%.</description>
       <content:encoded><![CDATA[<p><strong>Clayton and Fairweather Green Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.0%</td></tr><tr><td>OTH</td><td>22.5%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>GRN</td><td>13.8%</td></tr><tr><td>CON</td><td>11.9%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/clayton-and-fairweather-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Craven Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/craven</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/craven#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Craven</category>
       <description>Craven ward projected shares: CON 42.2%, LAB 31.7%, REF 15.9%, GRN 7.1%.</description>
       <content:encoded><![CDATA[<p><strong>Craven Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.2%</td></tr><tr><td>LAB</td><td>31.7%</td></tr><tr><td>REF</td><td>15.9%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/craven'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Eccleshill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bradford/eccleshill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bradford/eccleshill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Eccleshill</category>
       <description>Eccleshill ward projected shares: LAB 35.9%, REF 24.6%, OTH 14.6%, GRN 10.2%.</description>
       <content:encoded><![CDATA[<p><strong>Eccleshill Ward (Bradford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>REF</td><td>24.6%</td></tr><tr><td>OTH</td><td>14.6%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>CON</td><td>10.1%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bradford/eccleshill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

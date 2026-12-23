@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/derby</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Derby (18 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/derby.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Derby Council: LAB min (51 Seats)</title>
       <link>https://pollingdata.uk/local/derby</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/derby#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/derby#control-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>Derby Council status: LAB min. Composition (51 total seats): Labour: 24, Conservative: 14, Lib Dem: 3, Reform UK: 6, Other: 4.</description>
       <content:encoded><![CDATA[<p><strong>Derby Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 24, Conservative: 14, Lib Dem: 3, Reform UK: 6, Other: 4</p><p><a href='https://pollingdata.uk/local/derby'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/abbey#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Abbey</category>
       <description>Abbey ward projected shares: LAB 62.9%, LD 13.3%, CON 10.5%, REF 7.2%.</description>
       <content:encoded><![CDATA[<p><strong>Abbey Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>62.9%</td></tr><tr><td>LD</td><td>13.3%</td></tr><tr><td>CON</td><td>10.5%</td></tr><tr><td>REF</td><td>7.2%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>OTH</td><td>1.6%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Allestree Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/allestree</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/allestree#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Allestree</category>
       <description>Allestree ward projected shares: CON 33.7%, LAB 28.8%, REF 23.2%, GRN 9.8%.</description>
       <content:encoded><![CDATA[<p><strong>Allestree Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.7%</td></tr><tr><td>LAB</td><td>28.8%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/allestree'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Alvaston North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/alvaston-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/alvaston-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Alvaston North</category>
       <description>Alvaston North ward projected shares: REF 56.1%, LAB 34.1%, LD 4.6%, CON 3.5%.</description>
       <content:encoded><![CDATA[<p><strong>Alvaston North Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>56.1%</td></tr><tr><td>LAB</td><td>34.1%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>CON</td><td>3.5%</td></tr><tr><td>OTH</td><td>1.7%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/alvaston-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Alvaston South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/alvaston-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/alvaston-south#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Alvaston South</category>
       <description>Alvaston South ward projected shares: REF 53.0%, LAB 40.2%, CON 3.7%, LD 3.1%.</description>
       <content:encoded><![CDATA[<p><strong>Alvaston South Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>53.0%</td></tr><tr><td>LAB</td><td>40.2%</td></tr><tr><td>CON</td><td>3.7%</td></tr><tr><td>LD</td><td>3.1%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/alvaston-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Arboretum Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/arboretum</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/arboretum#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Arboretum</category>
       <description>Arboretum ward projected shares: LAB 69.2%, CON 14.8%, LD 8.2%, REF 4.5%.</description>
       <content:encoded><![CDATA[<p><strong>Arboretum Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>69.2%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>LD</td><td>8.2%</td></tr><tr><td>REF</td><td>4.5%</td></tr><tr><td>OTH</td><td>3.2%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/arboretum'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Blagreaves Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/blagreaves</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/blagreaves#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Blagreaves</category>
       <description>Blagreaves ward projected shares: LAB 34.2%, REF 29.0%, CON 15.6%, OTH 10.3%.</description>
       <content:encoded><![CDATA[<p><strong>Blagreaves Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.2%</td></tr><tr><td>REF</td><td>29.0%</td></tr><tr><td>CON</td><td>15.6%</td></tr><tr><td>OTH</td><td>10.3%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/blagreaves'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Chaddesden East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/chaddesden-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/chaddesden-east#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Chaddesden East</category>
       <description>Chaddesden East ward projected shares: CON 47.5%, LAB 34.9%, REF 12.1%, GRN 3.2%.</description>
       <content:encoded><![CDATA[<p><strong>Chaddesden East Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>47.5%</td></tr><tr><td>LAB</td><td>34.9%</td></tr><tr><td>REF</td><td>12.1%</td></tr><tr><td>GRN</td><td>3.2%</td></tr><tr><td>LD</td><td>2.3%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/chaddesden-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Chaddesden North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/chaddesden-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/chaddesden-north#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Chaddesden North</category>
       <description>Chaddesden North ward projected shares: LAB 36.6%, LD 35.8%, CON 21.5%, REF 6.1%.</description>
       <content:encoded><![CDATA[<p><strong>Chaddesden North Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>LD</td><td>35.8%</td></tr><tr><td>CON</td><td>21.5%</td></tr><tr><td>REF</td><td>6.1%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/chaddesden-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Chaddesden West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/chaddesden-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/chaddesden-west#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Chaddesden West</category>
       <description>Chaddesden West ward projected shares: LAB 49.4%, CON 37.3%, REF 7.1%, LD 6.2%.</description>
       <content:encoded><![CDATA[<p><strong>Chaddesden West Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.4%</td></tr><tr><td>CON</td><td>37.3%</td></tr><tr><td>REF</td><td>7.1%</td></tr><tr><td>LD</td><td>6.2%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/chaddesden-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Chellaston &amp; Shelton Lock Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/derby/chellaston-and-shelton-lock</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/derby/chellaston-and-shelton-lock#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Chellaston &amp; Shelton Lock</category>
       <description>Chellaston &amp; Shelton Lock ward projected shares: OTH 37.0%, CON 22.6%, LAB 19.1%, REF 15.9%.</description>
       <content:encoded><![CDATA[<p><strong>Chellaston &amp; Shelton Lock Ward (Derby)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>37.0%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>LAB</td><td>19.1%</td></tr><tr><td>REF</td><td>15.9%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>GRN</td><td>2.2%</td></tr></table><p><a href='https://pollingdata.uk/local/derby/chellaston-and-shelton-lock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

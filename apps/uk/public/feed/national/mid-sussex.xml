@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/mid-sussex</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Mid Sussex (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/mid-sussex.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mid Sussex: LD HOLD: Projected to retain Mid Sussex with 35.0% (range 32.4–38.6%), ahead of CON (26.2%) by 8.8 pts.</title>
       <link>https://pollingdata.uk/constituency/mid-sussex</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-sussex#projection-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-sussex#projection-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>LD HOLD: Projected to retain Mid Sussex with 35.0% (range 32.4–38.6%), ahead of CON (26.2%) by 8.8 pts.</description>
       <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Mid Sussex with 35.0% (range 32.4–38.6%), ahead of CON (26.2%) by 8.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>35.0%</td><td>32.4% – 38.6%</td></tr><tr><td><strong>CON</strong></td><td>26.2%</td><td>23.8% – 28.1%</td></tr><tr><td><strong>REF</strong></td><td>17.6%</td><td>15.9% – 19.4%</td></tr><tr><td><strong>LAB</strong></td><td>14.3%</td><td>10.5% – 17.0%</td></tr><tr><td><strong>GRN</strong></td><td>6.5%</td><td>4.7% – 8.7%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.0%</td><td>0.0% – 1.6%</td></tr></table><p><a href='https://pollingdata.uk/constituency/mid-sussex'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 4.4% swing to challenge LD in Mid Sussex</title>
       <link>https://pollingdata.uk/constituency/mid-sussex</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-sussex#tactical-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-sussex#tactical-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>In Mid Sussex, LD leads on 35.0% followed by CON on 26.2%. A swing of 4.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Mid Sussex, LD leads on 35.0% followed by CON on 26.2%. A swing of 4.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/mid-sussex'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

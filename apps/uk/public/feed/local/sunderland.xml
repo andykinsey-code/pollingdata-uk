@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/sunderland</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Sunderland (25 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:44 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/sunderland.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sunderland Council: REF (75 Seats)</title>
       <link>https://pollingdata.uk/local/sunderland</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/sunderland#control-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/sunderland#control-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <description>Sunderland Council status: REF. Composition (75 total seats): Labour: 5, Lib Dem: 12, Reform UK: 57, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Sunderland Council (North East)</strong></p><p><strong>Political Control:</strong> REF</p><p><strong>Seat Distribution (75 seats):</strong> Labour: 5, Lib Dem: 12, Reform UK: 57, Other: 1</p><p><a href='https://pollingdata.uk/local/sunderland'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Barnes Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/barnes</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/barnes#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Barnes</category>
       <description>Barnes ward projected shares: REF 34.1%, LAB 33.8%, CON 14.4%, GRN 10.5%.</description>
       <content:encoded><![CDATA[<p><strong>Barnes Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.1%</td></tr><tr><td>LAB</td><td>33.8%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>7.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/barnes'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/castle#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Castle</category>
       <description>Castle ward projected shares: REF 39.8%, LAB 39.6%, CON 9.9%, GRN 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Castle Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>39.8%</td></tr><tr><td>LAB</td><td>39.6%</td></tr><tr><td>CON</td><td>9.9%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Copt Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/copt-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/copt-hill#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Copt Hill</category>
       <description>Copt Hill ward projected shares: LAB 38.8%, REF 38.1%, CON 12.1%, GRN 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Copt Hill Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.8%</td></tr><tr><td>REF</td><td>38.1%</td></tr><tr><td>CON</td><td>12.1%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/copt-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Doxford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/doxford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/doxford#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Doxford</category>
       <description>Doxford ward projected shares: LAB 41.6%, REF 35.2%, CON 12.7%, GRN 6.1%.</description>
       <content:encoded><![CDATA[<p><strong>Doxford Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.6%</td></tr><tr><td>REF</td><td>35.2%</td></tr><tr><td>CON</td><td>12.7%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/doxford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Fulwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/fulwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/fulwell#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Fulwell</category>
       <description>Fulwell ward projected shares: REF 36.7%, LAB 30.6%, CON 15.9%, GRN 9.0%.</description>
       <content:encoded><![CDATA[<p><strong>Fulwell Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>36.7%</td></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>CON</td><td>15.9%</td></tr><tr><td>GRN</td><td>9.0%</td></tr><tr><td>LD</td><td>7.4%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/fulwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Hendon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/hendon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/hendon#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Hendon</category>
       <description>Hendon ward projected shares: LAB 38.2%, REF 33.8%, GRN 11.6%, CON 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Hendon Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>REF</td><td>33.8%</td></tr><tr><td>GRN</td><td>11.6%</td></tr><tr><td>CON</td><td>9.7%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/hendon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Hetton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/hetton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/hetton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Hetton</category>
       <description>Hetton ward projected shares: REF 38.3%, LAB 37.7%, CON 12.6%, GRN 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Hetton Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>38.3%</td></tr><tr><td>LAB</td><td>37.7%</td></tr><tr><td>CON</td><td>12.6%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/hetton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Houghton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/houghton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/houghton#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Houghton</category>
       <description>Houghton ward projected shares: REF 39.3%, LAB 38.3%, CON 11.7%, GRN 6.3%.</description>
       <content:encoded><![CDATA[<p><strong>Houghton Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>39.3%</td></tr><tr><td>LAB</td><td>38.3%</td></tr><tr><td>CON</td><td>11.7%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/houghton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Millfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/millfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/millfield#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Millfield</category>
       <description>Millfield ward projected shares: LAB 37.7%, REF 30.3%, GRN 13.0%, CON 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Millfield Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.7%</td></tr><tr><td>REF</td><td>30.3%</td></tr><tr><td>GRN</td><td>13.0%</td></tr><tr><td>CON</td><td>11.7%</td></tr><tr><td>LD</td><td>7.2%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/millfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Pallion Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/sunderland/pallion</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/sunderland/pallion#projection</guid>
-      <pubDate>Tue, 22 Dec 2026 19:08:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:47:44 +0000</pubDate>
       <category>Ward: Pallion</category>
       <description>Pallion ward projected shares: LAB 37.5%, REF 35.1%, CON 10.6%, GRN 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>Pallion Ward (Sunderland)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>REF</td><td>35.1%</td></tr><tr><td>CON</td><td>10.6%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>PC</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/sunderland/pallion'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
