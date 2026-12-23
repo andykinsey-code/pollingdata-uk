@@ -1,0 +1,445 @@
+---
+import { loadSimSeats } from "../../../lib/data";
+import { formatCouncilName } from "../../../utils/formatCouncilName";
+
+export function getStaticPaths() {
+  const seats = loadSimSeats();
+  return seats.map((seat) => ({
+    params: { slug: seat.slug },
+    props: { seat }
+  }));
+}
+
+const { seat } = Astro.props;
+
+const PARTY_CONFIG: Record<string, { name: string; short: string; color: string }> = {
+  LAB: { name: "Labour", short: "Labour", color: "#dc2626" },
+  CON: { name: "Conservative", short: "Conservatives", color: "#1d4ed8" },
+  REF: { name: "Reform UK", short: "Reform UK", color: "#06b6d4" },
+  LD:  { name: "Liberal Democrats", short: "Lib Dems", color: "#f59e0b" },
+  GRN: { name: "Green Party", short: "Greens", color: "#059669" },
+  SNP: { name: "SNP", short: "SNP", color: "#eab308" },
+  PC:  { name: "Plaid Cymru", short: "Plaid Cymru", color: "#15803d" },
+  OTH: { name: "Others", short: "Others", color: "#64748b" }
+};
+
+const comboShares = seat.models?.COMBO?.shares || {};
+const baselineShares = seat.baseline_2024 || {};
+
+// Sort parties by projected COMBO share
+const allCodes = Object.keys({ ...comboShares, ...baselineShares });
+const sortedCodes = allCodes
+  .filter((c) => (comboShares[c] ?? 0) > 0 || (baselineShares[c] ?? 0) > 0)
+  .sort((a, b) => (comboShares[b] ?? 0) - (comboShares[a] ?? 0));
+
+const topCodes = sortedCodes.slice(0, 4);
+
+const projWinnerCode = topCodes[0] || "OTH";
+const runnerUpCode = topCodes[1] || "OTH";
+const projWinner = PARTY_CONFIG[projWinnerCode] || { name: projWinnerCode, short: projWinnerCode, color: "#64748b" };
+const runnerUp = PARTY_CONFIG[runnerUpCode] || { name: runnerUpCode, short: runnerUpCode, color: "#64748b" };
+
+const prevWinnerCode = seat.winner_2024 || "OTH";
+const prevWinner = PARTY_CONFIG[prevWinnerCode] || { name: prevWinnerCode, short: prevWinnerCode, color: "#64748b" };
+
+const winnerShare = Number(comboShares[projWinnerCode] ?? 0);
+const runnerShare = Number(comboShares[runnerUpCode] ?? 0);
+const margin = Number((winnerShare - runnerShare).toFixed(1));
+const isGain = projWinnerCode !== prevWinnerCode;
+
+// Formatting seat name
+const displayName = formatCouncilName(seat.name);
+
+// Two-party swing between 2024 winner and projected winner
+let swingText = "";
+if (isGain && prevWinnerCode in comboShares && projWinnerCode in comboShares) {
+  const chgProj = (comboShares[projWinnerCode] ?? 0) - (baselineShares[projWinnerCode] ?? 0);
+  const chgPrev = (comboShares[prevWinnerCode] ?? 0) - (baselineShares[prevWinnerCode] ?? 0);
+  const rawSwing = (chgProj - chgPrev) / 2;
+  const swingVal = Math.abs(Number(rawSwing.toFixed(1)));
+  swingText = `${swingVal}% swing: ${prevWinner.short} → ${projWinner.short}`;
+} else {
+  swingText = `${projWinner.short} lead: +${margin}%`;
+}
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=1200, height=675, initial-scale=1" />
+    <title>{displayName} Seat Projection | Social Card | PollingData.uk</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        width: 1200px;
+        height: 675px;
+        overflow: hidden;
+        background-color: #0f172a;
+        color: #f8fafc;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 44px 56px;
+        position: relative;
+        -webkit-font-smoothing: antialiased;
+      }
+      .bg-glow {
+        position: absolute;
+        width: 500px;
+        height: 500px;
+        border-radius: 50%;
+        filter: blur(130px);
+        opacity: 0.18;
+        pointer-events: none;
+        top: -100px;
+        right: -80px;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 20px;
+        position: relative;
+        z-index: 2;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .brand-title {
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+      }
+      .brand-tld {
+        color: #38bdf8;
+      }
+      .region-badge {
+        background: #1e293b;
+        color: #94a3b8;
+        border: 1px solid #334155;
+        padding: 6px 14px;
+        border-radius: 9999px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      .outcome-badge {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 22px;
+        border-radius: 9999px;
+        font-size: 16px;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .main {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin-top: 4px;
+        margin-bottom: 4px;
+      }
+      .title-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+      .seat-name {
+        font-size: 38px;
+        font-weight: 900;
+        letter-spacing: -0.03em;
+        color: #ffffff;
+        line-height: 1.15;
+      }
+      .model-meta {
+        font-size: 15px;
+        font-weight: 500;
+        color: #94a3b8;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .model-meta strong {
+        color: #e2e8f0;
+      }
+      .chart-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 16px;
+        padding: 20px 26px;
+      }
+      .legend-row {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #94a3b8;
+        margin-bottom: 4px;
+      }
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .legend-swatch-now {
+        width: 14px;
+        height: 10px;
+        border-radius: 2px;
+        background: #38bdf8;
+      }
+      .legend-swatch-prev {
+        width: 14px;
+        height: 10px;
+        border-radius: 2px;
+        background: #475569;
+      }
+      .bar-pair-row {
+        display: grid;
+        grid-template-columns: 160px 1fr 110px;
+        align-items: center;
+        gap: 20px;
+      }
+      .party-label {
+        font-size: 17px;
+        font-weight: 700;
+        color: #f1f5f9;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .party-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 4px;
+        flex-shrink: 0;
+      }
+      .bars-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+      .single-bar-line {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .bar-track {
+        flex: 1;
+        background: rgba(15, 23, 42, 0.7);
+        border-radius: 6px;
+        height: 18px;
+        overflow: hidden;
+      }
+      .bar-fill-now {
+        height: 100%;
+        border-radius: 4px;
+      }
+      .bar-fill-base {
+        height: 100%;
+        border-radius: 4px;
+        opacity: 0.45;
+      }
+      .bar-val {
+        width: 52px;
+        font-size: 14px;
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+        color: #ffffff;
+        text-align: right;
+      }
+      .bar-val-base {
+        width: 52px;
+        font-size: 13px;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        color: #94a3b8;
+        text-align: right;
+      }
+      .delta-box {
+        text-align: right;
+        font-size: 15px;
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+      }
+      .delta-up {
+        color: #4ade80;
+      }
+      .delta-down {
+        color: #f87171;
+      }
+      .delta-nc {
+        color: #94a3b8;
+      }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid #334155;
+        padding-top: 18px;
+        font-size: 15px;
+        color: #94a3b8;
+        position: relative;
+        z-index: 2;
+      }
+      .swing-callout {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .swing-badge {
+        background: #1e293b;
+        color: #e2e8f0;
+        border: 1px solid #334155;
+        padding: 4px 12px;
+        border-radius: 6px;
+        font-weight: 700;
+      }
+      .watermark {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        color: #e2e8f0;
+      }
+      .dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: #38bdf8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-glow" style={`background-color: ${projWinner.color};`}></div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="40" height="40" role="img" aria-label="PollingData.uk icon">
+          <rect width="64" height="64" rx="14" fill="#1e293b"/>
+          <rect x="10" y="34" width="9" height="18" rx="2" fill="#dc2626"/>
+          <rect x="23" y="24" width="9" height="28" rx="2" fill="#1d4ed8"/>
+          <rect x="36" y="16" width="9" height="36" rx="2" fill="#06b6d4"/>
+          <rect x="49" y="28" width="9" height="24" rx="2" fill="#f59e0b"/>
+          <circle cx="52" cy="14" r="5" fill="#38bdf8"/>
+        </svg>
+        <span class="brand-title">PollingData<span class="brand-tld">.uk</span></span>
+        {seat.region && <span class="region-badge">{seat.region}</span>}
+      </div>
+
+      <div
+        class="outcome-badge"
+        style={`background-color: ${projWinner.color}22; color: ${projWinner.color === "#06b6d4" ? "#38bdf8" : projWinner.color}; border-color: ${projWinner.color}55;`}
+      >
+        {isGain ? (
+          <span>{projWinner.name.toUpperCase()} GAIN FROM {prevWinner.name.toUpperCase()}</span>
+        ) : (
+          <span>{projWinner.name.toUpperCase()} HOLD (+{margin}% MARGIN)</span>
+        )}
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <div class="title-row">
+        <h1 class="seat-name">{displayName}</h1>
+        <div class="model-meta">
+          <span>Model: <strong>Combo Consensus</strong></span>
+          <span>•</span>
+          <span>Baseline: <strong>2024 Election</strong></span>
+        </div>
+      </div>
+
+      <div class="chart-container">
+        <div class="legend-row">
+          <div class="legend-item">
+            <span class="legend-swatch-now"></span>
+            <span>Now (Combo Consensus)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-swatch-prev"></span>
+            <span>2024 Baseline Result</span>
+          </div>
+        </div>
+
+        {topCodes.map((code) => {
+          const cfg = PARTY_CONFIG[code] || { name: code, short: code, color: "#64748b" };
+          const nowVal = Number(comboShares[code] ?? 0);
+          const baseVal = Number(baselineShares[code] ?? 0);
+          const delta = Number((nowVal - baseVal).toFixed(1));
+
+          // Scale relative to 60% max
+          const nowWidth = Math.min(100, Math.max(3, (nowVal / 55) * 100));
+          const baseWidth = Math.min(100, Math.max(3, (baseVal / 55) * 100));
+
+          return (
+            <div class="bar-pair-row">
+              <div class="party-label">
+                <span class="party-dot" style={`background-color: ${cfg.color};`}></span>
+                <span>{cfg.short}</span>
+              </div>
+              <div class="bars-stack">
+                <div class="single-bar-line">
+                  <div class="bar-track">
+                    <div class="bar-fill-now" style={`width: ${nowWidth}%; background-color: ${cfg.color};`}></div>
+                  </div>
+                  <span class="bar-val">{nowVal.toFixed(1)}%</span>
+                </div>
+                <div class="single-bar-line">
+                  <div class="bar-track">
+                    <div class="bar-fill-base" style={`width: ${baseWidth}%; background-color: ${cfg.color};`}></div>
+                  </div>
+                  <span class="bar-val-base">{baseVal.toFixed(1)}%</span>
+                </div>
+              </div>
+              <div class="delta-box">
+                {delta > 0 ? (
+                  <span class="delta-up">▲ +{delta.toFixed(1)}</span>
+                ) : delta < 0 ? (
+                  <span class="delta-down">▼ {delta.toFixed(1)}</span>
+                ) : (
+                  <span class="delta-nc">nc</span>
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="swing-callout">
+        <span>Projection Summary:</span>
+        <span class="swing-badge">{swingText}</span>
+        {isGain && <span style="color: #cbd5e1; font-weight: 600;">FLIP</span>}
+      </div>
+      <div class="watermark">
+        <span>pollingdata.uk/constituency/{seat.slug}</span>
+        <span class="dot"></span>
+        <span style="color: #94a3b8; font-weight: 500;">Live Forecast</span>
+      </div>
+    </footer>
+  </body>
+</html>

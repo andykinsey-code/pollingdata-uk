@@ -22,9 +22,30 @@
     "run_worker_first": [
       "/llms.txt",
       "/og/*",
-      "/api/embed/*",
+      "/api/*",
+      "/cards/*",
       "/embeds/*"
     ]
+  },
+  "browser": {
+    "binding": "BROWSER"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SOCIAL_STATE_KV",
+      "id": "social_state_kv"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/30 * * * *"
+    ]
+  },
+  "vars": {
+    "SITE_ORIGIN": "https://pollingdata.uk",
+    "BUFFER_ORG_ID": "6b2bdea25548b295160eb317",
+    "BUFFER_X_CHANNEL_ID": "6b2bdf2e01be4a856cc8df0f",
+    "BUFFER_FB_CHANNEL_ID": "6b2bdeca01be4a856cc8db1a"
   },
   "r2_buckets": [
     {

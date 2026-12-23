@@ -1,0 +1,375 @@
+---
+import { loadNational } from "../../../lib/data";
+
+export function getStaticPaths() {
+  const national = loadNational();
+  const polls = national.recent_polls || [];
+  const paths: Array<{ params: { id: string }; props: { poll: any; pollIndex: number; national: any } }> = [];
+  const seenIds = new Set<string>();
+
+  function slugify(text: string): string {
+    return text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  }
+
+  function addPath(id: string, poll: any, pollIndex: number) {
+    if (!id || seenIds.has(id)) return;
+    seenIds.add(id);
+    paths.push({ params: { id }, props: { poll, pollIndex, national } });
+  }
+
+  polls.forEach((poll, idx) => {
+    if (idx === 0) {
+      addPath("latest", poll, 0);
+    }
+    addPath(String(idx), poll, idx);
+    const slug = slugify(`${poll.pollster}-${poll.raw_date}`);
+    if (slug) addPath(slug, poll, idx);
+  });
+
+  return paths;
+}
+
+const { poll, pollIndex, national } = Astro.props;
+const polls = national.recent_polls || [];
+
+const PARTY_CONFIG: Record<string, { name: string; short: string; color: string }> = {
+  LAB: { name: "Labour", short: "Labour", color: "#dc2626" },
+  CON: { name: "Conservative", short: "Conservatives", color: "#1d4ed8" },
+  REF: { name: "Reform UK", short: "Reform UK", color: "#06b6d4" },
+  LD:  { name: "Liberal Democrats", short: "Lib Dems", color: "#f59e0b" },
+  GRN: { name: "Green Party", short: "Greens", color: "#059669" },
+  SNP: { name: "SNP", short: "SNP", color: "#eab308" },
+  PC:  { name: "Plaid Cymru", short: "Plaid Cymru", color: "#15803d" },
+  OTH: { name: "Others", short: "Others", color: "#64748b" }
+};
+
+// Find previous poll by this pollster
+const prevPoll = polls.slice(pollIndex + 1).find((p: any) => p.pollster.toLowerCase() === poll.pollster.toLowerCase());
+const hasPrev = Boolean(prevPoll);
+
+// Determine parties to display: top 5 by share
+const trackedCodes = ["LAB", "CON", "REF", "LD", "GRN"];
+const pollParties = trackedCodes
+  .map((code) => {
+    const share = Number(poll[code] ?? 0);
+    const prevVal = hasPrev ? Number(prevPoll[code] ?? 0) : Number(national.polling_average?.[code] ?? 0);
+    const delta = Number((share - prevVal).toFixed(1));
+    return {
+      code,
+      meta: PARTY_CONFIG[code] || { name: code, short: code, color: "#64748b" },
+      share,
+      delta
+    };
+  })
+  .sort((a, b) => b.share - a.share);
+
+const top1 = pollParties[0];
+const top2 = pollParties[1];
+const leadMargin = top1 && top2 ? Number((top1.share - top2.share).toFixed(1)) : 0;
+const isTie = leadMargin === 0;
+
+const sampleStr = poll.sample_size ? `${Number(poll.sample_size).toLocaleString("en-GB")} adults` : "Nationally representative";
+const comparisonLabel = hasPrev ? `vs previous ${poll.pollster}` : "vs rolling average";
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=1200, height=675, initial-scale=1" />
+    <title>{poll.pollster} ({poll.raw_date}) | Social Card | PollingData.uk</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        width: 1200px;
+        height: 675px;
+        overflow: hidden;
+        background-color: #0f172a;
+        color: #f8fafc;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 48px 56px;
+        position: relative;
+        -webkit-font-smoothing: antialiased;
+      }
+      .bg-glow {
+        position: absolute;
+        width: 500px;
+        height: 500px;
+        border-radius: 50%;
+        filter: blur(120px);
+        opacity: 0.15;
+        pointer-events: none;
+        top: -100px;
+        right: -100px;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 24px;
+        position: relative;
+        z-index: 2;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .brand-title {
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+      }
+      .brand-tld {
+        color: #38bdf8;
+      }
+      .badge-category {
+        background: #1e293b;
+        color: #94a3b8;
+        border: 1px solid #334155;
+        padding: 6px 14px;
+        border-radius: 9999px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      .lead-badge {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 20px;
+        border-radius: 9999px;
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: 0.02em;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .main {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-top: 8px;
+        margin-bottom: 8px;
+      }
+      .pollster-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+      .pollster-name {
+        font-size: 44px;
+        font-weight: 900;
+        letter-spacing: -0.03em;
+        color: #ffffff;
+        line-height: 1.1;
+      }
+      .poll-meta {
+        font-size: 16px;
+        font-weight: 500;
+        color: #94a3b8;
+        display: flex;
+        gap: 16px;
+        align-items: center;
+      }
+      .poll-meta-item strong {
+        color: #e2e8f0;
+      }
+      .chart-container {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 16px;
+        padding: 24px 28px;
+      }
+      .bar-row {
+        display: grid;
+        grid-template-columns: 160px 80px 1fr 130px;
+        align-items: center;
+        gap: 20px;
+      }
+      .party-name {
+        font-size: 18px;
+        font-weight: 700;
+        color: #f1f5f9;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .party-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 4px;
+        flex-shrink: 0;
+      }
+      .party-share {
+        font-size: 24px;
+        font-weight: 900;
+        color: #ffffff;
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+      .bar-track {
+        background: rgba(15, 23, 42, 0.7);
+        border-radius: 8px;
+        height: 28px;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+      .bar-fill {
+        height: 100%;
+        border-radius: 6px;
+        min-width: 8px;
+      }
+      .delta-pill {
+        font-size: 14px;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 4px;
+      }
+      .delta-up {
+        color: #4ade80;
+      }
+      .delta-down {
+        color: #f87171;
+      }
+      .delta-nc {
+        color: #94a3b8;
+      }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid #334155;
+        padding-top: 20px;
+        font-size: 15px;
+        color: #94a3b8;
+        position: relative;
+        z-index: 2;
+      }
+      .rolling-summary strong {
+        color: #e2e8f0;
+      }
+      .watermark {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        color: #e2e8f0;
+      }
+      .dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: #38bdf8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-glow" style={`background-color: ${top1.meta.color};`}></div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="40" height="40" role="img" aria-label="PollingData.uk icon">
+          <rect width="64" height="64" rx="14" fill="#1e293b"/>
+          <rect x="10" y="34" width="9" height="18" rx="2" fill="#dc2626"/>
+          <rect x="23" y="24" width="9" height="28" rx="2" fill="#1d4ed8"/>
+          <rect x="36" y="16" width="9" height="36" rx="2" fill="#06b6d4"/>
+          <rect x="49" y="28" width="9" height="24" rx="2" fill="#f59e0b"/>
+          <circle cx="52" cy="14" r="5" fill="#38bdf8"/>
+        </svg>
+        <span class="brand-title">PollingData<span class="brand-tld">.uk</span></span>
+        <span class="badge-category">National Opinion Poll</span>
+      </div>
+
+      <div
+        class="lead-badge"
+        style={`background-color: ${top1.meta.color}22; color: ${top1.meta.color === "#06b6d4" ? "#38bdf8" : top1.meta.color}; border-color: ${top1.meta.color}55;`}
+      >
+        {isTie ? (
+          <span>LEVEL TIE ({leadMargin}%)</span>
+        ) : (
+          <span>{top1.meta.name.toUpperCase()} LEAD +{leadMargin}%</span>
+        )}
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <div class="pollster-row">
+        <h1 class="pollster-name">{poll.pollster}</h1>
+        <div class="poll-meta">
+          <div class="poll-meta-item">Dates: <strong>{poll.raw_date}</strong></div>
+          <span>•</span>
+          <div class="poll-meta-item">Sample: <strong>{sampleStr}</strong></div>
+          <span>•</span>
+          <div class="poll-meta-item">{comparisonLabel}</div>
+        </div>
+      </div>
+
+      <div class="chart-container">
+        {pollParties.map((p) => {
+          // Scale bar relative to 45% maximum for prominent visual impact
+          const widthPct = Math.min(100, Math.max(3, (p.share / 42) * 100));
+          return (
+            <div class="bar-row">
+              <div class="party-name">
+                <span class="party-dot" style={`background-color: ${p.meta.color};`}></span>
+                <span>{p.meta.short}</span>
+              </div>
+              <div class="party-share">{p.share.toFixed(1)}%</div>
+              <div class="bar-track">
+                <div class="bar-fill" style={`width: ${widthPct}%; background-color: ${p.meta.color};`}></div>
+              </div>
+              <div class="delta-pill">
+                {p.delta > 0 ? (
+                  <span class="delta-up">▲ +{p.delta.toFixed(1)}</span>
+                ) : p.delta < 0 ? (
+                  <span class="delta-down">▼ {p.delta.toFixed(1)}</span>
+                ) : (
+                  <span class="delta-nc">nc</span>
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="rolling-summary">
+        Rolling Polling Average: <strong>LAB {national.polling_average?.LAB ?? "-"}%</strong> • <strong>CON {national.polling_average?.CON ?? "-"}%</strong> • <strong>REF {national.polling_average?.REF ?? "-"}%</strong> • <strong>LD {national.polling_average?.LD ?? "-"}%</strong> • <strong>GRN {national.polling_average?.GRN ?? "-"}%</strong>
+      </div>
+      <div class="watermark">
+        <span>pollingdata.uk</span>
+        <span class="dot"></span>
+        <span style="color: #94a3b8; font-weight: 500;">All 650 Seat Projections</span>
+      </div>
+    </footer>
+  </body>
+</html>

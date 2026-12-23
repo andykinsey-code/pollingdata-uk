@@ -1,4 +1,6 @@
 User-agent: *
+Disallow: /cards/
+Disallow: /api/
 Allow: /
 
 User-agent: Googlebot

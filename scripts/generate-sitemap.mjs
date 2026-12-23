@@ -28,7 +28,7 @@ const routes = walk(DIST)
     let route = "/" + rel.replace(/index\.html$/, "").replace(/\.html$/, "");
     return route === "" ? "/" : route;
   })
-  .filter((r) => !SKIP_EMPTY.has(r));
+  .filter((r) => !SKIP_EMPTY.has(r) && !r.startsWith("/cards") && !r.startsWith("/api"));
 
 const unique = [...new Set(routes)].sort();
 

@@ -1,6 +1,17 @@
 import { PARTIES, NAT_2024, foldAscii, escXml } from "./js/parties.js";
 import { FAVICON_SVG, renderConstituencyOgSvg, renderSimOgSvg } from "./js/og.js";
 import { renderEmbedSvg, computeSnapshotHash } from "./js/embed.js";
+import { runSocialSync } from "./src/lib/socialSync.ts";
+
+function timingSafeEqual(a, b) {
+  if (typeof a !== "string" || typeof b !== "string") return false;
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) {
+    diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  }
+  return diff === 0;
+}
 
 const PAGE_CSP =
   "default-src 'self'; " +
@@ -183,6 +194,68 @@ ${summaryLine}
           "Cache-Control": "public, max-age=600"
         }
       }));
+    }
+
+    if (path.startsWith("/cards/")) {
+      const reqKey = url.searchParams.get("key") || "";
+      const expectedKey = env.CARD_RENDER_SECRET || "";
+      if (!expectedKey || !timingSafeEqual(reqKey, expectedKey)) {
+        return new Response("Unauthorized", {
+          status: 401,
+          headers: {
+            "Content-Type": "text/plain; charset=utf-8",
+            "X-Robots-Tag": "noindex, nofollow"
+          }
+        });
+      }
+
+      const assetRes = await env.ASSETS.fetch(request);
+      const headers = new Headers(assetRes.headers);
+      headers.set("X-Robots-Tag", "noindex, nofollow");
+      headers.set("Cache-Control", "private, no-cache, no-store, must-revalidate");
+      return new Response(assetRes.body, {
+        status: assetRes.status,
+        headers
+      });
+    }
+
+    if (path === "/api/social-sync") {
+      if (request.method !== "POST") {
+        return new Response(JSON.stringify({ error: "Method Not Allowed" }), {
+          status: 405,
+          headers: { "Content-Type": "application/json", "Allow": "POST" }
+        });
+      }
+
+      const authHeader = request.headers.get("Authorization") || "";
+      const expectedKey = env.CARD_RENDER_SECRET || "";
+      const match = authHeader.match(/^Bearer\s+(.+)$/i);
+      const token = match ? match[1] : "";
+
+      if (!expectedKey || !timingSafeEqual(token, expectedKey)) {
+        return new Response(JSON.stringify({ error: "Unauthorized" }), {
+          status: 401,
+          headers: { "Content-Type": "application/json" }
+        });
+      }
+
+      const dryRun = url.searchParams.get("dryRun") === "true";
+      try {
+        const result = await runSocialSync(env, { dryRun });
+        return new Response(JSON.stringify(result, null, 2), {
+          status: result.success ? 200 : 500,
+          headers: { "Content-Type": "application/json; charset=utf-8" }
+        });
+      } catch (syncErr) {
+        logError("social_sync_api_error", syncErr);
+        return new Response(JSON.stringify({
+          success: false,
+          error: syncErr instanceof Error ? syncErr.message : String(syncErr)
+        }), {
+          status: 500,
+          headers: { "Content-Type": "application/json" }
+        });
+      }
     }
 
     if (path === "/poll-archive" || path === "/poll-archive/") {
@@ -454,5 +527,13 @@ ${summaryLine}
     const assetResp = await env.ASSETS.fetch(request);
     const isSvgAsset = path.toLowerCase().endsWith(".svg");
     return withSecurityHeaders(assetResp, isSvgAsset);
+  },
+
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(
+      runSocialSync(env, { dryRun: false }).catch(err => {
+        logError("social_sync_cron_error", err);
+      })
+    );
   }
 };

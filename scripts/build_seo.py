@@ -88,6 +88,8 @@ with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write(sitemap_xml)
 
 robots_txt = """User-agent: *
+Disallow: /cards/
+Disallow: /api/
 Allow: /
 
 User-agent: Googlebot
