@@ -46,39 +46,54 @@ jobs:
           IMMEDIATE: ${{ inputs.immediate }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          if [ -z "$CARD_RENDER_SECRET" ]; then
-            echo "❌ CARD_RENDER_SECRET is not set in GitHub repository secrets."
-            exit 1
-          fi
+          node -e '
+            async function main() {
+              const secret = (process.env.CARD_RENDER_SECRET || "").trim();
+              if (!secret) {
+                console.error("❌ CARD_RENDER_SECRET is not set in GitHub repository secrets.");
+                process.exit(1);
+              }
 
-          PAYLOAD=$(node -e '
-            const slugs = process.env.SLUGS ? process.env.SLUGS.split(",").map(s => s.trim().toLowerCase()).filter(Boolean) : undefined;
-            console.log(JSON.stringify({
-              target: process.env.TARGET,
-              constituencySlugs: slugs,
-              force: process.env.FORCE === "true",
-              immediate: process.env.IMMEDIATE === "true",
-              dryRun: process.env.DRY_RUN === "true"
-            }));
-          ')
+              const slugs = process.env.SLUGS ? process.env.SLUGS.split(",").map(s => s.trim().toLowerCase()).filter(Boolean) : undefined;
+              const payload = {
+                target: process.env.TARGET || "all",
+                constituencySlugs: slugs,
+                force: process.env.FORCE === "true",
+                immediate: process.env.IMMEDIATE === "true",
+                dryRun: process.env.DRY_RUN === "true"
+              };
 
-          echo "Dispatching request to https://pollingdata.uk/api/social-sync..."
-          echo "Payload: $PAYLOAD"
+              console.log("Dispatching request to https://pollingdata.uk/api/social-sync...");
+              console.log("Payload:", JSON.stringify(payload, null, 2));
 
-          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST "https://pollingdata.uk/api/social-sync?key=${CARD_RENDER_SECRET}" \
-            -H "Authorization: Bearer $CARD_RENDER_SECRET" \
-            -H "Content-Type: application/json" \
-            -d "$PAYLOAD")
+              const url = new URL("https://pollingdata.uk/api/social-sync");
+              url.searchParams.set("key", secret);
 
-          HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
-          BODY=$(echo "$RESPONSE" | sed '$d')
+              const res = await fetch(url.toString(), {
+                method: "POST",
+                headers: {
+                  "Authorization": "Bearer " + secret,
+                  "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payload)
+              });
 
-          echo "Response HTTP Status: $HTTP_CODE"
-          echo "Response Body:"
-          echo "$BODY"
+              const status = res.status;
+              const bodyText = await res.text();
 
-          if [ "$HTTP_CODE" -ne 200 ]; then
-            echo "❌ Worker returned error status $HTTP_CODE"
-            exit 1
-          fi
-          echo "✅ Social media pipeline executed successfully!"
+              console.log("Response HTTP Status:", status);
+              console.log("Response Body:\n" + bodyText);
+
+              if (!res.ok) {
+                console.error("❌ Worker returned error status " + status);
+                process.exit(1);
+              }
+
+              console.log("✅ Social media pipeline executed successfully!");
+            }
+
+            main().catch(err => {
+              console.error("Fatal error:", err);
+              process.exit(1);
+            });
+          '
