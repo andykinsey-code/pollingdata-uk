@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/wychavon</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Wychavon (27 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/wychavon.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Wychavon Council: CON (43 Seats)</title>
       <link>https://pollingdata.uk/local/wychavon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Wychavon Council status: CON. Composition (43 total seats): Labour: 1, Conservative: 26, Lib Dem: 8, Green: 6, Reform UK: 1, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Wychavon Council (West Midlands)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (43 seats):</strong> Labour: 1, Conservative: 26, Lib Dem: 8, Green: 6, Reform UK: 1, Other: 1</p><p><a href='https://pollingdata.uk/local/wychavon'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Badsey &amp; Aldington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/badsey-and-aldington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/badsey-and-aldington#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Badsey &amp; Aldington</category>
       <description>Badsey &amp; Aldington ward projected shares: CON 32.7%, LD 28.8%, OTH 27.4%, LAB 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Badsey &amp; Aldington Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.7%</td></tr><tr><td>LD</td><td>28.8%</td></tr><tr><td>OTH</td><td>27.4%</td></tr><tr><td>LAB</td><td>11.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/badsey-and-aldington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,16 +28,16 @@
       <title>Bengeworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/bengeworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/bengeworth#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bengeworth</category>
-      <description>Bengeworth ward projected shares: CON 34.9%, REF 26.1%, LAB 18.8%, GRN 11.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Bengeworth Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.9%</td></tr><tr><td>REF</td><td>26.1%</td></tr><tr><td>LAB</td><td>18.8%</td></tr><tr><td>GRN</td><td>11.7%</td></tr><tr><td>LD</td><td>8.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bengeworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bengeworth ward projected shares: CON 35.0%, REF 26.0%, LAB 18.9%, GRN 11.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bengeworth Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.0%</td></tr><tr><td>REF</td><td>26.0%</td></tr><tr><td>LAB</td><td>18.9%</td></tr><tr><td>GRN</td><td>11.6%</td></tr><tr><td>LD</td><td>8.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bengeworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bowbrook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/bowbrook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/bowbrook#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bowbrook</category>
       <description>Bowbrook ward projected shares: LD 65.5%, CON 34.5%.</description>
       <content:encoded><![CDATA[<p><strong>Bowbrook Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>65.5%</td></tr><tr><td>CON</td><td>34.5%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bowbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,16 +46,16 @@
       <title>Bredon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/bredon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/bredon#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bredon</category>
-      <description>Bredon ward projected shares: CON 35.4%, LD 21.2%, REF 20.0%, GRN 11.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Bredon Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.4%</td></tr><tr><td>LD</td><td>21.2%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>GRN</td><td>11.9%</td></tr><tr><td>LAB</td><td>11.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bredon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bredon ward projected shares: CON 35.4%, LD 21.1%, REF 19.9%, GRN 11.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bredon Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.4%</td></tr><tr><td>LD</td><td>21.1%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>LAB</td><td>11.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bredon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bredon Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/bredon-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/bredon-hill#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bredon Hill</category>
       <description>Bredon Hill ward projected shares: CON 59.4%, LD 40.6%.</description>
       <content:encoded><![CDATA[<p><strong>Bredon Hill Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>59.4%</td></tr><tr><td>LD</td><td>40.6%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bredon-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,16 +64,16 @@
       <title>Bretforton &amp; Offenham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/bretforton-and-offenham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/bretforton-and-offenham#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bretforton &amp; Offenham</category>
-      <description>Bretforton &amp; Offenham ward projected shares: CON 37.9%, REF 26.8%, LAB 16.9%, GRN 10.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Bretforton &amp; Offenham Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.9%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>LAB</td><td>16.9%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bretforton-and-offenham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bretforton &amp; Offenham ward projected shares: CON 37.9%, REF 26.7%, LAB 17.0%, GRN 10.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Bretforton &amp; Offenham Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.9%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>LAB</td><td>17.0%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/bretforton-and-offenham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Broadway, Sedgeberrow &amp; Childswickham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/broadway-sedgeberrow-and-childswickham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/broadway-sedgeberrow-and-childswickham#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Broadway, Sedgeberrow &amp; Childswickham</category>
       <description>Broadway, Sedgeberrow &amp; Childswickham ward projected shares: CON 64.0%, LD 31.8%, REF 4.2%.</description>
       <content:encoded><![CDATA[<p><strong>Broadway, Sedgeberrow &amp; Childswickham Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>64.0%</td></tr><tr><td>LD</td><td>31.8%</td></tr><tr><td>REF</td><td>4.2%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/broadway-sedgeberrow-and-childswickham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,16 +82,16 @@
       <title>Dodderhill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/dodderhill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/dodderhill#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Dodderhill</category>
-      <description>Dodderhill ward projected shares: CON 31.2%, LAB 29.5%, REF 27.1%, GRN 7.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Dodderhill Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.2%</td></tr><tr><td>LAB</td><td>29.5%</td></tr><tr><td>REF</td><td>27.1%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/dodderhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Dodderhill ward projected shares: CON 31.3%, LAB 29.6%, REF 26.9%, GRN 7.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Dodderhill Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.3%</td></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>REF</td><td>26.9%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/dodderhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Drakes Broughton, Norton &amp; Whittington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/drakes-broughton-norton-and-whittington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/drakes-broughton-norton-and-whittington#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Drakes Broughton, Norton &amp; Whittington</category>
       <description>Drakes Broughton, Norton &amp; Whittington ward projected shares: LD 52.9%, CON 47.1%.</description>
       <content:encoded><![CDATA[<p><strong>Drakes Broughton, Norton &amp; Whittington Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>52.9%</td></tr><tr><td>CON</td><td>47.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/drakes-broughton-norton-and-whittington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,10 +100,10 @@
       <title>Droitwich East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wychavon/droitwich-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wychavon/droitwich-east#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Droitwich East</category>
-      <description>Droitwich East ward projected shares: CON 39.1%, REF 24.9%, LAB 18.1%, GRN 9.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Droitwich East Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.1%</td></tr><tr><td>REF</td><td>24.9%</td></tr><tr><td>LAB</td><td>18.1%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/droitwich-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Droitwich East ward projected shares: CON 39.1%, REF 24.8%, LAB 18.2%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Droitwich East Ward (Wychavon)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>39.1%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>LAB</td><td>18.2%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wychavon/droitwich-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

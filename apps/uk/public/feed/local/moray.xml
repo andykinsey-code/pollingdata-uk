@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/moray</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Moray (8 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/moray.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Moray Council: CON min (26 Seats)</title>
       <link>https://pollingdata.uk/local/moray</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Moray Council status: CON min. Composition (26 total seats): Labour: 3, Conservative: 10, SNP: 7, Green: 2, Other: 4.</description>
       <content:encoded><![CDATA[<p><strong>Moray Council (Scotland)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (26 seats):</strong> Labour: 3, Conservative: 10, SNP: 7, Green: 2, Other: 4</p><p><a href='https://pollingdata.uk/local/moray'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,73 +19,73 @@
       <title>Buckie Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/buckie</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/buckie#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Buckie</category>
-      <description>Buckie ward projected shares: SNP 37.5%, CON 29.3%, REF 19.9%, LAB 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Buckie Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>37.5%</td></tr><tr><td>CON</td><td>29.3%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>LAB</td><td>6.8%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/buckie'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Buckie ward projected shares: SNP 37.9%, CON 29.2%, REF 19.6%, LAB 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Buckie Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>37.9%</td></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>LAB</td><td>6.7%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/buckie'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Elgin City North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/elgin-city-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/elgin-city-north#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Elgin City North</category>
-      <description>Elgin City North ward projected shares: SNP 34.7%, CON 25.7%, LAB 14.5%, REF 12.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Elgin City North Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>34.7%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>LAB</td><td>14.5%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/elgin-city-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Elgin City North ward projected shares: SNP 35.2%, CON 25.6%, LAB 14.5%, REF 11.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Elgin City North Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>35.2%</td></tr><tr><td>CON</td><td>25.6%</td></tr><tr><td>LAB</td><td>14.5%</td></tr><tr><td>REF</td><td>11.8%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/elgin-city-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Elgin City South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/elgin-city-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/elgin-city-south#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Elgin City South</category>
-      <description>Elgin City South ward projected shares: SNP 32.8%, CON 26.4%, LAB 15.9%, REF 11.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Elgin City South Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>32.8%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>LAB</td><td>15.9%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/elgin-city-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Elgin City South ward projected shares: SNP 33.3%, CON 26.3%, LAB 15.9%, REF 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Elgin City South Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.3%</td></tr><tr><td>CON</td><td>26.3%</td></tr><tr><td>LAB</td><td>15.9%</td></tr><tr><td>REF</td><td>11.5%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/elgin-city-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fochabers Lhanbryde Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/fochabers-lhanbryde</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/fochabers-lhanbryde#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Fochabers Lhanbryde</category>
-      <description>Fochabers Lhanbryde ward projected shares: SNP 33.5%, CON 29.6%, REF 15.2%, LAB 11.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Fochabers Lhanbryde Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.5%</td></tr><tr><td>CON</td><td>29.6%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>LAB</td><td>11.4%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/fochabers-lhanbryde'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fochabers Lhanbryde ward projected shares: SNP 34.0%, CON 29.4%, REF 15.0%, LAB 11.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Fochabers Lhanbryde Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>34.0%</td></tr><tr><td>CON</td><td>29.4%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>LAB</td><td>11.4%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/fochabers-lhanbryde'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Forres Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/forres</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/forres#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Forres</category>
-      <description>Forres ward projected shares: SNP 33.7%, CON 28.2%, LAB 14.3%, REF 11.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Forres Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.7%</td></tr><tr><td>CON</td><td>28.2%</td></tr><tr><td>LAB</td><td>14.3%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/forres'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Forres ward projected shares: SNP 34.2%, CON 28.1%, LAB 14.3%, REF 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Forres Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>34.2%</td></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>LAB</td><td>14.3%</td></tr><tr><td>REF</td><td>10.9%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/forres'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Heldon and Laich Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/heldon-and-laich</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/heldon-and-laich#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Heldon and Laich</category>
-      <description>Heldon and Laich ward projected shares: SNP 32.8%, CON 28.7%, LAB 13.8%, REF 11.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Heldon and Laich Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>32.8%</td></tr><tr><td>CON</td><td>28.7%</td></tr><tr><td>LAB</td><td>13.8%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/heldon-and-laich'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Heldon and Laich ward projected shares: SNP 33.3%, CON 28.6%, LAB 13.8%, REF 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Heldon and Laich Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.3%</td></tr><tr><td>CON</td><td>28.6%</td></tr><tr><td>LAB</td><td>13.8%</td></tr><tr><td>REF</td><td>11.5%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/heldon-and-laich'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Keith and Cullen Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/keith-and-cullen</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/keith-and-cullen#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Keith and Cullen</category>
-      <description>Keith and Cullen ward projected shares: SNP 34.6%, CON 31.7%, REF 20.4%, LAB 6.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Keith and Cullen Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>34.6%</td></tr><tr><td>CON</td><td>31.7%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>LAB</td><td>6.6%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/keith-and-cullen'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Keith and Cullen ward projected shares: SNP 35.1%, CON 31.6%, REF 20.1%, LAB 6.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Keith and Cullen Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>35.1%</td></tr><tr><td>CON</td><td>31.6%</td></tr><tr><td>REF</td><td>20.1%</td></tr><tr><td>LAB</td><td>6.5%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/keith-and-cullen'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Speyside Glenlivet Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/moray/speyside-glenlivet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/moray/speyside-glenlivet#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Speyside Glenlivet</category>
-      <description>Speyside Glenlivet ward projected shares: SNP 32.5%, CON 29.2%, LAB 13.3%, REF 12.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Speyside Glenlivet Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>32.5%</td></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>LAB</td><td>13.3%</td></tr><tr><td>REF</td><td>12.4%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/speyside-glenlivet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Speyside Glenlivet ward projected shares: SNP 33.0%, CON 29.1%, LAB 13.3%, REF 12.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Speyside Glenlivet Ward (Moray)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.0%</td></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>LAB</td><td>13.3%</td></tr><tr><td>REF</td><td>12.2%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/moray/speyside-glenlivet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

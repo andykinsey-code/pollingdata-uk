@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/north-hertfordshire</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for North Hertfordshire (25 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/north-hertfordshire.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>North Hertfordshire Council: LAB min (51 Seats)</title>
       <link>https://pollingdata.uk/local/north-hertfordshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>North Hertfordshire Council status: LAB min. Composition (51 total seats): Labour: 23, Conservative: 7, Lib Dem: 20, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>North Hertfordshire Council (East of England)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 23, Conservative: 7, Lib Dem: 20, Other: 1</p><p><a href='https://pollingdata.uk/local/north-hertfordshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Arbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/arbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/arbury#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Arbury</category>
       <description>Arbury ward projected shares: LD 51.4%, CON 36.2%, LAB 7.4%, GRN 5.0%.</description>
       <content:encoded><![CDATA[<p><strong>Arbury Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>51.4%</td></tr><tr><td>CON</td><td>36.2%</td></tr><tr><td>LAB</td><td>7.4%</td></tr><tr><td>GRN</td><td>5.0%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/arbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,16 +28,16 @@
       <title>Baldock East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/baldock-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/baldock-east#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Baldock East</category>
-      <description>Baldock East ward projected shares: LAB 29.8%, CON 28.8%, REF 21.3%, GRN 10.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Baldock East Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.8%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>9.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/baldock-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Baldock East ward projected shares: LAB 29.9%, CON 28.8%, REF 21.2%, GRN 10.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Baldock East Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>REF</td><td>21.2%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>LD</td><td>9.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/baldock-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Baldock West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/baldock-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/baldock-west#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Baldock West</category>
       <description>Baldock West ward projected shares: LAB 46.9%, CON 36.1%, LD 9.3%, GRN 4.7%.</description>
       <content:encoded><![CDATA[<p><strong>Baldock West Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.9%</td></tr><tr><td>CON</td><td>36.1%</td></tr><tr><td>LD</td><td>9.3%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>REF</td><td>3.0%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/baldock-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,16 +46,16 @@
       <title>Cadwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/cadwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/cadwell#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Cadwell</category>
-      <description>Cadwell ward projected shares: LAB 36.1%, CON 29.7%, REF 19.8%, GRN 7.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Cadwell Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.1%</td></tr><tr><td>CON</td><td>29.7%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/cadwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cadwell ward projected shares: LAB 36.2%, CON 29.8%, REF 19.7%, LD 7.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Cadwell Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>CON</td><td>29.8%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/cadwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Codicote &amp; Kimpton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/codicote-and-kimpton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/codicote-and-kimpton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Codicote &amp; Kimpton</category>
       <description>Codicote &amp; Kimpton ward projected shares: CON 49.2%, LAB 26.8%, LD 24.0%.</description>
       <content:encoded><![CDATA[<p><strong>Codicote &amp; Kimpton Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>49.2%</td></tr><tr><td>LAB</td><td>26.8%</td></tr><tr><td>LD</td><td>24.0%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/codicote-and-kimpton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,16 +64,16 @@
       <title>Ermine Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/ermine</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/ermine#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Ermine</category>
-      <description>Ermine ward projected shares: CON 31.1%, LAB 27.9%, REF 22.5%, GRN 9.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Ermine Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.1%</td></tr><tr><td>LAB</td><td>27.9%</td></tr><tr><td>REF</td><td>22.5%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>8.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/ermine'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ermine ward projected shares: CON 31.1%, LAB 28.0%, REF 22.4%, GRN 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Ermine Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.1%</td></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>8.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/ermine'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Graveley, St Ippolyts &amp; Wymondley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/graveley-st-ippolyts-and-wymondley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/graveley-st-ippolyts-and-wymondley#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Graveley, St Ippolyts &amp; Wymondley</category>
       <description>Graveley, St Ippolyts &amp; Wymondley ward projected shares: LD 46.6%, CON 32.1%, LAB 15.6%, GRN 5.8%.</description>
       <content:encoded><![CDATA[<p><strong>Graveley, St Ippolyts &amp; Wymondley Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.6%</td></tr><tr><td>CON</td><td>32.1%</td></tr><tr><td>LAB</td><td>15.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/graveley-st-ippolyts-and-wymondley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Great Ashby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/great-ashby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/great-ashby#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Great Ashby</category>
       <description>Great Ashby ward projected shares: LAB 42.1%, LD 36.6%, CON 21.3%.</description>
       <content:encoded><![CDATA[<p><strong>Great Ashby Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.1%</td></tr><tr><td>LD</td><td>36.6%</td></tr><tr><td>CON</td><td>21.3%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/great-ashby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,19 +91,19 @@
       <title>Hitchin Bearton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/hitchin-bearton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/hitchin-bearton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Hitchin Bearton</category>
-      <description>Hitchin Bearton ward projected shares: LAB 41.7%, CON 22.6%, REF 16.9%, GRN 10.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Hitchin Bearton Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.7%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>LD</td><td>8.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/hitchin-bearton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hitchin Bearton ward projected shares: LAB 41.7%, CON 22.7%, REF 16.8%, GRN 9.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Hitchin Bearton Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.7%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>16.8%</td></tr><tr><td>GRN</td><td>9.9%</td></tr><tr><td>LD</td><td>8.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/hitchin-bearton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hitchin Highbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/north-hertfordshire/hitchin-highbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/north-hertfordshire/hitchin-highbury#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Hitchin Highbury</category>
-      <description>Hitchin Highbury ward projected shares: LAB 37.8%, CON 28.7%, REF 17.3%, LD 8.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Hitchin Highbury Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>CON</td><td>28.7%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/hitchin-highbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hitchin Highbury ward projected shares: LAB 37.8%, CON 28.8%, REF 17.2%, LD 8.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Hitchin Highbury Ward (North Hertfordshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>REF</td><td>17.2%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/north-hertfordshire/hitchin-highbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

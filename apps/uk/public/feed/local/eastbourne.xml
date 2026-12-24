@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/eastbourne</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Eastbourne (9 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/eastbourne.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Eastbourne Council: LD (27 Seats)</title>
       <link>https://pollingdata.uk/local/eastbourne</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Eastbourne Council status: LD. Composition (27 total seats): Conservative: 8, Lib Dem: 19.</description>
       <content:encoded><![CDATA[<p><strong>Eastbourne Council (South East)</strong></p><p><strong>Political Control:</strong> LD</p><p><strong>Seat Distribution (27 seats):</strong> Conservative: 8, Lib Dem: 19</p><p><a href='https://pollingdata.uk/local/eastbourne'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,82 +19,82 @@
       <title>Devonshire Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/devonshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/devonshire#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Devonshire</category>
-      <description>Devonshire ward projected shares: LD 50.1%, REF 19.7%, CON 19.2%, GRN 6.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Devonshire Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.1%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>CON</td><td>19.2%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LAB</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/devonshire'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Devonshire ward projected shares: LD 50.0%, REF 19.6%, CON 19.4%, GRN 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Devonshire Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>50.0%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LAB</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/devonshire'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Hampden Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/hampden-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/hampden-park#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Hampden Park</category>
-      <description>Hampden Park ward projected shares: LD 46.8%, REF 21.5%, CON 21.4%, GRN 5.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Hampden Park Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.8%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LAB</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/hampden-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hampden Park ward projected shares: LD 46.7%, CON 21.6%, REF 21.4%, GRN 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Hampden Park Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.7%</td></tr><tr><td>CON</td><td>21.6%</td></tr><tr><td>REF</td><td>21.4%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LAB</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/hampden-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Langney Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/langney</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/langney#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Langney</category>
-      <description>Langney ward projected shares: LD 44.8%, CON 23.8%, REF 21.8%, GRN 5.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Langney Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.8%</td></tr><tr><td>CON</td><td>23.8%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/langney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Langney ward projected shares: LD 44.7%, CON 24.0%, REF 21.7%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Langney Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.7%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>21.7%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LAB</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/langney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Meads Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/meads</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/meads#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Meads</category>
-      <description>Meads ward projected shares: LD 46.5%, CON 26.0%, REF 18.6%, GRN 5.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Meads Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.5%</td></tr><tr><td>CON</td><td>26.0%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LAB</td><td>3.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/meads'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Meads ward projected shares: LD 46.4%, CON 26.2%, REF 18.5%, GRN 5.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Meads Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.4%</td></tr><tr><td>CON</td><td>26.2%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LAB</td><td>3.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/meads'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Old Town Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/old-town</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/old-town#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Old Town</category>
-      <description>Old Town ward projected shares: LD 46.9%, CON 24.7%, REF 18.6%, GRN 5.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Old Town Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.9%</td></tr><tr><td>CON</td><td>24.7%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/old-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Old Town ward projected shares: LD 46.8%, CON 24.8%, REF 18.5%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Old Town Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>46.8%</td></tr><tr><td>CON</td><td>24.8%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/old-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ratton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/ratton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/ratton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Ratton</category>
-      <description>Ratton ward projected shares: LD 44.5%, CON 28.4%, REF 19.1%, GRN 4.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Ratton Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.5%</td></tr><tr><td>CON</td><td>28.4%</td></tr><tr><td>REF</td><td>19.1%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LAB</td><td>3.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/ratton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ratton ward projected shares: LD 44.4%, CON 28.6%, REF 19.0%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Ratton Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.4%</td></tr><tr><td>CON</td><td>28.6%</td></tr><tr><td>REF</td><td>19.0%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LAB</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/ratton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Sovereign Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/sovereign</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/sovereign#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Sovereign</category>
-      <description>Sovereign ward projected shares: LD 44.8%, CON 26.3%, REF 20.4%, GRN 4.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Sovereign Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.8%</td></tr><tr><td>CON</td><td>26.3%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LAB</td><td>3.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/sovereign'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Sovereign ward projected shares: LD 44.7%, CON 26.4%, REF 20.3%, GRN 4.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Sovereign Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.7%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>REF</td><td>20.3%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LAB</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/sovereign'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>St Anthony&apos;s Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/st-anthony-s</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/st-anthony-s#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: St Anthony&apos;s</category>
-      <description>St Anthony&apos;s ward projected shares: LD 45.8%, CON 24.4%, REF 20.8%, GRN 5.0%.</description>
-      <content:encoded><![CDATA[<p><strong>St Anthony&apos;s Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>45.8%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/st-anthony-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>St Anthony&apos;s ward projected shares: LD 45.7%, CON 24.5%, REF 20.7%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>St Anthony&apos;s Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>45.7%</td></tr><tr><td>CON</td><td>24.5%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/st-anthony-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Upperton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/eastbourne/upperton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/eastbourne/upperton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Upperton</category>
-      <description>Upperton ward projected shares: LD 48.8%, CON 23.5%, REF 18.5%, GRN 5.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Upperton Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.8%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/upperton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Upperton ward projected shares: LD 48.7%, CON 23.7%, REF 18.4%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Upperton Ward (Eastbourne)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>48.7%</td></tr><tr><td>CON</td><td>23.7%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LAB</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/eastbourne/upperton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

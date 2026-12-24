@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/aberdeen-south</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Aberdeen South (Scotland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/aberdeen-south.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Aberdeen South: SNP HOLD: Projected to retain Aberdeen South with 34.6% (range 31.6–36.9%), ahead of CON (22.7%) by 11.9 pts.</title>
+      <title>Aberdeen South: SNP HOLD: Projected to retain Aberdeen South with 34.6% (range 31.6–36.9%), ahead of CON (22.6%) by 12.0 pts.</title>
       <link>https://pollingdata.uk/constituency/aberdeen-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/aberdeen-south#projection-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>SNP HOLD: Projected to retain Aberdeen South with 34.6% (range 31.6–36.9%), ahead of CON (22.7%) by 11.9 pts.</description>
-      <content:encoded><![CDATA[<p><strong>SNP HOLD: Projected to retain Aberdeen South with 34.6% (range 31.6–36.9%), ahead of CON (22.7%) by 11.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>SNP</strong></td><td>34.6%</td><td>31.6% – 36.9%</td></tr><tr><td><strong>CON</strong></td><td>22.7%</td><td>21.2% – 24.3%</td></tr><tr><td><strong>LAB</strong></td><td>20.1%</td><td>17.7% – 22.1%</td></tr><tr><td><strong>REF</strong></td><td>11.4%</td><td>8.7% – 15.2%</td></tr><tr><td><strong>GRN</strong></td><td>5.7%</td><td>3.7% – 8.3%</td></tr><tr><td><strong>LD</strong></td><td>4.7%</td><td>2.5% – 6.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.5%</td><td>0.0% – 2.3%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/aberdeen-south'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>SNP HOLD: Projected to retain Aberdeen South with 34.6% (range 31.6–36.9%), ahead of CON (22.6%) by 12.0 pts.</description>
+      <content:encoded><![CDATA[<p><strong>SNP HOLD: Projected to retain Aberdeen South with 34.6% (range 31.6–36.9%), ahead of CON (22.6%) by 12.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>SNP</strong></td><td>34.6%</td><td>31.6% – 36.9%</td></tr><tr><td><strong>CON</strong></td><td>22.6%</td><td>21.1% – 24.2%</td></tr><tr><td><strong>LAB</strong></td><td>20.0%</td><td>17.6% – 22.0%</td></tr><tr><td><strong>REF</strong></td><td>11.4%</td><td>8.7% – 15.3%</td></tr><tr><td><strong>GRN</strong></td><td>5.8%</td><td>3.8% – 8.4%</td></tr><tr><td><strong>LD</strong></td><td>4.7%</td><td>2.5% – 6.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.5%</td><td>0.0% – 2.3%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/aberdeen-south'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 6.0% swing to challenge SNP in Aberdeen South</title>
       <link>https://pollingdata.uk/constituency/aberdeen-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/aberdeen-south#tactical-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>In Aberdeen South, SNP leads on 34.6% followed by CON on 22.7%. A swing of 6.0% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Aberdeen South, SNP leads on 34.6% followed by CON on 22.7%. A swing of 6.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/aberdeen-south'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>In Aberdeen South, SNP leads on 34.6% followed by CON on 22.6%. A swing of 6.0% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Aberdeen South, SNP leads on 34.6% followed by CON on 22.6%. A swing of 6.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/aberdeen-south'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

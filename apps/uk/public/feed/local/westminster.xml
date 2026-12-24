@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/westminster</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Westminster (18 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/westminster.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Westminster Council: CON (54 Seats)</title>
       <link>https://pollingdata.uk/local/westminster</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Westminster Council status: CON. Composition (54 total seats): Labour: 22, Conservative: 32.</description>
       <content:encoded><![CDATA[<p><strong>Westminster Council (London)</strong></p><p><strong>Political Control:</strong> CON</p><p><strong>Seat Distribution (54 seats):</strong> Labour: 22, Conservative: 32</p><p><a href='https://pollingdata.uk/local/westminster'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,25 +19,25 @@
       <title>Abbey Road Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/abbey-road</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/abbey-road#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Abbey Road</category>
-      <description>Abbey Road ward projected shares: CON 34.3%, LAB 32.5%, REF 11.2%, GRN 10.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Abbey Road Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.3%</td></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>9.5%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/abbey-road'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Abbey Road ward projected shares: CON 34.4%, LAB 32.6%, REF 11.2%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Abbey Road Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.4%</td></tr><tr><td>LAB</td><td>32.6%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>9.6%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/abbey-road'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bayswater Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/bayswater</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/bayswater#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bayswater</category>
-      <description>Bayswater ward projected shares: LAB 38.4%, CON 31.4%, GRN 10.9%, REF 9.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Bayswater Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.4%</td></tr><tr><td>CON</td><td>31.4%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/bayswater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bayswater ward projected shares: LAB 38.5%, CON 31.6%, GRN 10.8%, REF 9.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Bayswater Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.5%</td></tr><tr><td>CON</td><td>31.6%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/bayswater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Church Street Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/church-street</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/church-street#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Church Street</category>
       <description>Church Street ward projected shares: LAB 42.6%, GRN 28.9%, CON 13.2%, REF 11.2%.</description>
       <content:encoded><![CDATA[<p><strong>Church Street Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.6%</td></tr><tr><td>GRN</td><td>28.9%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>LD</td><td>4.0%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/church-street'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Harrow Road Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/harrow-road</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/harrow-road#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Harrow Road</category>
       <description>Harrow Road ward projected shares: LAB 39.5%, GRN 36.0%, CON 11.6%, REF 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>Harrow Road Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>GRN</td><td>36.0%</td></tr><tr><td>CON</td><td>11.6%</td></tr><tr><td>REF</td><td>8.7%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>0.7%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/harrow-road'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,34 +55,34 @@
       <title>Hyde Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/hyde-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/hyde-park#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Hyde Park</category>
-      <description>Hyde Park ward projected shares: LAB 35.8%, CON 28.0%, GRN 12.4%, REF 10.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Hyde Park Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.8%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>LD</td><td>9.8%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/hyde-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Hyde Park ward projected shares: LAB 35.9%, CON 28.1%, GRN 12.3%, REF 10.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Hyde Park Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>GRN</td><td>12.3%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>LD</td><td>9.9%</td></tr><tr><td>OTH</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/hyde-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Knightsbridge &amp; Belgravia Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/knightsbridge-and-belgravia</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/knightsbridge-and-belgravia#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Knightsbridge &amp; Belgravia</category>
-      <description>Knightsbridge &amp; Belgravia ward projected shares: CON 34.8%, LAB 31.8%, REF 11.7%, GRN 10.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Knightsbridge &amp; Belgravia Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.8%</td></tr><tr><td>LAB</td><td>31.8%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>9.2%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/knightsbridge-and-belgravia'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Knightsbridge &amp; Belgravia ward projected shares: CON 34.9%, LAB 31.8%, REF 11.7%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Knightsbridge &amp; Belgravia Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.9%</td></tr><tr><td>LAB</td><td>31.8%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>9.3%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/knightsbridge-and-belgravia'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Lancaster Gate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/lancaster-gate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/lancaster-gate#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Lancaster Gate</category>
-      <description>Lancaster Gate ward projected shares: LAB 38.3%, CON 29.3%, GRN 12.0%, REF 9.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Lancaster Gate Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.3%</td></tr><tr><td>CON</td><td>29.3%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>LD</td><td>6.2%</td></tr><tr><td>OTH</td><td>4.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/lancaster-gate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Lancaster Gate ward projected shares: LAB 38.4%, CON 29.5%, GRN 11.9%, REF 9.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Lancaster Gate Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.4%</td></tr><tr><td>CON</td><td>29.5%</td></tr><tr><td>GRN</td><td>11.9%</td></tr><tr><td>REF</td><td>9.5%</td></tr><tr><td>LD</td><td>6.2%</td></tr><tr><td>OTH</td><td>4.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/lancaster-gate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Little Venice Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/little-venice</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/little-venice#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Little Venice</category>
       <description>Little Venice ward projected shares: CON 42.9%, LAB 32.5%, GRN 13.5%, REF 6.6%.</description>
       <content:encoded><![CDATA[<p><strong>Little Venice Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.9%</td></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>GRN</td><td>13.5%</td></tr><tr><td>REF</td><td>6.6%</td></tr><tr><td>LD</td><td>4.6%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/little-venice'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Maida Vale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/maida-vale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/maida-vale#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Maida Vale</category>
       <description>Maida Vale ward projected shares: LAB 39.3%, CON 23.0%, GRN 19.7%, REF 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Maida Vale Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.3%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>GRN</td><td>19.7%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>LD</td><td>5.9%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/maida-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,10 +100,10 @@
       <title>Marylebone Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/westminster/marylebone</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/westminster/marylebone#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Marylebone</category>
-      <description>Marylebone ward projected shares: LAB 35.4%, CON 30.3%, REF 11.0%, GRN 10.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Marylebone Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>LD</td><td>10.3%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/marylebone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Marylebone ward projected shares: LAB 35.4%, CON 30.4%, REF 11.0%, GRN 10.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Marylebone Ward (Westminster)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>LD</td><td>10.4%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/westminster/marylebone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

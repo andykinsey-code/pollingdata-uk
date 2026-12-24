@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/redbridge</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Redbridge (22 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/redbridge.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Redbridge Council: LAB (63 Seats)</title>
       <link>https://pollingdata.uk/local/redbridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Redbridge Council status: LAB. Composition (63 total seats): Labour: 43, Conservative: 5, Green: 5, Reform UK: 1, Other: 9.</description>
       <content:encoded><![CDATA[<p><strong>Redbridge Council (London)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (63 seats):</strong> Labour: 43, Conservative: 5, Green: 5, Reform UK: 1, Other: 9</p><p><a href='https://pollingdata.uk/local/redbridge'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Aldborough Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/aldborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/aldborough#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Aldborough</category>
-      <description>Aldborough ward projected shares: LAB 31.8%, OTH 25.0%, CON 21.7%, REF 13.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Aldborough Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.8%</td></tr><tr><td>OTH</td><td>25.0%</td></tr><tr><td>CON</td><td>21.7%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/aldborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aldborough ward projected shares: LAB 32.1%, OTH 24.1%, CON 22.1%, REF 13.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Aldborough Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.1%</td></tr><tr><td>OTH</td><td>24.1%</td></tr><tr><td>CON</td><td>22.1%</td></tr><tr><td>REF</td><td>13.2%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/aldborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barkingside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/barkingside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/barkingside#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Barkingside</category>
-      <description>Barkingside ward projected shares: LAB 30.3%, OTH 25.7%, CON 22.5%, REF 13.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Barkingside Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.3%</td></tr><tr><td>OTH</td><td>25.7%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/barkingside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barkingside ward projected shares: LAB 30.6%, OTH 24.8%, CON 22.8%, REF 13.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Barkingside Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>OTH</td><td>24.8%</td></tr><tr><td>CON</td><td>22.8%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/barkingside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/bridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/bridge#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bridge</category>
-      <description>Bridge ward projected shares: CON 38.0%, LAB 23.9%, OTH 18.1%, REF 12.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Bridge Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.0%</td></tr><tr><td>LAB</td><td>23.9%</td></tr><tr><td>OTH</td><td>18.1%</td></tr><tr><td>REF</td><td>12.7%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bridge ward projected shares: CON 38.4%, LAB 24.1%, OTH 17.4%, REF 12.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bridge Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.4%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>OTH</td><td>17.4%</td></tr><tr><td>REF</td><td>12.8%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chadwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/chadwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/chadwell#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Chadwell</category>
-      <description>Chadwell ward projected shares: LAB 37.8%, OTH 20.1%, CON 16.1%, GRN 12.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Chadwell Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>OTH</td><td>20.1%</td></tr><tr><td>CON</td><td>16.1%</td></tr><tr><td>GRN</td><td>12.6%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/chadwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chadwell ward projected shares: LAB 38.2%, OTH 19.3%, CON 16.3%, GRN 12.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Chadwell Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>OTH</td><td>19.3%</td></tr><tr><td>CON</td><td>16.3%</td></tr><tr><td>GRN</td><td>12.7%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/chadwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Churchfields Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/churchfields</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/churchfields#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Churchfields</category>
-      <description>Churchfields ward projected shares: CON 33.1%, LAB 24.3%, OTH 23.8%, REF 11.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Churchfields Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.1%</td></tr><tr><td>LAB</td><td>24.3%</td></tr><tr><td>OTH</td><td>23.8%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/churchfields'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Churchfields ward projected shares: CON 33.5%, LAB 24.5%, OTH 23.1%, REF 11.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Churchfields Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.5%</td></tr><tr><td>LAB</td><td>24.5%</td></tr><tr><td>OTH</td><td>23.1%</td></tr><tr><td>REF</td><td>11.8%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/churchfields'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Clayhall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/clayhall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/clayhall#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Clayhall</category>
-      <description>Clayhall ward projected shares: LAB 29.5%, OTH 29.0%, CON 22.1%, REF 11.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Clayhall Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.5%</td></tr><tr><td>OTH</td><td>29.0%</td></tr><tr><td>CON</td><td>22.1%</td></tr><tr><td>REF</td><td>11.4%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/clayhall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Clayhall ward projected shares: LAB 29.8%, OTH 28.1%, CON 22.5%, REF 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Clayhall Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.8%</td></tr><tr><td>OTH</td><td>28.1%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>REF</td><td>11.5%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/clayhall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Clementswood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/clementswood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/clementswood#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Clementswood</category>
-      <description>Clementswood ward projected shares: LAB 36.2%, OTH 24.0%, CON 14.2%, GRN 13.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Clementswood Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>OTH</td><td>24.0%</td></tr><tr><td>CON</td><td>14.2%</td></tr><tr><td>GRN</td><td>13.9%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/clementswood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Clementswood ward projected shares: LAB 36.6%, OTH 23.1%, CON 14.3%, GRN 14.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Clementswood Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>OTH</td><td>23.1%</td></tr><tr><td>CON</td><td>14.3%</td></tr><tr><td>GRN</td><td>14.0%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/clementswood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Cranbrook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/cranbrook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/cranbrook#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Cranbrook</category>
-      <description>Cranbrook ward projected shares: OTH 30.0%, LAB 29.9%, CON 19.1%, REF 11.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Cranbrook Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>30.0%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/cranbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cranbrook ward projected shares: LAB 30.2%, OTH 29.1%, CON 19.4%, REF 11.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Cranbrook Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>OTH</td><td>29.1%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>REF</td><td>11.7%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/cranbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fairlop Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/fairlop</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/fairlop#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Fairlop</category>
-      <description>Fairlop ward projected shares: LAB 33.7%, CON 23.0%, OTH 19.0%, REF 15.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Fairlop Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.7%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>OTH</td><td>19.0%</td></tr><tr><td>REF</td><td>15.8%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/fairlop'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fairlop ward projected shares: LAB 34.1%, CON 23.4%, OTH 18.0%, REF 15.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Fairlop Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.1%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>OTH</td><td>18.0%</td></tr><tr><td>REF</td><td>15.9%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/fairlop'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fullwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/redbridge/fullwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/redbridge/fullwell#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Fullwell</category>
-      <description>Fullwell ward projected shares: LAB 32.2%, OTH 23.8%, CON 22.7%, REF 13.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Fullwell Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.2%</td></tr><tr><td>OTH</td><td>23.8%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/fullwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fullwell ward projected shares: LAB 32.5%, CON 23.1%, OTH 22.9%, REF 13.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Fullwell Ward (Redbridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>CON</td><td>23.1%</td></tr><tr><td>OTH</td><td>22.9%</td></tr><tr><td>REF</td><td>13.4%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/redbridge/fullwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

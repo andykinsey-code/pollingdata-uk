@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/south-ayrshire</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for South Ayrshire (8 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/south-ayrshire.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>South Ayrshire Council: CON min (28 Seats)</title>
       <link>https://pollingdata.uk/local/south-ayrshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>South Ayrshire Council status: CON min. Composition (28 total seats): Labour: 5, Conservative: 5, SNP: 5, Other: 13.</description>
       <content:encoded><![CDATA[<p><strong>South Ayrshire Council (Scotland)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (28 seats):</strong> Labour: 5, Conservative: 5, SNP: 5, Other: 13</p><p><a href='https://pollingdata.uk/local/south-ayrshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,73 +19,73 @@
       <title>Ayr East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/ayr-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/ayr-east#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Ayr East</category>
-      <description>Ayr East ward projected shares: LAB 32.6%, SNP 26.2%, CON 21.9%, REF 13.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Ayr East Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.6%</td></tr><tr><td>SNP</td><td>26.2%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/ayr-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ayr East ward projected shares: LAB 32.6%, SNP 26.6%, CON 21.8%, REF 12.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Ayr East Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.6%</td></tr><tr><td>SNP</td><td>26.6%</td></tr><tr><td>CON</td><td>21.8%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/ayr-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ayr North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/ayr-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/ayr-north#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Ayr North</category>
-      <description>Ayr North ward projected shares: LAB 30.9%, SNP 30.5%, CON 18.4%, REF 13.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Ayr North Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.9%</td></tr><tr><td>SNP</td><td>30.5%</td></tr><tr><td>CON</td><td>18.4%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/ayr-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ayr North ward projected shares: SNP 31.0%, LAB 30.8%, CON 18.3%, REF 13.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Ayr North Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>31.0%</td></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>CON</td><td>18.3%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/ayr-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ayr West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/ayr-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/ayr-west#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Ayr West</category>
-      <description>Ayr West ward projected shares: LAB 33.3%, SNP 25.3%, CON 22.7%, REF 12.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Ayr West Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.3%</td></tr><tr><td>SNP</td><td>25.3%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>12.3%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/ayr-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ayr West ward projected shares: LAB 33.2%, SNP 25.8%, CON 22.6%, REF 12.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Ayr West Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.2%</td></tr><tr><td>SNP</td><td>25.8%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>REF</td><td>12.1%</td></tr><tr><td>GRN</td><td>3.6%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/ayr-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Girvan and South Carrick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/girvan-and-south-carrick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/girvan-and-south-carrick#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Girvan and South Carrick</category>
-      <description>Girvan and South Carrick ward projected shares: LAB 29.1%, SNP 28.3%, CON 22.5%, REF 14.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Girvan and South Carrick Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.1%</td></tr><tr><td>SNP</td><td>28.3%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/girvan-and-south-carrick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Girvan and South Carrick ward projected shares: LAB 29.0%, SNP 28.8%, CON 22.4%, REF 13.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Girvan and South Carrick Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.0%</td></tr><tr><td>SNP</td><td>28.8%</td></tr><tr><td>CON</td><td>22.4%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>GRN</td><td>3.7%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/girvan-and-south-carrick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Kyle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/kyle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/kyle#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Kyle</category>
-      <description>Kyle ward projected shares: LAB 37.0%, SNP 28.4%, CON 14.0%, REF 13.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Kyle Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.0%</td></tr><tr><td>SNP</td><td>28.4%</td></tr><tr><td>CON</td><td>14.0%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/kyle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Kyle ward projected shares: LAB 36.8%, SNP 28.9%, CON 14.0%, REF 13.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Kyle Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.8%</td></tr><tr><td>SNP</td><td>28.9%</td></tr><tr><td>CON</td><td>14.0%</td></tr><tr><td>REF</td><td>13.7%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/kyle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Maybole, North Carrick and Coylton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/maybole-north-carrick-and-coylton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/maybole-north-carrick-and-coylton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Maybole, North Carrick and Coylton</category>
-      <description>Maybole, North Carrick and Coylton ward projected shares: LAB 32.1%, SNP 26.0%, CON 22.6%, REF 13.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Maybole, North Carrick and Coylton Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.1%</td></tr><tr><td>SNP</td><td>26.0%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>3.9%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/maybole-north-carrick-and-coylton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Maybole, North Carrick and Coylton ward projected shares: LAB 32.0%, SNP 26.5%, CON 22.5%, REF 12.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Maybole, North Carrick and Coylton Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>SNP</td><td>26.5%</td></tr><tr><td>CON</td><td>22.5%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>GRN</td><td>3.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/maybole-north-carrick-and-coylton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Prestwick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/prestwick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/prestwick#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Prestwick</category>
-      <description>Prestwick ward projected shares: LAB 36.2%, SNP 28.4%, CON 16.1%, REF 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Prestwick Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>SNP</td><td>28.4%</td></tr><tr><td>CON</td><td>16.1%</td></tr><tr><td>REF</td><td>12.5%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/prestwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Prestwick ward projected shares: LAB 36.0%, SNP 29.0%, CON 16.1%, REF 12.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Prestwick Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.0%</td></tr><tr><td>SNP</td><td>29.0%</td></tr><tr><td>CON</td><td>16.1%</td></tr><tr><td>REF</td><td>12.3%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/prestwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Troon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/south-ayrshire/troon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/south-ayrshire/troon#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Troon</category>
-      <description>Troon ward projected shares: LAB 38.2%, SNP 27.2%, CON 15.7%, REF 12.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Troon Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>SNP</td><td>27.2%</td></tr><tr><td>CON</td><td>15.7%</td></tr><tr><td>REF</td><td>12.1%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/troon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Troon ward projected shares: LAB 38.0%, SNP 27.7%, CON 15.7%, REF 11.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Troon Ward (South Ayrshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.0%</td></tr><tr><td>SNP</td><td>27.7%</td></tr><tr><td>CON</td><td>15.7%</td></tr><tr><td>REF</td><td>11.9%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>1.6%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/south-ayrshire/troon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

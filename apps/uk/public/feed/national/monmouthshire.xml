@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/monmouthshire</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Monmouthshire (Wales).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/monmouthshire.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Monmouthshire: LAB HOLD: Projected to retain Monmouthshire with 35.4% (range 33.7–37.4%), ahead of CON (33.1%) by 2.3 pts.</title>
+      <title>Monmouthshire: LAB HOLD: Projected to retain Monmouthshire with 35.3% (range 33.5–37.3%), ahead of CON (33.0%) by 2.3 pts.</title>
       <link>https://pollingdata.uk/constituency/monmouthshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/monmouthshire#projection-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>LAB HOLD: Projected to retain Monmouthshire with 35.4% (range 33.7–37.4%), ahead of CON (33.1%) by 2.3 pts.</description>
-      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Monmouthshire with 35.4% (range 33.7–37.4%), ahead of CON (33.1%) by 2.3 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>35.4%</td><td>33.7% – 37.4%</td></tr><tr><td><strong>CON</strong></td><td>33.1%</td><td>31.5% – 34.8%</td></tr><tr><td><strong>REF</strong></td><td>16.6%</td><td>14.6% – 19.1%</td></tr><tr><td><strong>GRN</strong></td><td>7.5%</td><td>5.7% – 9.5%</td></tr><tr><td><strong>PC</strong></td><td>3.6%</td><td>1.4% – 5.5%</td></tr><tr><td><strong>LD</strong></td><td>3.2%</td><td>0.7% – 5.2%</td></tr><tr><td><strong>OTH</strong></td><td>0.6%</td><td>0.0% – 2.4%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/monmouthshire'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Monmouthshire with 35.3% (range 33.5–37.3%), ahead of CON (33.0%) by 2.3 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Monmouthshire with 35.3% (range 33.5–37.3%), ahead of CON (33.0%) by 2.3 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>35.3%</td><td>33.5% – 37.3%</td></tr><tr><td><strong>CON</strong></td><td>33.0%</td><td>31.4% – 34.7%</td></tr><tr><td><strong>REF</strong></td><td>16.7%</td><td>14.7% – 19.2%</td></tr><tr><td><strong>GRN</strong></td><td>7.5%</td><td>5.7% – 9.6%</td></tr><tr><td><strong>PC</strong></td><td>3.6%</td><td>1.4% – 5.5%</td></tr><tr><td><strong>LD</strong></td><td>3.2%</td><td>0.7% – 5.2%</td></tr><tr><td><strong>OTH</strong></td><td>0.7%</td><td>0.0% – 2.5%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/monmouthshire'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 1.1% swing to challenge LAB in Monmouthshire</title>
       <link>https://pollingdata.uk/constituency/monmouthshire</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/monmouthshire#tactical-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>In Monmouthshire, LAB leads on 35.4% followed by CON on 33.1%. A swing of 1.1% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Monmouthshire, LAB leads on 35.4% followed by CON on 33.1%. A swing of 1.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/monmouthshire'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>In Monmouthshire, LAB leads on 35.3% followed by CON on 33.0%. A swing of 1.1% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Monmouthshire, LAB leads on 35.3% followed by CON on 33.0%. A swing of 1.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/monmouthshire'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

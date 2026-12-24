@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/wealden</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Wealden (41 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/wealden.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Wealden Council: LD/GRN (45 Seats)</title>
       <link>https://pollingdata.uk/local/wealden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Wealden Council status: LD/GRN. Composition (45 total seats): Labour: 2, Conservative: 8, Lib Dem: 11, Green: 11, Reform UK: 2, Other: 11.</description>
       <content:encoded><![CDATA[<p><strong>Wealden Council (South East)</strong></p><p><strong>Political Control:</strong> LD/GRN</p><p><strong>Seat Distribution (45 seats):</strong> Labour: 2, Conservative: 8, Lib Dem: 11, Green: 11, Reform UK: 2, Other: 11</p><p><a href='https://pollingdata.uk/local/wealden'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Arlington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/arlington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/arlington#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Arlington</category>
-      <description>Arlington ward projected shares: LD 44.4%, CON 28.8%, REF 17.2%, GRN 5.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Arlington Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.4%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>REF</td><td>17.2%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/arlington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Arlington ward projected shares: LD 44.5%, CON 28.8%, REF 17.2%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Arlington Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.5%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>REF</td><td>17.2%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LAB</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/arlington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Buxted Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/buxted</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/buxted#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Buxted</category>
-      <description>Buxted ward projected shares: CON 42.1%, LD 19.0%, LAB 16.5%, GRN 14.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Buxted Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.1%</td></tr><tr><td>LD</td><td>19.0%</td></tr><tr><td>LAB</td><td>16.5%</td></tr><tr><td>GRN</td><td>14.6%</td></tr><tr><td>OTH</td><td>5.6%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/buxted'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Buxted ward projected shares: CON 42.3%, LD 19.0%, LAB 16.6%, GRN 14.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Buxted Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.3%</td></tr><tr><td>LD</td><td>19.0%</td></tr><tr><td>LAB</td><td>16.6%</td></tr><tr><td>GRN</td><td>14.5%</td></tr><tr><td>OTH</td><td>5.3%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/buxted'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chiddingly, East Hoathly &amp; Waldron Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/chiddingly-east-hoathly-and-waldron</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/chiddingly-east-hoathly-and-waldron#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Chiddingly, East Hoathly &amp; Waldron</category>
-      <description>Chiddingly, East Hoathly &amp; Waldron ward projected shares: CON 33.7%, REF 24.4%, LD 17.1%, LAB 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Chiddingly, East Hoathly &amp; Waldron Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.7%</td></tr><tr><td>REF</td><td>24.4%</td></tr><tr><td>LD</td><td>17.1%</td></tr><tr><td>LAB</td><td>12.5%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/chiddingly-east-hoathly-and-waldron'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chiddingly, East Hoathly &amp; Waldron ward projected shares: CON 33.8%, REF 24.4%, LD 17.1%, LAB 12.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Chiddingly, East Hoathly &amp; Waldron Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.8%</td></tr><tr><td>REF</td><td>24.4%</td></tr><tr><td>LD</td><td>17.1%</td></tr><tr><td>LAB</td><td>12.6%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/chiddingly-east-hoathly-and-waldron'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crowborough Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/crowborough-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/crowborough-central#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Crowborough Central</category>
-      <description>Crowborough Central ward projected shares: CON 32.7%, REF 25.0%, LD 17.0%, LAB 12.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Crowborough Central Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.7%</td></tr><tr><td>REF</td><td>25.0%</td></tr><tr><td>LD</td><td>17.0%</td></tr><tr><td>LAB</td><td>12.7%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crowborough Central ward projected shares: CON 32.8%, REF 25.0%, LD 17.0%, LAB 12.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Crowborough Central Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>REF</td><td>25.0%</td></tr><tr><td>LD</td><td>17.0%</td></tr><tr><td>LAB</td><td>12.8%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crowborough Jarvis Brook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/crowborough-jarvis-brook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/crowborough-jarvis-brook#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Crowborough Jarvis Brook</category>
-      <description>Crowborough Jarvis Brook ward projected shares: CON 28.9%, REF 25.4%, LD 17.6%, LAB 14.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Crowborough Jarvis Brook Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.9%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>LD</td><td>17.6%</td></tr><tr><td>LAB</td><td>14.1%</td></tr><tr><td>GRN</td><td>12.1%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-jarvis-brook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crowborough Jarvis Brook ward projected shares: CON 29.0%, REF 25.4%, LD 17.6%, LAB 14.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Crowborough Jarvis Brook Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.0%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>LD</td><td>17.6%</td></tr><tr><td>LAB</td><td>14.2%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-jarvis-brook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crowborough North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/crowborough-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/crowborough-north#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Crowborough North</category>
-      <description>Crowborough North ward projected shares: CON 33.6%, REF 24.8%, LD 16.6%, LAB 13.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Crowborough North Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.6%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>LD</td><td>16.6%</td></tr><tr><td>LAB</td><td>13.1%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crowborough North ward projected shares: CON 33.7%, REF 24.8%, LD 16.6%, LAB 13.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Crowborough North Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.7%</td></tr><tr><td>REF</td><td>24.8%</td></tr><tr><td>LD</td><td>16.6%</td></tr><tr><td>LAB</td><td>13.2%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crowborough South East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/crowborough-south-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/crowborough-south-east#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Crowborough South East</category>
-      <description>Crowborough South East ward projected shares: CON 29.1%, REF 26.2%, LD 17.3%, LAB 13.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Crowborough South East Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>LD</td><td>17.3%</td></tr><tr><td>LAB</td><td>13.9%</td></tr><tr><td>GRN</td><td>11.7%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-south-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crowborough South East ward projected shares: CON 29.2%, REF 26.2%, LD 17.3%, LAB 14.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Crowborough South East Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>LD</td><td>17.3%</td></tr><tr><td>LAB</td><td>14.0%</td></tr><tr><td>GRN</td><td>11.6%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-south-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crowborough South West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/crowborough-south-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/crowborough-south-west#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Crowborough South West</category>
-      <description>Crowborough South West ward projected shares: CON 31.3%, REF 25.8%, LD 16.7%, LAB 13.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Crowborough South West Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.3%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>LD</td><td>16.7%</td></tr><tr><td>LAB</td><td>13.3%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-south-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crowborough South West ward projected shares: CON 31.4%, REF 25.8%, LD 16.7%, LAB 13.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Crowborough South West Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.4%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>LD</td><td>16.7%</td></tr><tr><td>LAB</td><td>13.4%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-south-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Crowborough St Johns Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/crowborough-st-johns</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/crowborough-st-johns#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Crowborough St Johns</category>
-      <description>Crowborough St Johns ward projected shares: CON 37.4%, REF 24.1%, LD 16.4%, LAB 11.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Crowborough St Johns Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.4%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>LD</td><td>16.4%</td></tr><tr><td>LAB</td><td>11.2%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-st-johns'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crowborough St Johns ward projected shares: CON 37.5%, REF 24.1%, LD 16.4%, LAB 11.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Crowborough St Johns Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>37.5%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>LD</td><td>16.4%</td></tr><tr><td>LAB</td><td>11.3%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/crowborough-st-johns'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Danehill &amp; Fletching Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wealden/danehill-and-fletching</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wealden/danehill-and-fletching#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Danehill &amp; Fletching</category>
-      <description>Danehill &amp; Fletching ward projected shares: CON 40.3%, LD 19.7%, LAB 16.9%, GRN 15.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Danehill &amp; Fletching Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.3%</td></tr><tr><td>LD</td><td>19.7%</td></tr><tr><td>LAB</td><td>16.9%</td></tr><tr><td>GRN</td><td>15.0%</td></tr><tr><td>OTH</td><td>5.9%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/danehill-and-fletching'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Danehill &amp; Fletching ward projected shares: CON 40.5%, LD 19.6%, LAB 17.0%, GRN 14.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Danehill &amp; Fletching Ward (Wealden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>40.5%</td></tr><tr><td>LD</td><td>19.6%</td></tr><tr><td>LAB</td><td>17.0%</td></tr><tr><td>GRN</td><td>14.9%</td></tr><tr><td>OTH</td><td>5.6%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/wealden/danehill-and-fletching'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

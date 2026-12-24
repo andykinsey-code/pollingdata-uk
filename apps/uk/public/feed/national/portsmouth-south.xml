@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/portsmouth-south</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Portsmouth South (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/portsmouth-south.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Portsmouth South: LAB HOLD: Projected to retain Portsmouth South with 41.7% (range 39.5–44.7%), ahead of REF (21.7%) by 20.0 pts.</title>
+      <title>Portsmouth South: LAB HOLD: Projected to retain Portsmouth South with 41.5% (range 39.2–44.5%), ahead of REF (21.9%) by 19.6 pts.</title>
       <link>https://pollingdata.uk/constituency/portsmouth-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/portsmouth-south#projection-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>LAB HOLD: Projected to retain Portsmouth South with 41.7% (range 39.5–44.7%), ahead of REF (21.7%) by 20.0 pts.</description>
-      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Portsmouth South with 41.7% (range 39.5–44.7%), ahead of REF (21.7%) by 20.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>41.7%</td><td>39.5% – 44.7%</td></tr><tr><td><strong>REF</strong></td><td>21.7%</td><td>20.1% – 23.3%</td></tr><tr><td><strong>CON</strong></td><td>13.5%</td><td>11.5% – 15.2%</td></tr><tr><td><strong>GRN</strong></td><td>11.9%</td><td>9.8% – 13.7%</td></tr><tr><td><strong>LD</strong></td><td>10.3%</td><td>8.8% – 11.8%</td></tr><tr><td><strong>OTH</strong></td><td>0.7%</td><td>0.0% – 2.5%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/portsmouth-south'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>LAB HOLD: Projected to retain Portsmouth South with 41.5% (range 39.2–44.5%), ahead of REF (21.9%) by 19.6 pts.</description>
+      <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Portsmouth South with 41.5% (range 39.2–44.5%), ahead of REF (21.9%) by 19.6 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>41.5%</td><td>39.2% – 44.5%</td></tr><tr><td><strong>REF</strong></td><td>21.9%</td><td>20.2% – 23.5%</td></tr><tr><td><strong>CON</strong></td><td>13.4%</td><td>11.4% – 15.1%</td></tr><tr><td><strong>GRN</strong></td><td>12.1%</td><td>10.0% – 13.9%</td></tr><tr><td><strong>LD</strong></td><td>10.3%</td><td>8.8% – 11.8%</td></tr><tr><td><strong>OTH</strong></td><td>0.7%</td><td>0.0% – 2.6%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/portsmouth-south'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: REF needs a 10.0% swing to challenge LAB in Portsmouth South</title>
+      <title>Tactical Focus: REF needs a 9.8% swing to challenge LAB in Portsmouth South</title>
       <link>https://pollingdata.uk/constituency/portsmouth-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/portsmouth-south#tactical-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>In Portsmouth South, LAB leads on 41.7% followed by REF on 21.7%. A swing of 10.0% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Portsmouth South, LAB leads on 41.7% followed by REF on 21.7%. A swing of 10.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/portsmouth-south'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>In Portsmouth South, LAB leads on 41.5% followed by REF on 21.9%. A swing of 9.8% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Portsmouth South, LAB leads on 41.5% followed by REF on 21.9%. A swing of 9.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/portsmouth-south'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

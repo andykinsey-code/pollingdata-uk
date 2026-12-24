@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/mid-ulster</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Mid Ulster (Northern Ireland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/mid-ulster.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Mid Ulster: OTH HOLD: Projected to retain Mid Ulster with 96.7% (range 88.6–100.0%), ahead of REF (2.1%) by 94.6 pts.</title>
+      <title>Mid Ulster: OTH HOLD: Projected to retain Mid Ulster with 96.6% (range 88.4–100.0%), ahead of REF (2.1%) by 94.5 pts.</title>
       <link>https://pollingdata.uk/constituency/mid-ulster</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-ulster#projection-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>OTH HOLD: Projected to retain Mid Ulster with 96.7% (range 88.6–100.0%), ahead of REF (2.1%) by 94.6 pts.</description>
-      <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Mid Ulster with 96.7% (range 88.6–100.0%), ahead of REF (2.1%) by 94.6 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>96.7%</td><td>88.6% – 100.0%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.8%</td></tr><tr><td><strong>GRN</strong></td><td>1.0%</td><td>0.0% – 4.6%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>CON</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/mid-ulster'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>OTH HOLD: Projected to retain Mid Ulster with 96.6% (range 88.4–100.0%), ahead of REF (2.1%) by 94.5 pts.</description>
+      <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Mid Ulster with 96.6% (range 88.4–100.0%), ahead of REF (2.1%) by 94.5 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>96.6%</td><td>88.4% – 100.0%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.9%</td></tr><tr><td><strong>GRN</strong></td><td>1.0%</td><td>0.0% – 4.6%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>CON</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/mid-ulster'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
-      <title>Tactical Focus: REF needs a 47.3% swing to challenge OTH in Mid Ulster</title>
+      <title>Tactical Focus: REF needs a 47.2% swing to challenge OTH in Mid Ulster</title>
       <link>https://pollingdata.uk/constituency/mid-ulster</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/mid-ulster#tactical-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>In Mid Ulster, OTH leads on 96.7% followed by REF on 2.1%. A swing of 47.3% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Mid Ulster, OTH leads on 96.7% followed by REF on 2.1%. A swing of 47.3% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/mid-ulster'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>In Mid Ulster, OTH leads on 96.6% followed by REF on 2.1%. A swing of 47.2% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Mid Ulster, OTH leads on 96.6% followed by REF on 2.1%. A swing of 47.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/mid-ulster'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

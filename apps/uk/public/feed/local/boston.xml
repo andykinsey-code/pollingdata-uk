@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/boston</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Boston (15 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/boston.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Boston Council: IND/CON (30 Seats)</title>
       <link>https://pollingdata.uk/local/boston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Boston Council status: IND/CON. Composition (30 total seats): Conservative: 4, Lib Dem: 1, Reform UK: 1, Other: 24.</description>
       <content:encoded><![CDATA[<p><strong>Boston Council (East Midlands)</strong></p><p><strong>Political Control:</strong> IND/CON</p><p><strong>Seat Distribution (30 seats):</strong> Conservative: 4, Lib Dem: 1, Reform UK: 1, Other: 24</p><p><a href='https://pollingdata.uk/local/boston'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Coastal Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/coastal</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/coastal#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Coastal</category>
-      <description>Coastal ward projected shares: REF 48.6%, CON 30.3%, LAB 13.2%, GRN 5.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Coastal Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.6%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>LAB</td><td>13.2%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/coastal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Coastal ward projected shares: REF 48.4%, CON 30.4%, LAB 13.3%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Coastal Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.4%</td></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>LAB</td><td>13.3%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/coastal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fenside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/fenside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/fenside#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Fenside</category>
-      <description>Fenside ward projected shares: REF 51.7%, CON 22.6%, LAB 16.5%, GRN 6.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Fenside Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>51.7%</td></tr><tr><td>CON</td><td>22.6%</td></tr><tr><td>LAB</td><td>16.5%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/fenside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fenside ward projected shares: REF 51.5%, CON 22.7%, LAB 16.6%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Fenside Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>51.5%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>LAB</td><td>16.6%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/fenside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fishtoft Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/fishtoft</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/fishtoft#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Fishtoft</category>
-      <description>Fishtoft ward projected shares: REF 44.7%, CON 32.8%, LAB 13.7%, GRN 5.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Fishtoft Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>44.7%</td></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>LAB</td><td>13.7%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/fishtoft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fishtoft ward projected shares: REF 44.5%, CON 32.9%, LAB 13.8%, GRN 5.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Fishtoft Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>44.5%</td></tr><tr><td>CON</td><td>32.9%</td></tr><tr><td>LAB</td><td>13.8%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/fishtoft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Five Village Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/five-village</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/five-village#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Five Village</category>
-      <description>Five Village ward projected shares: REF 46.6%, CON 31.3%, LAB 13.9%, GRN 5.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Five Village Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.6%</td></tr><tr><td>CON</td><td>31.3%</td></tr><tr><td>LAB</td><td>13.9%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/five-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Five Village ward projected shares: REF 46.4%, CON 31.4%, LAB 14.0%, GRN 5.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Five Village Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.4%</td></tr><tr><td>CON</td><td>31.4%</td></tr><tr><td>LAB</td><td>14.0%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/five-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Kirton and Frampton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/kirton-and-frampton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/kirton-and-frampton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Kirton and Frampton</category>
-      <description>Kirton and Frampton ward projected shares: REF 47.9%, CON 28.0%, LAB 15.0%, GRN 5.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Kirton and Frampton Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>47.9%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>LAB</td><td>15.0%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/kirton-and-frampton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Kirton and Frampton ward projected shares: REF 47.7%, CON 28.1%, LAB 15.1%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Kirton and Frampton Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>47.7%</td></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>LAB</td><td>15.1%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/kirton-and-frampton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Old Leake and Wrangle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/old-leake-and-wrangle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/old-leake-and-wrangle#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Old Leake and Wrangle</category>
-      <description>Old Leake and Wrangle ward projected shares: REF 48.7%, CON 30.4%, LAB 12.9%, GRN 5.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Old Leake and Wrangle Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.7%</td></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>LAB</td><td>12.9%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/old-leake-and-wrangle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Old Leake and Wrangle ward projected shares: REF 48.5%, CON 30.5%, LAB 13.0%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Old Leake and Wrangle Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>48.5%</td></tr><tr><td>CON</td><td>30.5%</td></tr><tr><td>LAB</td><td>13.0%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/old-leake-and-wrangle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Skirbeck Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/skirbeck</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/skirbeck#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Skirbeck</category>
-      <description>Skirbeck ward projected shares: REF 50.0%, CON 24.3%, LAB 16.2%, GRN 6.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Skirbeck Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.0%</td></tr><tr><td>CON</td><td>24.3%</td></tr><tr><td>LAB</td><td>16.2%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/skirbeck'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Skirbeck ward projected shares: REF 49.8%, CON 24.4%, LAB 16.3%, GRN 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Skirbeck Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>49.8%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>LAB</td><td>16.3%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/skirbeck'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>St Thomas&apos; Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/st-thomas</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/st-thomas#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: St Thomas&apos;</category>
-      <description>St Thomas&apos; ward projected shares: REF 47.1%, CON 29.0%, LAB 14.8%, GRN 5.6%.</description>
-      <content:encoded><![CDATA[<p><strong>St Thomas&apos; Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>47.1%</td></tr><tr><td>CON</td><td>29.0%</td></tr><tr><td>LAB</td><td>14.8%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/st-thomas'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>St Thomas&apos; ward projected shares: REF 46.9%, CON 29.1%, LAB 14.9%, GRN 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>St Thomas&apos; Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.9%</td></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>LAB</td><td>14.9%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/st-thomas'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Staniland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/staniland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/staniland#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Staniland</category>
-      <description>Staniland ward projected shares: REF 50.2%, CON 28.0%, LAB 13.9%, GRN 5.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Staniland Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.2%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>LAB</td><td>13.9%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/staniland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Staniland ward projected shares: REF 50.0%, CON 28.1%, LAB 14.0%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Staniland Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>50.0%</td></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>LAB</td><td>14.0%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/staniland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Station Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/boston/station</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/boston/station#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Station</category>
-      <description>Station ward projected shares: REF 51.3%, CON 22.1%, LAB 16.6%, GRN 6.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Station Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>51.3%</td></tr><tr><td>CON</td><td>22.1%</td></tr><tr><td>LAB</td><td>16.6%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/station'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Station ward projected shares: REF 51.1%, CON 22.2%, LAB 16.7%, GRN 6.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Station Ward (Boston)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>51.1%</td></tr><tr><td>CON</td><td>22.2%</td></tr><tr><td>LAB</td><td>16.7%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/boston/station'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

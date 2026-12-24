@@ -5,23 +5,23 @@
     <link>https://pollingdata.uk/constituency/harrow-east</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Harrow East (London).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/harrow-east.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Harrow East: CON HOLD: Projected to retain Harrow East with 53.3% (range 51.1–55.1%), ahead of LAB (25.3%) by 28.0 pts.</title>
+      <title>Harrow East: CON HOLD: Projected to retain Harrow East with 53.1% (range 50.9–54.9%), ahead of LAB (25.1%) by 28.0 pts.</title>
       <link>https://pollingdata.uk/constituency/harrow-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/harrow-east#projection-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>CON HOLD: Projected to retain Harrow East with 53.3% (range 51.1–55.1%), ahead of LAB (25.3%) by 28.0 pts.</description>
-      <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Harrow East with 53.3% (range 51.1–55.1%), ahead of LAB (25.3%) by 28.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>53.3%</td><td>51.1% – 55.1%</td></tr><tr><td><strong>LAB</strong></td><td>25.3%</td><td>22.3% – 27.5%</td></tr><tr><td><strong>REF</strong></td><td>8.7%</td><td>5.8% – 13.1%</td></tr><tr><td><strong>GRN</strong></td><td>7.1%</td><td>5.4% – 9.1%</td></tr><tr><td><strong>OTH</strong></td><td>3.3%</td><td>1.5% – 4.9%</td></tr><tr><td><strong>LD</strong></td><td>2.2%</td><td>0.0% – 4.3%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/harrow-east'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>CON HOLD: Projected to retain Harrow East with 53.1% (range 50.9–54.9%), ahead of LAB (25.1%) by 28.0 pts.</description>
+      <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Harrow East with 53.1% (range 50.9–54.9%), ahead of LAB (25.1%) by 28.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>53.1%</td><td>50.9% – 54.9%</td></tr><tr><td><strong>LAB</strong></td><td>25.1%</td><td>22.0% – 27.4%</td></tr><tr><td><strong>REF</strong></td><td>8.8%</td><td>5.8% – 13.2%</td></tr><tr><td><strong>GRN</strong></td><td>7.2%</td><td>5.4% – 9.2%</td></tr><tr><td><strong>OTH</strong></td><td>3.6%</td><td>1.8% – 5.2%</td></tr><tr><td><strong>LD</strong></td><td>2.2%</td><td>0.0% – 4.3%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/harrow-east'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 14.0% swing to challenge CON in Harrow East</title>
       <link>https://pollingdata.uk/constituency/harrow-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/harrow-east#tactical-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
-      <description>In Harrow East, CON leads on 53.3% followed by LAB on 25.3%. A swing of 14.0% is needed to change the outcome.</description>
-      <content:encoded><![CDATA[<p>In Harrow East, CON leads on 53.3% followed by LAB on 25.3%. A swing of 14.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/harrow-east'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <description>In Harrow East, CON leads on 53.1% followed by LAB on 25.1%. A swing of 14.0% is needed to change the outcome.</description>
+      <content:encoded><![CDATA[<p>In Harrow East, CON leads on 53.1% followed by LAB on 25.1%. A swing of 14.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/harrow-east'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

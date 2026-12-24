@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/city-of-london</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for City of London (25 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/city-of-london.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>City of London Council: IND (125 Seats)</title>
       <link>https://pollingdata.uk/local/city-of-london</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>City of London Council status: IND. Composition (125 total seats): Labour: 7, Other: 118.</description>
       <content:encoded><![CDATA[<p><strong>City of London Council ()</strong></p><p><strong>Political Control:</strong> IND</p><p><strong>Seat Distribution (125 seats):</strong> Labour: 7, Other: 118</p><p><a href='https://pollingdata.uk/local/city-of-london'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Aldersgate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/aldersgate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/aldersgate#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Aldersgate</category>
       <description>Aldersgate ward projected shares: LAB 51.1%, OTH 48.9%.</description>
       <content:encoded><![CDATA[<p><strong>Aldersgate Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.1%</td></tr><tr><td>OTH</td><td>48.9%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/aldersgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Aldgate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/aldgate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/aldgate#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Aldgate</category>
       <description>Aldgate ward projected shares: OTH 100.0%.</description>
       <content:encoded><![CDATA[<p><strong>Aldgate Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>100.0%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/aldgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bassishaw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/bassishaw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/bassishaw#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bassishaw</category>
       <description>Bassishaw ward projected shares: OTH 100.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bassishaw Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>100.0%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/bassishaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Billingsgate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/billingsgate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/billingsgate#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Billingsgate</category>
       <description>Billingsgate ward projected shares: OTH 100.0%.</description>
       <content:encoded><![CDATA[<p><strong>Billingsgate Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>100.0%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/billingsgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bishopsgate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/bishopsgate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/bishopsgate#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bishopsgate</category>
       <description>Bishopsgate ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Bishopsgate Ward (City of London)</strong></p><p><a href='https://pollingdata.uk/local/city-of-london/bishopsgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Bread Street Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/bread-street</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/bread-street#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bread Street</category>
       <description>Bread Street ward projected shares: OTH 100.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bread Street Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>100.0%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/bread-street'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Bridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/bridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/bridge#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bridge</category>
       <description>Bridge ward projected shares: OTH 94.6%, LAB 5.4%.</description>
       <content:encoded><![CDATA[<p><strong>Bridge Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>94.6%</td></tr><tr><td>LAB</td><td>5.4%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Broad Street Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/broad-street</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/broad-street#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Broad Street</category>
       <description>Broad Street ward projected shares: OTH 100.0%.</description>
       <content:encoded><![CDATA[<p><strong>Broad Street Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>100.0%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/broad-street'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Candlewick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/candlewick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/candlewick#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Candlewick</category>
       <description>Candlewick ward projected shares: OTH 100.0%.</description>
       <content:encoded><![CDATA[<p><strong>Candlewick Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>100.0%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/candlewick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Castle Baynard Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-london/castle-baynard</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-london/castle-baynard#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Castle Baynard</category>
       <description>Castle Baynard ward projected shares: OTH 100.0%.</description>
       <content:encoded><![CDATA[<p><strong>Castle Baynard Ward (City of London)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>100.0%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-london/castle-baynard'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

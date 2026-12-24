@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/worcester</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Worcester (16 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/worcester.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Worcester Council: LAB min (35 Seats)</title>
       <link>https://pollingdata.uk/local/worcester</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Worcester Council status: LAB min. Composition (35 total seats): Labour: 17, Lib Dem: 5, Green: 11, Reform UK: 1, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Worcester Council (West Midlands)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (35 seats):</strong> Labour: 17, Lib Dem: 5, Green: 11, Reform UK: 1, Other: 1</p><p><a href='https://pollingdata.uk/local/worcester'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Arboretum Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/arboretum</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/arboretum#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Arboretum</category>
       <description>Arboretum ward projected shares: GRN 67.8%, LAB 17.2%, CON 8.1%, LD 6.0%.</description>
       <content:encoded><![CDATA[<p><strong>Arboretum Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>67.8%</td></tr><tr><td>LAB</td><td>17.2%</td></tr><tr><td>CON</td><td>8.1%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>OTH</td><td>1.0%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/arboretum'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,34 +28,34 @@
       <title>Battenhall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/battenhall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/battenhall#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Battenhall</category>
-      <description>Battenhall ward projected shares: LAB 33.6%, CON 24.9%, REF 19.8%, GRN 14.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Battenhall Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>CON</td><td>24.9%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>GRN</td><td>14.3%</td></tr><tr><td>LD</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/battenhall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Battenhall ward projected shares: LAB 33.6%, CON 24.9%, REF 19.7%, GRN 14.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Battenhall Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>CON</td><td>24.9%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>GRN</td><td>14.2%</td></tr><tr><td>LD</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/battenhall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Cathedral Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/cathedral</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/cathedral#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Cathedral</category>
-      <description>Cathedral ward projected shares: LAB 38.2%, CON 18.9%, REF 18.5%, GRN 16.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Cathedral Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>CON</td><td>18.9%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>GRN</td><td>16.7%</td></tr><tr><td>LD</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/cathedral'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cathedral ward projected shares: LAB 38.3%, CON 18.9%, REF 18.4%, GRN 16.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Cathedral Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.3%</td></tr><tr><td>CON</td><td>18.9%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>GRN</td><td>16.6%</td></tr><tr><td>LD</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/cathedral'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Claines Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/claines</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/claines#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Claines</category>
-      <description>Claines ward projected shares: LAB 32.0%, CON 27.7%, REF 20.5%, GRN 12.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Claines Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>GRN</td><td>12.5%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/claines'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Claines ward projected shares: LAB 32.1%, CON 27.7%, REF 20.4%, GRN 12.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Claines Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.1%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/claines'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Dines Green &amp; Grove Farm Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/dines-green-and-grove-farm</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/dines-green-and-grove-farm#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Dines Green &amp; Grove Farm</category>
       <description>Dines Green &amp; Grove Farm ward projected shares: LAB 55.6%, CON 21.3%, GRN 14.0%, OTH 5.4%.</description>
       <content:encoded><![CDATA[<p><strong>Dines Green &amp; Grove Farm Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.6%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>GRN</td><td>14.0%</td></tr><tr><td>OTH</td><td>5.4%</td></tr><tr><td>LD</td><td>3.6%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/dines-green-and-grove-farm'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Fort Royal Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/fort-royal</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/fort-royal#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Fort Royal</category>
       <description>Fort Royal ward projected shares: LAB 47.5%, OTH 20.0%, GRN 18.6%, CON 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>Fort Royal Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.5%</td></tr><tr><td>OTH</td><td>20.0%</td></tr><tr><td>GRN</td><td>18.6%</td></tr><tr><td>CON</td><td>10.6%</td></tr><tr><td>LD</td><td>3.4%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/fort-royal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Leopard Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/leopard-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/leopard-hill#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Leopard Hill</category>
       <description>Leopard Hill ward projected shares: GRN 61.8%, CON 22.7%, LAB 12.0%, LD 3.5%.</description>
       <content:encoded><![CDATA[<p><strong>Leopard Hill Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>61.8%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>LAB</td><td>12.0%</td></tr><tr><td>LD</td><td>3.5%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/leopard-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Lower Wick &amp; Pitmaston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/lower-wick-and-pitmaston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/lower-wick-and-pitmaston#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Lower Wick &amp; Pitmaston</category>
       <description>Lower Wick &amp; Pitmaston ward projected shares: LAB 42.5%, CON 41.9%, GRN 11.0%, LD 3.9%.</description>
       <content:encoded><![CDATA[<p><strong>Lower Wick &amp; Pitmaston Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.5%</td></tr><tr><td>CON</td><td>41.9%</td></tr><tr><td>GRN</td><td>11.0%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/lower-wick-and-pitmaston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,19 +91,19 @@
       <title>Nunnery Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/nunnery</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/nunnery#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Nunnery</category>
-      <description>Nunnery ward projected shares: LAB 34.1%, CON 23.5%, REF 20.7%, GRN 14.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Nunnery Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.1%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>GRN</td><td>14.9%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/nunnery'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Nunnery ward projected shares: LAB 34.1%, CON 23.5%, REF 20.6%, GRN 14.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Nunnery Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.1%</td></tr><tr><td>CON</td><td>23.5%</td></tr><tr><td>REF</td><td>20.6%</td></tr><tr><td>GRN</td><td>14.8%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/nunnery'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Rainbow Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/worcester/rainbow-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/worcester/rainbow-hill#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Rainbow Hill</category>
-      <description>Rainbow Hill ward projected shares: LAB 36.2%, REF 22.4%, CON 20.1%, GRN 14.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Rainbow Hill Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>CON</td><td>20.1%</td></tr><tr><td>GRN</td><td>14.8%</td></tr><tr><td>LD</td><td>6.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/rainbow-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Rainbow Hill ward projected shares: LAB 36.2%, REF 22.3%, CON 20.1%, GRN 14.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Rainbow Hill Ward (Worcester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>CON</td><td>20.1%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>LD</td><td>6.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/worcester/rainbow-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

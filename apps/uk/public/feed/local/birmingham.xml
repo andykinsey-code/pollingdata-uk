@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/birmingham</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Birmingham (69 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/birmingham.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Birmingham Council: LD/GRN/IND min (101 Seats)</title>
       <link>https://pollingdata.uk/local/birmingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Birmingham Council status: LD/GRN/IND min. Composition (101 total seats): Labour: 17, Conservative: 16, Lib Dem: 12, Green: 19, Reform UK: 22, Other: 15.</description>
       <content:encoded><![CDATA[<p><strong>Birmingham Council (West Midlands)</strong></p><p><strong>Political Control:</strong> LD/GRN/IND min</p><p><strong>Seat Distribution (101 seats):</strong> Labour: 17, Conservative: 16, Lib Dem: 12, Green: 19, Reform UK: 22, Other: 15</p><p><a href='https://pollingdata.uk/local/birmingham'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Acocks Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/acocks-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/acocks-green#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Acocks Green</category>
-      <description>Acocks Green ward projected shares: LAB 31.6%, REF 22.4%, OTH 18.4%, CON 9.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Acocks Green Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.6%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>OTH</td><td>18.4%</td></tr><tr><td>CON</td><td>9.9%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>8.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/acocks-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Acocks Green ward projected shares: LAB 32.0%, REF 22.6%, OTH 17.5%, CON 10.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Acocks Green Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>OTH</td><td>17.5%</td></tr><tr><td>CON</td><td>10.0%</td></tr><tr><td>LD</td><td>8.8%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/acocks-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Allens Cross Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/allens-cross</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/allens-cross#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Allens Cross</category>
-      <description>Allens Cross ward projected shares: LAB 33.0%, REF 29.1%, CON 23.2%, GRN 10.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Allens Cross Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.0%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/allens-cross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Allens Cross ward projected shares: LAB 33.1%, REF 29.1%, CON 23.3%, GRN 10.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Allens Cross Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.1%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>CON</td><td>23.3%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/allens-cross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Alum Rock Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/alum-rock</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/alum-rock#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Alum Rock</category>
-      <description>Alum Rock ward projected shares: OTH 43.8%, LAB 27.3%, GRN 13.5%, REF 6.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Alum Rock Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>43.8%</td></tr><tr><td>LAB</td><td>27.3%</td></tr><tr><td>GRN</td><td>13.5%</td></tr><tr><td>REF</td><td>6.9%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/alum-rock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Alum Rock ward projected shares: OTH 42.8%, LAB 27.8%, GRN 13.5%, REF 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Alum Rock Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>42.8%</td></tr><tr><td>LAB</td><td>27.8%</td></tr><tr><td>GRN</td><td>13.5%</td></tr><tr><td>REF</td><td>6.9%</td></tr><tr><td>CON</td><td>5.2%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/alum-rock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Aston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/aston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/aston#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Aston</category>
-      <description>Aston ward projected shares: OTH 47.9%, LAB 22.7%, GRN 11.2%, REF 9.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Aston Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>47.9%</td></tr><tr><td>LAB</td><td>22.7%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>REF</td><td>9.2%</td></tr><tr><td>CON</td><td>6.9%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/aston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aston ward projected shares: OTH 46.9%, LAB 23.3%, GRN 11.2%, REF 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Aston Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>46.9%</td></tr><tr><td>LAB</td><td>23.3%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>REF</td><td>9.3%</td></tr><tr><td>CON</td><td>7.0%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/aston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Balsall Heath West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/balsall-heath-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/balsall-heath-west#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Balsall Heath West</category>
-      <description>Balsall Heath West ward projected shares: LAB 35.4%, OTH 31.8%, GRN 14.5%, REF 8.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Balsall Heath West Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>OTH</td><td>31.8%</td></tr><tr><td>GRN</td><td>14.5%</td></tr><tr><td>REF</td><td>8.2%</td></tr><tr><td>CON</td><td>6.5%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/balsall-heath-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Balsall Heath West ward projected shares: LAB 35.9%, OTH 30.8%, GRN 14.5%, REF 8.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Balsall Heath West Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>OTH</td><td>30.8%</td></tr><tr><td>GRN</td><td>14.5%</td></tr><tr><td>REF</td><td>8.2%</td></tr><tr><td>CON</td><td>6.6%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/balsall-heath-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bartley Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/bartley-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/bartley-green#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bartley Green</category>
-      <description>Bartley Green ward projected shares: LAB 36.2%, REF 22.9%, CON 22.7%, GRN 9.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Bartley Green Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>REF</td><td>22.9%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>OTH</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/bartley-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bartley Green ward projected shares: LAB 36.5%, REF 22.9%, CON 22.8%, GRN 9.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bartley Green Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.5%</td></tr><tr><td>REF</td><td>22.9%</td></tr><tr><td>CON</td><td>22.8%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>OTH</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/bartley-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Billesley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/billesley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/billesley#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Billesley</category>
-      <description>Billesley ward projected shares: LAB 37.2%, REF 22.1%, CON 15.6%, GRN 13.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Billesley Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>CON</td><td>15.6%</td></tr><tr><td>GRN</td><td>13.9%</td></tr><tr><td>OTH</td><td>6.9%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/billesley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Billesley ward projected shares: LAB 37.4%, REF 22.0%, CON 15.8%, GRN 13.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Billesley Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.4%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>GRN</td><td>13.8%</td></tr><tr><td>OTH</td><td>6.6%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/billesley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Birchfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/birchfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/birchfield#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Birchfield</category>
-      <description>Birchfield ward projected shares: OTH 35.2%, LAB 30.9%, GRN 12.3%, REF 10.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Birchfield Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>35.2%</td></tr><tr><td>LAB</td><td>30.9%</td></tr><tr><td>GRN</td><td>12.3%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/birchfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Birchfield ward projected shares: OTH 34.2%, LAB 31.5%, GRN 12.3%, REF 10.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Birchfield Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>34.2%</td></tr><tr><td>LAB</td><td>31.5%</td></tr><tr><td>GRN</td><td>12.3%</td></tr><tr><td>REF</td><td>10.7%</td></tr><tr><td>CON</td><td>8.9%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/birchfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bordesley &amp; Highgate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/bordesley-and-highgate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/bordesley-and-highgate#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bordesley &amp; Highgate</category>
-      <description>Bordesley &amp; Highgate ward projected shares: LAB 40.2%, OTH 27.4%, GRN 15.3%, REF 7.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Bordesley &amp; Highgate Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.2%</td></tr><tr><td>OTH</td><td>27.4%</td></tr><tr><td>GRN</td><td>15.3%</td></tr><tr><td>REF</td><td>7.9%</td></tr><tr><td>CON</td><td>5.4%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/bordesley-and-highgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bordesley &amp; Highgate ward projected shares: LAB 40.7%, OTH 26.4%, GRN 15.3%, REF 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bordesley &amp; Highgate Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>OTH</td><td>26.4%</td></tr><tr><td>GRN</td><td>15.3%</td></tr><tr><td>REF</td><td>7.9%</td></tr><tr><td>CON</td><td>5.5%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/bordesley-and-highgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bordesley Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/birmingham/bordesley-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/birmingham/bordesley-green#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Bordesley Green</category>
-      <description>Bordesley Green ward projected shares: OTH 36.7%, LAB 30.9%, GRN 16.1%, REF 7.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Bordesley Green Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>36.7%</td></tr><tr><td>LAB</td><td>30.9%</td></tr><tr><td>GRN</td><td>16.1%</td></tr><tr><td>REF</td><td>7.3%</td></tr><tr><td>CON</td><td>5.6%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/bordesley-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bordesley Green ward projected shares: OTH 35.7%, LAB 31.4%, GRN 16.1%, REF 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Bordesley Green Ward (Birmingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>35.7%</td></tr><tr><td>LAB</td><td>31.4%</td></tr><tr><td>GRN</td><td>16.1%</td></tr><tr><td>REF</td><td>7.3%</td></tr><tr><td>CON</td><td>5.7%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/birmingham/bordesley-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

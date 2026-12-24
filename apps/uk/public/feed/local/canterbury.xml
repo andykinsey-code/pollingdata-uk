@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/canterbury</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Canterbury (21 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/canterbury.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Canterbury Council: LAB/LD (39 Seats)</title>
       <link>https://pollingdata.uk/local/canterbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <description>Canterbury Council status: LAB/LD. Composition (39 total seats): Labour: 18, Conservative: 8, Lib Dem: 8, Green: 4, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Canterbury Council (South East)</strong></p><p><strong>Political Control:</strong> LAB/LD</p><p><strong>Seat Distribution (39 seats):</strong> Labour: 18, Conservative: 8, Lib Dem: 8, Green: 4, Other: 1</p><p><a href='https://pollingdata.uk/local/canterbury'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Barton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/barton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/barton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Barton</category>
-      <description>Barton ward projected shares: LAB 38.1%, GRN 19.1%, REF 18.4%, CON 17.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Barton Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.1%</td></tr><tr><td>GRN</td><td>19.1%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>CON</td><td>17.4%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/barton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barton ward projected shares: LAB 38.2%, GRN 18.9%, REF 18.4%, CON 17.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Barton Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.2%</td></tr><tr><td>GRN</td><td>18.9%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/barton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Beltinge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/beltinge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/beltinge#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Beltinge</category>
-      <description>Beltinge ward projected shares: CON 34.1%, REF 29.4%, LAB 23.0%, GRN 9.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Beltinge Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>REF</td><td>29.4%</td></tr><tr><td>LAB</td><td>23.0%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/beltinge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Beltinge ward projected shares: CON 34.2%, REF 29.3%, LAB 23.1%, GRN 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Beltinge Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.2%</td></tr><tr><td>REF</td><td>29.3%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/beltinge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Blean Forest Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/blean-forest</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/blean-forest#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Blean Forest</category>
-      <description>Blean Forest ward projected shares: LAB 37.3%, GRN 21.2%, CON 16.8%, REF 16.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Blean Forest Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.3%</td></tr><tr><td>GRN</td><td>21.2%</td></tr><tr><td>CON</td><td>16.8%</td></tr><tr><td>REF</td><td>16.7%</td></tr><tr><td>LD</td><td>7.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/blean-forest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Blean Forest ward projected shares: LAB 37.4%, GRN 21.0%, CON 16.9%, REF 16.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Blean Forest Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.4%</td></tr><tr><td>GRN</td><td>21.0%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>LD</td><td>7.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/blean-forest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chartham &amp; Stone Street Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/chartham-and-stone-street</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/chartham-and-stone-street#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Chartham &amp; Stone Street</category>
-      <description>Chartham &amp; Stone Street ward projected shares: LAB 36.0%, CON 22.9%, REF 20.7%, GRN 14.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Chartham &amp; Stone Street Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.0%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>REF</td><td>20.7%</td></tr><tr><td>GRN</td><td>14.1%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/chartham-and-stone-street'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chartham &amp; Stone Street ward projected shares: LAB 36.1%, CON 23.0%, REF 20.6%, GRN 13.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Chartham &amp; Stone Street Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.1%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>REF</td><td>20.6%</td></tr><tr><td>GRN</td><td>13.9%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/chartham-and-stone-street'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Chestfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/chestfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/chestfield#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Chestfield</category>
-      <description>Chestfield ward projected shares: CON 29.1%, LAB 28.9%, REF 22.8%, GRN 13.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Chestfield Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>GRN</td><td>13.3%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/chestfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Chestfield ward projected shares: CON 29.2%, LAB 29.0%, REF 22.7%, GRN 13.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Chestfield Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>LAB</td><td>29.0%</td></tr><tr><td>REF</td><td>22.7%</td></tr><tr><td>GRN</td><td>13.1%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/chestfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Gorrell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/gorrell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/gorrell#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Gorrell</category>
-      <description>Gorrell ward projected shares: LAB 30.9%, CON 22.7%, REF 22.3%, GRN 17.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Gorrell Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.9%</td></tr><tr><td>CON</td><td>22.7%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>GRN</td><td>17.9%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/gorrell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Gorrell ward projected shares: LAB 31.0%, CON 22.8%, REF 22.3%, GRN 17.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Gorrell Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.0%</td></tr><tr><td>CON</td><td>22.8%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>GRN</td><td>17.7%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/gorrell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Greenhill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/greenhill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/greenhill#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Greenhill</category>
-      <description>Greenhill ward projected shares: CON 31.6%, REF 30.2%, LAB 23.7%, GRN 10.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Greenhill Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.6%</td></tr><tr><td>REF</td><td>30.2%</td></tr><tr><td>LAB</td><td>23.7%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/greenhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Greenhill ward projected shares: CON 31.8%, REF 30.0%, LAB 23.7%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Greenhill Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.8%</td></tr><tr><td>REF</td><td>30.0%</td></tr><tr><td>LAB</td><td>23.7%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/greenhill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Herne &amp; Broomfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/herne-and-broomfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/herne-and-broomfield#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Herne &amp; Broomfield</category>
-      <description>Herne &amp; Broomfield ward projected shares: CON 32.1%, REF 28.4%, LAB 24.0%, GRN 11.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Herne &amp; Broomfield Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.1%</td></tr><tr><td>REF</td><td>28.4%</td></tr><tr><td>LAB</td><td>24.0%</td></tr><tr><td>GRN</td><td>11.3%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/herne-and-broomfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Herne &amp; Broomfield ward projected shares: CON 32.2%, REF 28.3%, LAB 24.1%, GRN 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Herne &amp; Broomfield Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.2%</td></tr><tr><td>REF</td><td>28.3%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/herne-and-broomfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Heron Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/heron</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/heron#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Heron</category>
-      <description>Heron ward projected shares: CON 30.4%, REF 27.9%, LAB 26.7%, GRN 10.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Heron Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.4%</td></tr><tr><td>REF</td><td>27.9%</td></tr><tr><td>LAB</td><td>26.7%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/heron'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Heron ward projected shares: CON 30.6%, REF 27.7%, LAB 26.7%, GRN 10.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Heron Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.6%</td></tr><tr><td>REF</td><td>27.7%</td></tr><tr><td>LAB</td><td>26.7%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/heron'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Little Stour &amp; Adisham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/canterbury/little-stour-and-adisham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/canterbury/little-stour-and-adisham#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
       <category>Ward: Little Stour &amp; Adisham</category>
-      <description>Little Stour &amp; Adisham ward projected shares: LAB 32.8%, CON 25.0%, REF 21.8%, GRN 14.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Little Stour &amp; Adisham Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.8%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>GRN</td><td>14.2%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/little-stour-and-adisham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Little Stour &amp; Adisham ward projected shares: LAB 32.9%, CON 25.1%, REF 21.8%, GRN 14.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Little Stour &amp; Adisham Ward (Canterbury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>GRN</td><td>14.0%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/canterbury/little-stour-and-adisham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
