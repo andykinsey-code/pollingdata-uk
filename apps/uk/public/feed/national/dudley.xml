@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/dudley</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Dudley (West Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/dudley.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Dudley: REF GAIN from LAB: Projected to win Dudley with 36.2% (range 32.3–38.9%) vs LAB on 28.0%.</title>
       <link>https://pollingdata.uk/constituency/dudley</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/dudley#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dudley#projection-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>REF GAIN from LAB: Projected to win Dudley with 36.2% (range 32.3–38.9%) vs LAB on 28.0%.</description>
       <content:encoded><![CDATA[<p><strong>REF GAIN from LAB: Projected to win Dudley with 36.2% (range 32.3–38.9%) vs LAB on 28.0%.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>REF</strong></td><td>36.2%</td><td>32.3% – 38.9%</td></tr><tr><td><strong>LAB</strong></td><td>28.0%</td><td>25.9% – 30.6%</td></tr><tr><td><strong>CON</strong></td><td>26.4%</td><td>24.3% – 29.2%</td></tr><tr><td><strong>GRN</strong></td><td>5.3%</td><td>3.2% – 8.1%</td></tr><tr><td><strong>OTH</strong></td><td>2.0%</td><td>0.0% – 3.8%</td></tr><tr><td><strong>LD</strong></td><td>1.8%</td><td>0.0% – 3.8%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/dudley'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 4.1% swing to challenge REF in Dudley</title>
       <link>https://pollingdata.uk/constituency/dudley</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/dudley#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/dudley#tactical-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>In Dudley, REF leads on 36.2% followed by LAB on 28.0%. A swing of 4.1% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Dudley, REF leads on 36.2% followed by LAB on 28.0%. A swing of 4.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/dudley'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/belfast-north</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Belfast North (Northern Ireland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/belfast-north.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Belfast North: OTH HOLD: Projected to retain Belfast North with 90.4% (range 85.8–93.5%), ahead of GRN (7.3%) by 83.1 pts.</title>
       <link>https://pollingdata.uk/constituency/belfast-north</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/belfast-north#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/belfast-north#projection-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>OTH HOLD: Projected to retain Belfast North with 90.4% (range 85.8–93.5%), ahead of GRN (7.3%) by 83.1 pts.</description>
       <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain Belfast North with 90.4% (range 85.8–93.5%), ahead of GRN (7.3%) by 83.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>90.4%</td><td>85.8% – 93.5%</td></tr><tr><td><strong>GRN</strong></td><td>7.3%</td><td>4.3% – 9.5%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.8%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>CON</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/belfast-north'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: GRN needs a 41.6% swing to challenge OTH in Belfast North</title>
       <link>https://pollingdata.uk/constituency/belfast-north</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/belfast-north#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/belfast-north#tactical-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>In Belfast North, OTH leads on 90.4% followed by GRN on 7.3%. A swing of 41.6% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Belfast North, OTH leads on 90.4% followed by GRN on 7.3%. A swing of 41.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/belfast-north'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

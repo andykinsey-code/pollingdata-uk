@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/knowsley</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Knowsley (15 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/knowsley.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Knowsley Council: LAB (45 Seats)</title>
       <link>https://pollingdata.uk/local/knowsley</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/knowsley#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/knowsley#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Knowsley Council status: LAB. Composition (45 total seats): Labour: 24, Lib Dem: 3, Green: 8, Reform UK: 4, Other: 6.</description>
       <content:encoded><![CDATA[<p><strong>Knowsley Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (45 seats):</strong> Labour: 24, Lib Dem: 3, Green: 8, Reform UK: 4, Other: 6</p><p><a href='https://pollingdata.uk/local/knowsley'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Cherryfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/cherryfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/cherryfield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Cherryfield</category>
       <description>Cherryfield ward projected shares: LAB 59.7%, REF 24.0%, GRN 10.4%, CON 3.3%.</description>
       <content:encoded><![CDATA[<p><strong>Cherryfield Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.7%</td></tr><tr><td>REF</td><td>24.0%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>CON</td><td>3.3%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/cherryfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Halewood North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/halewood-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/halewood-north#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Halewood North</category>
       <description>Halewood North ward projected shares: LAB 53.4%, REF 25.6%, CON 8.6%, GRN 8.6%.</description>
       <content:encoded><![CDATA[<p><strong>Halewood North Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.4%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>CON</td><td>8.6%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/halewood-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Halewood South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/halewood-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/halewood-south#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Halewood South</category>
       <description>Halewood South ward projected shares: LAB 54.3%, REF 26.1%, GRN 8.3%, CON 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Halewood South Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.3%</td></tr><tr><td>REF</td><td>26.1%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>CON</td><td>8.0%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/halewood-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Northwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/northwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/northwood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Northwood</category>
       <description>Northwood ward projected shares: LAB 60.3%, REF 23.5%, GRN 11.1%, CON 2.7%.</description>
       <content:encoded><![CDATA[<p><strong>Northwood Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.3%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>CON</td><td>2.7%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/northwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Page Moss Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/page-moss</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/page-moss#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Page Moss</category>
       <description>Page Moss ward projected shares: LAB 59.9%, REF 19.6%, GRN 11.8%, OTH 3.5%.</description>
       <content:encoded><![CDATA[<p><strong>Page Moss Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.9%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>OTH</td><td>3.5%</td></tr><tr><td>CON</td><td>3.2%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/page-moss'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Prescot North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/prescot-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/prescot-north#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Prescot North</category>
       <description>Prescot North ward projected shares: LAB 60.4%, REF 22.0%, GRN 11.0%, CON 3.5%.</description>
       <content:encoded><![CDATA[<p><strong>Prescot North Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.4%</td></tr><tr><td>REF</td><td>22.0%</td></tr><tr><td>GRN</td><td>11.0%</td></tr><tr><td>CON</td><td>3.5%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/prescot-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Prescot South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/prescot-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/prescot-south#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Prescot South</category>
       <description>Prescot South ward projected shares: LAB 44.1%, REF 26.7%, GRN 10.4%, OTH 7.4%.</description>
       <content:encoded><![CDATA[<p><strong>Prescot South Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.1%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>OTH</td><td>7.4%</td></tr><tr><td>CON</td><td>6.9%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/prescot-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Roby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/roby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/roby#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Roby</category>
       <description>Roby ward projected shares: LAB 56.4%, REF 23.8%, GRN 11.5%, CON 4.7%.</description>
       <content:encoded><![CDATA[<p><strong>Roby Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>56.4%</td></tr><tr><td>REF</td><td>23.8%</td></tr><tr><td>GRN</td><td>11.5%</td></tr><tr><td>CON</td><td>4.7%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/roby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Shevington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/shevington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/shevington#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Shevington</category>
       <description>Shevington ward projected shares: LAB 59.4%, REF 22.7%, GRN 11.9%, CON 3.1%.</description>
       <content:encoded><![CDATA[<p><strong>Shevington Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.4%</td></tr><tr><td>REF</td><td>22.7%</td></tr><tr><td>GRN</td><td>11.9%</td></tr><tr><td>CON</td><td>3.1%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/shevington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>St Gabriels Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/knowsley/st-gabriels</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/knowsley/st-gabriels#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: St Gabriels</category>
       <description>St Gabriels ward projected shares: LAB 58.7%, REF 23.2%, GRN 11.9%, CON 3.5%.</description>
       <content:encoded><![CDATA[<p><strong>St Gabriels Ward (Knowsley)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>58.7%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>GRN</td><td>11.9%</td></tr><tr><td>CON</td><td>3.5%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/knowsley/st-gabriels'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

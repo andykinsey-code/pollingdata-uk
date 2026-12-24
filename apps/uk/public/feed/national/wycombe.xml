@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/wycombe</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Wycombe (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/wycombe.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Wycombe: LAB HOLD: Projected to retain Wycombe with 32.0% (range 29.4–34.1%), ahead of CON (25.5%) by 6.5 pts.</title>
       <link>https://pollingdata.uk/constituency/wycombe</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/wycombe#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/wycombe#projection-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Wycombe with 32.0% (range 29.4–34.1%), ahead of CON (25.5%) by 6.5 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Wycombe with 32.0% (range 29.4–34.1%), ahead of CON (25.5%) by 6.5 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>32.0%</td><td>29.4% – 34.1%</td></tr><tr><td><strong>CON</strong></td><td>25.5%</td><td>23.0% – 27.5%</td></tr><tr><td><strong>REF</strong></td><td>17.3%</td><td>15.6% – 19.3%</td></tr><tr><td><strong>OTH</strong></td><td>8.7%</td><td>6.3% – 12.0%</td></tr><tr><td><strong>GRN</strong></td><td>8.2%</td><td>6.6% – 9.9%</td></tr><tr><td><strong>LD</strong></td><td>8.0%</td><td>5.8% – 9.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/wycombe'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 3.2% swing to challenge LAB in Wycombe</title>
       <link>https://pollingdata.uk/constituency/wycombe</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/wycombe#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/wycombe#tactical-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>In Wycombe, LAB leads on 32.0% followed by CON on 25.5%. A swing of 3.2% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Wycombe, LAB leads on 32.0% followed by CON on 25.5%. A swing of 3.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/wycombe'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/bromsgrove</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Bromsgrove (30 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/bromsgrove.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bromsgrove Council: CON/IND (31 Seats)</title>
       <link>https://pollingdata.uk/local/bromsgrove</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Bromsgrove Council status: CON/IND. Composition (31 total seats): Labour: 6, Conservative: 11, Lib Dem: 6, Other: 8.</description>
       <content:encoded><![CDATA[<p><strong>Bromsgrove Council (West Midlands)</strong></p><p><strong>Political Control:</strong> CON/IND</p><p><strong>Seat Distribution (31 seats):</strong> Labour: 6, Conservative: 11, Lib Dem: 6, Other: 8</p><p><a href='https://pollingdata.uk/local/bromsgrove'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Alvechurch South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/alvechurch-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/alvechurch-south#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Alvechurch South</category>
       <description>Alvechurch South ward projected shares: CON 31.6%, REF 26.5%, LAB 22.2%, LD 12.4%.</description>
       <content:encoded><![CDATA[<p><strong>Alvechurch South Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.6%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>LAB</td><td>22.2%</td></tr><tr><td>LD</td><td>12.4%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/alvechurch-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Alvechurch Village Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/alvechurch-village</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/alvechurch-village#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Alvechurch Village</category>
       <description>Alvechurch Village ward projected shares: CON 30.3%, REF 26.7%, LAB 23.1%, LD 12.8%.</description>
       <content:encoded><![CDATA[<p><strong>Alvechurch Village Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>LD</td><td>12.8%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/alvechurch-village'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Aston Fields Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/aston-fields</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/aston-fields#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Aston Fields</category>
       <description>Aston Fields ward projected shares: CON 28.4%, REF 26.2%, LAB 24.8%, LD 13.2%.</description>
       <content:encoded><![CDATA[<p><strong>Aston Fields Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.4%</td></tr><tr><td>REF</td><td>26.2%</td></tr><tr><td>LAB</td><td>24.8%</td></tr><tr><td>LD</td><td>13.2%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/aston-fields'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Avoncroft Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/avoncroft</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/avoncroft#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Avoncroft</category>
       <description>Avoncroft ward projected shares: CON 30.5%, REF 27.1%, LAB 23.1%, LD 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Avoncroft Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.5%</td></tr><tr><td>REF</td><td>27.1%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>LD</td><td>12.0%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/avoncroft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Barnt Green &amp; Hopwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/barnt-green-and-hopwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/barnt-green-and-hopwood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Barnt Green &amp; Hopwood</category>
       <description>Barnt Green &amp; Hopwood ward projected shares: CON 33.8%, REF 24.5%, LAB 21.8%, LD 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Barnt Green &amp; Hopwood Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.8%</td></tr><tr><td>REF</td><td>24.5%</td></tr><tr><td>LAB</td><td>21.8%</td></tr><tr><td>LD</td><td>12.7%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/barnt-green-and-hopwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Belbroughton &amp; Romsley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/belbroughton-and-romsley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/belbroughton-and-romsley#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Belbroughton &amp; Romsley</category>
       <description>Belbroughton &amp; Romsley ward projected shares: CON 33.4%, REF 26.3%, LAB 21.3%, LD 11.9%.</description>
       <content:encoded><![CDATA[<p><strong>Belbroughton &amp; Romsley Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.4%</td></tr><tr><td>REF</td><td>26.3%</td></tr><tr><td>LAB</td><td>21.3%</td></tr><tr><td>LD</td><td>11.9%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/belbroughton-and-romsley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Bromsgrove Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/bromsgrove-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/bromsgrove-central#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bromsgrove Central</category>
       <description>Bromsgrove Central ward projected shares: CON 32.8%, REF 26.0%, LAB 22.0%, LD 12.1%.</description>
       <content:encoded><![CDATA[<p><strong>Bromsgrove Central Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>REF</td><td>26.0%</td></tr><tr><td>LAB</td><td>22.0%</td></tr><tr><td>LD</td><td>12.1%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/bromsgrove-central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Catshill North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/catshill-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/catshill-north#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Catshill North</category>
       <description>Catshill North ward projected shares: REF 28.8%, CON 28.0%, LAB 23.9%, LD 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Catshill North Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>28.8%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>LAB</td><td>23.9%</td></tr><tr><td>LD</td><td>11.7%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/catshill-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Catshill South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/catshill-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/catshill-south#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Catshill South</category>
       <description>Catshill South ward projected shares: CON 29.8%, REF 28.3%, LAB 23.0%, LD 11.5%.</description>
       <content:encoded><![CDATA[<p><strong>Catshill South Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.8%</td></tr><tr><td>REF</td><td>28.3%</td></tr><tr><td>LAB</td><td>23.0%</td></tr><tr><td>LD</td><td>11.5%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/catshill-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Charford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bromsgrove/charford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bromsgrove/charford#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Charford</category>
       <description>Charford ward projected shares: REF 31.0%, CON 25.3%, LAB 25.2%, LD 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Charford Ward (Bromsgrove)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.0%</td></tr><tr><td>CON</td><td>25.3%</td></tr><tr><td>LAB</td><td>25.2%</td></tr><tr><td>LD</td><td>10.7%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bromsgrove/charford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

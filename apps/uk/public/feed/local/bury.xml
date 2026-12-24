@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/bury</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Bury (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/bury.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bury Council: LAB (51 Seats)</title>
       <link>https://pollingdata.uk/local/bury</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/bury#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/bury#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Bury Council status: LAB. Composition (51 total seats): Labour: 30, Conservative: 3, Reform UK: 6, Other: 12.</description>
       <content:encoded><![CDATA[<p><strong>Bury Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 30, Conservative: 3, Reform UK: 6, Other: 12</p><p><a href='https://pollingdata.uk/local/bury'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Besses Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/besses</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/besses#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Besses</category>
       <description>Besses ward projected shares: LAB 37.9%, REF 26.5%, CON 20.6%, GRN 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Besses Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.9%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>CON</td><td>20.6%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/besses'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bury East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/bury-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/bury-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bury East</category>
       <description>Bury East ward projected shares: LAB 39.5%, REF 21.6%, CON 21.1%, GRN 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>Bury East Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>REF</td><td>21.6%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>OTH</td><td>7.2%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/bury-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bury West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/bury-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/bury-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bury West</category>
       <description>Bury West ward projected shares: LAB 35.5%, CON 30.3%, REF 23.2%, GRN 5.9%.</description>
       <content:encoded><![CDATA[<p><strong>Bury West Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.5%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>REF</td><td>23.2%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/bury-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Elton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/elton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/elton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Elton</category>
       <description>Elton ward projected shares: LAB 39.8%, CON 25.8%, REF 23.7%, GRN 5.9%.</description>
       <content:encoded><![CDATA[<p><strong>Elton Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.8%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>OTH</td><td>2.8%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/elton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Holyrood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/holyrood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/holyrood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Holyrood</category>
       <description>Holyrood ward projected shares: LAB 40.7%, REF 22.3%, CON 21.1%, GRN 10.1%.</description>
       <content:encoded><![CDATA[<p><strong>Holyrood Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>OTH</td><td>2.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/holyrood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Moorside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/moorside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/moorside#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Moorside</category>
       <description>Moorside ward projected shares: LAB 41.0%, REF 22.4%, CON 22.2%, GRN 7.5%.</description>
       <content:encoded><![CDATA[<p><strong>Moorside Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.0%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>CON</td><td>22.2%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>OTH</td><td>5.1%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/moorside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>North Manor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/north-manor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/north-manor#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: North Manor</category>
       <description>North Manor ward projected shares: LAB 34.3%, CON 32.2%, REF 23.6%, GRN 5.3%.</description>
       <content:encoded><![CDATA[<p><strong>North Manor Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.3%</td></tr><tr><td>CON</td><td>32.2%</td></tr><tr><td>REF</td><td>23.6%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/north-manor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Pilkington Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/pilkington-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/pilkington-park#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Pilkington Park</category>
       <description>Pilkington Park ward projected shares: LAB 37.6%, CON 26.4%, REF 21.9%, GRN 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>Pilkington Park Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.6%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/pilkington-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Radcliffe East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/radcliffe-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/radcliffe-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Radcliffe East</category>
       <description>Radcliffe East ward projected shares: LAB 38.4%, REF 25.1%, CON 21.1%, GRN 10.0%.</description>
       <content:encoded><![CDATA[<p><strong>Radcliffe East Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.4%</td></tr><tr><td>REF</td><td>25.1%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/radcliffe-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Radcliffe North &amp; Ainsworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/bury/radcliffe-north-and-ainsworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/bury/radcliffe-north-and-ainsworth#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Radcliffe North &amp; Ainsworth</category>
       <description>Radcliffe North &amp; Ainsworth ward projected shares: LAB 35.5%, CON 27.7%, REF 25.8%, GRN 6.3%.</description>
       <content:encoded><![CDATA[<p><strong>Radcliffe North &amp; Ainsworth Ward (Bury)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.5%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>OTH</td><td>2.8%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/bury/radcliffe-north-and-ainsworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

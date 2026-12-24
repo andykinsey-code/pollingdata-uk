@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/warrington</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Warrington (22 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/warrington.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Warrington Council: LAB (58 Seats)</title>
       <link>https://pollingdata.uk/local/warrington</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/warrington#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/warrington#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Warrington Council status: LAB. Composition (58 total seats): Labour: 40, Conservative: 2, Lib Dem: 11, Other: 5.</description>
       <content:encoded><![CDATA[<p><strong>Warrington Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (58 seats):</strong> Labour: 40, Conservative: 2, Lib Dem: 11, Other: 5</p><p><a href='https://pollingdata.uk/local/warrington'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Appleton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/appleton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/appleton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Appleton</category>
       <description>Appleton ward projected shares: LAB 39.3%, CON 25.4%, REF 21.3%, GRN 6.9%.</description>
       <content:encoded><![CDATA[<p><strong>Appleton Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.3%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/appleton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bewsey and Whitecross Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/bewsey-and-whitecross</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/bewsey-and-whitecross#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bewsey and Whitecross</category>
       <description>Bewsey and Whitecross ward projected shares: LAB 45.3%, REF 23.7%, CON 16.4%, GRN 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Bewsey and Whitecross Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.3%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>CON</td><td>16.4%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/bewsey-and-whitecross'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Birchwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/birchwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/birchwood#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Birchwood</category>
       <description>Birchwood ward projected shares: LAB 41.8%, REF 30.9%, CON 13.5%, GRN 7.9%.</description>
       <content:encoded><![CDATA[<p><strong>Birchwood Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.8%</td></tr><tr><td>REF</td><td>30.9%</td></tr><tr><td>CON</td><td>13.5%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/birchwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Burtonwood and Winwick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/burtonwood-and-winwick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/burtonwood-and-winwick#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Burtonwood and Winwick</category>
       <description>Burtonwood and Winwick ward projected shares: LAB 37.4%, REF 32.0%, CON 17.5%, GRN 6.6%.</description>
       <content:encoded><![CDATA[<p><strong>Burtonwood and Winwick Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.4%</td></tr><tr><td>REF</td><td>32.0%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/burtonwood-and-winwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Chapelford and Old Hall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/chapelford-and-old-hall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/chapelford-and-old-hall#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Chapelford and Old Hall</category>
       <description>Chapelford and Old Hall ward projected shares: LAB 43.7%, REF 21.1%, CON 20.1%, GRN 7.9%.</description>
       <content:encoded><![CDATA[<p><strong>Chapelford and Old Hall Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.7%</td></tr><tr><td>REF</td><td>21.1%</td></tr><tr><td>CON</td><td>20.1%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/chapelford-and-old-hall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Culcheth, Glazebury and Croft Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/culcheth-glazebury-and-croft</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/culcheth-glazebury-and-croft#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Culcheth, Glazebury and Croft</category>
       <description>Culcheth, Glazebury and Croft ward projected shares: LAB 39.7%, REF 30.4%, CON 16.3%, GRN 6.7%.</description>
       <content:encoded><![CDATA[<p><strong>Culcheth, Glazebury and Croft Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.7%</td></tr><tr><td>REF</td><td>30.4%</td></tr><tr><td>CON</td><td>16.3%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/culcheth-glazebury-and-croft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Fairfield and Howley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/fairfield-and-howley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/fairfield-and-howley#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Fairfield and Howley</category>
       <description>Fairfield and Howley ward projected shares: LAB 42.9%, REF 31.3%, CON 11.4%, GRN 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Fairfield and Howley Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.9%</td></tr><tr><td>REF</td><td>31.3%</td></tr><tr><td>CON</td><td>11.4%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/fairfield-and-howley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Grappenhall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/grappenhall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/grappenhall#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Grappenhall</category>
       <description>Grappenhall ward projected shares: LAB 40.9%, CON 23.3%, REF 22.1%, GRN 6.6%.</description>
       <content:encoded><![CDATA[<p><strong>Grappenhall Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.9%</td></tr><tr><td>CON</td><td>23.3%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/grappenhall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Great Sankey North and Whittle Hall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/great-sankey-north-and-whittle-hall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/great-sankey-north-and-whittle-hall#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Great Sankey North and Whittle Hall</category>
       <description>Great Sankey North and Whittle Hall ward projected shares: LAB 40.6%, CON 23.7%, REF 22.1%, LD 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Great Sankey North and Whittle Hall Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.6%</td></tr><tr><td>CON</td><td>23.7%</td></tr><tr><td>REF</td><td>22.1%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/great-sankey-north-and-whittle-hall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Great Sankey South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/warrington/great-sankey-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/warrington/great-sankey-south#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Great Sankey South</category>
       <description>Great Sankey South ward projected shares: LAB 39.8%, REF 24.9%, CON 21.4%, GRN 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Great Sankey South Ward (Warrington)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.8%</td></tr><tr><td>REF</td><td>24.9%</td></tr><tr><td>CON</td><td>21.4%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/warrington/great-sankey-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

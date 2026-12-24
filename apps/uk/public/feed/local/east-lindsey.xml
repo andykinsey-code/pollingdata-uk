@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/east-lindsey</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for East Lindsey (37 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/east-lindsey.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>East Lindsey Council: CON min (55 Seats)</title>
       <link>https://pollingdata.uk/local/east-lindsey</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>East Lindsey Council status: CON min. Composition (55 total seats): Labour: 6, Conservative: 26, Lib Dem: 1, Green: 1, Reform UK: 6, Other: 15.</description>
       <content:encoded><![CDATA[<p><strong>East Lindsey Council (East Midlands)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (55 seats):</strong> Labour: 6, Conservative: 26, Lib Dem: 1, Green: 1, Reform UK: 6, Other: 15</p><p><a href='https://pollingdata.uk/local/east-lindsey'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Alford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/alford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/alford#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Alford</category>
       <description>Alford ward projected shares: REF 34.9%, CON 33.2%, LAB 18.2%, GRN 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Alford Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.9%</td></tr><tr><td>CON</td><td>33.2%</td></tr><tr><td>LAB</td><td>18.2%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/alford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Binbrook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/binbrook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/binbrook#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Binbrook</category>
       <description>Binbrook ward projected shares: CON 35.1%, REF 33.9%, LAB 17.4%, GRN 7.6%.</description>
       <content:encoded><![CDATA[<p><strong>Binbrook Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.1%</td></tr><tr><td>REF</td><td>33.9%</td></tr><tr><td>LAB</td><td>17.4%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/binbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Burgh le Marsh Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/burgh-le-marsh</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/burgh-le-marsh#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Burgh le Marsh</category>
       <description>Burgh le Marsh ward projected shares: REF 46.2%, CON 33.5%, LAB 12.4%, GRN 5.0%.</description>
       <content:encoded><![CDATA[<p><strong>Burgh le Marsh Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.2%</td></tr><tr><td>CON</td><td>33.5%</td></tr><tr><td>LAB</td><td>12.4%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/burgh-le-marsh'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Chapel St Leonards Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/chapel-st-leonards</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/chapel-st-leonards#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Chapel St Leonards</category>
       <description>Chapel St Leonards ward projected shares: REF 46.7%, CON 35.4%, LAB 10.6%, GRN 4.8%.</description>
       <content:encoded><![CDATA[<p><strong>Chapel St Leonards Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.7%</td></tr><tr><td>CON</td><td>35.4%</td></tr><tr><td>LAB</td><td>10.6%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/chapel-st-leonards'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Coningsby &amp; Mareham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/coningsby-and-mareham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/coningsby-and-mareham#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Coningsby &amp; Mareham</category>
       <description>Coningsby &amp; Mareham ward projected shares: REF 35.6%, CON 31.8%, LAB 18.3%, GRN 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Coningsby &amp; Mareham Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>35.6%</td></tr><tr><td>CON</td><td>31.8%</td></tr><tr><td>LAB</td><td>18.3%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/coningsby-and-mareham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Croft Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/croft</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/croft#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Croft</category>
       <description>Croft ward projected shares: REF 46.0%, CON 32.6%, LAB 13.1%, GRN 5.1%.</description>
       <content:encoded><![CDATA[<p><strong>Croft Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.0%</td></tr><tr><td>CON</td><td>32.6%</td></tr><tr><td>LAB</td><td>13.1%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/croft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Friskney Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/friskney</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/friskney#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Friskney</category>
       <description>Friskney ward projected shares: REF 46.9%, CON 31.0%, LAB 13.6%, GRN 5.1%.</description>
       <content:encoded><![CDATA[<p><strong>Friskney Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>46.9%</td></tr><tr><td>CON</td><td>31.0%</td></tr><tr><td>LAB</td><td>13.6%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/friskney'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Fulstow Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/fulstow</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/fulstow#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Fulstow</category>
       <description>Fulstow ward projected shares: CON 36.0%, REF 32.9%, LAB 17.8%, GRN 7.5%.</description>
       <content:encoded><![CDATA[<p><strong>Fulstow Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.0%</td></tr><tr><td>REF</td><td>32.9%</td></tr><tr><td>LAB</td><td>17.8%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/fulstow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Grimoldby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/grimoldby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/grimoldby#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Grimoldby</category>
       <description>Grimoldby ward projected shares: CON 34.5%, REF 32.9%, LAB 18.5%, GRN 8.1%.</description>
       <content:encoded><![CDATA[<p><strong>Grimoldby Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.5%</td></tr><tr><td>REF</td><td>32.9%</td></tr><tr><td>LAB</td><td>18.5%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/grimoldby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Hagworthingham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-lindsey/hagworthingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-lindsey/hagworthingham#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Hagworthingham</category>
       <description>Hagworthingham ward projected shares: CON 34.4%, REF 34.1%, LAB 17.9%, GRN 7.7%.</description>
       <content:encoded><![CDATA[<p><strong>Hagworthingham Ward (East Lindsey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.4%</td></tr><tr><td>REF</td><td>34.1%</td></tr><tr><td>LAB</td><td>17.9%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-lindsey/hagworthingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

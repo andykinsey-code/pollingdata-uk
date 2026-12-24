@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/hounslow</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Hounslow (22 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/hounslow.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hounslow Council: LAB (62 Seats)</title>
       <link>https://pollingdata.uk/local/hounslow</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/hounslow#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/hounslow#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Hounslow Council status: LAB. Composition (62 total seats): Labour: 32, Conservative: 17, Lib Dem: 1, Green: 3, Reform UK: 8, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Hounslow Council (London)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (62 seats):</strong> Labour: 32, Conservative: 17, Lib Dem: 1, Green: 3, Reform UK: 8, Other: 1</p><p><a href='https://pollingdata.uk/local/hounslow'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bedfont Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/bedfont</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/bedfont#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bedfont</category>
       <description>Bedfont ward projected shares: LAB 37.6%, REF 21.0%, CON 20.0%, GRN 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Bedfont Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.6%</td></tr><tr><td>REF</td><td>21.0%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>OTH</td><td>7.9%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/bedfont'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Brentford East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/brentford-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/brentford-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Brentford East</category>
       <description>Brentford East ward projected shares: LAB 43.2%, GRN 15.8%, CON 15.1%, REF 14.1%.</description>
       <content:encoded><![CDATA[<p><strong>Brentford East Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.2%</td></tr><tr><td>GRN</td><td>15.8%</td></tr><tr><td>CON</td><td>15.1%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>OTH</td><td>5.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/brentford-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Brentford West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/brentford-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/brentford-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Brentford West</category>
       <description>Brentford West ward projected shares: LAB 41.0%, CON 19.8%, REF 14.6%, GRN 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Brentford West Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.0%</td></tr><tr><td>CON</td><td>19.8%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>GRN</td><td>12.9%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>OTH</td><td>3.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/brentford-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Chiswick Gunnersbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/chiswick-gunnersbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/chiswick-gunnersbury#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Chiswick Gunnersbury</category>
       <description>Chiswick Gunnersbury ward projected shares: LAB 43.1%, CON 21.7%, GRN 13.8%, REF 10.9%.</description>
       <content:encoded><![CDATA[<p><strong>Chiswick Gunnersbury Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.1%</td></tr><tr><td>CON</td><td>21.7%</td></tr><tr><td>GRN</td><td>13.8%</td></tr><tr><td>REF</td><td>10.9%</td></tr><tr><td>LD</td><td>8.9%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/chiswick-gunnersbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Chiswick Homefields Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/chiswick-homefields</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/chiswick-homefields#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Chiswick Homefields</category>
       <description>Chiswick Homefields ward projected shares: LAB 44.5%, CON 22.3%, GRN 12.7%, REF 11.0%.</description>
       <content:encoded><![CDATA[<p><strong>Chiswick Homefields Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.5%</td></tr><tr><td>CON</td><td>22.3%</td></tr><tr><td>GRN</td><td>12.7%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>LD</td><td>8.3%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/chiswick-homefields'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Chiswick Riverside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/chiswick-riverside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/chiswick-riverside#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Chiswick Riverside</category>
       <description>Chiswick Riverside ward projected shares: LAB 45.8%, CON 20.5%, GRN 12.6%, REF 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Chiswick Riverside Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.8%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>12.6%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/chiswick-riverside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Cranford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/cranford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/cranford#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Cranford</category>
       <description>Cranford ward projected shares: LAB 36.5%, CON 20.5%, REF 18.5%, GRN 10.8%.</description>
       <content:encoded><![CDATA[<p><strong>Cranford Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.5%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>OTH</td><td>10.3%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/cranford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Feltham North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/feltham-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/feltham-north#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Feltham North</category>
       <description>Feltham North ward projected shares: LAB 33.8%, CON 22.0%, REF 21.8%, GRN 10.1%.</description>
       <content:encoded><![CDATA[<p><strong>Feltham North Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.8%</td></tr><tr><td>CON</td><td>22.0%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>OTH</td><td>8.5%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/feltham-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Feltham West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/feltham-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/feltham-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Feltham West</category>
       <description>Feltham West ward projected shares: LAB 37.1%, REF 21.5%, CON 18.7%, GRN 10.1%.</description>
       <content:encoded><![CDATA[<p><strong>Feltham West Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>REF</td><td>21.5%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>OTH</td><td>8.8%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/feltham-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Hanworth Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/hounslow/hanworth-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/hounslow/hanworth-park#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Hanworth Park</category>
       <description>Hanworth Park ward projected shares: LAB 35.5%, REF 22.4%, CON 20.5%, GRN 10.1%.</description>
       <content:encoded><![CDATA[<p><strong>Hanworth Park Ward (Hounslow)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.5%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>CON</td><td>20.5%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>OTH</td><td>7.4%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/hounslow/hanworth-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

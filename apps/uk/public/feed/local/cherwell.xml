@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/cherwell</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Cherwell (16 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/cherwell.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Cherwell Council: LD/GRN (48 Seats)</title>
       <link>https://pollingdata.uk/local/cherwell</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/cherwell#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/cherwell#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Cherwell Council status: LD/GRN. Composition (48 total seats): Labour: 8, Conservative: 8, Lib Dem: 21, Green: 4, Reform UK: 6, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Cherwell Council (South East)</strong></p><p><strong>Political Control:</strong> LD/GRN</p><p><strong>Seat Distribution (48 seats):</strong> Labour: 8, Conservative: 8, Lib Dem: 21, Green: 4, Reform UK: 6, Other: 1</p><p><a href='https://pollingdata.uk/local/cherwell'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Adderbury, Bloxham and Bodicote Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/adderbury-bloxham-and-bodicote</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/adderbury-bloxham-and-bodicote#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Adderbury, Bloxham and Bodicote</category>
       <description>Adderbury, Bloxham and Bodicote ward projected shares: CON 32.8%, LAB 31.9%, REF 18.7%, LD 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Adderbury, Bloxham and Bodicote Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>LAB</td><td>31.9%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/adderbury-bloxham-and-bodicote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Banbury Calthorpe and Easington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/banbury-calthorpe-and-easington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/banbury-calthorpe-and-easington#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Banbury Calthorpe and Easington</category>
       <description>Banbury Calthorpe and Easington ward projected shares: LAB 32.7%, CON 31.1%, REF 19.5%, GRN 8.1%.</description>
       <content:encoded><![CDATA[<p><strong>Banbury Calthorpe and Easington Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.7%</td></tr><tr><td>CON</td><td>31.1%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>7.4%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/banbury-calthorpe-and-easington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Banbury Cross and Neithrop Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/banbury-cross-and-neithrop</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/banbury-cross-and-neithrop#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Banbury Cross and Neithrop</category>
       <description>Banbury Cross and Neithrop ward projected shares: LAB 35.8%, CON 26.7%, REF 19.4%, GRN 9.4%.</description>
       <content:encoded><![CDATA[<p><strong>Banbury Cross and Neithrop Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.8%</td></tr><tr><td>CON</td><td>26.7%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>7.3%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/banbury-cross-and-neithrop'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Banbury Grimsbury and Hightown Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/banbury-grimsbury-and-hightown</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/banbury-grimsbury-and-hightown#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Banbury Grimsbury and Hightown</category>
       <description>Banbury Grimsbury and Hightown ward projected shares: LAB 36.7%, CON 25.8%, REF 18.7%, GRN 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Banbury Grimsbury and Hightown Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.7%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>REF</td><td>18.7%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>LD</td><td>7.3%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/banbury-grimsbury-and-hightown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Banbury Hardwick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/banbury-hardwick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/banbury-hardwick#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Banbury Hardwick</category>
       <description>Banbury Hardwick ward projected shares: LAB 36.8%, CON 25.9%, REF 19.3%, GRN 9.1%.</description>
       <content:encoded><![CDATA[<p><strong>Banbury Hardwick Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.8%</td></tr><tr><td>CON</td><td>25.9%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>7.7%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/banbury-hardwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Banbury Ruscote Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/banbury-ruscote</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/banbury-ruscote#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Banbury Ruscote</category>
       <description>Banbury Ruscote ward projected shares: LAB 36.3%, CON 26.0%, REF 20.4%, GRN 9.2%.</description>
       <content:encoded><![CDATA[<p><strong>Banbury Ruscote Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>CON</td><td>26.0%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/banbury-ruscote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Bicester East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/bicester-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/bicester-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bicester East</category>
       <description>Bicester East ward projected shares: LD 33.4%, CON 29.3%, REF 16.9%, LAB 12.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bicester East Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>33.4%</td></tr><tr><td>CON</td><td>29.3%</td></tr><tr><td>REF</td><td>16.9%</td></tr><tr><td>LAB</td><td>12.8%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/bicester-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Bicester North and Caversfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/bicester-north-and-caversfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/bicester-north-and-caversfield#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bicester North and Caversfield</category>
       <description>Bicester North and Caversfield ward projected shares: LD 36.1%, CON 23.9%, REF 17.1%, LAB 14.7%.</description>
       <content:encoded><![CDATA[<p><strong>Bicester North and Caversfield Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>36.1%</td></tr><tr><td>CON</td><td>23.9%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>LAB</td><td>14.7%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/bicester-north-and-caversfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Bicester South and Ambrosden Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/bicester-south-and-ambrosden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/bicester-south-and-ambrosden#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bicester South and Ambrosden</category>
       <description>Bicester South and Ambrosden ward projected shares: LD 37.8%, CON 21.6%, LAB 16.5%, REF 15.3%.</description>
       <content:encoded><![CDATA[<p><strong>Bicester South and Ambrosden Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.8%</td></tr><tr><td>CON</td><td>21.6%</td></tr><tr><td>LAB</td><td>16.5%</td></tr><tr><td>REF</td><td>15.3%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/bicester-south-and-ambrosden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Bicester West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cherwell/bicester-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cherwell/bicester-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bicester West</category>
       <description>Bicester West ward projected shares: LD 32.1%, CON 29.4%, REF 17.7%, LAB 13.1%.</description>
       <content:encoded><![CDATA[<p><strong>Bicester West Ward (Cherwell)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>32.1%</td></tr><tr><td>CON</td><td>29.4%</td></tr><tr><td>REF</td><td>17.7%</td></tr><tr><td>LAB</td><td>13.1%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cherwell/bicester-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

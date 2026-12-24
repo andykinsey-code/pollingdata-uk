@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/kirklees</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Kirklees (23 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/kirklees.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Kirklees Council: REF min (69 Seats)</title>
       <link>https://pollingdata.uk/local/kirklees</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/kirklees#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/kirklees#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Kirklees Council status: REF min. Composition (69 total seats): Conservative: 9, Lib Dem: 5, Green: 12, Reform UK: 29, Other: 14.</description>
       <content:encoded><![CDATA[<p><strong>Kirklees Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> REF min</p><p><strong>Seat Distribution (69 seats):</strong> Conservative: 9, Lib Dem: 5, Green: 12, Reform UK: 29, Other: 14</p><p><a href='https://pollingdata.uk/local/kirklees'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Almondbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/almondbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/almondbury#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Almondbury</category>
       <description>Almondbury ward projected shares: LAB 29.7%, GRN 27.0%, REF 22.8%, CON 17.3%.</description>
       <content:encoded><![CDATA[<p><strong>Almondbury Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.7%</td></tr><tr><td>GRN</td><td>27.0%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>CON</td><td>17.3%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/almondbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Ashbrow Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/ashbrow</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/ashbrow#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Ashbrow</category>
       <description>Ashbrow ward projected shares: GRN 31.5%, LAB 31.0%, REF 20.0%, CON 14.8%.</description>
       <content:encoded><![CDATA[<p><strong>Ashbrow Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>31.5%</td></tr><tr><td>LAB</td><td>31.0%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/ashbrow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Batley East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/batley-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/batley-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Batley East</category>
       <description>Batley East ward projected shares: OTH 39.8%, REF 21.6%, LAB 18.9%, CON 8.8%.</description>
       <content:encoded><![CDATA[<p><strong>Batley East Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>39.8%</td></tr><tr><td>REF</td><td>21.6%</td></tr><tr><td>LAB</td><td>18.9%</td></tr><tr><td>CON</td><td>8.8%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/batley-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Batley West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/batley-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/batley-west#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Batley West</category>
       <description>Batley West ward projected shares: OTH 31.4%, REF 25.2%, LAB 20.8%, CON 11.2%.</description>
       <content:encoded><![CDATA[<p><strong>Batley West Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>31.4%</td></tr><tr><td>REF</td><td>25.2%</td></tr><tr><td>LAB</td><td>20.8%</td></tr><tr><td>CON</td><td>11.2%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>2.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/batley-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Birstall and Birkenshaw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/birstall-and-birkenshaw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/birstall-and-birkenshaw#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Birstall and Birkenshaw</category>
       <description>Birstall and Birkenshaw ward projected shares: REF 33.6%, LAB 33.1%, CON 22.0%, GRN 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Birstall and Birkenshaw Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.6%</td></tr><tr><td>LAB</td><td>33.1%</td></tr><tr><td>CON</td><td>22.0%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/birstall-and-birkenshaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Cleckheaton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/cleckheaton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/cleckheaton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Cleckheaton</category>
       <description>Cleckheaton ward projected shares: LAB 35.9%, REF 32.3%, CON 20.7%, GRN 7.5%.</description>
       <content:encoded><![CDATA[<p><strong>Cleckheaton Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>REF</td><td>32.3%</td></tr><tr><td>CON</td><td>20.7%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/cleckheaton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Colne Valley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/colne-valley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/colne-valley#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Colne Valley</category>
       <description>Colne Valley ward projected shares: LAB 34.0%, CON 27.8%, REF 23.3%, GRN 11.2%.</description>
       <content:encoded><![CDATA[<p><strong>Colne Valley Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.0%</td></tr><tr><td>CON</td><td>27.8%</td></tr><tr><td>REF</td><td>23.3%</td></tr><tr><td>GRN</td><td>11.2%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/colne-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Crosland Moor and Netherton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/crosland-moor-and-netherton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/crosland-moor-and-netherton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Crosland Moor and Netherton</category>
       <description>Crosland Moor and Netherton ward projected shares: GRN 31.8%, LAB 30.2%, REF 20.2%, CON 14.8%.</description>
       <content:encoded><![CDATA[<p><strong>Crosland Moor and Netherton Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>31.8%</td></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>REF</td><td>20.2%</td></tr><tr><td>CON</td><td>14.8%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/crosland-moor-and-netherton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Dalton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/dalton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/dalton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Dalton</category>
       <description>Dalton ward projected shares: LAB 32.1%, REF 26.5%, GRN 21.6%, CON 16.8%.</description>
       <content:encoded><![CDATA[<p><strong>Dalton Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.1%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>GRN</td><td>21.6%</td></tr><tr><td>CON</td><td>16.8%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/dalton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Denby Dale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/kirklees/denby-dale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/kirklees/denby-dale#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Denby Dale</category>
       <description>Denby Dale ward projected shares: LAB 31.6%, REF 29.9%, CON 28.1%, GRN 6.8%.</description>
       <content:encoded><![CDATA[<p><strong>Denby Dale Ward (Kirklees)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.6%</td></tr><tr><td>REF</td><td>29.9%</td></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/kirklees/denby-dale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

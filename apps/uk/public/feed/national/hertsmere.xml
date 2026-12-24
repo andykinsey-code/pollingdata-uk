@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/hertsmere</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Hertsmere (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/hertsmere.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hertsmere: CON HOLD: Projected to retain Hertsmere with 42.3% (range 40.4–44.5%), ahead of LAB (23.2%) by 19.1 pts.</title>
       <link>https://pollingdata.uk/constituency/hertsmere</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/hertsmere#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/hertsmere#projection-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>CON HOLD: Projected to retain Hertsmere with 42.3% (range 40.4–44.5%), ahead of LAB (23.2%) by 19.1 pts.</description>
       <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Hertsmere with 42.3% (range 40.4–44.5%), ahead of LAB (23.2%) by 19.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>42.3%</td><td>40.4% – 44.5%</td></tr><tr><td><strong>LAB</strong></td><td>23.2%</td><td>21.0% – 25.1%</td></tr><tr><td><strong>REF</strong></td><td>20.4%</td><td>18.9% – 22.0%</td></tr><tr><td><strong>GRN</strong></td><td>7.5%</td><td>5.7% – 9.5%</td></tr><tr><td><strong>LD</strong></td><td>6.0%</td><td>3.9% – 7.8%</td></tr><tr><td><strong>OTH</strong></td><td>0.4%</td><td>0.0% – 2.1%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/hertsmere'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 9.5% swing to challenge CON in Hertsmere</title>
       <link>https://pollingdata.uk/constituency/hertsmere</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/hertsmere#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/hertsmere#tactical-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>In Hertsmere, CON leads on 42.3% followed by LAB on 23.2%. A swing of 9.5% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Hertsmere, CON leads on 42.3% followed by LAB on 23.2%. A swing of 9.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/hertsmere'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/rochdale</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Rochdale (20 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/rochdale.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rochdale Council: LAB (60 Seats)</title>
       <link>https://pollingdata.uk/local/rochdale</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/rochdale#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rochdale#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Rochdale Council status: LAB. Composition (60 total seats): Labour: 31, Conservative: 7, Lib Dem: 3, Reform UK: 15, Other: 4.</description>
       <content:encoded><![CDATA[<p><strong>Rochdale Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (60 seats):</strong> Labour: 31, Conservative: 7, Lib Dem: 3, Reform UK: 15, Other: 4</p><p><a href='https://pollingdata.uk/local/rochdale'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Balderstone &amp; Kirkholt Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/balderstone-and-kirkholt</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/balderstone-and-kirkholt#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Balderstone &amp; Kirkholt</category>
       <description>Balderstone &amp; Kirkholt ward projected shares: LAB 31.3%, REF 28.3%, OTH 18.9%, CON 10.1%.</description>
       <content:encoded><![CDATA[<p><strong>Balderstone &amp; Kirkholt Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.3%</td></tr><tr><td>REF</td><td>28.3%</td></tr><tr><td>OTH</td><td>18.9%</td></tr><tr><td>CON</td><td>10.1%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/balderstone-and-kirkholt'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bamford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/bamford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/bamford#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bamford</category>
       <description>Bamford ward projected shares: LAB 34.7%, REF 29.4%, CON 18.1%, OTH 10.5%.</description>
       <content:encoded><![CDATA[<p><strong>Bamford Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.7%</td></tr><tr><td>REF</td><td>29.4%</td></tr><tr><td>CON</td><td>18.1%</td></tr><tr><td>OTH</td><td>10.5%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>GRN</td><td>1.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/bamford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Castleton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/castleton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/castleton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Castleton</category>
       <description>Castleton ward projected shares: LAB 35.7%, REF 33.0%, CON 16.5%, OTH 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Castleton Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.7%</td></tr><tr><td>REF</td><td>33.0%</td></tr><tr><td>CON</td><td>16.5%</td></tr><tr><td>OTH</td><td>8.5%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/castleton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Central Rochdale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/central-rochdale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/central-rochdale#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Central Rochdale</category>
       <description>Central Rochdale ward projected shares: OTH 40.8%, LAB 24.3%, REF 19.2%, CON 5.8%.</description>
       <content:encoded><![CDATA[<p><strong>Central Rochdale Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>40.8%</td></tr><tr><td>LAB</td><td>24.3%</td></tr><tr><td>REF</td><td>19.2%</td></tr><tr><td>CON</td><td>5.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/central-rochdale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>East Middleton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/east-middleton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/east-middleton#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: East Middleton</category>
       <description>East Middleton ward projected shares: LAB 41.5%, REF 33.1%, CON 10.6%, GRN 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>East Middleton Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.5%</td></tr><tr><td>REF</td><td>33.1%</td></tr><tr><td>CON</td><td>10.6%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/east-middleton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Healey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/healey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/healey#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Healey</category>
       <description>Healey ward projected shares: LAB 29.3%, REF 26.4%, OTH 21.1%, CON 11.6%.</description>
       <content:encoded><![CDATA[<p><strong>Healey Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>REF</td><td>26.4%</td></tr><tr><td>OTH</td><td>21.1%</td></tr><tr><td>CON</td><td>11.6%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/healey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Hopwood Hall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/hopwood-hall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/hopwood-hall#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Hopwood Hall</category>
       <description>Hopwood Hall ward projected shares: LAB 35.2%, REF 34.9%, CON 17.5%, OTH 6.3%.</description>
       <content:encoded><![CDATA[<p><strong>Hopwood Hall Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.2%</td></tr><tr><td>REF</td><td>34.9%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>OTH</td><td>6.3%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>GRN</td><td>1.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/hopwood-hall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Kingsway Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/kingsway</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/kingsway#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Kingsway</category>
       <description>Kingsway ward projected shares: LAB 28.9%, OTH 28.2%, REF 23.1%, CON 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Kingsway Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>OTH</td><td>28.2%</td></tr><tr><td>REF</td><td>23.1%</td></tr><tr><td>CON</td><td>8.0%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>5.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/kingsway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Littleborough Lakeside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/littleborough-lakeside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/littleborough-lakeside#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Littleborough Lakeside</category>
       <description>Littleborough Lakeside ward projected shares: LAB 32.9%, REF 30.2%, CON 14.3%, OTH 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Littleborough Lakeside Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>REF</td><td>30.2%</td></tr><tr><td>CON</td><td>14.3%</td></tr><tr><td>OTH</td><td>10.7%</td></tr><tr><td>LD</td><td>7.1%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/littleborough-lakeside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Milkstone &amp; Deeplish Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rochdale/milkstone-and-deeplish</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rochdale/milkstone-and-deeplish#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Milkstone &amp; Deeplish</category>
       <description>Milkstone &amp; Deeplish ward projected shares: OTH 45.3%, LAB 22.1%, REF 17.3%, GRN 5.7%.</description>
       <content:encoded><![CDATA[<p><strong>Milkstone &amp; Deeplish Ward (Rochdale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>45.3%</td></tr><tr><td>LAB</td><td>22.1%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rochdale/milkstone-and-deeplish'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

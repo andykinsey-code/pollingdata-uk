@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/bristol-central</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Bristol Central (South West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/bristol-central.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bristol Central: GRN HOLD: Projected to retain Bristol Central with 65.8% (range 57.9–70.5%), ahead of LAB (23.6%) by 42.2 pts.</title>
       <link>https://pollingdata.uk/constituency/bristol-central</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/bristol-central#projection-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/bristol-central#projection-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>GRN HOLD: Projected to retain Bristol Central with 65.8% (range 57.9–70.5%), ahead of LAB (23.6%) by 42.2 pts.</description>
       <content:encoded><![CDATA[<p><strong>GRN HOLD: Projected to retain Bristol Central with 65.8% (range 57.9–70.5%), ahead of LAB (23.6%) by 42.2 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>GRN</strong></td><td>65.8%</td><td>57.9% – 70.5%</td></tr><tr><td><strong>LAB</strong></td><td>23.6%</td><td>20.4% – 28.4%</td></tr><tr><td><strong>REF</strong></td><td>5.7%</td><td>2.2% – 11.3%</td></tr><tr><td><strong>CON</strong></td><td>3.3%</td><td>1.5% – 5.0%</td></tr><tr><td><strong>LD</strong></td><td>1.3%</td><td>0.0% – 3.2%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/bristol-central'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 21.1% swing to challenge GRN in Bristol Central</title>
       <link>https://pollingdata.uk/constituency/bristol-central</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/bristol-central#tactical-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/bristol-central#tactical-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>In Bristol Central, GRN leads on 65.8% followed by LAB on 23.6%. A swing of 21.1% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Bristol Central, GRN leads on 65.8% followed by LAB on 23.6%. A swing of 21.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/bristol-central'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/wrexham</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Wrexham (49 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:02 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/wrexham.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Wrexham Council: IND/CON (56 Seats)</title>
       <link>https://pollingdata.uk/local/wrexham</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/wrexham#control-20261223</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/wrexham#control-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <description>Wrexham Council status: IND/CON. Composition (56 total seats): Labour: 14, Conservative: 7, Reform UK: 1, Plaid Cymru: 7, Other: 27.</description>
       <content:encoded><![CDATA[<p><strong>Wrexham Council (Wales)</strong></p><p><strong>Political Control:</strong> IND/CON</p><p><strong>Seat Distribution (56 seats):</strong> Labour: 14, Conservative: 7, Reform UK: 1, Plaid Cymru: 7, Other: 27</p><p><a href='https://pollingdata.uk/local/wrexham'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Acrefair North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/acrefair-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/acrefair-north#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Acrefair North</category>
       <description>Acrefair North ward projected shares: LAB 54.7%, OTH 45.3%.</description>
       <content:encoded><![CDATA[<p><strong>Acrefair North Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.7%</td></tr><tr><td>OTH</td><td>45.3%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/acrefair-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Acton and Maesydre Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/acton-and-maesydre</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/acton-and-maesydre#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Acton and Maesydre</category>
       <description>Acton and Maesydre ward projected shares: LAB 32.9%, REF 23.9%, CON 21.2%, PC 13.1%.</description>
       <content:encoded><![CDATA[<p><strong>Acton and Maesydre Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.9%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>CON</td><td>21.2%</td></tr><tr><td>PC</td><td>13.1%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>0.6%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/acton-and-maesydre'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bangor Is-y-Coed Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/bangor-is-y-coed</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/bangor-is-y-coed#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bangor Is-y-Coed</category>
       <description>Bangor Is-y-Coed ward projected shares: LAB 28.4%, CON 27.2%, REF 22.7%, PC 13.4%.</description>
       <content:encoded><![CDATA[<p><strong>Bangor Is-y-Coed Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.4%</td></tr><tr><td>CON</td><td>27.2%</td></tr><tr><td>REF</td><td>22.7%</td></tr><tr><td>PC</td><td>13.4%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.6%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/bangor-is-y-coed'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Borras Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/borras-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/borras-park#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Borras Park</category>
       <description>Borras Park ward projected shares: CON 29.4%, LAB 27.0%, REF 22.8%, PC 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Borras Park Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.4%</td></tr><tr><td>LAB</td><td>27.0%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>PC</td><td>12.7%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/borras-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bronington and Hanmer Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/bronington-and-hanmer</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/bronington-and-hanmer#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bronington and Hanmer</category>
       <description>Bronington and Hanmer ward projected shares: LAB 28.2%, CON 26.7%, REF 23.3%, PC 13.5%.</description>
       <content:encoded><![CDATA[<p><strong>Bronington and Hanmer Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.2%</td></tr><tr><td>CON</td><td>26.7%</td></tr><tr><td>REF</td><td>23.3%</td></tr><tr><td>PC</td><td>13.5%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/bronington-and-hanmer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Brymbo Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/brymbo</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/brymbo#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Brymbo</category>
       <description>Brymbo ward projected shares: LAB 36.6%, REF 22.9%, CON 18.9%, PC 12.3%.</description>
       <content:encoded><![CDATA[<p><strong>Brymbo Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>REF</td><td>22.9%</td></tr><tr><td>CON</td><td>18.9%</td></tr><tr><td>PC</td><td>12.3%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/brymbo'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Bryn Cefn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/bryn-cefn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/bryn-cefn#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Bryn Cefn</category>
       <description>Bryn Cefn ward projected shares: LAB 32.3%, REF 23.7%, CON 21.9%, PC 13.2%.</description>
       <content:encoded><![CDATA[<p><strong>Bryn Cefn Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.3%</td></tr><tr><td>REF</td><td>23.7%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>PC</td><td>13.2%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/bryn-cefn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Brynyffynnon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/brynyffynnon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/brynyffynnon#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Brynyffynnon</category>
       <description>Brynyffynnon ward projected shares: LAB 37.1%, REF 21.0%, PC 15.8%, CON 15.6%.</description>
       <content:encoded><![CDATA[<p><strong>Brynyffynnon Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>REF</td><td>21.0%</td></tr><tr><td>PC</td><td>15.8%</td></tr><tr><td>CON</td><td>15.6%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>OTH</td><td>0.8%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/brynyffynnon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Cartrefle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/cartrefle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/cartrefle#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Cartrefle</category>
       <description>Cartrefle ward projected shares: LAB 34.6%, REF 25.9%, CON 18.3%, PC 12.5%.</description>
       <content:encoded><![CDATA[<p><strong>Cartrefle Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>REF</td><td>25.9%</td></tr><tr><td>CON</td><td>18.3%</td></tr><tr><td>PC</td><td>12.5%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.6%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/cartrefle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Cefn East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/wrexham/cefn-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/wrexham/cefn-east#projection</guid>
-      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:51:02 +0000</pubDate>
       <category>Ward: Cefn East</category>
       <description>Cefn East ward projected shares: LAB 51.2%, OTH 48.8%.</description>
       <content:encoded><![CDATA[<p><strong>Cefn East Ward (Wrexham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.2%</td></tr><tr><td>OTH</td><td>48.8%</td></tr></table><p><a href='https://pollingdata.uk/local/wrexham/cefn-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
