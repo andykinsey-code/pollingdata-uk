@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/cardiff</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Cardiff (28 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/cardiff.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Cardiff Council: LAB (79 Seats)</title>
       <link>https://pollingdata.uk/local/cardiff</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Cardiff Council status: LAB. Composition (79 total seats): Labour: 50, Conservative: 9, Lib Dem: 10, Green: 1, Reform UK: 1, Plaid Cymru: 2, Other: 6.</description>
       <content:encoded><![CDATA[<p><strong>Cardiff Council (Wales)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (79 seats):</strong> Labour: 50, Conservative: 9, Lib Dem: 10, Green: 1, Reform UK: 1, Plaid Cymru: 2, Other: 6</p><p><a href='https://pollingdata.uk/local/cardiff'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Adamsdown Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/adamsdown</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/adamsdown#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Adamsdown</category>
-      <description>Adamsdown ward projected shares: LAB 36.9%, GRN 17.0%, REF 14.3%, LD 13.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Adamsdown Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.9%</td></tr><tr><td>GRN</td><td>17.0%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>LD</td><td>13.5%</td></tr><tr><td>PC</td><td>13.3%</td></tr><tr><td>CON</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/adamsdown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Adamsdown ward projected shares: LAB 36.6%, GRN 17.1%, REF 14.4%, LD 13.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Adamsdown Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>GRN</td><td>17.1%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>LD</td><td>13.5%</td></tr><tr><td>PC</td><td>13.3%</td></tr><tr><td>CON</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/adamsdown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Butetown Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/butetown</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/butetown#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Butetown</category>
-      <description>Butetown ward projected shares: LAB 39.4%, GRN 24.5%, REF 12.9%, PC 11.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Butetown Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.4%</td></tr><tr><td>GRN</td><td>24.5%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>PC</td><td>11.1%</td></tr><tr><td>CON</td><td>7.2%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/butetown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Butetown ward projected shares: LAB 39.3%, GRN 24.6%, REF 12.9%, PC 11.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Butetown Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.3%</td></tr><tr><td>GRN</td><td>24.6%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>PC</td><td>11.2%</td></tr><tr><td>CON</td><td>7.1%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/butetown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Caerau Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/caerau</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/caerau#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Caerau</category>
-      <description>Caerau ward projected shares: LAB 30.0%, PC 25.2%, REF 19.7%, CON 12.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Caerau Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.0%</td></tr><tr><td>PC</td><td>25.2%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>CON</td><td>12.4%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/caerau'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Caerau ward projected shares: LAB 29.8%, PC 25.2%, REF 19.8%, CON 12.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Caerau Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.8%</td></tr><tr><td>PC</td><td>25.2%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>CON</td><td>12.3%</td></tr><tr><td>GRN</td><td>9.5%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/caerau'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Canton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/canton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/canton#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Canton</category>
-      <description>Canton ward projected shares: LAB 31.5%, PC 28.2%, REF 15.1%, CON 11.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Canton Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.5%</td></tr><tr><td>PC</td><td>28.2%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>CON</td><td>11.6%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/canton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Canton ward projected shares: LAB 31.3%, PC 28.2%, REF 15.2%, CON 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Canton Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.3%</td></tr><tr><td>PC</td><td>28.2%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>CON</td><td>11.5%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/canton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Cathays Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/cathays</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/cathays#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Cathays</category>
-      <description>Cathays ward projected shares: LAB 39.5%, GRN 23.7%, PC 13.0%, REF 11.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Cathays Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.5%</td></tr><tr><td>GRN</td><td>23.7%</td></tr><tr><td>PC</td><td>13.0%</td></tr><tr><td>REF</td><td>11.3%</td></tr><tr><td>LD</td><td>7.3%</td></tr><tr><td>CON</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/cathays'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cathays ward projected shares: LAB 39.4%, GRN 23.8%, PC 13.0%, REF 11.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Cathays Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.4%</td></tr><tr><td>GRN</td><td>23.8%</td></tr><tr><td>PC</td><td>13.0%</td></tr><tr><td>REF</td><td>11.3%</td></tr><tr><td>LD</td><td>7.3%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/cathays'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Cyncoed Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/cyncoed</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/cyncoed#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Cyncoed</category>
-      <description>Cyncoed ward projected shares: LAB 30.2%, REF 17.3%, LD 16.8%, GRN 12.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Cyncoed Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>LD</td><td>16.8%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>CON</td><td>11.6%</td></tr><tr><td>PC</td><td>11.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/cyncoed'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Cyncoed ward projected shares: LAB 30.0%, REF 17.4%, LD 16.8%, GRN 12.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Cyncoed Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.0%</td></tr><tr><td>REF</td><td>17.4%</td></tr><tr><td>LD</td><td>16.8%</td></tr><tr><td>GRN</td><td>12.5%</td></tr><tr><td>CON</td><td>11.7%</td></tr><tr><td>PC</td><td>11.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/cyncoed'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Ely Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/ely</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/ely#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Ely</category>
-      <description>Ely ward projected shares: LAB 31.5%, PC 24.1%, REF 19.9%, CON 11.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Ely Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.5%</td></tr><tr><td>PC</td><td>24.1%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>CON</td><td>11.5%</td></tr><tr><td>GRN</td><td>9.5%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/ely'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Ely ward projected shares: LAB 31.3%, PC 24.1%, REF 20.0%, CON 11.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Ely Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.3%</td></tr><tr><td>PC</td><td>24.1%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>CON</td><td>11.4%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/ely'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fairwater Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/fairwater</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/fairwater#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Fairwater</category>
-      <description>Fairwater ward projected shares: LAB 29.3%, PC 24.8%, REF 19.5%, CON 13.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Fairwater Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>PC</td><td>24.8%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>CON</td><td>13.5%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/fairwater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fairwater ward projected shares: LAB 29.0%, PC 24.8%, REF 19.6%, CON 13.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Fairwater Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.0%</td></tr><tr><td>PC</td><td>24.8%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>CON</td><td>13.4%</td></tr><tr><td>GRN</td><td>9.5%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/fairwater'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Gabalfa Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/gabalfa</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/gabalfa#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Gabalfa</category>
-      <description>Gabalfa ward projected shares: LAB 41.7%, PC 15.7%, GRN 14.6%, REF 13.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Gabalfa Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.7%</td></tr><tr><td>PC</td><td>15.7%</td></tr><tr><td>GRN</td><td>14.6%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/gabalfa'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Gabalfa ward projected shares: LAB 41.5%, PC 15.8%, GRN 14.7%, REF 13.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Gabalfa Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.5%</td></tr><tr><td>PC</td><td>15.8%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>CON</td><td>8.6%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/gabalfa'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Grangetown Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/cardiff/grangetown</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/cardiff/grangetown#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Grangetown</category>
-      <description>Grangetown ward projected shares: LAB 35.2%, GRN 22.2%, REF 14.9%, PC 12.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Grangetown Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.2%</td></tr><tr><td>GRN</td><td>22.2%</td></tr><tr><td>REF</td><td>14.9%</td></tr><tr><td>PC</td><td>12.6%</td></tr><tr><td>CON</td><td>10.2%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/grangetown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Grangetown ward projected shares: LAB 35.1%, GRN 22.3%, REF 14.9%, PC 12.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Grangetown Ward (Cardiff)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.1%</td></tr><tr><td>GRN</td><td>22.3%</td></tr><tr><td>REF</td><td>14.9%</td></tr><tr><td>PC</td><td>12.7%</td></tr><tr><td>CON</td><td>10.1%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/cardiff/grangetown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/pendle</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Pendle (12 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/pendle.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Pendle Council: IND min (33 Seats)</title>
       <link>https://pollingdata.uk/local/pendle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Pendle Council status: IND min. Composition (33 total seats): Conservative: 8, Lib Dem: 7, Reform UK: 5, Other: 13.</description>
       <content:encoded><![CDATA[<p><strong>Pendle Council (North West)</strong></p><p><strong>Political Control:</strong> IND min</p><p><strong>Seat Distribution (33 seats):</strong> Conservative: 8, Lib Dem: 7, Reform UK: 5, Other: 13</p><p><a href='https://pollingdata.uk/local/pendle'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Barnoldswick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/barnoldswick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/barnoldswick#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Barnoldswick</category>
-      <description>Barnoldswick ward projected shares: CON 31.9%, LAB 30.7%, REF 26.5%, GRN 4.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Barnoldswick Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.9%</td></tr><tr><td>LAB</td><td>30.7%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/barnoldswick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barnoldswick ward projected shares: CON 31.6%, LAB 30.4%, REF 26.5%, GRN 5.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnoldswick Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.6%</td></tr><tr><td>LAB</td><td>30.4%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/barnoldswick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barrowford &amp; Pendleside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/barrowford-and-pendleside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/barrowford-and-pendleside#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Barrowford &amp; Pendleside</category>
-      <description>Barrowford &amp; Pendleside ward projected shares: CON 35.3%, LAB 28.6%, REF 25.1%, GRN 4.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Barrowford &amp; Pendleside Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.3%</td></tr><tr><td>LAB</td><td>28.6%</td></tr><tr><td>REF</td><td>25.1%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/barrowford-and-pendleside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barrowford &amp; Pendleside ward projected shares: CON 35.1%, LAB 28.3%, REF 25.2%, GRN 4.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Barrowford &amp; Pendleside Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>35.1%</td></tr><tr><td>LAB</td><td>28.3%</td></tr><tr><td>REF</td><td>25.2%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>OTH</td><td>3.3%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/barrowford-and-pendleside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Boulsworth &amp; Foulridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/boulsworth-and-foulridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/boulsworth-and-foulridge#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Boulsworth &amp; Foulridge</category>
-      <description>Boulsworth &amp; Foulridge ward projected shares: CON 36.2%, LAB 28.0%, REF 25.6%, GRN 4.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Boulsworth &amp; Foulridge Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.2%</td></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/boulsworth-and-foulridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Boulsworth &amp; Foulridge ward projected shares: CON 36.0%, LAB 27.7%, REF 25.6%, GRN 4.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Boulsworth &amp; Foulridge Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.0%</td></tr><tr><td>LAB</td><td>27.7%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/boulsworth-and-foulridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bradley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/bradley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/bradley#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bradley</category>
-      <description>Bradley ward projected shares: LAB 32.5%, CON 23.4%, REF 20.4%, OTH 13.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Bradley Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.5%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>OTH</td><td>13.2%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/bradley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bradley ward projected shares: LAB 32.2%, CON 23.2%, REF 20.5%, OTH 13.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bradley Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>32.2%</td></tr><tr><td>CON</td><td>23.2%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>OTH</td><td>13.5%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/bradley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brierfield East &amp; Clover Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/brierfield-east-and-clover-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/brierfield-east-and-clover-hill#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Brierfield East &amp; Clover Hill</category>
-      <description>Brierfield East &amp; Clover Hill ward projected shares: LAB 28.0%, REF 22.5%, LD 21.4%, CON 19.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Brierfield East &amp; Clover Hill Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>REF</td><td>22.5%</td></tr><tr><td>LD</td><td>21.4%</td></tr><tr><td>CON</td><td>19.0%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/brierfield-east-and-clover-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brierfield East &amp; Clover Hill ward projected shares: LAB 27.9%, REF 22.5%, LD 21.4%, CON 18.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Brierfield East &amp; Clover Hill Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>27.9%</td></tr><tr><td>REF</td><td>22.5%</td></tr><tr><td>LD</td><td>21.4%</td></tr><tr><td>CON</td><td>18.9%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/brierfield-east-and-clover-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brierfield West &amp; Reedley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/brierfield-west-and-reedley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/brierfield-west-and-reedley#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Brierfield West &amp; Reedley</category>
-      <description>Brierfield West &amp; Reedley ward projected shares: LAB 27.9%, LD 22.3%, REF 21.7%, CON 17.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Brierfield West &amp; Reedley Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>27.9%</td></tr><tr><td>LD</td><td>22.3%</td></tr><tr><td>REF</td><td>21.7%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/brierfield-west-and-reedley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brierfield West &amp; Reedley ward projected shares: LAB 27.8%, LD 22.2%, REF 21.8%, CON 16.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Brierfield West &amp; Reedley Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>27.8%</td></tr><tr><td>LD</td><td>22.2%</td></tr><tr><td>REF</td><td>21.8%</td></tr><tr><td>CON</td><td>16.9%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/brierfield-west-and-reedley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Earby &amp; Coates Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/earby-and-coates</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/earby-and-coates#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Earby &amp; Coates</category>
-      <description>Earby &amp; Coates ward projected shares: CON 32.8%, LAB 30.2%, REF 26.6%, GRN 4.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Earby &amp; Coates Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>REF</td><td>26.6%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/earby-and-coates'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Earby &amp; Coates ward projected shares: CON 32.6%, LAB 29.9%, REF 26.7%, GRN 4.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Earby &amp; Coates Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.6%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/earby-and-coates'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Fence &amp; Higham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/fence-and-higham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/fence-and-higham#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Fence &amp; Higham</category>
-      <description>Fence &amp; Higham ward projected shares: CON 36.8%, LAB 28.1%, REF 24.7%, GRN 4.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Fence &amp; Higham Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.8%</td></tr><tr><td>LAB</td><td>28.1%</td></tr><tr><td>REF</td><td>24.7%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/fence-and-higham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Fence &amp; Higham ward projected shares: CON 36.6%, LAB 27.8%, REF 24.7%, GRN 4.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Fence &amp; Higham Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.6%</td></tr><tr><td>LAB</td><td>27.8%</td></tr><tr><td>REF</td><td>24.7%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/fence-and-higham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Marsden &amp; Southfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/marsden-and-southfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/marsden-and-southfield#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Marsden &amp; Southfield</category>
-      <description>Marsden &amp; Southfield ward projected shares: LAB 31.9%, CON 26.7%, REF 23.4%, OTH 8.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Marsden &amp; Southfield Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.9%</td></tr><tr><td>CON</td><td>26.7%</td></tr><tr><td>REF</td><td>23.4%</td></tr><tr><td>OTH</td><td>8.7%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/marsden-and-southfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Marsden &amp; Southfield ward projected shares: LAB 31.6%, CON 26.5%, REF 23.5%, OTH 9.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Marsden &amp; Southfield Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.6%</td></tr><tr><td>CON</td><td>26.5%</td></tr><tr><td>REF</td><td>23.5%</td></tr><tr><td>OTH</td><td>9.0%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/marsden-and-southfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Vivary Bridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pendle/vivary-bridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pendle/vivary-bridge#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Vivary Bridge</category>
-      <description>Vivary Bridge ward projected shares: LAB 31.4%, REF 29.3%, CON 28.2%, GRN 5.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Vivary Bridge Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.4%</td></tr><tr><td>REF</td><td>29.3%</td></tr><tr><td>CON</td><td>28.2%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/vivary-bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Vivary Bridge ward projected shares: LAB 31.1%, REF 29.4%, CON 28.0%, GRN 5.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Vivary Bridge Ward (Pendle)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.1%</td></tr><tr><td>REF</td><td>29.4%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pendle/vivary-bridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

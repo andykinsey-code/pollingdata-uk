@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/sheffield-central</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Sheffield Central (Yorkshire and The Humber).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/sheffield-central.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sheffield Central: LAB HOLD: Projected to retain Sheffield Central with 44.6% (range 41.8–48.6%), ahead of GRN (36.6%) by 8.0 pts.</title>
       <link>https://pollingdata.uk/constituency/sheffield-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/sheffield-central#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Sheffield Central with 44.6% (range 41.8–48.6%), ahead of GRN (36.6%) by 8.0 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Sheffield Central with 44.6% (range 41.8–48.6%), ahead of GRN (36.6%) by 8.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>44.6%</td><td>41.8% – 48.6%</td></tr><tr><td><strong>GRN</strong></td><td>36.6%</td><td>28.4% – 41.4%</td></tr><tr><td><strong>CON</strong></td><td>6.4%</td><td>4.2% – 8.3%</td></tr><tr><td><strong>LD</strong></td><td>5.2%</td><td>3.1% – 7.0%</td></tr><tr><td><strong>OTH</strong></td><td>4.7%</td><td>3.0% – 6.5%</td></tr><tr><td><strong>REF</strong></td><td>2.3%</td><td>0.0% – 8.5%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/sheffield-central'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: GRN needs a 4.0% swing to challenge LAB in Sheffield Central</title>
       <link>https://pollingdata.uk/constituency/sheffield-central</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/sheffield-central#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In Sheffield Central, LAB leads on 44.6% followed by GRN on 36.6%. A swing of 4.0% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Sheffield Central, LAB leads on 44.6% followed by GRN on 36.6%. A swing of 4.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/sheffield-central'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/honiton-and-sidmouth</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Honiton and Sidmouth (South West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/honiton-and-sidmouth.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Honiton and Sidmouth: LD HOLD: Projected to retain Honiton and Sidmouth with 40.3% (range 37.3–44.7%), ahead of CON (31.1%) by 9.2 pts.</title>
       <link>https://pollingdata.uk/constituency/honiton-and-sidmouth</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/honiton-and-sidmouth#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>LD HOLD: Projected to retain Honiton and Sidmouth with 40.3% (range 37.3–44.7%), ahead of CON (31.1%) by 9.2 pts.</description>
       <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Honiton and Sidmouth with 40.3% (range 37.3–44.7%), ahead of CON (31.1%) by 9.2 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>40.3%</td><td>37.3% – 44.7%</td></tr><tr><td><strong>CON</strong></td><td>31.1%</td><td>29.1% – 32.9%</td></tr><tr><td><strong>REF</strong></td><td>19.4%</td><td>17.9% – 20.9%</td></tr><tr><td><strong>GRN</strong></td><td>5.0%</td><td>2.9% – 7.7%</td></tr><tr><td><strong>LAB</strong></td><td>3.4%</td><td>0.0% – 6.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.6%</td><td>0.0% – 2.4%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/honiton-and-sidmouth'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 4.6% swing to challenge LD in Honiton and Sidmouth</title>
       <link>https://pollingdata.uk/constituency/honiton-and-sidmouth</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/honiton-and-sidmouth#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In Honiton and Sidmouth, LD leads on 40.3% followed by CON on 31.1%. A swing of 4.6% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Honiton and Sidmouth, LD leads on 40.3% followed by CON on 31.1%. A swing of 4.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/honiton-and-sidmouth'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

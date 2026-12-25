@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/tamworth</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Tamworth (10 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/tamworth.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Tamworth Council: LAB min (30 Seats)</title>
       <link>https://pollingdata.uk/local/tamworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Tamworth Council status: LAB min. Composition (30 total seats): Labour: 14, Conservative: 3, Green: 1, Reform UK: 10, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Tamworth Council (West Midlands)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (30 seats):</strong> Labour: 14, Conservative: 3, Green: 1, Reform UK: 10, Other: 2</p><p><a href='https://pollingdata.uk/local/tamworth'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Amington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/amington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/amington#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Amington</category>
-      <description>Amington ward projected shares: REF 34.8%, LAB 29.5%, CON 27.6%, GRN 5.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Amington Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.8%</td></tr><tr><td>LAB</td><td>29.5%</td></tr><tr><td>CON</td><td>27.6%</td></tr><tr><td>GRN</td><td>5.5%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/amington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Amington ward projected shares: REF 35.0%, LAB 29.3%, CON 27.5%, GRN 5.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Amington Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>35.0%</td></tr><tr><td>LAB</td><td>29.3%</td></tr><tr><td>CON</td><td>27.5%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/amington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Belgrave Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/belgrave</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/belgrave#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Belgrave</category>
-      <description>Belgrave ward projected shares: REF 34.9%, LAB 28.5%, CON 28.3%, GRN 5.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Belgrave Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.9%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>CON</td><td>28.3%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/belgrave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Belgrave ward projected shares: REF 35.0%, LAB 28.3%, CON 28.2%, GRN 5.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Belgrave Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>35.0%</td></tr><tr><td>LAB</td><td>28.3%</td></tr><tr><td>CON</td><td>28.2%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/belgrave'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bolehall Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/bolehall</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/bolehall#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bolehall</category>
-      <description>Bolehall ward projected shares: REF 34.2%, CON 28.9%, LAB 28.7%, GRN 5.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Bolehall Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.2%</td></tr><tr><td>CON</td><td>28.9%</td></tr><tr><td>LAB</td><td>28.7%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/bolehall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bolehall ward projected shares: REF 34.3%, CON 28.8%, LAB 28.5%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Bolehall Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.3%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/bolehall'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/castle#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Castle</category>
-      <description>Castle ward projected shares: REF 34.2%, CON 28.8%, LAB 28.6%, GRN 5.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Castle Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.2%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>LAB</td><td>28.6%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Castle ward projected shares: REF 34.3%, CON 28.7%, LAB 28.4%, GRN 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Castle Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.3%</td></tr><tr><td>CON</td><td>28.7%</td></tr><tr><td>LAB</td><td>28.4%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Glascote Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/glascote</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/glascote#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Glascote</category>
-      <description>Glascote ward projected shares: REF 36.0%, LAB 30.1%, CON 25.7%, GRN 5.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Glascote Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>36.0%</td></tr><tr><td>LAB</td><td>30.1%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/glascote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Glascote ward projected shares: REF 36.1%, LAB 29.9%, CON 25.6%, GRN 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Glascote Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>36.1%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>CON</td><td>25.6%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/glascote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Mercian Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/mercian</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/mercian#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Mercian</category>
-      <description>Mercian ward projected shares: REF 33.7%, CON 30.3%, LAB 27.8%, GRN 5.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Mercian Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.7%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>LAB</td><td>27.8%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/mercian'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Mercian ward projected shares: REF 33.8%, CON 30.2%, LAB 27.6%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Mercian Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.8%</td></tr><tr><td>CON</td><td>30.2%</td></tr><tr><td>LAB</td><td>27.6%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/mercian'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Spital Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/spital</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/spital#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Spital</category>
-      <description>Spital ward projected shares: REF 33.2%, LAB 29.6%, CON 28.9%, GRN 5.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Spital Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.2%</td></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>CON</td><td>28.9%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/spital'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Spital ward projected shares: REF 33.4%, LAB 29.4%, CON 28.8%, GRN 5.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Spital Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.4%</td></tr><tr><td>LAB</td><td>29.4%</td></tr><tr><td>CON</td><td>28.8%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/spital'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Stonydelph Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/stonydelph</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/stonydelph#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Stonydelph</category>
-      <description>Stonydelph ward projected shares: REF 34.5%, LAB 30.8%, CON 26.2%, GRN 5.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Stonydelph Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.5%</td></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>CON</td><td>26.2%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/stonydelph'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Stonydelph ward projected shares: REF 34.6%, LAB 30.5%, CON 26.1%, GRN 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Stonydelph Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.6%</td></tr><tr><td>LAB</td><td>30.5%</td></tr><tr><td>CON</td><td>26.1%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/stonydelph'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Trinity Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/trinity</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/trinity#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Trinity</category>
-      <description>Trinity ward projected shares: REF 33.5%, CON 31.8%, LAB 26.8%, GRN 5.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Trinity Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.5%</td></tr><tr><td>CON</td><td>31.8%</td></tr><tr><td>LAB</td><td>26.8%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/trinity'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Trinity ward projected shares: REF 33.6%, CON 31.7%, LAB 26.6%, GRN 5.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Trinity Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.6%</td></tr><tr><td>CON</td><td>31.7%</td></tr><tr><td>LAB</td><td>26.6%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/trinity'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Wilnecote Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/tamworth/wilnecote</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/tamworth/wilnecote#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Wilnecote</category>
-      <description>Wilnecote ward projected shares: REF 33.5%, LAB 30.1%, CON 27.8%, GRN 5.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Wilnecote Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.5%</td></tr><tr><td>LAB</td><td>30.1%</td></tr><tr><td>CON</td><td>27.8%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/wilnecote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Wilnecote ward projected shares: REF 33.6%, LAB 29.9%, CON 27.7%, GRN 5.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Wilnecote Ward (Tamworth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>33.6%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/tamworth/wilnecote'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

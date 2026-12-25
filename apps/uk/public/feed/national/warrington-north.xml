@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/warrington-north</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Warrington North (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/warrington-north.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Warrington North: LAB HOLD: Projected to retain Warrington North with 38.9% (range 36.2–42.8%), ahead of REF (33.2%) by 5.7 pts.</title>
       <link>https://pollingdata.uk/constituency/warrington-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/warrington-north#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Warrington North with 38.9% (range 36.2–42.8%), ahead of REF (33.2%) by 5.7 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Warrington North with 38.9% (range 36.2–42.8%), ahead of REF (33.2%) by 5.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>38.9%</td><td>36.2% – 42.8%</td></tr><tr><td><strong>REF</strong></td><td>33.2%</td><td>29.4% – 35.8%</td></tr><tr><td><strong>CON</strong></td><td>14.6%</td><td>13.1% – 16.1%</td></tr><tr><td><strong>GRN</strong></td><td>7.4%</td><td>5.5% – 9.7%</td></tr><tr><td><strong>LD</strong></td><td>5.1%</td><td>3.1% – 6.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.6%</td><td>0.0% – 2.4%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/warrington-north'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 2.8% swing to challenge LAB in Warrington North</title>
       <link>https://pollingdata.uk/constituency/warrington-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/warrington-north#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In Warrington North, LAB leads on 38.9% followed by REF on 33.2%. A swing of 2.8% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Warrington North, LAB leads on 38.9% followed by REF on 33.2%. A swing of 2.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/warrington-north'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

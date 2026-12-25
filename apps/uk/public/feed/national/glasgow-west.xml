@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/glasgow-west</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Glasgow West (Scotland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/glasgow-west.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Glasgow West: LAB HOLD: Projected to retain Glasgow West with 39.3% (range 37.0–42.3%), ahead of SNP (32.0%) by 7.3 pts.</title>
       <link>https://pollingdata.uk/constituency/glasgow-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/glasgow-west#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Glasgow West with 39.3% (range 37.0–42.3%), ahead of SNP (32.0%) by 7.3 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Glasgow West with 39.3% (range 37.0–42.3%), ahead of SNP (32.0%) by 7.3 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>39.3%</td><td>37.0% – 42.3%</td></tr><tr><td><strong>SNP</strong></td><td>32.0%</td><td>29.1% – 34.2%</td></tr><tr><td><strong>GRN</strong></td><td>13.5%</td><td>11.0% – 15.5%</td></tr><tr><td><strong>REF</strong></td><td>9.2%</td><td>6.2% – 13.6%</td></tr><tr><td><strong>CON</strong></td><td>3.5%</td><td>1.1% – 5.5%</td></tr><tr><td><strong>LD</strong></td><td>2.1%</td><td>0.0% – 4.2%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/glasgow-west'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: SNP needs a 3.6% swing to challenge LAB in Glasgow West</title>
       <link>https://pollingdata.uk/constituency/glasgow-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/glasgow-west#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In Glasgow West, LAB leads on 39.3% followed by SNP on 32.0%. A swing of 3.6% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Glasgow West, LAB leads on 39.3% followed by SNP on 32.0%. A swing of 3.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/glasgow-west'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

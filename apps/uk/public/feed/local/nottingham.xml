@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/nottingham</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Nottingham (20 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/nottingham.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Nottingham Council: LAB (55 Seats)</title>
       <link>https://pollingdata.uk/local/nottingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Nottingham Council status: LAB. Composition (55 total seats): Labour: 43, Green: 1, Other: 11.</description>
       <content:encoded><![CDATA[<p><strong>Nottingham Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (55 seats):</strong> Labour: 43, Green: 1, Other: 11</p><p><a href='https://pollingdata.uk/local/nottingham'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Aspley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/aspley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/aspley#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Aspley</category>
-      <description>Aspley ward projected shares: LAB 43.5%, REF 25.6%, GRN 15.2%, CON 13.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Aspley Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.5%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>GRN</td><td>15.2%</td></tr><tr><td>CON</td><td>13.3%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/aspley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aspley ward projected shares: LAB 43.3%, REF 25.7%, GRN 15.4%, CON 13.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Aspley Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.3%</td></tr><tr><td>REF</td><td>25.7%</td></tr><tr><td>GRN</td><td>15.4%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/aspley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Basford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/basford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/basford#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Basford</category>
-      <description>Basford ward projected shares: LAB 39.7%, REF 27.1%, CON 16.0%, GRN 14.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Basford Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.7%</td></tr><tr><td>REF</td><td>27.1%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>GRN</td><td>14.3%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/basford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Basford ward projected shares: LAB 39.6%, REF 27.2%, CON 15.9%, GRN 14.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Basford Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.6%</td></tr><tr><td>REF</td><td>27.2%</td></tr><tr><td>CON</td><td>15.9%</td></tr><tr><td>GRN</td><td>14.5%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/basford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Berridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/berridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/berridge#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Berridge</category>
-      <description>Berridge ward projected shares: LAB 48.0%, GRN 15.5%, REF 15.2%, CON 10.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Berridge Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.0%</td></tr><tr><td>GRN</td><td>15.5%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>CON</td><td>10.4%</td></tr><tr><td>OTH</td><td>7.4%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/berridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Berridge ward projected shares: LAB 47.5%, GRN 15.6%, REF 15.2%, CON 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Berridge Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.5%</td></tr><tr><td>GRN</td><td>15.6%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>CON</td><td>10.4%</td></tr><tr><td>OTH</td><td>7.7%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/berridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bestwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/bestwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/bestwood#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bestwood</category>
-      <description>Bestwood ward projected shares: LAB 43.1%, REF 26.6%, CON 15.5%, GRN 12.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Bestwood Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.1%</td></tr><tr><td>REF</td><td>26.6%</td></tr><tr><td>CON</td><td>15.5%</td></tr><tr><td>GRN</td><td>12.2%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bestwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bestwood ward projected shares: LAB 42.9%, REF 26.6%, CON 15.4%, GRN 12.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bestwood Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.9%</td></tr><tr><td>REF</td><td>26.6%</td></tr><tr><td>CON</td><td>15.4%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bestwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bilborough Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/bilborough</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/bilborough#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bilborough</category>
-      <description>Bilborough ward projected shares: LAB 38.9%, REF 25.5%, CON 17.3%, GRN 10.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Bilborough Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.9%</td></tr><tr><td>REF</td><td>25.5%</td></tr><tr><td>CON</td><td>17.3%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bilborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bilborough ward projected shares: LAB 38.6%, REF 25.6%, CON 17.2%, GRN 10.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Bilborough Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.6%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>CON</td><td>17.2%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bilborough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bulwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/bulwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/bulwell#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bulwell</category>
-      <description>Bulwell ward projected shares: LAB 35.4%, REF 31.3%, CON 16.4%, GRN 14.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Bulwell Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>REF</td><td>31.3%</td></tr><tr><td>CON</td><td>16.4%</td></tr><tr><td>GRN</td><td>14.3%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bulwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bulwell ward projected shares: LAB 35.2%, REF 31.4%, CON 16.3%, GRN 14.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Bulwell Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.2%</td></tr><tr><td>REF</td><td>31.4%</td></tr><tr><td>CON</td><td>16.3%</td></tr><tr><td>GRN</td><td>14.5%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bulwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bulwell Forest Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/bulwell-forest</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/bulwell-forest#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bulwell Forest</category>
-      <description>Bulwell Forest ward projected shares: LAB 39.7%, REF 26.7%, CON 20.0%, GRN 10.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Bulwell Forest Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.7%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bulwell-forest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bulwell Forest ward projected shares: LAB 39.6%, REF 26.8%, CON 19.9%, GRN 10.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bulwell Forest Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.6%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>CON</td><td>19.9%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/bulwell-forest'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/castle#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Castle</category>
-      <description>Castle ward projected shares: LAB 50.0%, GRN 20.7%, REF 12.2%, CON 7.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Castle Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.0%</td></tr><tr><td>GRN</td><td>20.7%</td></tr><tr><td>REF</td><td>12.2%</td></tr><tr><td>CON</td><td>7.3%</td></tr><tr><td>OTH</td><td>5.0%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Castle ward projected shares: LAB 49.5%, GRN 20.9%, REF 12.2%, CON 7.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Castle Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.5%</td></tr><tr><td>GRN</td><td>20.9%</td></tr><tr><td>REF</td><td>12.2%</td></tr><tr><td>CON</td><td>7.3%</td></tr><tr><td>OTH</td><td>5.3%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Clifton East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/clifton-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/clifton-east#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Clifton East</category>
-      <description>Clifton East ward projected shares: LAB 39.0%, REF 27.3%, CON 17.9%, GRN 9.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Clifton East Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.0%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>CON</td><td>17.9%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/clifton-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Clifton East ward projected shares: LAB 38.7%, REF 27.3%, CON 17.8%, GRN 9.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Clifton East Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.7%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>CON</td><td>17.8%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/clifton-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Clifton West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/nottingham/clifton-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/nottingham/clifton-west#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Clifton West</category>
-      <description>Clifton West ward projected shares: LAB 37.5%, REF 24.6%, CON 20.2%, GRN 10.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Clifton West Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>REF</td><td>24.6%</td></tr><tr><td>CON</td><td>20.2%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>OTH</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/clifton-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Clifton West ward projected shares: LAB 37.1%, REF 24.7%, CON 20.0%, GRN 10.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Clifton West Ward (Nottingham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>REF</td><td>24.7%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/nottingham/clifton-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

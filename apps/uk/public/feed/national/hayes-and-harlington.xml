@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/hayes-and-harlington</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Hayes and Harlington (London).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/hayes-and-harlington.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hayes and Harlington: LAB HOLD: Projected to retain Hayes and Harlington with 47.2% (range 45.2–49.8%), ahead of CON (21.1%) by 26.1 pts.</title>
       <link>https://pollingdata.uk/constituency/hayes-and-harlington</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/hayes-and-harlington#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Hayes and Harlington with 47.2% (range 45.2–49.8%), ahead of CON (21.1%) by 26.1 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Hayes and Harlington with 47.2% (range 45.2–49.8%), ahead of CON (21.1%) by 26.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>47.2%</td><td>45.2% – 49.8%</td></tr><tr><td><strong>CON</strong></td><td>21.1%</td><td>19.0% – 22.9%</td></tr><tr><td><strong>REF</strong></td><td>17.2%</td><td>15.3% – 19.4%</td></tr><tr><td><strong>GRN</strong></td><td>9.0%</td><td>7.5% – 10.6%</td></tr><tr><td><strong>OTH</strong></td><td>3.0%</td><td>1.0% – 4.7%</td></tr><tr><td><strong>LD</strong></td><td>2.3%</td><td>0.0% – 4.4%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/hayes-and-harlington'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 13.1% swing to challenge LAB in Hayes and Harlington</title>
       <link>https://pollingdata.uk/constituency/hayes-and-harlington</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/hayes-and-harlington#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In Hayes and Harlington, LAB leads on 47.2% followed by CON on 21.1%. A swing of 13.1% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Hayes and Harlington, LAB leads on 47.2% followed by CON on 21.1%. A swing of 13.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/hayes-and-harlington'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

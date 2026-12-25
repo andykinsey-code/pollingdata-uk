@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/hove-and-portslade</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Hove and Portslade (South East).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/hove-and-portslade.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hove and Portslade: LAB HOLD: Projected to retain Hove and Portslade with 45.3% (range 42.7–48.9%), ahead of GRN (20.8%) by 24.5 pts.</title>
       <link>https://pollingdata.uk/constituency/hove-and-portslade</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/hove-and-portslade#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Hove and Portslade with 45.3% (range 42.7–48.9%), ahead of GRN (20.8%) by 24.5 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Hove and Portslade with 45.3% (range 42.7–48.9%), ahead of GRN (20.8%) by 24.5 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>45.3%</td><td>42.7% – 48.9%</td></tr><tr><td><strong>GRN</strong></td><td>20.8%</td><td>16.5% – 23.7%</td></tr><tr><td><strong>REF</strong></td><td>14.1%</td><td>11.7% – 17.4%</td></tr><tr><td><strong>CON</strong></td><td>11.7%</td><td>9.7% – 13.5%</td></tr><tr><td><strong>LD</strong></td><td>4.4%</td><td>2.1% – 6.3%</td></tr><tr><td><strong>OTH</strong></td><td>3.4%</td><td>1.7% – 5.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/hove-and-portslade'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: GRN needs a 12.2% swing to challenge LAB in Hove and Portslade</title>
       <link>https://pollingdata.uk/constituency/hove-and-portslade</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/hove-and-portslade#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In Hove and Portslade, LAB leads on 45.3% followed by GRN on 20.8%. A swing of 12.2% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Hove and Portslade, LAB leads on 45.3% followed by GRN on 20.8%. A swing of 12.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/hove-and-portslade'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

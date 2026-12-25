@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/powys</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Powys (60 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/powys.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Powys Council: LD/LAB (68 Seats)</title>
       <link>https://pollingdata.uk/local/powys</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Powys Council status: LD/LAB. Composition (68 total seats): Labour: 9, Conservative: 13, Lib Dem: 22, Green: 1, Reform UK: 4, Plaid Cymru: 4, Other: 15.</description>
       <content:encoded><![CDATA[<p><strong>Powys Council (Wales)</strong></p><p><strong>Political Control:</strong> LD/LAB</p><p><strong>Seat Distribution (68 seats):</strong> Labour: 9, Conservative: 13, Lib Dem: 22, Green: 1, Reform UK: 4, Plaid Cymru: 4, Other: 15</p><p><a href='https://pollingdata.uk/local/powys'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,16 +19,16 @@
       <title>Aber-craf and Ystradgynlais Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/aber-craf-and-ystradgynlais</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/aber-craf-and-ystradgynlais#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Aber-craf and Ystradgynlais</category>
-      <description>Aber-craf and Ystradgynlais ward projected shares: LD 24.5%, CON 24.0%, REF 21.1%, LAB 19.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Aber-craf and Ystradgynlais Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>24.5%</td></tr><tr><td>CON</td><td>24.0%</td></tr><tr><td>REF</td><td>21.1%</td></tr><tr><td>LAB</td><td>19.0%</td></tr><tr><td>PC</td><td>6.3%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/aber-craf-and-ystradgynlais'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aber-craf and Ystradgynlais ward projected shares: LD 24.5%, CON 23.9%, REF 21.3%, LAB 18.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Aber-craf and Ystradgynlais Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>24.5%</td></tr><tr><td>CON</td><td>23.9%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>LAB</td><td>18.9%</td></tr><tr><td>PC</td><td>6.3%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/aber-craf-and-ystradgynlais'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Banwy, Llanfihangel and Llanwddyn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/banwy-llanfihangel-and-llanwddyn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/banwy-llanfihangel-and-llanwddyn#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Banwy, Llanfihangel and Llanwddyn</category>
       <description>Banwy, Llanfihangel and Llanwddyn ward projected shares: OTH 55.0%, PC 45.0%.</description>
       <content:encoded><![CDATA[<p><strong>Banwy, Llanfihangel and Llanwddyn Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>55.0%</td></tr><tr><td>PC</td><td>45.0%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/banwy-llanfihangel-and-llanwddyn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Berriew and Castle Caereinion Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/berriew-and-castle-caereinion</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/berriew-and-castle-caereinion#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Berriew and Castle Caereinion</category>
       <description>Berriew and Castle Caereinion ward projected shares: CON 42.3%, OTH 32.7%, LD 25.0%.</description>
       <content:encoded><![CDATA[<p><strong>Berriew and Castle Caereinion Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.3%</td></tr><tr><td>OTH</td><td>32.7%</td></tr><tr><td>LD</td><td>25.0%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/berriew-and-castle-caereinion'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,43 +46,43 @@
       <title>Brecon East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/brecon-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/brecon-east#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Brecon East</category>
-      <description>Brecon East ward projected shares: LD 26.2%, CON 25.1%, REF 18.8%, LAB 17.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Brecon East Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>26.2%</td></tr><tr><td>CON</td><td>25.1%</td></tr><tr><td>REF</td><td>18.8%</td></tr><tr><td>LAB</td><td>17.6%</td></tr><tr><td>PC</td><td>7.1%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/brecon-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brecon East ward projected shares: LD 26.2%, CON 25.0%, REF 19.0%, LAB 17.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Brecon East Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>26.2%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>REF</td><td>19.0%</td></tr><tr><td>LAB</td><td>17.5%</td></tr><tr><td>PC</td><td>7.1%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/brecon-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Brecon West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/brecon-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/brecon-west#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Brecon West</category>
-      <description>Brecon West ward projected shares: LD 24.8%, CON 21.3%, REF 21.1%, LAB 20.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Brecon West Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>24.8%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>21.1%</td></tr><tr><td>LAB</td><td>20.4%</td></tr><tr><td>PC</td><td>6.7%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/brecon-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Brecon West ward projected shares: LD 24.7%, REF 21.3%, CON 21.2%, LAB 20.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Brecon West Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>24.7%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>CON</td><td>21.2%</td></tr><tr><td>LAB</td><td>20.3%</td></tr><tr><td>PC</td><td>6.7%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/brecon-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bronllys and Felin-fach Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/bronllys-and-felin-fach</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/bronllys-and-felin-fach#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bronllys and Felin-fach</category>
-      <description>Bronllys and Felin-fach ward projected shares: CON 26.6%, LD 26.2%, REF 19.4%, LAB 16.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Bronllys and Felin-fach Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>26.6%</td></tr><tr><td>LD</td><td>26.2%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>LAB</td><td>16.1%</td></tr><tr><td>PC</td><td>6.9%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/bronllys-and-felin-fach'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bronllys and Felin-fach ward projected shares: CON 26.5%, LD 26.1%, REF 19.6%, LAB 16.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Bronllys and Felin-fach Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>26.5%</td></tr><tr><td>LD</td><td>26.1%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>LAB</td><td>16.0%</td></tr><tr><td>PC</td><td>6.9%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/bronllys-and-felin-fach'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Builth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/builth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/builth#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Builth</category>
-      <description>Builth ward projected shares: LD 25.5%, CON 24.3%, REF 19.8%, LAB 17.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Builth Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>25.5%</td></tr><tr><td>CON</td><td>24.3%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>LAB</td><td>17.8%</td></tr><tr><td>PC</td><td>6.6%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/builth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Builth ward projected shares: LD 25.5%, CON 24.2%, REF 20.0%, LAB 17.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Builth Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>25.5%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>LAB</td><td>17.7%</td></tr><tr><td>PC</td><td>6.6%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/builth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Caersws Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/caersws</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/caersws#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Caersws</category>
       <description>Caersws ward projected shares: CON 66.6%, GRN 33.4%.</description>
       <content:encoded><![CDATA[<p><strong>Caersws Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>66.6%</td></tr><tr><td>GRN</td><td>33.4%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/caersws'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Churchstoke Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/churchstoke</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/churchstoke#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Churchstoke</category>
       <description>Churchstoke ward projected shares: LD 49.1%, CON 36.1%, OTH 14.8%.</description>
       <content:encoded><![CDATA[<p><strong>Churchstoke Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>49.1%</td></tr><tr><td>CON</td><td>36.1%</td></tr><tr><td>OTH</td><td>14.8%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/churchstoke'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,10 +100,10 @@
       <title>Crickhowell with Cwmdu and Tretower Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/powys/crickhowell-with-cwmdu-and-tretower</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/powys/crickhowell-with-cwmdu-and-tretower#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Crickhowell with Cwmdu and Tretower</category>
-      <description>Crickhowell with Cwmdu and Tretower ward projected shares: LD 25.9%, CON 25.8%, LAB 18.4%, REF 18.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Crickhowell with Cwmdu and Tretower Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>25.9%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>LAB</td><td>18.4%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>PC</td><td>6.7%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/crickhowell-with-cwmdu-and-tretower'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Crickhowell with Cwmdu and Tretower ward projected shares: LD 25.9%, CON 25.7%, REF 18.6%, LAB 18.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Crickhowell with Cwmdu and Tretower Ward (Powys)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>25.9%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>LAB</td><td>18.3%</td></tr><tr><td>PC</td><td>6.7%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/powys/crickhowell-with-cwmdu-and-tretower'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

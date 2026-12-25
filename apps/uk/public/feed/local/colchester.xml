@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/colchester</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Colchester (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/colchester.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Colchester Council: CON/LD (51 Seats)</title>
       <link>https://pollingdata.uk/local/colchester</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Colchester Council status: CON/LD. Composition (51 total seats): Labour: 12, Conservative: 18, Lib Dem: 12, Green: 3, Reform UK: 5, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Colchester Council (East of England)</strong></p><p><strong>Political Control:</strong> CON/LD</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 12, Conservative: 18, Lib Dem: 12, Green: 3, Reform UK: 5, Other: 1</p><p><a href='https://pollingdata.uk/local/colchester'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Berechurch Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/berechurch</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/berechurch#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Berechurch</category>
-      <description>Berechurch ward projected shares: LAB 35.6%, REF 23.0%, CON 22.3%, LD 11.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Berechurch Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.6%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>CON</td><td>22.3%</td></tr><tr><td>LD</td><td>11.0%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/berechurch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Berechurch ward projected shares: LAB 35.4%, REF 23.1%, CON 22.3%, LD 11.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Berechurch Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>REF</td><td>23.1%</td></tr><tr><td>CON</td><td>22.3%</td></tr><tr><td>LD</td><td>11.0%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/berechurch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/castle#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Castle</category>
-      <description>Castle ward projected shares: LAB 37.8%, CON 21.3%, REF 19.6%, LD 12.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Castle Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>19.6%</td></tr><tr><td>LD</td><td>12.7%</td></tr><tr><td>GRN</td><td>8.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Castle ward projected shares: LAB 37.7%, CON 21.3%, REF 19.7%, LD 12.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Castle Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.7%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>REF</td><td>19.7%</td></tr><tr><td>LD</td><td>12.8%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Greenstead Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/greenstead</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/greenstead#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Greenstead</category>
-      <description>Greenstead ward projected shares: LAB 40.9%, REF 19.9%, CON 17.6%, LD 12.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Greenstead Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.9%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>LD</td><td>12.0%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/greenstead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Greenstead ward projected shares: LAB 40.8%, REF 20.0%, CON 17.6%, LD 12.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Greenstead Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.8%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>LD</td><td>12.1%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/greenstead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Highwoods Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/highwoods</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/highwoods#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Highwoods</category>
-      <description>Highwoods ward projected shares: LAB 35.9%, CON 21.9%, REF 21.3%, LD 12.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Highwoods Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.9%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>LD</td><td>12.2%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/highwoods'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Highwoods ward projected shares: LAB 35.7%, CON 21.9%, REF 21.4%, LD 12.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Highwoods Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.7%</td></tr><tr><td>CON</td><td>21.9%</td></tr><tr><td>REF</td><td>21.4%</td></tr><tr><td>LD</td><td>12.2%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/highwoods'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Lexden and Braiswick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/lexden-and-braiswick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/lexden-and-braiswick#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Lexden and Braiswick</category>
-      <description>Lexden and Braiswick ward projected shares: CON 31.2%, LAB 28.5%, REF 23.9%, LD 8.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Lexden and Braiswick Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.2%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>LD</td><td>8.4%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/lexden-and-braiswick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Lexden and Braiswick ward projected shares: CON 31.1%, LAB 28.3%, REF 24.1%, LD 8.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Lexden and Braiswick Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.1%</td></tr><tr><td>LAB</td><td>28.3%</td></tr><tr><td>REF</td><td>24.1%</td></tr><tr><td>LD</td><td>8.4%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/lexden-and-braiswick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Marks Tey and Layer Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/marks-tey-and-layer</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/marks-tey-and-layer#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Marks Tey and Layer</category>
-      <description>Marks Tey and Layer ward projected shares: CON 34.5%, REF 25.7%, LAB 22.9%, GRN 10.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Marks Tey and Layer Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.5%</td></tr><tr><td>REF</td><td>25.7%</td></tr><tr><td>LAB</td><td>22.9%</td></tr><tr><td>GRN</td><td>10.0%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/marks-tey-and-layer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Marks Tey and Layer ward projected shares: CON 34.4%, REF 25.8%, LAB 22.8%, GRN 10.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Marks Tey and Layer Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>34.4%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>LAB</td><td>22.8%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>LD</td><td>5.7%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/marks-tey-and-layer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Mersea and Pyefleet Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/mersea-and-pyefleet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/mersea-and-pyefleet#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Mersea and Pyefleet</category>
-      <description>Mersea and Pyefleet ward projected shares: CON 36.3%, REF 26.9%, LAB 23.9%, GRN 7.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Mersea and Pyefleet Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.3%</td></tr><tr><td>REF</td><td>26.9%</td></tr><tr><td>LAB</td><td>23.9%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/mersea-and-pyefleet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Mersea and Pyefleet ward projected shares: CON 36.2%, REF 27.1%, LAB 23.8%, GRN 7.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Mersea and Pyefleet Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.2%</td></tr><tr><td>REF</td><td>27.1%</td></tr><tr><td>LAB</td><td>23.8%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/mersea-and-pyefleet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Mile End Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/mile-end</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/mile-end#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Mile End</category>
-      <description>Mile End ward projected shares: LAB 40.2%, REF 19.3%, CON 19.1%, LD 12.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Mile End Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.2%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>LD</td><td>12.8%</td></tr><tr><td>GRN</td><td>8.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/mile-end'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Mile End ward projected shares: LAB 40.1%, REF 19.4%, CON 19.1%, LD 12.8%.</description>
+      <content:encoded><![CDATA[<p><strong>Mile End Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.1%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>CON</td><td>19.1%</td></tr><tr><td>LD</td><td>12.8%</td></tr><tr><td>GRN</td><td>8.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/mile-end'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>New Town and Christ Church Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/new-town-and-christ-church</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/new-town-and-christ-church#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: New Town and Christ Church</category>
-      <description>New Town and Christ Church ward projected shares: LAB 38.9%, REF 20.8%, CON 19.2%, LD 12.1%.</description>
-      <content:encoded><![CDATA[<p><strong>New Town and Christ Church Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.9%</td></tr><tr><td>REF</td><td>20.8%</td></tr><tr><td>CON</td><td>19.2%</td></tr><tr><td>LD</td><td>12.1%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/new-town-and-christ-church'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>New Town and Christ Church ward projected shares: LAB 38.7%, REF 20.9%, CON 19.2%, LD 12.1%.</description>
+      <content:encoded><![CDATA[<p><strong>New Town and Christ Church Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.7%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>CON</td><td>19.2%</td></tr><tr><td>LD</td><td>12.1%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/new-town-and-christ-church'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Old Heath and The Hythe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/colchester/old-heath-and-the-hythe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/colchester/old-heath-and-the-hythe#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Old Heath and The Hythe</category>
-      <description>Old Heath and The Hythe ward projected shares: LAB 31.0%, REF 27.1%, CON 25.3%, GRN 10.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Old Heath and The Hythe Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.0%</td></tr><tr><td>REF</td><td>27.1%</td></tr><tr><td>CON</td><td>25.3%</td></tr><tr><td>GRN</td><td>10.4%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/old-heath-and-the-hythe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Old Heath and The Hythe ward projected shares: LAB 30.8%, REF 27.3%, CON 25.2%, GRN 10.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Old Heath and The Hythe Ward (Colchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>CON</td><td>25.2%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/colchester/old-heath-and-the-hythe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

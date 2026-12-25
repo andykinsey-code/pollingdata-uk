@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/county-durham</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for County Durham (63 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/county-durham.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>County Durham Council: No overall control (0 Seats)</title>
       <link>https://pollingdata.uk/local/county-durham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>County Durham Council status: No overall control. Composition (0 total seats): .</description>
       <content:encoded><![CDATA[<p><strong>County Durham Council (North East)</strong></p><p><strong>Political Control:</strong> No overall control</p><p><strong>Seat Distribution (0 seats):</strong> </p><p><a href='https://pollingdata.uk/local/county-durham'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Annfield Plain Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/annfield-plain</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/annfield-plain#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Annfield Plain</category>
-      <description>Annfield Plain ward projected shares: LAB 34.6%, REF 34.6%, CON 13.0%, GRN 8.7%.</description>
-      <content:encoded><![CDATA[<p><strong>Annfield Plain Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>REF</td><td>34.6%</td></tr><tr><td>CON</td><td>13.0%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/annfield-plain'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Annfield Plain ward projected shares: REF 34.7%, LAB 34.4%, CON 12.9%, GRN 8.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Annfield Plain Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>34.7%</td></tr><tr><td>LAB</td><td>34.4%</td></tr><tr><td>CON</td><td>12.9%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LD</td><td>7.8%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/annfield-plain'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Aycliffe East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/aycliffe-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/aycliffe-east#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Aycliffe East</category>
-      <description>Aycliffe East ward projected shares: LAB 37.7%, REF 33.4%, CON 19.7%, GRN 6.1%.</description>
-      <content:encoded><![CDATA[<p><strong>Aycliffe East Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.7%</td></tr><tr><td>REF</td><td>33.4%</td></tr><tr><td>CON</td><td>19.7%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/aycliffe-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aycliffe East ward projected shares: LAB 37.5%, REF 33.6%, CON 19.7%, GRN 6.2%.</description>
+      <content:encoded><![CDATA[<p><strong>Aycliffe East Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>REF</td><td>33.6%</td></tr><tr><td>CON</td><td>19.7%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/aycliffe-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Aycliffe North and Middridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/aycliffe-north-and-middridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/aycliffe-north-and-middridge#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Aycliffe North and Middridge</category>
-      <description>Aycliffe North and Middridge ward projected shares: LAB 40.9%, REF 30.3%, CON 19.5%, GRN 6.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Aycliffe North and Middridge Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.9%</td></tr><tr><td>REF</td><td>30.3%</td></tr><tr><td>CON</td><td>19.5%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/aycliffe-north-and-middridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aycliffe North and Middridge ward projected shares: LAB 40.7%, REF 30.4%, CON 19.4%, GRN 6.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Aycliffe North and Middridge Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>REF</td><td>30.4%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/aycliffe-north-and-middridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Aycliffe West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/aycliffe-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/aycliffe-west#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Aycliffe West</category>
-      <description>Aycliffe West ward projected shares: LAB 40.3%, REF 33.2%, CON 16.8%, GRN 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Aycliffe West Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.3%</td></tr><tr><td>REF</td><td>33.2%</td></tr><tr><td>CON</td><td>16.8%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/aycliffe-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Aycliffe West ward projected shares: LAB 40.1%, REF 33.4%, CON 16.7%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Aycliffe West Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.1%</td></tr><tr><td>REF</td><td>33.4%</td></tr><tr><td>CON</td><td>16.7%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/aycliffe-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barnard Castle East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/barnard-castle-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/barnard-castle-east#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Barnard Castle East</category>
-      <description>Barnard Castle East ward projected shares: LAB 35.2%, REF 29.9%, CON 25.4%, GRN 6.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Barnard Castle East Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.2%</td></tr><tr><td>REF</td><td>29.9%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/barnard-castle-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barnard Castle East ward projected shares: LAB 35.0%, REF 30.0%, CON 25.3%, GRN 6.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnard Castle East Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.0%</td></tr><tr><td>REF</td><td>30.0%</td></tr><tr><td>CON</td><td>25.3%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/barnard-castle-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Barnard Castle West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/barnard-castle-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/barnard-castle-west#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Barnard Castle West</category>
-      <description>Barnard Castle West ward projected shares: LAB 34.6%, REF 29.8%, CON 25.7%, GRN 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Barnard Castle West Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>REF</td><td>29.8%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/barnard-castle-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Barnard Castle West ward projected shares: LAB 34.4%, REF 29.9%, CON 25.6%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Barnard Castle West Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.4%</td></tr><tr><td>REF</td><td>29.9%</td></tr><tr><td>CON</td><td>25.6%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/barnard-castle-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Belmont Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/belmont</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/belmont#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Belmont</category>
-      <description>Belmont ward projected shares: LAB 38.8%, REF 25.7%, CON 13.2%, LD 11.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Belmont Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.8%</td></tr><tr><td>REF</td><td>25.7%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>LD</td><td>11.5%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/belmont'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Belmont ward projected shares: LAB 38.6%, REF 25.8%, CON 13.1%, LD 11.5%.</description>
+      <content:encoded><![CDATA[<p><strong>Belmont Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.6%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>CON</td><td>13.1%</td></tr><tr><td>LD</td><td>11.5%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/belmont'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Benfieldside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/benfieldside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/benfieldside#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Benfieldside</category>
-      <description>Benfieldside ward projected shares: LAB 42.0%, REF 30.8%, CON 14.0%, GRN 8.6%.</description>
-      <content:encoded><![CDATA[<p><strong>Benfieldside Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.0%</td></tr><tr><td>REF</td><td>30.8%</td></tr><tr><td>CON</td><td>14.0%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/benfieldside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Benfieldside ward projected shares: LAB 41.8%, REF 30.9%, CON 14.0%, GRN 8.7%.</description>
+      <content:encoded><![CDATA[<p><strong>Benfieldside Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.8%</td></tr><tr><td>REF</td><td>30.9%</td></tr><tr><td>CON</td><td>14.0%</td></tr><tr><td>GRN</td><td>8.7%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/benfieldside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bishop Auckland Town Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/bishop-auckland-town</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/bishop-auckland-town#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bishop Auckland Town</category>
-      <description>Bishop Auckland Town ward projected shares: LAB 37.5%, REF 29.0%, CON 23.7%, GRN 6.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Bishop Auckland Town Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>REF</td><td>29.0%</td></tr><tr><td>CON</td><td>23.7%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/bishop-auckland-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bishop Auckland Town ward projected shares: LAB 37.3%, REF 29.2%, CON 23.6%, GRN 6.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishop Auckland Town Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.3%</td></tr><tr><td>REF</td><td>29.2%</td></tr><tr><td>CON</td><td>23.6%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/bishop-auckland-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bishop Middleham and Cornforth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/county-durham/bishop-middleham-and-cornforth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/county-durham/bishop-middleham-and-cornforth#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bishop Middleham and Cornforth</category>
-      <description>Bishop Middleham and Cornforth ward projected shares: LAB 38.0%, REF 32.5%, CON 20.0%, GRN 6.3%.</description>
-      <content:encoded><![CDATA[<p><strong>Bishop Middleham and Cornforth Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.0%</td></tr><tr><td>REF</td><td>32.5%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/bishop-middleham-and-cornforth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bishop Middleham and Cornforth ward projected shares: LAB 37.8%, REF 32.7%, CON 20.0%, GRN 6.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishop Middleham and Cornforth Ward (County Durham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.8%</td></tr><tr><td>REF</td><td>32.7%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>LD</td><td>2.4%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/county-durham/bishop-middleham-and-cornforth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/melton-and-syston</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Melton and Syston (East Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/melton-and-syston.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Melton and Syston: CON HOLD: Projected to retain Melton and Syston with 34.9% (range 32.4–38.4%), ahead of REF (27.3%) by 7.6 pts.</title>
       <link>https://pollingdata.uk/constituency/melton-and-syston</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/melton-and-syston#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>CON HOLD: Projected to retain Melton and Syston with 34.9% (range 32.4–38.4%), ahead of REF (27.3%) by 7.6 pts.</description>
       <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Melton and Syston with 34.9% (range 32.4–38.4%), ahead of REF (27.3%) by 7.6 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>34.9%</td><td>32.4% – 38.4%</td></tr><tr><td><strong>REF</strong></td><td>27.3%</td><td>25.2% – 29.1%</td></tr><tr><td><strong>LAB</strong></td><td>21.0%</td><td>19.5% – 22.5%</td></tr><tr><td><strong>GRN</strong></td><td>11.7%</td><td>10.1% – 13.3%</td></tr><tr><td><strong>LD</strong></td><td>4.0%</td><td>1.8% – 5.8%</td></tr><tr><td><strong>OTH</strong></td><td>0.9%</td><td>0.0% – 2.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/melton-and-syston'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 3.8% swing to challenge CON in Melton and Syston</title>
       <link>https://pollingdata.uk/constituency/melton-and-syston</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/melton-and-syston#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In Melton and Syston, CON leads on 34.9% followed by REF on 27.3%. A swing of 3.8% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Melton and Syston, CON leads on 34.9% followed by REF on 27.3%. A swing of 3.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/melton-and-syston'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

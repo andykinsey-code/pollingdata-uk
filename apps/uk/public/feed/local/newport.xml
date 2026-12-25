@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/newport</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Newport (21 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/newport.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Newport Council: LAB (51 Seats)</title>
       <link>https://pollingdata.uk/local/newport</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Newport Council status: LAB. Composition (51 total seats): Labour: 33, Conservative: 7, Lib Dem: 1, Green: 2, Other: 8.</description>
       <content:encoded><![CDATA[<p><strong>Newport Council (Wales)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (51 seats):</strong> Labour: 33, Conservative: 7, Lib Dem: 1, Green: 2, Other: 8</p><p><a href='https://pollingdata.uk/local/newport'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,91 +19,91 @@
       <title>Allt-yr-yn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/allt-yr-yn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/allt-yr-yn#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Allt-yr-yn</category>
-      <description>Allt-yr-yn ward projected shares: LAB 36.0%, REF 24.3%, CON 14.4%, PC 12.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Allt-yr-yn Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.0%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>PC</td><td>12.0%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/allt-yr-yn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Allt-yr-yn ward projected shares: LAB 35.8%, REF 24.3%, CON 14.3%, PC 11.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Allt-yr-yn Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.8%</td></tr><tr><td>REF</td><td>24.3%</td></tr><tr><td>CON</td><td>14.3%</td></tr><tr><td>PC</td><td>11.9%</td></tr><tr><td>GRN</td><td>7.4%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/allt-yr-yn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Alway Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/alway</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/alway#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Alway</category>
-      <description>Alway ward projected shares: LAB 37.3%, REF 26.8%, CON 14.6%, GRN 7.9%.</description>
-      <content:encoded><![CDATA[<p><strong>Alway Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.3%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>PC</td><td>7.4%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/alway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Alway ward projected shares: LAB 37.0%, REF 26.8%, CON 14.5%, GRN 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Alway Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.0%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>CON</td><td>14.5%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>PC</td><td>7.4%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/alway'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Beechwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/beechwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/beechwood#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Beechwood</category>
-      <description>Beechwood ward projected shares: LAB 35.0%, REF 26.7%, CON 16.8%, GRN 7.5%.</description>
-      <content:encoded><![CDATA[<p><strong>Beechwood Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.0%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>CON</td><td>16.8%</td></tr><tr><td>GRN</td><td>7.5%</td></tr><tr><td>PC</td><td>7.4%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>2.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/beechwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Beechwood ward projected shares: LAB 34.7%, REF 26.7%, CON 16.7%, GRN 7.6%.</description>
+      <content:encoded><![CDATA[<p><strong>Beechwood Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.7%</td></tr><tr><td>REF</td><td>26.7%</td></tr><tr><td>CON</td><td>16.7%</td></tr><tr><td>GRN</td><td>7.6%</td></tr><tr><td>PC</td><td>7.4%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/beechwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bettws Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/bettws</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/bettws#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bettws</category>
-      <description>Bettws ward projected shares: LAB 37.1%, REF 29.4%, CON 13.6%, GRN 7.8%.</description>
-      <content:encoded><![CDATA[<p><strong>Bettws Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>REF</td><td>29.4%</td></tr><tr><td>CON</td><td>13.6%</td></tr><tr><td>GRN</td><td>7.8%</td></tr><tr><td>PC</td><td>7.0%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/bettws'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bettws ward projected shares: LAB 36.8%, REF 29.4%, CON 13.5%, GRN 7.9%.</description>
+      <content:encoded><![CDATA[<p><strong>Bettws Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.8%</td></tr><tr><td>REF</td><td>29.4%</td></tr><tr><td>CON</td><td>13.5%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>PC</td><td>7.0%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/bettws'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Bishton and Langstone Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/bishton-and-langstone</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/bishton-and-langstone#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bishton and Langstone</category>
-      <description>Bishton and Langstone ward projected shares: LAB 34.8%, REF 26.5%, CON 18.0%, PC 7.4%.</description>
-      <content:encoded><![CDATA[<p><strong>Bishton and Langstone Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.8%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>CON</td><td>18.0%</td></tr><tr><td>PC</td><td>7.4%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/bishton-and-langstone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Bishton and Langstone ward projected shares: LAB 34.5%, REF 26.5%, CON 17.9%, PC 7.4%.</description>
+      <content:encoded><![CDATA[<p><strong>Bishton and Langstone Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.5%</td></tr><tr><td>REF</td><td>26.5%</td></tr><tr><td>CON</td><td>17.9%</td></tr><tr><td>PC</td><td>7.4%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/bishton-and-langstone'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Caerleon Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/caerleon</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/caerleon#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Caerleon</category>
-      <description>Caerleon ward projected shares: LAB 35.3%, REF 24.9%, CON 18.8%, PC 8.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Caerleon Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.3%</td></tr><tr><td>REF</td><td>24.9%</td></tr><tr><td>CON</td><td>18.8%</td></tr><tr><td>PC</td><td>8.0%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/caerleon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Caerleon ward projected shares: LAB 35.0%, REF 24.9%, CON 18.7%, PC 8.0%.</description>
+      <content:encoded><![CDATA[<p><strong>Caerleon Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.0%</td></tr><tr><td>REF</td><td>24.9%</td></tr><tr><td>CON</td><td>18.7%</td></tr><tr><td>PC</td><td>8.0%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/caerleon'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Gaer Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/gaer</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/gaer#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Gaer</category>
-      <description>Gaer ward projected shares: LAB 35.0%, REF 27.5%, CON 14.2%, PC 11.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Gaer Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.0%</td></tr><tr><td>REF</td><td>27.5%</td></tr><tr><td>CON</td><td>14.2%</td></tr><tr><td>PC</td><td>11.2%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>1.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/gaer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Gaer ward projected shares: LAB 34.7%, REF 27.6%, CON 14.1%, PC 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Gaer Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.7%</td></tr><tr><td>REF</td><td>27.6%</td></tr><tr><td>CON</td><td>14.1%</td></tr><tr><td>PC</td><td>11.1%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/gaer'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Graig Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/graig</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/graig#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Graig</category>
-      <description>Graig ward projected shares: LAB 35.4%, REF 25.0%, CON 15.8%, PC 11.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Graig Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.4%</td></tr><tr><td>REF</td><td>25.0%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>PC</td><td>11.2%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/graig'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Graig ward projected shares: LAB 35.2%, REF 25.1%, CON 15.7%, PC 11.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Graig Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.2%</td></tr><tr><td>REF</td><td>25.1%</td></tr><tr><td>CON</td><td>15.7%</td></tr><tr><td>PC</td><td>11.1%</td></tr><tr><td>GRN</td><td>6.9%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>1.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/graig'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Llanwern Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/llanwern</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/llanwern#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Llanwern</category>
-      <description>Llanwern ward projected shares: LAB 38.9%, REF 23.9%, CON 14.5%, GRN 8.0%.</description>
-      <content:encoded><![CDATA[<p><strong>Llanwern Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.9%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>CON</td><td>14.5%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>PC</td><td>7.8%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/llanwern'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Llanwern ward projected shares: LAB 38.6%, REF 23.9%, CON 14.4%, GRN 8.1%.</description>
+      <content:encoded><![CDATA[<p><strong>Llanwern Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.6%</td></tr><tr><td>REF</td><td>23.9%</td></tr><tr><td>CON</td><td>14.4%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>PC</td><td>7.8%</td></tr><tr><td>LD</td><td>4.5%</td></tr><tr><td>OTH</td><td>2.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/llanwern'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Lliswerry Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newport/lliswerry</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newport/lliswerry#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Lliswerry</category>
-      <description>Lliswerry ward projected shares: LAB 36.0%, REF 26.1%, CON 14.7%, GRN 9.2%.</description>
-      <content:encoded><![CDATA[<p><strong>Lliswerry Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.0%</td></tr><tr><td>REF</td><td>26.1%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>GRN</td><td>9.2%</td></tr><tr><td>PC</td><td>7.9%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/lliswerry'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
+      <description>Lliswerry ward projected shares: LAB 35.7%, REF 26.1%, CON 14.6%, GRN 9.3%.</description>
+      <content:encoded><![CDATA[<p><strong>Lliswerry Ward (Newport)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.7%</td></tr><tr><td>REF</td><td>26.1%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>PC</td><td>7.9%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>2.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/newport/lliswerry'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

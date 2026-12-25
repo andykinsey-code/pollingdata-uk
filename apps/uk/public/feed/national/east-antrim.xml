@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/east-antrim</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for East Antrim (Northern Ireland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/east-antrim.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>East Antrim: OTH HOLD: Projected to retain East Antrim with 93.7% (range 87.1–97.8%), ahead of GRN (4.0%) by 89.7 pts.</title>
       <link>https://pollingdata.uk/constituency/east-antrim</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/east-antrim#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>OTH HOLD: Projected to retain East Antrim with 93.7% (range 87.1–97.8%), ahead of GRN (4.0%) by 89.7 pts.</description>
       <content:encoded><![CDATA[<p><strong>OTH HOLD: Projected to retain East Antrim with 93.7% (range 87.1–97.8%), ahead of GRN (4.0%) by 89.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>OTH</strong></td><td>93.7%</td><td>87.1% – 97.8%</td></tr><tr><td><strong>GRN</strong></td><td>4.0%</td><td>2.2% – 6.0%</td></tr><tr><td><strong>REF</strong></td><td>2.1%</td><td>0.0% – 7.9%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>LAB</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>CON</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr><tr><td><strong>LD</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/east-antrim'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: GRN needs a 44.9% swing to challenge OTH in East Antrim</title>
       <link>https://pollingdata.uk/constituency/east-antrim</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/east-antrim#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>In East Antrim, OTH leads on 93.7% followed by GRN on 4.0%. A swing of 44.9% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In East Antrim, OTH leads on 93.7% followed by GRN on 4.0%. A swing of 44.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/east-antrim'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

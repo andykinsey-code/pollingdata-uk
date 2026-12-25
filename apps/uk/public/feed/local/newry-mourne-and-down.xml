@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/newry-mourne-and-down</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Newry, Mourne and Down (41 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/newry-mourne-and-down.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Newry, Mourne and Down Council: NULL (41 Seats)</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <description>Newry, Mourne and Down Council status: NULL. Composition (41 total seats): Other: 41.</description>
       <content:encoded><![CDATA[<p><strong>Newry, Mourne and Down Council ()</strong></p><p><strong>Political Control:</strong> NULL</p><p><strong>Seat Distribution (41 seats):</strong> Other: 41</p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/abbey#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Abbey</category>
       <description>Abbey ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Abbey Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Annalong Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/annalong</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/annalong#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Annalong</category>
       <description>Annalong ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Annalong Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/annalong'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Ballybot Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/ballybot</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/ballybot#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Ballybot</category>
       <description>Ballybot ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballybot Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/ballybot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Ballydugan Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/ballydugan</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/ballydugan#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Ballydugan</category>
       <description>Ballydugan ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballydugan Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/ballydugan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Ballynahinch Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/ballynahinch</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/ballynahinch#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Ballynahinch</category>
       <description>Ballynahinch ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballynahinch Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/ballynahinch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Ballyward Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/ballyward</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/ballyward#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Ballyward</category>
       <description>Ballyward ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballyward Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/ballyward'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Bessbrook Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/bessbrook</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/bessbrook#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Bessbrook</category>
       <description>Bessbrook ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Bessbrook Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/bessbrook'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Binnian Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/binnian</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/binnian#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Binnian</category>
       <description>Binnian ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Binnian Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/binnian'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Burren Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/burren</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/burren#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Burren</category>
       <description>Burren ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Burren Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/burren'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Camlough Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/newry-mourne-and-down/camlough</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/newry-mourne-and-down/camlough#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
       <category>Ward: Camlough</category>
       <description>Camlough ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Camlough Ward (Newry, Mourne and Down)</strong></p><p><a href='https://pollingdata.uk/local/newry-mourne-and-down/camlough'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
