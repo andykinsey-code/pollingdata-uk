@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/east-dunbartonshire</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for East Dunbartonshire (7 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/east-dunbartonshire.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>East Dunbartonshire Council: SNP min (22 Seats)</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire#control-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>East Dunbartonshire Council status: SNP min. Composition (22 total seats): Labour: 5, Conservative: 2, Lib Dem: 5, SNP: 8, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>East Dunbartonshire Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP min</p><p><strong>Seat Distribution (22 seats):</strong> Labour: 5, Conservative: 2, Lib Dem: 5, SNP: 8, Other: 2</p><p><a href='https://pollingdata.uk/local/east-dunbartonshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bearsden North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire/bearsden-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire/bearsden-north#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bearsden North</category>
       <description>Bearsden North ward projected shares: LD 39.1%, SNP 26.5%, LAB 16.7%, REF 7.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bearsden North Ward (East Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>39.1%</td></tr><tr><td>SNP</td><td>26.5%</td></tr><tr><td>LAB</td><td>16.7%</td></tr><tr><td>REF</td><td>7.0%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>CON</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-dunbartonshire/bearsden-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bearsden South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire/bearsden-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire/bearsden-south#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bearsden South</category>
       <description>Bearsden South ward projected shares: LD 39.8%, SNP 25.8%, LAB 17.7%, REF 6.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bearsden South Ward (East Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>39.8%</td></tr><tr><td>SNP</td><td>25.8%</td></tr><tr><td>LAB</td><td>17.7%</td></tr><tr><td>REF</td><td>6.8%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>CON</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-dunbartonshire/bearsden-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bishopbriggs North and Campsie Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire/bishopbriggs-north-and-campsie</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire/bishopbriggs-north-and-campsie#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bishopbriggs North and Campsie</category>
       <description>Bishopbriggs North and Campsie ward projected shares: LD 37.5%, SNP 26.3%, LAB 18.4%, REF 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bishopbriggs North and Campsie Ward (East Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.5%</td></tr><tr><td>SNP</td><td>26.3%</td></tr><tr><td>LAB</td><td>18.4%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>CON</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-dunbartonshire/bishopbriggs-north-and-campsie'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bishopbriggs South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire/bishopbriggs-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire/bishopbriggs-south#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bishopbriggs South</category>
       <description>Bishopbriggs South ward projected shares: LD 37.9%, SNP 26.5%, LAB 17.6%, REF 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bishopbriggs South Ward (East Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.9%</td></tr><tr><td>SNP</td><td>26.5%</td></tr><tr><td>LAB</td><td>17.6%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>CON</td><td>4.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-dunbartonshire/bishopbriggs-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Kirkintilloch East and North and Twechar Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire/kirkintilloch-east-and-north-and-twechar</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire/kirkintilloch-east-and-north-and-twechar#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Kirkintilloch East and North and Twechar</category>
       <description>Kirkintilloch East and North and Twechar ward projected shares: LAB 36.6%, SNP 35.6%, REF 11.1%, LD 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Kirkintilloch East and North and Twechar Ward (East Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.6%</td></tr><tr><td>SNP</td><td>35.6%</td></tr><tr><td>REF</td><td>11.1%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>CON</td><td>4.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-dunbartonshire/kirkintilloch-east-and-north-and-twechar'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Lenzie and Kirkintilloch South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire/lenzie-and-kirkintilloch-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire/lenzie-and-kirkintilloch-south#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Lenzie and Kirkintilloch South</category>
       <description>Lenzie and Kirkintilloch South ward projected shares: LD 39.2%, SNP 25.5%, LAB 17.7%, REF 7.8%.</description>
       <content:encoded><![CDATA[<p><strong>Lenzie and Kirkintilloch South Ward (East Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>39.2%</td></tr><tr><td>SNP</td><td>25.5%</td></tr><tr><td>LAB</td><td>17.7%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>CON</td><td>3.5%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-dunbartonshire/lenzie-and-kirkintilloch-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Milngavie Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-dunbartonshire/milngavie</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-dunbartonshire/milngavie#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Milngavie</category>
       <description>Milngavie ward projected shares: LD 38.1%, SNP 26.8%, LAB 17.8%, REF 7.2%.</description>
       <content:encoded><![CDATA[<p><strong>Milngavie Ward (East Dunbartonshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>38.1%</td></tr><tr><td>SNP</td><td>26.8%</td></tr><tr><td>LAB</td><td>17.8%</td></tr><tr><td>REF</td><td>7.2%</td></tr><tr><td>GRN</td><td>5.7%</td></tr><tr><td>CON</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-dunbartonshire/milngavie'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/east-suffolk</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for East Suffolk (29 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/east-suffolk.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>East Suffolk Council: GRN/LD/IND (55 Seats)</title>
       <link>https://pollingdata.uk/local/east-suffolk</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk#control-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>East Suffolk Council status: GRN/LD/IND. Composition (55 total seats): Labour: 11, Conservative: 15, Lib Dem: 9, Green: 16, Other: 4.</description>
       <content:encoded><![CDATA[<p><strong>East Suffolk Council (East of England)</strong></p><p><strong>Political Control:</strong> GRN/LD/IND</p><p><strong>Seat Distribution (55 seats):</strong> Labour: 11, Conservative: 15, Lib Dem: 9, Green: 16, Other: 4</p><p><a href='https://pollingdata.uk/local/east-suffolk'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Aldeburgh &amp; Leiston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/aldeburgh-and-leiston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/aldeburgh-and-leiston#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Aldeburgh &amp; Leiston</category>
       <description>Aldeburgh &amp; Leiston ward projected shares: CON 27.8%, LAB 26.3%, REF 22.3%, GRN 12.2%.</description>
       <content:encoded><![CDATA[<p><strong>Aldeburgh &amp; Leiston Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>27.8%</td></tr><tr><td>LAB</td><td>26.3%</td></tr><tr><td>REF</td><td>22.3%</td></tr><tr><td>GRN</td><td>12.2%</td></tr><tr><td>LD</td><td>11.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/aldeburgh-and-leiston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Beccles &amp; Worlingham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/beccles-and-worlingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/beccles-and-worlingham#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Beccles &amp; Worlingham</category>
       <description>Beccles &amp; Worlingham ward projected shares: REF 30.7%, LAB 30.5%, CON 27.2%, GRN 9.1%.</description>
       <content:encoded><![CDATA[<p><strong>Beccles &amp; Worlingham Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>30.7%</td></tr><tr><td>LAB</td><td>30.5%</td></tr><tr><td>CON</td><td>27.2%</td></tr><tr><td>GRN</td><td>9.1%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/beccles-and-worlingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bungay &amp; Wainford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/bungay-and-wainford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/bungay-and-wainford#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bungay &amp; Wainford</category>
       <description>Bungay &amp; Wainford ward projected shares: GRN 50.5%, CON 22.2%, REF 20.2%, LAB 5.7%.</description>
       <content:encoded><![CDATA[<p><strong>Bungay &amp; Wainford Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>50.5%</td></tr><tr><td>CON</td><td>22.2%</td></tr><tr><td>REF</td><td>20.2%</td></tr><tr><td>LAB</td><td>5.7%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/bungay-and-wainford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Carlford &amp; Fynn Valley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/carlford-and-fynn-valley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/carlford-and-fynn-valley#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Carlford &amp; Fynn Valley</category>
       <description>Carlford &amp; Fynn Valley ward projected shares: CON 33.2%, REF 24.2%, LAB 18.3%, GRN 14.1%.</description>
       <content:encoded><![CDATA[<p><strong>Carlford &amp; Fynn Valley Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.2%</td></tr><tr><td>REF</td><td>24.2%</td></tr><tr><td>LAB</td><td>18.3%</td></tr><tr><td>GRN</td><td>14.1%</td></tr><tr><td>LD</td><td>9.5%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/carlford-and-fynn-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Carlton &amp; Whitton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/carlton-and-whitton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/carlton-and-whitton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Carlton &amp; Whitton</category>
       <description>Carlton &amp; Whitton ward projected shares: REF 32.8%, CON 28.0%, LAB 27.9%, GRN 8.9%.</description>
       <content:encoded><![CDATA[<p><strong>Carlton &amp; Whitton Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>32.8%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>LAB</td><td>27.9%</td></tr><tr><td>GRN</td><td>8.9%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/carlton-and-whitton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Carlton Colville Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/carlton-colville</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/carlton-colville#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Carlton Colville</category>
       <description>Carlton Colville ward projected shares: REF 31.7%, CON 28.0%, LAB 26.6%, GRN 11.0%.</description>
       <content:encoded><![CDATA[<p><strong>Carlton Colville Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.7%</td></tr><tr><td>CON</td><td>28.0%</td></tr><tr><td>LAB</td><td>26.6%</td></tr><tr><td>GRN</td><td>11.0%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/carlton-colville'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Deben Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/deben</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/deben#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Deben</category>
       <description>Deben ward projected shares: LAB 27.5%, CON 24.5%, REF 23.0%, GRN 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Deben Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>27.5%</td></tr><tr><td>CON</td><td>24.5%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>GRN</td><td>12.9%</td></tr><tr><td>LD</td><td>12.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/deben'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Eastern Felixstowe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/eastern-felixstowe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/eastern-felixstowe#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Eastern Felixstowe</category>
       <description>Eastern Felixstowe ward projected shares: CON 31.2%, LAB 24.4%, REF 21.7%, LD 11.6%.</description>
       <content:encoded><![CDATA[<p><strong>Eastern Felixstowe Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.2%</td></tr><tr><td>LAB</td><td>24.4%</td></tr><tr><td>REF</td><td>21.7%</td></tr><tr><td>LD</td><td>11.6%</td></tr><tr><td>GRN</td><td>10.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/eastern-felixstowe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Framlingham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/framlingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/framlingham#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Framlingham</category>
       <description>Framlingham ward projected shares: CON 30.8%, REF 24.6%, LAB 18.5%, GRN 15.9%.</description>
       <content:encoded><![CDATA[<p><strong>Framlingham Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.8%</td></tr><tr><td>REF</td><td>24.6%</td></tr><tr><td>LAB</td><td>18.5%</td></tr><tr><td>GRN</td><td>15.9%</td></tr><tr><td>LD</td><td>9.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/framlingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Gunton &amp; St Margarets Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/east-suffolk/gunton-and-st-margarets</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/east-suffolk/gunton-and-st-margarets#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Gunton &amp; St Margarets</category>
       <description>Gunton &amp; St Margarets ward projected shares: REF 31.6%, LAB 28.6%, CON 26.7%, GRN 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Gunton &amp; St Margarets Ward (East Suffolk)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.6%</td></tr><tr><td>LAB</td><td>28.6%</td></tr><tr><td>CON</td><td>26.7%</td></tr><tr><td>GRN</td><td>10.7%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/east-suffolk/gunton-and-st-margarets'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

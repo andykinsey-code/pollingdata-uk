@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/camden</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Camden (20 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/camden.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Camden Council: LAB (55 Seats)</title>
       <link>https://pollingdata.uk/local/camden</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/camden#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/camden#control-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>Camden Council status: LAB. Composition (55 total seats): Labour: 30, Conservative: 3, Lib Dem: 10, Green: 10, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Camden Council (London)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (55 seats):</strong> Labour: 30, Conservative: 3, Lib Dem: 10, Green: 10, Other: 2</p><p><a href='https://pollingdata.uk/local/camden'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Belsize Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/belsize</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/belsize#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Belsize</category>
       <description>Belsize ward projected shares: LAB 42.9%, GRN 18.0%, CON 17.3%, LD 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Belsize Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.9%</td></tr><tr><td>GRN</td><td>18.0%</td></tr><tr><td>CON</td><td>17.3%</td></tr><tr><td>LD</td><td>11.7%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/belsize'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bloomsbury Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/bloomsbury</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/bloomsbury#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bloomsbury</category>
       <description>Bloomsbury ward projected shares: LAB 46.9%, GRN 16.7%, OTH 13.8%, REF 10.2%.</description>
       <content:encoded><![CDATA[<p><strong>Bloomsbury Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.9%</td></tr><tr><td>GRN</td><td>16.7%</td></tr><tr><td>OTH</td><td>13.8%</td></tr><tr><td>REF</td><td>10.2%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/bloomsbury'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Camden Square Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/camden-square</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/camden-square#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Camden Square</category>
       <description>Camden Square ward projected shares: LAB 45.9%, GRN 15.9%, OTH 15.7%, REF 10.8%.</description>
       <content:encoded><![CDATA[<p><strong>Camden Square Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.9%</td></tr><tr><td>GRN</td><td>15.9%</td></tr><tr><td>OTH</td><td>15.7%</td></tr><tr><td>REF</td><td>10.8%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/camden-square'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Camden Town Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/camden-town</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/camden-town#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Camden Town</category>
       <description>Camden Town ward projected shares: LAB 44.0%, OTH 17.2%, GRN 16.7%, REF 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>Camden Town Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.0%</td></tr><tr><td>OTH</td><td>17.2%</td></tr><tr><td>GRN</td><td>16.7%</td></tr><tr><td>REF</td><td>10.6%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/camden-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Fortune Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/fortune-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/fortune-green#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Fortune Green</category>
       <description>Fortune Green ward projected shares: LAB 42.9%, GRN 19.3%, CON 15.8%, LD 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Fortune Green Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.9%</td></tr><tr><td>GRN</td><td>19.3%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>LD</td><td>11.1%</td></tr><tr><td>REF</td><td>9.9%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/fortune-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Frognal Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/frognal</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/frognal#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Frognal</category>
       <description>Frognal ward projected shares: LAB 40.0%, CON 19.3%, GRN 18.3%, LD 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Frognal Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.0%</td></tr><tr><td>CON</td><td>19.3%</td></tr><tr><td>GRN</td><td>18.3%</td></tr><tr><td>LD</td><td>11.7%</td></tr><tr><td>REF</td><td>9.8%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/frognal'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Gospel Oak Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/gospel-oak</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/gospel-oak#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Gospel Oak</category>
       <description>Gospel Oak ward projected shares: LAB 44.8%, GRN 18.6%, CON 15.0%, REF 10.8%.</description>
       <content:encoded><![CDATA[<p><strong>Gospel Oak Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.8%</td></tr><tr><td>GRN</td><td>18.6%</td></tr><tr><td>CON</td><td>15.0%</td></tr><tr><td>REF</td><td>10.8%</td></tr><tr><td>LD</td><td>9.5%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/gospel-oak'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Hampstead Town Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/hampstead-town</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/hampstead-town#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Hampstead Town</category>
       <description>Hampstead Town ward projected shares: LAB 40.9%, CON 18.8%, GRN 18.2%, LD 11.6%.</description>
       <content:encoded><![CDATA[<p><strong>Hampstead Town Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.9%</td></tr><tr><td>CON</td><td>18.8%</td></tr><tr><td>GRN</td><td>18.2%</td></tr><tr><td>LD</td><td>11.6%</td></tr><tr><td>REF</td><td>9.8%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/hampstead-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Haverstock Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/haverstock</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/haverstock#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Haverstock</category>
       <description>Haverstock ward projected shares: LAB 45.6%, GRN 15.6%, OTH 15.3%, REF 11.2%.</description>
       <content:encoded><![CDATA[<p><strong>Haverstock Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.6%</td></tr><tr><td>GRN</td><td>15.6%</td></tr><tr><td>OTH</td><td>15.3%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>CON</td><td>7.5%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/haverstock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Highgate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/camden/highgate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/camden/highgate#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Highgate</category>
       <description>Highgate ward projected shares: LAB 42.0%, CON 18.2%, GRN 17.4%, REF 10.9%.</description>
       <content:encoded><![CDATA[<p><strong>Highgate Ward (Camden)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.0%</td></tr><tr><td>CON</td><td>18.2%</td></tr><tr><td>GRN</td><td>17.4%</td></tr><tr><td>REF</td><td>10.9%</td></tr><tr><td>LD</td><td>10.6%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/camden/highgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

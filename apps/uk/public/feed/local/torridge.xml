@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/torridge</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Torridge (16 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/torridge.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Torridge Council: IND (36 Seats)</title>
       <link>https://pollingdata.uk/local/torridge</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/torridge#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/torridge#control-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>Torridge Council status: IND. Composition (36 total seats): Labour: 2, Conservative: 5, Lib Dem: 12, Green: 4, Other: 13.</description>
       <content:encoded><![CDATA[<p><strong>Torridge Council (South West)</strong></p><p><strong>Political Control:</strong> IND</p><p><strong>Seat Distribution (36 seats):</strong> Labour: 2, Conservative: 5, Lib Dem: 12, Green: 4, Other: 13</p><p><a href='https://pollingdata.uk/local/torridge'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Appledore Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/appledore</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/appledore#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Appledore</category>
       <description>Appledore ward projected shares: CON 28.4%, REF 26.1%, LD 19.7%, LAB 18.0%.</description>
       <content:encoded><![CDATA[<p><strong>Appledore Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.4%</td></tr><tr><td>REF</td><td>26.1%</td></tr><tr><td>LD</td><td>19.7%</td></tr><tr><td>LAB</td><td>18.0%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/appledore'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bideford East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/bideford-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/bideford-east#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bideford East</category>
       <description>Bideford East ward projected shares: REF 26.9%, CON 24.8%, LAB 20.1%, LD 19.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bideford East Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>26.9%</td></tr><tr><td>CON</td><td>24.8%</td></tr><tr><td>LAB</td><td>20.1%</td></tr><tr><td>LD</td><td>19.8%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/bideford-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bideford North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/bideford-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/bideford-north#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bideford North</category>
       <description>Bideford North ward projected shares: REF 26.0%, CON 25.0%, LD 20.8%, LAB 19.5%.</description>
       <content:encoded><![CDATA[<p><strong>Bideford North Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>26.0%</td></tr><tr><td>CON</td><td>25.0%</td></tr><tr><td>LD</td><td>20.8%</td></tr><tr><td>LAB</td><td>19.5%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/bideford-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bideford South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/bideford-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/bideford-south#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bideford South</category>
       <description>Bideford South ward projected shares: CON 25.8%, REF 25.8%, LD 20.8%, LAB 19.2%.</description>
       <content:encoded><![CDATA[<p><strong>Bideford South Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>LD</td><td>20.8%</td></tr><tr><td>LAB</td><td>19.2%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/bideford-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bideford West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/bideford-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/bideford-west#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bideford West</category>
       <description>Bideford West ward projected shares: REF 25.9%, CON 25.7%, LD 20.2%, LAB 19.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bideford West Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>25.9%</td></tr><tr><td>CON</td><td>25.7%</td></tr><tr><td>LD</td><td>20.2%</td></tr><tr><td>LAB</td><td>19.8%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/bideford-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Broadheath Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/broadheath</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/broadheath#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Broadheath</category>
       <description>Broadheath ward projected shares: CON 31.4%, REF 25.3%, LD 20.3%, LAB 15.8%.</description>
       <content:encoded><![CDATA[<p><strong>Broadheath Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.4%</td></tr><tr><td>REF</td><td>25.3%</td></tr><tr><td>LD</td><td>20.3%</td></tr><tr><td>LAB</td><td>15.8%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/broadheath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Great Torrington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/great-torrington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/great-torrington#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Great Torrington</category>
       <description>Great Torrington ward projected shares: CON 27.6%, REF 25.4%, LD 22.1%, LAB 17.3%.</description>
       <content:encoded><![CDATA[<p><strong>Great Torrington Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>27.6%</td></tr><tr><td>REF</td><td>25.4%</td></tr><tr><td>LD</td><td>22.1%</td></tr><tr><td>LAB</td><td>17.3%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/great-torrington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Hartland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/hartland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/hartland#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Hartland</category>
       <description>Hartland ward projected shares: CON 30.0%, REF 25.1%, LD 19.4%, LAB 17.5%.</description>
       <content:encoded><![CDATA[<p><strong>Hartland Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.0%</td></tr><tr><td>REF</td><td>25.1%</td></tr><tr><td>LD</td><td>19.4%</td></tr><tr><td>LAB</td><td>17.5%</td></tr><tr><td>GRN</td><td>7.3%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/hartland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Holsworthy Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/holsworthy</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/holsworthy#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Holsworthy</category>
       <description>Holsworthy ward projected shares: CON 28.5%, REF 26.0%, LD 19.6%, LAB 17.6%.</description>
       <content:encoded><![CDATA[<p><strong>Holsworthy Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.5%</td></tr><tr><td>REF</td><td>26.0%</td></tr><tr><td>LD</td><td>19.6%</td></tr><tr><td>LAB</td><td>17.6%</td></tr><tr><td>GRN</td><td>7.7%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/holsworthy'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Milton &amp; Tamarside Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/torridge/milton-and-tamarside</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/torridge/milton-and-tamarside#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Milton &amp; Tamarside</category>
       <description>Milton &amp; Tamarside ward projected shares: CON 31.9%, REF 25.8%, LD 20.0%, LAB 15.3%.</description>
       <content:encoded><![CDATA[<p><strong>Milton &amp; Tamarside Ward (Torridge)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.9%</td></tr><tr><td>REF</td><td>25.8%</td></tr><tr><td>LD</td><td>20.0%</td></tr><tr><td>LAB</td><td>15.3%</td></tr><tr><td>GRN</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/torridge/milton-and-tamarside'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

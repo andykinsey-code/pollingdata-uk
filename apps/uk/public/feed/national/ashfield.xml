@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/ashfield</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Ashfield (East Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/ashfield.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Ashfield: REF HOLD: Projected to retain Ashfield with 55.2% (range 48.6–59.3%), ahead of LAB (22.4%) by 32.8 pts.</title>
       <link>https://pollingdata.uk/constituency/ashfield</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/ashfield#projection-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/ashfield#projection-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>REF HOLD: Projected to retain Ashfield with 55.2% (range 48.6–59.3%), ahead of LAB (22.4%) by 32.8 pts.</description>
       <content:encoded><![CDATA[<p><strong>REF HOLD: Projected to retain Ashfield with 55.2% (range 48.6–59.3%), ahead of LAB (22.4%) by 32.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>REF</strong></td><td>55.2%</td><td>48.6% – 59.3%</td></tr><tr><td><strong>LAB</strong></td><td>22.4%</td><td>20.4% – 24.9%</td></tr><tr><td><strong>OTH</strong></td><td>10.0%</td><td>6.9% – 14.6%</td></tr><tr><td><strong>CON</strong></td><td>6.8%</td><td>5.0% – 8.4%</td></tr><tr><td><strong>GRN</strong></td><td>4.6%</td><td>2.3% – 7.7%</td></tr><tr><td><strong>LD</strong></td><td>0.7%</td><td>0.0% – 2.6%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/ashfield'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 16.4% swing to challenge REF in Ashfield</title>
       <link>https://pollingdata.uk/constituency/ashfield</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/ashfield#tactical-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/ashfield#tactical-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>In Ashfield, REF leads on 55.2% followed by LAB on 22.4%. A swing of 16.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Ashfield, REF leads on 55.2% followed by LAB on 22.4%. A swing of 16.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/ashfield'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/exeter</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Exeter (13 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/exeter.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Exeter Council: LAB min (39 Seats)</title>
       <link>https://pollingdata.uk/local/exeter</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/exeter#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/exeter#control-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>Exeter Council status: LAB min. Composition (39 total seats): Labour: 18, Conservative: 1, Lib Dem: 5, Green: 10, Reform UK: 3, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Exeter Council (South West)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (39 seats):</strong> Labour: 18, Conservative: 1, Lib Dem: 5, Green: 10, Reform UK: 3, Other: 2</p><p><a href='https://pollingdata.uk/local/exeter'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Alphington Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/alphington</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/alphington#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Alphington</category>
       <description>Alphington ward projected shares: LAB 35.1%, REF 20.9%, CON 20.2%, GRN 15.4%.</description>
       <content:encoded><![CDATA[<p><strong>Alphington Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.1%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>CON</td><td>20.2%</td></tr><tr><td>GRN</td><td>15.4%</td></tr><tr><td>LD</td><td>7.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/alphington'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Duryard and St James Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/duryard-and-st-james</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/duryard-and-st-james#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Duryard and St James</category>
       <description>Duryard and St James ward projected shares: LAB 39.9%, GRN 25.2%, REF 13.9%, LD 10.9%.</description>
       <content:encoded><![CDATA[<p><strong>Duryard and St James Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.9%</td></tr><tr><td>GRN</td><td>25.2%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>LD</td><td>10.9%</td></tr><tr><td>CON</td><td>9.1%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/duryard-and-st-james'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Exwick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/exwick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/exwick#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Exwick</category>
       <description>Exwick ward projected shares: LAB 36.3%, REF 20.4%, CON 17.6%, GRN 17.4%.</description>
       <content:encoded><![CDATA[<p><strong>Exwick Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>REF</td><td>20.4%</td></tr><tr><td>CON</td><td>17.6%</td></tr><tr><td>GRN</td><td>17.4%</td></tr><tr><td>LD</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/exwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Heavitree Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/heavitree</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/heavitree#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Heavitree</category>
       <description>Heavitree ward projected shares: LAB 37.9%, GRN 19.3%, REF 17.0%, CON 16.3%.</description>
       <content:encoded><![CDATA[<p><strong>Heavitree Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.9%</td></tr><tr><td>GRN</td><td>19.3%</td></tr><tr><td>REF</td><td>17.0%</td></tr><tr><td>CON</td><td>16.3%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/heavitree'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Mincinglake and Whipton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/mincinglake-and-whipton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/mincinglake-and-whipton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Mincinglake and Whipton</category>
       <description>Mincinglake and Whipton ward projected shares: LAB 36.3%, REF 21.3%, GRN 17.5%, CON 17.1%.</description>
       <content:encoded><![CDATA[<p><strong>Mincinglake and Whipton Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.3%</td></tr><tr><td>REF</td><td>21.3%</td></tr><tr><td>GRN</td><td>17.5%</td></tr><tr><td>CON</td><td>17.1%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/mincinglake-and-whipton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Newtown and St Leonard&apos;s Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/newtown-and-st-leonard-s</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/newtown-and-st-leonard-s#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Newtown and St Leonard&apos;s</category>
       <description>Newtown and St Leonard&apos;s ward projected shares: LAB 43.5%, GRN 20.4%, REF 14.8%, CON 11.6%.</description>
       <content:encoded><![CDATA[<p><strong>Newtown and St Leonard&apos;s Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.5%</td></tr><tr><td>GRN</td><td>20.4%</td></tr><tr><td>REF</td><td>14.8%</td></tr><tr><td>CON</td><td>11.6%</td></tr><tr><td>LD</td><td>8.8%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/newtown-and-st-leonard-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Pennsylvania Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/pennsylvania</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/pennsylvania#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Pennsylvania</category>
       <description>Pennsylvania ward projected shares: LAB 39.0%, GRN 20.4%, REF 17.1%, CON 13.3%.</description>
       <content:encoded><![CDATA[<p><strong>Pennsylvania Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.0%</td></tr><tr><td>GRN</td><td>20.4%</td></tr><tr><td>REF</td><td>17.1%</td></tr><tr><td>CON</td><td>13.3%</td></tr><tr><td>LD</td><td>9.2%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/pennsylvania'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Pinhoe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/pinhoe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/pinhoe#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Pinhoe</category>
       <description>Pinhoe ward projected shares: LAB 28.6%, CON 24.2%, REF 19.5%, LD 19.1%.</description>
       <content:encoded><![CDATA[<p><strong>Pinhoe Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.6%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>REF</td><td>19.5%</td></tr><tr><td>LD</td><td>19.1%</td></tr><tr><td>GRN</td><td>7.0%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/pinhoe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Priory Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/priory</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/priory#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Priory</category>
       <description>Priory ward projected shares: LAB 37.5%, REF 20.0%, GRN 17.5%, CON 17.0%.</description>
       <content:encoded><![CDATA[<p><strong>Priory Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>GRN</td><td>17.5%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>LD</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/priory'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>St David&apos;s Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/exeter/st-david-s</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/exeter/st-david-s#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: St David&apos;s</category>
       <description>St David&apos;s ward projected shares: LAB 40.8%, GRN 23.6%, REF 15.7%, CON 10.2%.</description>
       <content:encoded><![CDATA[<p><strong>St David&apos;s Ward (Exeter)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.8%</td></tr><tr><td>GRN</td><td>23.6%</td></tr><tr><td>REF</td><td>15.7%</td></tr><tr><td>CON</td><td>10.2%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/exeter/st-david-s'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

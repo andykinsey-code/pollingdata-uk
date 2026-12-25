@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/belfast</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Belfast (60 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/belfast.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Belfast Council: NULL (60 Seats)</title>
       <link>https://pollingdata.uk/local/belfast</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/belfast#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/belfast#control-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>Belfast Council status: NULL. Composition (60 total seats): Green: 3, Other: 57.</description>
       <content:encoded><![CDATA[<p><strong>Belfast Council (East Midlands)</strong></p><p><strong>Political Control:</strong> NULL</p><p><strong>Seat Distribution (60 seats):</strong> Green: 3, Other: 57</p><p><a href='https://pollingdata.uk/local/belfast'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Andersonstown Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/andersonstown</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/andersonstown#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Andersonstown</category>
       <description>Andersonstown ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Andersonstown Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/andersonstown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Ardoyne Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/ardoyne</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/ardoyne#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Ardoyne</category>
       <description>Ardoyne ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ardoyne Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/ardoyne'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Ballygomartin Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/ballygomartin</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/ballygomartin#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Ballygomartin</category>
       <description>Ballygomartin ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballygomartin Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/ballygomartin'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Ballymacarrett Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/ballymacarrett</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/ballymacarrett#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Ballymacarrett</category>
       <description>Ballymacarrett ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballymacarrett Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/ballymacarrett'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Ballymurphy Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/ballymurphy</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/ballymurphy#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Ballymurphy</category>
       <description>Ballymurphy ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballymurphy Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/ballymurphy'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Ballysillan Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/ballysillan</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/ballysillan#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Ballysillan</category>
       <description>Ballysillan ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Ballysillan Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/ballysillan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Beechmount Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/beechmount</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/beechmount#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Beechmount</category>
       <description>Beechmount ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Beechmount Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/beechmount'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Beersbridge Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/beersbridge</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/beersbridge#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Beersbridge</category>
       <description>Beersbridge ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Beersbridge Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/beersbridge'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Bellevue Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/bellevue</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/bellevue#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bellevue</category>
       <description>Bellevue ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Bellevue Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/bellevue'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Belmont Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/belfast/belmont</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/belfast/belmont#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Belmont</category>
       <description>Belmont ward projected shares: Modelled ward estimates.</description>
       <content:encoded><![CDATA[<p><strong>Belmont Ward (Belfast)</strong></p><p><a href='https://pollingdata.uk/local/belfast/belmont'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/leeds</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Leeds (33 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/leeds.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Leeds Council: LAB min (99 Seats)</title>
       <link>https://pollingdata.uk/local/leeds</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/leeds#control-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/leeds#control-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>Leeds Council status: LAB min. Composition (99 total seats): Labour: 48, Conservative: 14, Lib Dem: 6, Green: 11, Reform UK: 10, Other: 10.</description>
       <content:encoded><![CDATA[<p><strong>Leeds Council (Yorkshire and The Humber)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (99 seats):</strong> Labour: 48, Conservative: 14, Lib Dem: 6, Green: 11, Reform UK: 10, Other: 10</p><p><a href='https://pollingdata.uk/local/leeds'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Adel &amp; Wharfedale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/adel-and-wharfedale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/adel-and-wharfedale#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Adel &amp; Wharfedale</category>
       <description>Adel &amp; Wharfedale ward projected shares: LAB 37.5%, CON 23.0%, REF 17.5%, GRN 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>Adel &amp; Wharfedale Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>REF</td><td>17.5%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>LD</td><td>10.0%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/adel-and-wharfedale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Alwoodley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/alwoodley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/alwoodley#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Alwoodley</category>
       <description>Alwoodley ward projected shares: LAB 41.6%, CON 19.8%, GRN 17.2%, REF 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Alwoodley Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.6%</td></tr><tr><td>CON</td><td>19.8%</td></tr><tr><td>GRN</td><td>17.2%</td></tr><tr><td>REF</td><td>12.9%</td></tr><tr><td>OTH</td><td>4.5%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/alwoodley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Ardsley &amp; Robin Hood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/ardsley-and-robin-hood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/ardsley-and-robin-hood#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Ardsley &amp; Robin Hood</category>
       <description>Ardsley &amp; Robin Hood ward projected shares: LAB 36.2%, REF 29.1%, CON 21.3%, GRN 9.3%.</description>
       <content:encoded><![CDATA[<p><strong>Ardsley &amp; Robin Hood Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>REF</td><td>29.1%</td></tr><tr><td>CON</td><td>21.3%</td></tr><tr><td>GRN</td><td>9.3%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/ardsley-and-robin-hood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Armley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/armley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/armley#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Armley</category>
       <description>Armley ward projected shares: LAB 45.6%, REF 22.2%, GRN 15.1%, CON 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Armley Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.6%</td></tr><tr><td>REF</td><td>22.2%</td></tr><tr><td>GRN</td><td>15.1%</td></tr><tr><td>CON</td><td>12.7%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/armley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Beeston &amp; Holbeck Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/beeston-and-holbeck</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/beeston-and-holbeck#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Beeston &amp; Holbeck</category>
       <description>Beeston &amp; Holbeck ward projected shares: LAB 46.1%, GRN 27.2%, CON 13.2%, OTH 7.7%.</description>
       <content:encoded><![CDATA[<p><strong>Beeston &amp; Holbeck Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.1%</td></tr><tr><td>GRN</td><td>27.2%</td></tr><tr><td>CON</td><td>13.2%</td></tr><tr><td>OTH</td><td>7.7%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/beeston-and-holbeck'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Bramley &amp; Stanningley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/bramley-and-stanningley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/bramley-and-stanningley#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Bramley &amp; Stanningley</category>
       <description>Bramley &amp; Stanningley ward projected shares: LAB 43.2%, REF 25.9%, CON 13.9%, GRN 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Bramley &amp; Stanningley Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.2%</td></tr><tr><td>REF</td><td>25.9%</td></tr><tr><td>CON</td><td>13.9%</td></tr><tr><td>GRN</td><td>12.9%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/bramley-and-stanningley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Burmantofts &amp; Richmond Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/burmantofts-and-richmond-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/burmantofts-and-richmond-hill#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Burmantofts &amp; Richmond Hill</category>
       <description>Burmantofts &amp; Richmond Hill ward projected shares: LAB 50.2%, GRN 26.3%, CON 10.7%, OTH 7.7%.</description>
       <content:encoded><![CDATA[<p><strong>Burmantofts &amp; Richmond Hill Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.2%</td></tr><tr><td>GRN</td><td>26.3%</td></tr><tr><td>CON</td><td>10.7%</td></tr><tr><td>OTH</td><td>7.7%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/burmantofts-and-richmond-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Calverley &amp; Farsley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/calverley-and-farsley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/calverley-and-farsley#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Calverley &amp; Farsley</category>
       <description>Calverley &amp; Farsley ward projected shares: LAB 42.2%, REF 20.9%, CON 17.1%, GRN 14.7%.</description>
       <content:encoded><![CDATA[<p><strong>Calverley &amp; Farsley Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.2%</td></tr><tr><td>REF</td><td>20.9%</td></tr><tr><td>CON</td><td>17.1%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>LD</td><td>3.5%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/calverley-and-farsley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Chapel Allerton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/chapel-allerton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/chapel-allerton#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Chapel Allerton</category>
       <description>Chapel Allerton ward projected shares: LAB 49.1%, GRN 21.0%, REF 11.6%, CON 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Chapel Allerton Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.1%</td></tr><tr><td>GRN</td><td>21.0%</td></tr><tr><td>REF</td><td>11.6%</td></tr><tr><td>CON</td><td>10.7%</td></tr><tr><td>OTH</td><td>4.3%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/chapel-allerton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Cross Gates &amp; Whinmoor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/leeds/cross-gates-and-whinmoor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/leeds/cross-gates-and-whinmoor#projection</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <category>Ward: Cross Gates &amp; Whinmoor</category>
       <description>Cross Gates &amp; Whinmoor ward projected shares: LAB 40.7%, REF 26.8%, CON 17.7%, GRN 10.5%.</description>
       <content:encoded><![CDATA[<p><strong>Cross Gates &amp; Whinmoor Ward (Leeds)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>CON</td><td>17.7%</td></tr><tr><td>GRN</td><td>10.5%</td></tr><tr><td>LD</td><td>2.6%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/leeds/cross-gates-and-whinmoor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

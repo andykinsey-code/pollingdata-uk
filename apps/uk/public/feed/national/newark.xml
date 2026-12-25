@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/newark</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Newark (East Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:38:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:41:40 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/newark.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Newark: CON HOLD: Projected to retain Newark with 37.2% (range 35.2–39.6%), ahead of LAB (27.2%) by 10.0 pts.</title>
       <link>https://pollingdata.uk/constituency/newark</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/newark#projection-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/newark#projection-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>CON HOLD: Projected to retain Newark with 37.2% (range 35.2–39.6%), ahead of LAB (27.2%) by 10.0 pts.</description>
       <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Newark with 37.2% (range 35.2–39.6%), ahead of LAB (27.2%) by 10.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>37.2%</td><td>35.2% – 39.6%</td></tr><tr><td><strong>LAB</strong></td><td>27.2%</td><td>25.7% – 28.7%</td></tr><tr><td><strong>REF</strong></td><td>23.0%</td><td>21.2% – 24.6%</td></tr><tr><td><strong>GRN</strong></td><td>7.2%</td><td>5.3% – 9.4%</td></tr><tr><td><strong>LD</strong></td><td>4.2%</td><td>1.9% – 6.1%</td></tr><tr><td><strong>OTH</strong></td><td>1.1%</td><td>0.0% – 3.1%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/newark'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 5.0% swing to challenge CON in Newark</title>
       <link>https://pollingdata.uk/constituency/newark</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/newark#tactical-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 18:38:31 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/newark#tactical-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:41:40 +0000</pubDate>
       <description>In Newark, CON leads on 37.2% followed by LAB on 27.2%. A swing of 5.0% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Newark, CON leads on 37.2% followed by LAB on 27.2%. A swing of 5.0% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/newark'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
