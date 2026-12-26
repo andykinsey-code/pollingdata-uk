@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/reading</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Reading (16 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/reading.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Reading Council: LAB (48 Seats)</title>
       <link>https://pollingdata.uk/local/reading</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/reading#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/reading#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Reading Council status: LAB. Composition (48 total seats): Labour: 29, Conservative: 5, Lib Dem: 3, Green: 11.</description>
       <content:encoded><![CDATA[<p><strong>Reading Council (South East)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (48 seats):</strong> Labour: 29, Conservative: 5, Lib Dem: 3, Green: 11</p><p><a href='https://pollingdata.uk/local/reading'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/abbey#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Abbey</category>
       <description>Abbey ward projected shares: LAB 44.6%, GRN 20.9%, CON 14.7%, REF 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Abbey Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.6%</td></tr><tr><td>GRN</td><td>20.9%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>LD</td><td>7.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Battle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/battle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/battle#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Battle</category>
       <description>Battle ward projected shares: LAB 41.9%, CON 17.8%, GRN 17.7%, REF 15.1%.</description>
       <content:encoded><![CDATA[<p><strong>Battle Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.9%</td></tr><tr><td>CON</td><td>17.8%</td></tr><tr><td>GRN</td><td>17.7%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/battle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Caversham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/caversham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/caversham#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Caversham</category>
       <description>Caversham ward projected shares: LAB 40.8%, CON 19.4%, GRN 17.6%, REF 14.3%.</description>
       <content:encoded><![CDATA[<p><strong>Caversham Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.8%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>17.6%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>LD</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/caversham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Caversham Heights Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/caversham-heights</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/caversham-heights#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Caversham Heights</category>
       <description>Caversham Heights ward projected shares: LAB 37.5%, CON 24.4%, GRN 15.7%, REF 14.1%.</description>
       <content:encoded><![CDATA[<p><strong>Caversham Heights Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>GRN</td><td>15.7%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/caversham-heights'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Church Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/church</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/church#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Church</category>
       <description>Church ward projected shares: LAB 39.3%, CON 34.2%, GRN 13.0%, LD 10.3%.</description>
       <content:encoded><![CDATA[<p><strong>Church Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.3%</td></tr><tr><td>CON</td><td>34.2%</td></tr><tr><td>GRN</td><td>13.0%</td></tr><tr><td>LD</td><td>10.3%</td></tr><tr><td>REF</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/church'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Coley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/coley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/coley#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Coley</category>
       <description>Coley ward projected shares: LAB 40.8%, GRN 20.5%, CON 18.4%, REF 13.2%.</description>
       <content:encoded><![CDATA[<p><strong>Coley Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.8%</td></tr><tr><td>GRN</td><td>20.5%</td></tr><tr><td>CON</td><td>18.4%</td></tr><tr><td>REF</td><td>13.2%</td></tr><tr><td>LD</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/coley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Emmer Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/emmer-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/emmer-green#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Emmer Green</category>
       <description>Emmer Green ward projected shares: LAB 36.0%, CON 26.4%, GRN 16.0%, REF 14.3%.</description>
       <content:encoded><![CDATA[<p><strong>Emmer Green Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.0%</td></tr><tr><td>CON</td><td>26.4%</td></tr><tr><td>GRN</td><td>16.0%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>LD</td><td>6.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/emmer-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Katesgrove Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/katesgrove</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/katesgrove#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Katesgrove</category>
       <description>Katesgrove ward projected shares: LAB 44.5%, GRN 21.1%, CON 14.6%, REF 12.6%.</description>
       <content:encoded><![CDATA[<p><strong>Katesgrove Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.5%</td></tr><tr><td>GRN</td><td>21.1%</td></tr><tr><td>CON</td><td>14.6%</td></tr><tr><td>REF</td><td>12.6%</td></tr><tr><td>LD</td><td>6.6%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/katesgrove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Kentwood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/kentwood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/kentwood#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Kentwood</category>
       <description>Kentwood ward projected shares: LAB 30.9%, CON 29.2%, REF 19.3%, GRN 10.3%.</description>
       <content:encoded><![CDATA[<p><strong>Kentwood Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.9%</td></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>REF</td><td>19.3%</td></tr><tr><td>GRN</td><td>10.3%</td></tr><tr><td>LD</td><td>9.1%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/kentwood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Norcot Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/reading/norcot</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/reading/norcot#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Norcot</category>
       <description>Norcot ward projected shares: LAB 33.5%, CON 25.5%, REF 18.6%, GRN 12.4%.</description>
       <content:encoded><![CDATA[<p><strong>Norcot Ward (Reading)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.5%</td></tr><tr><td>CON</td><td>25.5%</td></tr><tr><td>REF</td><td>18.6%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>LD</td><td>8.6%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/reading/norcot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

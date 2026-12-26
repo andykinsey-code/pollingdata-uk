@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/thanet</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Thanet (23 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/thanet.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Thanet Council: LAB (56 Seats)</title>
       <link>https://pollingdata.uk/local/thanet</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/thanet#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/thanet#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Thanet Council status: LAB. Composition (56 total seats): Labour: 29, Conservative: 13, Green: 7, Reform UK: 5, Other: 2.</description>
       <content:encoded><![CDATA[<p><strong>Thanet Council (South East)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (56 seats):</strong> Labour: 29, Conservative: 13, Green: 7, Reform UK: 5, Other: 2</p><p><a href='https://pollingdata.uk/local/thanet'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Beacon Road Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/beacon-road</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/beacon-road#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Beacon Road</category>
       <description>Beacon Road ward projected shares: LAB 31.7%, REF 28.4%, CON 21.1%, GRN 15.6%.</description>
       <content:encoded><![CDATA[<p><strong>Beacon Road Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.7%</td></tr><tr><td>REF</td><td>28.4%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>GRN</td><td>15.6%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/beacon-road'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Birchington North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/birchington-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/birchington-north#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Birchington North</category>
       <description>Birchington North ward projected shares: CON 38.8%, REF 28.5%, LAB 20.2%, GRN 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Birchington North Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>38.8%</td></tr><tr><td>REF</td><td>28.5%</td></tr><tr><td>LAB</td><td>20.2%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/birchington-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Birchington South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/birchington-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/birchington-south#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Birchington South</category>
       <description>Birchington South ward projected shares: CON 36.8%, REF 29.3%, LAB 21.1%, GRN 8.8%.</description>
       <content:encoded><![CDATA[<p><strong>Birchington South Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.8%</td></tr><tr><td>REF</td><td>29.3%</td></tr><tr><td>LAB</td><td>21.1%</td></tr><tr><td>GRN</td><td>8.8%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/birchington-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bradstowe Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/bradstowe</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/bradstowe#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bradstowe</category>
       <description>Bradstowe ward projected shares: LAB 29.6%, CON 27.3%, REF 27.2%, GRN 12.4%.</description>
       <content:encoded><![CDATA[<p><strong>Bradstowe Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>CON</td><td>27.3%</td></tr><tr><td>REF</td><td>27.2%</td></tr><tr><td>GRN</td><td>12.4%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/bradstowe'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Central Harbour Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/central-harbour</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/central-harbour#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Central Harbour</category>
       <description>Central Harbour ward projected shares: LAB 36.2%, REF 25.6%, CON 19.5%, GRN 15.3%.</description>
       <content:encoded><![CDATA[<p><strong>Central Harbour Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>REF</td><td>25.6%</td></tr><tr><td>CON</td><td>19.5%</td></tr><tr><td>GRN</td><td>15.3%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/central-harbour'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Cliffsend and Pegwell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/cliffsend-and-pegwell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/cliffsend-and-pegwell#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Cliffsend and Pegwell</category>
       <description>Cliffsend and Pegwell ward projected shares: LAB 30.5%, REF 27.3%, CON 26.2%, GRN 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Cliffsend and Pegwell Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.5%</td></tr><tr><td>REF</td><td>27.3%</td></tr><tr><td>CON</td><td>26.2%</td></tr><tr><td>GRN</td><td>12.7%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/cliffsend-and-pegwell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Cliftonville East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/cliftonville-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/cliftonville-east#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Cliftonville East</category>
       <description>Cliftonville East ward projected shares: LAB 29.8%, CON 27.7%, REF 26.8%, GRN 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Cliftonville East Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>29.8%</td></tr><tr><td>CON</td><td>27.7%</td></tr><tr><td>REF</td><td>26.8%</td></tr><tr><td>GRN</td><td>12.0%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/cliftonville-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Cliftonville West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/cliftonville-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/cliftonville-west#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Cliftonville West</category>
       <description>Cliftonville West ward projected shares: LAB 38.1%, REF 25.9%, GRN 16.4%, CON 15.9%.</description>
       <content:encoded><![CDATA[<p><strong>Cliftonville West Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.1%</td></tr><tr><td>REF</td><td>25.9%</td></tr><tr><td>GRN</td><td>16.4%</td></tr><tr><td>CON</td><td>15.9%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/cliftonville-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Dane Valley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/dane-valley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/dane-valley#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Dane Valley</category>
       <description>Dane Valley ward projected shares: LAB 34.2%, REF 28.7%, CON 18.5%, GRN 15.4%.</description>
       <content:encoded><![CDATA[<p><strong>Dane Valley Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.2%</td></tr><tr><td>REF</td><td>28.7%</td></tr><tr><td>CON</td><td>18.5%</td></tr><tr><td>GRN</td><td>15.4%</td></tr><tr><td>LD</td><td>1.9%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/dane-valley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Eastcliff Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/thanet/eastcliff</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/thanet/eastcliff#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Eastcliff</category>
       <description>Eastcliff ward projected shares: LAB 34.9%, REF 26.0%, GRN 19.4%, CON 16.7%.</description>
       <content:encoded><![CDATA[<p><strong>Eastcliff Ward (Thanet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.9%</td></tr><tr><td>REF</td><td>26.0%</td></tr><tr><td>GRN</td><td>19.4%</td></tr><tr><td>CON</td><td>16.7%</td></tr><tr><td>LD</td><td>2.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/thanet/eastcliff'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

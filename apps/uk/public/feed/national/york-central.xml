@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/york-central</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for York Central (Yorkshire and The Humber).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/york-central.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>York Central: LAB HOLD: Projected to retain York Central with 48.5% (range 45.8–52.3%), ahead of GRN (17.4%) by 31.1 pts.</title>
       <link>https://pollingdata.uk/constituency/york-central</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/york-central#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/york-central#projection-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>LAB HOLD: Projected to retain York Central with 48.5% (range 45.8–52.3%), ahead of GRN (17.4%) by 31.1 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain York Central with 48.5% (range 45.8–52.3%), ahead of GRN (17.4%) by 31.1 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>48.5%</td><td>45.8% – 52.3%</td></tr><tr><td><strong>GRN</strong></td><td>17.4%</td><td>13.8% – 19.9%</td></tr><tr><td><strong>REF</strong></td><td>16.8%</td><td>14.8% – 19.3%</td></tr><tr><td><strong>CON</strong></td><td>11.3%</td><td>9.2% – 13.1%</td></tr><tr><td><strong>LD</strong></td><td>5.4%</td><td>3.2% – 7.2%</td></tr><tr><td><strong>OTH</strong></td><td>0.4%</td><td>0.0% – 2.1%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/york-central'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: GRN needs a 15.6% swing to challenge LAB in York Central</title>
       <link>https://pollingdata.uk/constituency/york-central</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/york-central#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/york-central#tactical-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>In York Central, LAB leads on 48.5% followed by GRN on 17.4%. A swing of 15.6% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In York Central, LAB leads on 48.5% followed by GRN on 17.4%. A swing of 15.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/york-central'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

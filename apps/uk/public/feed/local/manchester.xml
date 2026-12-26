@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/manchester</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Manchester (32 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/manchester.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Manchester Council: LAB (96 Seats)</title>
       <link>https://pollingdata.uk/local/manchester</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/manchester#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/manchester#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Manchester Council status: LAB. Composition (96 total seats): Labour: 63, Lib Dem: 4, Green: 21, Reform UK: 7, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Manchester Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (96 seats):</strong> Labour: 63, Lib Dem: 4, Green: 21, Reform UK: 7, Other: 1</p><p><a href='https://pollingdata.uk/local/manchester'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Ancoats &amp; Beswick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/ancoats-and-beswick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/ancoats-and-beswick#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Ancoats &amp; Beswick</category>
       <description>Ancoats &amp; Beswick ward projected shares: LAB 48.7%, GRN 22.3%, REF 15.1%, LD 6.2%.</description>
       <content:encoded><![CDATA[<p><strong>Ancoats &amp; Beswick Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.7%</td></tr><tr><td>GRN</td><td>22.3%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>LD</td><td>6.2%</td></tr><tr><td>CON</td><td>4.4%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/ancoats-and-beswick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Ardwick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/ardwick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/ardwick#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Ardwick</category>
       <description>Ardwick ward projected shares: LAB 43.8%, GRN 32.0%, OTH 11.1%, REF 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Ardwick Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.8%</td></tr><tr><td>GRN</td><td>32.0%</td></tr><tr><td>OTH</td><td>11.1%</td></tr><tr><td>REF</td><td>8.0%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/ardwick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Baguley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/baguley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/baguley#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Baguley</category>
       <description>Baguley ward projected shares: LAB 46.9%, REF 22.6%, GRN 14.1%, CON 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Baguley Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.9%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>GRN</td><td>14.1%</td></tr><tr><td>CON</td><td>11.7%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/baguley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Brooklands Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/brooklands</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/brooklands#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Brooklands</category>
       <description>Brooklands ward projected shares: LAB 44.1%, REF 23.3%, GRN 14.5%, CON 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Brooklands Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.1%</td></tr><tr><td>REF</td><td>23.3%</td></tr><tr><td>GRN</td><td>14.5%</td></tr><tr><td>CON</td><td>12.9%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/brooklands'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Burnage Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/burnage</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/burnage#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Burnage</category>
       <description>Burnage ward projected shares: LAB 44.7%, GRN 18.8%, REF 18.5%, OTH 8.9%.</description>
       <content:encoded><![CDATA[<p><strong>Burnage Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.7%</td></tr><tr><td>GRN</td><td>18.8%</td></tr><tr><td>REF</td><td>18.5%</td></tr><tr><td>OTH</td><td>8.9%</td></tr><tr><td>CON</td><td>6.2%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/burnage'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Charlestown Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/charlestown</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/charlestown#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Charlestown</category>
       <description>Charlestown ward projected shares: LAB 46.7%, REF 28.0%, GRN 13.9%, CON 7.9%.</description>
       <content:encoded><![CDATA[<p><strong>Charlestown Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.7%</td></tr><tr><td>REF</td><td>28.0%</td></tr><tr><td>GRN</td><td>13.9%</td></tr><tr><td>CON</td><td>7.9%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/charlestown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Cheetham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/cheetham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/cheetham#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Cheetham</category>
       <description>Cheetham ward projected shares: LAB 40.4%, GRN 26.4%, REF 14.1%, OTH 8.9%.</description>
       <content:encoded><![CDATA[<p><strong>Cheetham Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.4%</td></tr><tr><td>GRN</td><td>26.4%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>OTH</td><td>8.9%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/cheetham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Chorlton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/chorlton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/chorlton#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Chorlton</category>
       <description>Chorlton ward projected shares: LAB 46.7%, GRN 26.4%, LD 11.2%, REF 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Chorlton Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>46.7%</td></tr><tr><td>GRN</td><td>26.4%</td></tr><tr><td>LD</td><td>11.2%</td></tr><tr><td>REF</td><td>8.3%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>OTH</td><td>2.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/chorlton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Chorlton Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/chorlton-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/chorlton-park#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Chorlton Park</category>
       <description>Chorlton Park ward projected shares: LAB 47.2%, GRN 24.7%, LD 10.3%, REF 8.6%.</description>
       <content:encoded><![CDATA[<p><strong>Chorlton Park Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>47.2%</td></tr><tr><td>GRN</td><td>24.7%</td></tr><tr><td>LD</td><td>10.3%</td></tr><tr><td>REF</td><td>8.6%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/chorlton-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Clayton &amp; Openshaw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/manchester/clayton-and-openshaw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/manchester/clayton-and-openshaw#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Clayton &amp; Openshaw</category>
       <description>Clayton &amp; Openshaw ward projected shares: LAB 45.9%, GRN 20.6%, REF 18.4%, CON 6.6%.</description>
       <content:encoded><![CDATA[<p><strong>Clayton &amp; Openshaw Ward (Manchester)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.9%</td></tr><tr><td>GRN</td><td>20.6%</td></tr><tr><td>REF</td><td>18.4%</td></tr><tr><td>CON</td><td>6.6%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>OTH</td><td>3.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/manchester/clayton-and-openshaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

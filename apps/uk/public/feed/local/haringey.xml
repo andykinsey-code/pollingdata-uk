@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/haringey</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Haringey (21 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/haringey.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Haringey Council: GRN min (57 Seats)</title>
       <link>https://pollingdata.uk/local/haringey</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/haringey#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/haringey#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Haringey Council status: GRN min. Composition (57 total seats): Labour: 21, Lib Dem: 8, Green: 28.</description>
       <content:encoded><![CDATA[<p><strong>Haringey Council (London)</strong></p><p><strong>Political Control:</strong> GRN min</p><p><strong>Seat Distribution (57 seats):</strong> Labour: 21, Lib Dem: 8, Green: 28</p><p><a href='https://pollingdata.uk/local/haringey'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Alexandra Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/alexandra-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/alexandra-park#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Alexandra Park</category>
       <description>Alexandra Park ward projected shares: LAB 52.9%, GRN 18.4%, LD 11.8%, CON 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Alexandra Park Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.9%</td></tr><tr><td>GRN</td><td>18.4%</td></tr><tr><td>LD</td><td>11.8%</td></tr><tr><td>CON</td><td>8.5%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/alexandra-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bounds Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/bounds-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/bounds-green#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bounds Green</category>
       <description>Bounds Green ward projected shares: LAB 48.1%, GRN 18.0%, CON 14.0%, REF 11.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bounds Green Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.1%</td></tr><tr><td>GRN</td><td>18.0%</td></tr><tr><td>CON</td><td>14.0%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/bounds-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bruce Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/bruce-castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/bruce-castle#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bruce Castle</category>
       <description>Bruce Castle ward projected shares: LAB 52.2%, GRN 25.3%, REF 7.5%, OTH 6.3%.</description>
       <content:encoded><![CDATA[<p><strong>Bruce Castle Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.2%</td></tr><tr><td>GRN</td><td>25.3%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>OTH</td><td>6.3%</td></tr><tr><td>CON</td><td>5.3%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/bruce-castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Crouch End Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/crouch-end</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/crouch-end#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Crouch End</category>
       <description>Crouch End ward projected shares: LAB 52.3%, GRN 22.1%, LD 10.6%, REF 7.2%.</description>
       <content:encoded><![CDATA[<p><strong>Crouch End Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.3%</td></tr><tr><td>GRN</td><td>22.1%</td></tr><tr><td>LD</td><td>10.6%</td></tr><tr><td>REF</td><td>7.2%</td></tr><tr><td>CON</td><td>7.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/crouch-end'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Fortis Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/fortis-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/fortis-green#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Fortis Green</category>
       <description>Fortis Green ward projected shares: LAB 51.3%, GRN 19.4%, LD 11.8%, CON 8.6%.</description>
       <content:encoded><![CDATA[<p><strong>Fortis Green Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>51.3%</td></tr><tr><td>GRN</td><td>19.4%</td></tr><tr><td>LD</td><td>11.8%</td></tr><tr><td>CON</td><td>8.6%</td></tr><tr><td>REF</td><td>7.6%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/fortis-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Harringay Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/harringay</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/harringay#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Harringay</category>
       <description>Harringay ward projected shares: LAB 50.5%, GRN 24.4%, LD 10.2%, REF 7.5%.</description>
       <content:encoded><![CDATA[<p><strong>Harringay Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.5%</td></tr><tr><td>GRN</td><td>24.4%</td></tr><tr><td>LD</td><td>10.2%</td></tr><tr><td>REF</td><td>7.5%</td></tr><tr><td>CON</td><td>6.3%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/harringay'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Hermitage &amp; Gardens Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/hermitage-and-gardens</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/hermitage-and-gardens#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Hermitage &amp; Gardens</category>
       <description>Hermitage &amp; Gardens ward projected shares: LAB 50.1%, GRN 28.5%, REF 7.2%, OTH 5.2%.</description>
       <content:encoded><![CDATA[<p><strong>Hermitage &amp; Gardens Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.1%</td></tr><tr><td>GRN</td><td>28.5%</td></tr><tr><td>REF</td><td>7.2%</td></tr><tr><td>OTH</td><td>5.2%</td></tr><tr><td>CON</td><td>4.5%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/hermitage-and-gardens'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Highgate Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/highgate</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/highgate#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Highgate</category>
       <description>Highgate ward projected shares: LAB 38.7%, CON 19.4%, GRN 19.2%, LD 11.9%.</description>
       <content:encoded><![CDATA[<p><strong>Highgate Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>38.7%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>19.2%</td></tr><tr><td>LD</td><td>11.9%</td></tr><tr><td>REF</td><td>10.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/highgate'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Hornsey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/hornsey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/hornsey#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Hornsey</category>
       <description>Hornsey ward projected shares: LAB 54.7%, GRN 20.6%, LD 9.8%, REF 7.3%.</description>
       <content:encoded><![CDATA[<p><strong>Hornsey Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>54.7%</td></tr><tr><td>GRN</td><td>20.6%</td></tr><tr><td>LD</td><td>9.8%</td></tr><tr><td>REF</td><td>7.3%</td></tr><tr><td>CON</td><td>6.6%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/hornsey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Muswell Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/haringey/muswell-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/haringey/muswell-hill#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Muswell Hill</category>
       <description>Muswell Hill ward projected shares: LAB 50.7%, GRN 20.6%, LD 11.8%, CON 8.6%.</description>
       <content:encoded><![CDATA[<p><strong>Muswell Hill Ward (Haringey)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.7%</td></tr><tr><td>GRN</td><td>20.6%</td></tr><tr><td>LD</td><td>11.8%</td></tr><tr><td>CON</td><td>8.6%</td></tr><tr><td>REF</td><td>7.4%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/haringey/muswell-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/rossendale</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Rossendale (10 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/rossendale.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rossendale Council: LAB (30 Seats)</title>
       <link>https://pollingdata.uk/local/rossendale</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/rossendale#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/rossendale#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Rossendale Council status: LAB. Composition (30 total seats): Labour: 19, Conservative: 5, Green: 4, Reform UK: 1, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Rossendale Council (North West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (30 seats):</strong> Labour: 19, Conservative: 5, Green: 4, Reform UK: 1, Other: 1</p><p><a href='https://pollingdata.uk/local/rossendale'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bacup Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/bacup</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/bacup#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bacup</category>
       <description>Bacup ward projected shares: LAB 64.9%, CON 20.3%, GRN 14.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bacup Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>64.9%</td></tr><tr><td>CON</td><td>20.3%</td></tr><tr><td>GRN</td><td>14.8%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/bacup'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Britannia &amp; Lee Mill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/britannia-and-lee-mill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/britannia-and-lee-mill#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Britannia &amp; Lee Mill</category>
       <description>Britannia &amp; Lee Mill ward projected shares: LAB 59.1%, CON 26.6%, GRN 14.3%.</description>
       <content:encoded><![CDATA[<p><strong>Britannia &amp; Lee Mill Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>59.1%</td></tr><tr><td>CON</td><td>26.6%</td></tr><tr><td>GRN</td><td>14.3%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/britannia-and-lee-mill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Goodshaw &amp; Cribden Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/goodshaw-and-cribden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/goodshaw-and-cribden#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Goodshaw &amp; Cribden</category>
       <description>Goodshaw &amp; Cribden ward projected shares: LAB 48.6%, CON 37.4%, GRN 13.9%.</description>
       <content:encoded><![CDATA[<p><strong>Goodshaw &amp; Cribden Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.6%</td></tr><tr><td>CON</td><td>37.4%</td></tr><tr><td>GRN</td><td>13.9%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/goodshaw-and-cribden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Greenfield &amp; Eden Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/greenfield-and-eden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/greenfield-and-eden#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Greenfield &amp; Eden</category>
       <description>Greenfield &amp; Eden ward projected shares: CON 45.3%, LAB 29.7%, GRN 25.1%.</description>
       <content:encoded><![CDATA[<p><strong>Greenfield &amp; Eden Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>45.3%</td></tr><tr><td>LAB</td><td>29.7%</td></tr><tr><td>GRN</td><td>25.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/greenfield-and-eden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Hareholme &amp; Waterfoot Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/hareholme-and-waterfoot</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/hareholme-and-waterfoot#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Hareholme &amp; Waterfoot</category>
       <description>Hareholme &amp; Waterfoot ward projected shares: GRN 37.7%, REF 34.5%, LAB 19.2%, CON 6.8%.</description>
       <content:encoded><![CDATA[<p><strong>Hareholme &amp; Waterfoot Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>37.7%</td></tr><tr><td>REF</td><td>34.5%</td></tr><tr><td>LAB</td><td>19.2%</td></tr><tr><td>CON</td><td>6.8%</td></tr><tr><td>LD</td><td>1.8%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/hareholme-and-waterfoot'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Haslingden Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/haslingden</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/haslingden#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Haslingden</category>
       <description>Haslingden ward projected shares: LAB 52.2%, GRN 28.9%, CON 18.9%.</description>
       <content:encoded><![CDATA[<p><strong>Haslingden Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.2%</td></tr><tr><td>GRN</td><td>28.9%</td></tr><tr><td>CON</td><td>18.9%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/haslingden'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Helmshore Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/helmshore</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/helmshore#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Helmshore</category>
       <description>Helmshore ward projected shares: LAB 33.6%, REF 28.8%, CON 27.0%, GRN 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Helmshore Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.6%</td></tr><tr><td>REF</td><td>28.8%</td></tr><tr><td>CON</td><td>27.0%</td></tr><tr><td>GRN</td><td>8.0%</td></tr><tr><td>LD</td><td>1.8%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/helmshore'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Longholme Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/longholme</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/longholme#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Longholme</category>
       <description>Longholme ward projected shares: LAB 35.3%, REF 27.5%, CON 24.8%, GRN 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Longholme Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.3%</td></tr><tr><td>REF</td><td>27.5%</td></tr><tr><td>CON</td><td>24.8%</td></tr><tr><td>GRN</td><td>9.7%</td></tr><tr><td>LD</td><td>1.7%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/longholme'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Whitewell &amp; Stacksteads Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/whitewell-and-stacksteads</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/whitewell-and-stacksteads#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Whitewell &amp; Stacksteads</category>
       <description>Whitewell &amp; Stacksteads ward projected shares: GRN 55.8%, LAB 33.2%, CON 11.0%.</description>
       <content:encoded><![CDATA[<p><strong>Whitewell &amp; Stacksteads Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>GRN</td><td>55.8%</td></tr><tr><td>LAB</td><td>33.2%</td></tr><tr><td>CON</td><td>11.0%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/whitewell-and-stacksteads'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Whitworth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/rossendale/whitworth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/rossendale/whitworth#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Whitworth</category>
       <description>Whitworth ward projected shares: REF 47.5%, CON 29.1%, LAB 16.3%, GRN 7.1%.</description>
       <content:encoded><![CDATA[<p><strong>Whitworth Ward (Rossendale)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>47.5%</td></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>LAB</td><td>16.3%</td></tr><tr><td>GRN</td><td>7.1%</td></tr></table><p><a href='https://pollingdata.uk/local/rossendale/whitworth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

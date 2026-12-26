@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/enfield</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Enfield (25 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/enfield.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Enfield Council: CON min (63 Seats)</title>
       <link>https://pollingdata.uk/local/enfield</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/enfield#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/enfield#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Enfield Council status: CON min. Composition (63 total seats): Labour: 27, Conservative: 31, Green: 5.</description>
       <content:encoded><![CDATA[<p><strong>Enfield Council (London)</strong></p><p><strong>Political Control:</strong> CON min</p><p><strong>Seat Distribution (63 seats):</strong> Labour: 27, Conservative: 31, Green: 5</p><p><a href='https://pollingdata.uk/local/enfield'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Arnos Grove Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/arnos-grove</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/arnos-grove#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Arnos Grove</category>
       <description>Arnos Grove ward projected shares: LAB 41.9%, CON 20.7%, GRN 16.3%, REF 11.0%.</description>
       <content:encoded><![CDATA[<p><strong>Arnos Grove Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.9%</td></tr><tr><td>CON</td><td>20.7%</td></tr><tr><td>GRN</td><td>16.3%</td></tr><tr><td>REF</td><td>11.0%</td></tr><tr><td>LD</td><td>7.9%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/arnos-grove'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Bowes Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/bowes</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/bowes#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bowes</category>
       <description>Bowes ward projected shares: LAB 43.5%, GRN 18.2%, CON 17.0%, REF 11.8%.</description>
       <content:encoded><![CDATA[<p><strong>Bowes Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.5%</td></tr><tr><td>GRN</td><td>18.2%</td></tr><tr><td>CON</td><td>17.0%</td></tr><tr><td>REF</td><td>11.8%</td></tr><tr><td>LD</td><td>7.0%</td></tr><tr><td>OTH</td><td>2.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/bowes'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Brimsdown Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/brimsdown</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/brimsdown#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Brimsdown</category>
       <description>Brimsdown ward projected shares: LAB 43.3%, REF 18.1%, CON 17.5%, GRN 12.9%.</description>
       <content:encoded><![CDATA[<p><strong>Brimsdown Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.3%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>GRN</td><td>12.9%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>3.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/brimsdown'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bullsmoor Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/bullsmoor</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/bullsmoor#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bullsmoor</category>
       <description>Bullsmoor ward projected shares: LAB 44.1%, REF 18.1%, CON 17.5%, GRN 12.6%.</description>
       <content:encoded><![CDATA[<p><strong>Bullsmoor Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.1%</td></tr><tr><td>REF</td><td>18.1%</td></tr><tr><td>CON</td><td>17.5%</td></tr><tr><td>GRN</td><td>12.6%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>OTH</td><td>3.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/bullsmoor'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Bush Hill Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/bush-hill-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/bush-hill-park#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bush Hill Park</category>
       <description>Bush Hill Park ward projected shares: LAB 39.0%, CON 24.4%, REF 14.8%, GRN 11.9%.</description>
       <content:encoded><![CDATA[<p><strong>Bush Hill Park Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.0%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>REF</td><td>14.8%</td></tr><tr><td>GRN</td><td>11.9%</td></tr><tr><td>LD</td><td>6.3%</td></tr><tr><td>OTH</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/bush-hill-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Carterhatch Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/carterhatch</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/carterhatch#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Carterhatch</category>
       <description>Carterhatch ward projected shares: LAB 45.7%, REF 17.3%, CON 15.2%, GRN 13.6%.</description>
       <content:encoded><![CDATA[<p><strong>Carterhatch Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.7%</td></tr><tr><td>REF</td><td>17.3%</td></tr><tr><td>CON</td><td>15.2%</td></tr><tr><td>GRN</td><td>13.6%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>3.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/carterhatch'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Cockfosters Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/cockfosters</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/cockfosters#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Cockfosters</category>
       <description>Cockfosters ward projected shares: LAB 41.1%, CON 21.5%, GRN 16.1%, REF 11.6%.</description>
       <content:encoded><![CDATA[<p><strong>Cockfosters Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.1%</td></tr><tr><td>CON</td><td>21.5%</td></tr><tr><td>GRN</td><td>16.1%</td></tr><tr><td>REF</td><td>11.6%</td></tr><tr><td>LD</td><td>7.4%</td></tr><tr><td>OTH</td><td>2.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/cockfosters'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Edmonton Green Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/edmonton-green</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/edmonton-green#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Edmonton Green</category>
       <description>Edmonton Green ward projected shares: LAB 49.0%, GRN 14.8%, CON 13.6%, REF 12.6%.</description>
       <content:encoded><![CDATA[<p><strong>Edmonton Green Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>49.0%</td></tr><tr><td>GRN</td><td>14.8%</td></tr><tr><td>CON</td><td>13.6%</td></tr><tr><td>REF</td><td>12.6%</td></tr><tr><td>OTH</td><td>5.4%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/edmonton-green'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Enfield Lock Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/enfield-lock</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/enfield-lock#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Enfield Lock</category>
       <description>Enfield Lock ward projected shares: LAB 44.5%, REF 17.2%, CON 16.3%, GRN 14.7%.</description>
       <content:encoded><![CDATA[<p><strong>Enfield Lock Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.5%</td></tr><tr><td>REF</td><td>17.2%</td></tr><tr><td>CON</td><td>16.3%</td></tr><tr><td>GRN</td><td>14.7%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/enfield-lock'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Grange Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/enfield/grange-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/enfield/grange-park#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Grange Park</category>
       <description>Grange Park ward projected shares: LAB 42.3%, CON 22.9%, REF 14.1%, GRN 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Grange Park Ward (Enfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>42.3%</td></tr><tr><td>CON</td><td>22.9%</td></tr><tr><td>REF</td><td>14.1%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>OTH</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/enfield/grange-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

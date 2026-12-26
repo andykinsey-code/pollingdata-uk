@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/hitchin</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Hitchin (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/hitchin.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hitchin: LAB HOLD: Projected to retain Hitchin with 37.6% (range 35.9–39.4%), ahead of CON (26.9%) by 10.7 pts.</title>
       <link>https://pollingdata.uk/constituency/hitchin</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/hitchin#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/hitchin#projection-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Hitchin with 37.6% (range 35.9–39.4%), ahead of CON (26.9%) by 10.7 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Hitchin with 37.6% (range 35.9–39.4%), ahead of CON (26.9%) by 10.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>37.6%</td><td>35.9% – 39.4%</td></tr><tr><td><strong>CON</strong></td><td>26.9%</td><td>25.1% – 28.6%</td></tr><tr><td><strong>REF</strong></td><td>19.6%</td><td>18.1% – 21.1%</td></tr><tr><td><strong>GRN</strong></td><td>8.0%</td><td>6.4% – 9.8%</td></tr><tr><td><strong>LD</strong></td><td>7.5%</td><td>5.5% – 9.3%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/hitchin'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 5.4% swing to challenge LAB in Hitchin</title>
       <link>https://pollingdata.uk/constituency/hitchin</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/hitchin#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/hitchin#tactical-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>In Hitchin, LAB leads on 37.6% followed by CON on 26.9%. A swing of 5.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Hitchin, LAB leads on 37.6% followed by CON on 26.9%. A swing of 5.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/hitchin'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

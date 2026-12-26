@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/worcester</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Worcester (West Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/worcester.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Worcester: LAB HOLD: Projected to retain Worcester with 33.5% (range 31.5–36.1%), ahead of CON (22.9%) by 10.6 pts.</title>
       <link>https://pollingdata.uk/constituency/worcester</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/worcester#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/worcester#projection-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Worcester with 33.5% (range 31.5–36.1%), ahead of CON (22.9%) by 10.6 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Worcester with 33.5% (range 31.5–36.1%), ahead of CON (22.9%) by 10.6 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>33.5%</td><td>31.5% – 36.1%</td></tr><tr><td><strong>CON</strong></td><td>22.9%</td><td>21.3% – 24.7%</td></tr><tr><td><strong>REF</strong></td><td>21.3%</td><td>19.7% – 22.9%</td></tr><tr><td><strong>GRN</strong></td><td>15.0%</td><td>12.3% – 17.1%</td></tr><tr><td><strong>LD</strong></td><td>6.7%</td><td>4.8% – 8.4%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/worcester'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 5.3% swing to challenge LAB in Worcester</title>
       <link>https://pollingdata.uk/constituency/worcester</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/worcester#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/worcester#tactical-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>In Worcester, LAB leads on 33.5% followed by CON on 22.9%. A swing of 5.3% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Worcester, LAB leads on 33.5% followed by CON on 22.9%. A swing of 5.3% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/worcester'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/mansfield</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Mansfield (36 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/mansfield.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mansfield Council: LAB Mayor (36 Seats)</title>
       <link>https://pollingdata.uk/local/mansfield</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/mansfield#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/mansfield#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Mansfield Council status: LAB Mayor. Composition (36 total seats): Labour: 26, Conservative: 4, Reform UK: 3, Other: 3.</description>
       <content:encoded><![CDATA[<p><strong>Mansfield Council (East Midlands)</strong></p><p><strong>Political Control:</strong> LAB Mayor</p><p><strong>Seat Distribution (36 seats):</strong> Labour: 26, Conservative: 4, Reform UK: 3, Other: 3</p><p><a href='https://pollingdata.uk/local/mansfield'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bancroft Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/bancroft</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/bancroft#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bancroft</category>
       <description>Bancroft ward projected shares: LAB 60.0%, OTH 22.4%, CON 17.6%.</description>
       <content:encoded><![CDATA[<p><strong>Bancroft Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>60.0%</td></tr><tr><td>OTH</td><td>22.4%</td></tr><tr><td>CON</td><td>17.6%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/bancroft'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Berry Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/berry-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/berry-hill#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Berry Hill</category>
       <description>Berry Hill ward projected shares: CON 50.7%, OTH 25.6%, LAB 23.7%.</description>
       <content:encoded><![CDATA[<p><strong>Berry Hill Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>50.7%</td></tr><tr><td>OTH</td><td>25.6%</td></tr><tr><td>LAB</td><td>23.7%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/berry-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Brick Kiln Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/brick-kiln</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/brick-kiln#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Brick Kiln</category>
       <description>Brick Kiln ward projected shares: LAB 33.2%, REF 32.3%, CON 27.0%, GRN 5.3%.</description>
       <content:encoded><![CDATA[<p><strong>Brick Kiln Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.2%</td></tr><tr><td>REF</td><td>32.3%</td></tr><tr><td>CON</td><td>27.0%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>LD</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/brick-kiln'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Carr Bank Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/carr-bank</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/carr-bank#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Carr Bank</category>
       <description>Carr Bank ward projected shares: LAB 37.1%, REF 32.6%, CON 22.0%, GRN 5.9%.</description>
       <content:encoded><![CDATA[<p><strong>Carr Bank Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>REF</td><td>32.6%</td></tr><tr><td>CON</td><td>22.0%</td></tr><tr><td>GRN</td><td>5.9%</td></tr><tr><td>LD</td><td>1.1%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/carr-bank'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Central Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/central</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/central#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Central</category>
       <description>Central ward projected shares: LAB 55.8%, OTH 27.6%, CON 16.6%.</description>
       <content:encoded><![CDATA[<p><strong>Central Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.8%</td></tr><tr><td>OTH</td><td>27.6%</td></tr><tr><td>CON</td><td>16.6%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/central'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Eakring Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/eakring</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/eakring#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Eakring</category>
       <description>Eakring ward projected shares: LAB 31.7%, CON 31.0%, REF 29.9%, GRN 5.1%.</description>
       <content:encoded><![CDATA[<p><strong>Eakring Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.7%</td></tr><tr><td>CON</td><td>31.0%</td></tr><tr><td>REF</td><td>29.9%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/eakring'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Grange Farm Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/grange-farm</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/grange-farm#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Grange Farm</category>
       <description>Grange Farm ward projected shares: CON 32.9%, LAB 30.4%, REF 29.0%, GRN 4.9%.</description>
       <content:encoded><![CDATA[<p><strong>Grange Farm Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.9%</td></tr><tr><td>LAB</td><td>30.4%</td></tr><tr><td>REF</td><td>29.0%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/grange-farm'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Holly Forest Town Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/holly-forest-town</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/holly-forest-town#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Holly Forest Town</category>
       <description>Holly Forest Town ward projected shares: OTH 63.8%, LAB 23.4%, CON 12.8%.</description>
       <content:encoded><![CDATA[<p><strong>Holly Forest Town Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>63.8%</td></tr><tr><td>LAB</td><td>23.4%</td></tr><tr><td>CON</td><td>12.8%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/holly-forest-town'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Hornby Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/hornby</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/hornby#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Hornby</category>
       <description>Hornby ward projected shares: CON 32.8%, LAB 30.2%, REF 30.2%, GRN 4.6%.</description>
       <content:encoded><![CDATA[<p><strong>Hornby Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>LAB</td><td>30.2%</td></tr><tr><td>REF</td><td>30.2%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>1.2%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/hornby'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Kings Walk Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/mansfield/kings-walk</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/mansfield/kings-walk#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Kings Walk</category>
       <description>Kings Walk ward projected shares: LAB 39.0%, REF 27.7%, CON 24.2%, GRN 6.2%.</description>
       <content:encoded><![CDATA[<p><strong>Kings Walk Ward (Mansfield)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.0%</td></tr><tr><td>REF</td><td>27.7%</td></tr><tr><td>CON</td><td>24.2%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>1.5%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/mansfield/kings-walk'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

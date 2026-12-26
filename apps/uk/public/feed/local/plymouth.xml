@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/plymouth</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Plymouth (20 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/plymouth.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Plymouth Council: LAB (57 Seats)</title>
       <link>https://pollingdata.uk/local/plymouth</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/plymouth#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/plymouth#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Plymouth Council status: LAB. Composition (57 total seats): Labour: 31, Conservative: 3, Green: 3, Reform UK: 16, Other: 4.</description>
       <content:encoded><![CDATA[<p><strong>Plymouth Council (South West)</strong></p><p><strong>Political Control:</strong> LAB</p><p><strong>Seat Distribution (57 seats):</strong> Labour: 31, Conservative: 3, Green: 3, Reform UK: 16, Other: 4</p><p><a href='https://pollingdata.uk/local/plymouth'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Budshead Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/budshead</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/budshead#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Budshead</category>
       <description>Budshead ward projected shares: LAB 35.3%, REF 30.2%, CON 25.4%, GRN 6.0%.</description>
       <content:encoded><![CDATA[<p><strong>Budshead Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.3%</td></tr><tr><td>REF</td><td>30.2%</td></tr><tr><td>CON</td><td>25.4%</td></tr><tr><td>GRN</td><td>6.0%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/budshead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Compton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/compton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/compton#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Compton</category>
       <description>Compton ward projected shares: LAB 41.1%, REF 25.2%, CON 18.1%, GRN 9.4%.</description>
       <content:encoded><![CDATA[<p><strong>Compton Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.1%</td></tr><tr><td>REF</td><td>25.2%</td></tr><tr><td>CON</td><td>18.1%</td></tr><tr><td>GRN</td><td>9.4%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>OTH</td><td>1.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/compton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Devonport Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/devonport</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/devonport#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Devonport</category>
       <description>Devonport ward projected shares: LAB 43.8%, REF 26.0%, CON 14.7%, GRN 9.9%.</description>
       <content:encoded><![CDATA[<p><strong>Devonport Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.8%</td></tr><tr><td>REF</td><td>26.0%</td></tr><tr><td>CON</td><td>14.7%</td></tr><tr><td>GRN</td><td>9.9%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/devonport'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Drake Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/drake</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/drake#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Drake</category>
       <description>Drake ward projected shares: LAB 45.4%, REF 20.0%, GRN 16.9%, CON 9.7%.</description>
       <content:encoded><![CDATA[<p><strong>Drake Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>45.4%</td></tr><tr><td>REF</td><td>20.0%</td></tr><tr><td>GRN</td><td>16.9%</td></tr><tr><td>CON</td><td>9.7%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/drake'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Efford and Lipson Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/efford-and-lipson</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/efford-and-lipson#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Efford and Lipson</category>
       <description>Efford and Lipson ward projected shares: LAB 40.7%, REF 28.2%, CON 15.1%, GRN 10.1%.</description>
       <content:encoded><![CDATA[<p><strong>Efford and Lipson Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.7%</td></tr><tr><td>REF</td><td>28.2%</td></tr><tr><td>CON</td><td>15.1%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>OTH</td><td>1.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/efford-and-lipson'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Eggbuckland Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/eggbuckland</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/eggbuckland#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Eggbuckland</category>
       <description>Eggbuckland ward projected shares: REF 31.1%, LAB 30.8%, CON 28.6%, GRN 6.2%.</description>
       <content:encoded><![CDATA[<p><strong>Eggbuckland Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>31.1%</td></tr><tr><td>LAB</td><td>30.8%</td></tr><tr><td>CON</td><td>28.6%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/eggbuckland'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Ham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/ham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/ham#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Ham</category>
       <description>Ham ward projected shares: LAB 36.2%, REF 31.0%, CON 23.4%, GRN 6.3%.</description>
       <content:encoded><![CDATA[<p><strong>Ham Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>REF</td><td>31.0%</td></tr><tr><td>CON</td><td>23.4%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/ham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Honicknowle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/honicknowle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/honicknowle#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Honicknowle</category>
       <description>Honicknowle ward projected shares: REF 32.9%, LAB 32.0%, CON 25.8%, GRN 6.6%.</description>
       <content:encoded><![CDATA[<p><strong>Honicknowle Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>REF</td><td>32.9%</td></tr><tr><td>LAB</td><td>32.0%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>GRN</td><td>6.6%</td></tr><tr><td>LD</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/honicknowle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Moor View Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/moor-view</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/moor-view#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Moor View</category>
       <description>Moor View ward projected shares: LAB 33.2%, REF 29.2%, CON 28.9%, GRN 5.6%.</description>
       <content:encoded><![CDATA[<p><strong>Moor View Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>33.2%</td></tr><tr><td>REF</td><td>29.2%</td></tr><tr><td>CON</td><td>28.9%</td></tr><tr><td>GRN</td><td>5.6%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/moor-view'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Peverell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/plymouth/peverell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/plymouth/peverell#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Peverell</category>
       <description>Peverell ward projected shares: LAB 41.0%, REF 24.5%, CON 21.1%, GRN 8.1%.</description>
       <content:encoded><![CDATA[<p><strong>Peverell Ward (Plymouth)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.0%</td></tr><tr><td>REF</td><td>24.5%</td></tr><tr><td>CON</td><td>21.1%</td></tr><tr><td>GRN</td><td>8.1%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/plymouth/peverell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

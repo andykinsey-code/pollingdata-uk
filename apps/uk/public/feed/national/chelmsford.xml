@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/chelmsford</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Chelmsford (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/chelmsford.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Chelmsford: LD HOLD: Projected to retain Chelmsford with 35.0% (range 32.2–39.0%), ahead of CON (29.3%) by 5.7 pts.</title>
       <link>https://pollingdata.uk/constituency/chelmsford</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/chelmsford#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/chelmsford#projection-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>LD HOLD: Projected to retain Chelmsford with 35.0% (range 32.2–39.0%), ahead of CON (29.3%) by 5.7 pts.</description>
       <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Chelmsford with 35.0% (range 32.2–39.0%), ahead of CON (29.3%) by 5.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>35.0%</td><td>32.2% – 39.0%</td></tr><tr><td><strong>CON</strong></td><td>29.3%</td><td>27.3% – 31.0%</td></tr><tr><td><strong>REF</strong></td><td>20.5%</td><td>18.7% – 22.1%</td></tr><tr><td><strong>LAB</strong></td><td>9.0%</td><td>4.8% – 11.9%</td></tr><tr><td><strong>GRN</strong></td><td>5.5%</td><td>3.5% – 8.0%</td></tr><tr><td><strong>OTH</strong></td><td>0.5%</td><td>0.0% – 2.2%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/chelmsford'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: CON needs a 2.8% swing to challenge LD in Chelmsford</title>
       <link>https://pollingdata.uk/constituency/chelmsford</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/chelmsford#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/chelmsford#tactical-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>In Chelmsford, LD leads on 35.0% followed by CON on 29.3%. A swing of 2.8% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Chelmsford, LD leads on 35.0% followed by CON on 29.3%. A swing of 2.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/chelmsford'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

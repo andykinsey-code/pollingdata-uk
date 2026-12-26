@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/conwy</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Conwy (30 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/conwy.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Conwy Council: IND/LAB/PC (55 Seats)</title>
       <link>https://pollingdata.uk/local/conwy</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/conwy#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/conwy#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Conwy Council status: IND/LAB/PC. Composition (55 total seats): Labour: 7, Conservative: 8, Lib Dem: 4, Green: 1, Reform UK: 2, Plaid Cymru: 8, Other: 25.</description>
       <content:encoded><![CDATA[<p><strong>Conwy Council (Wales)</strong></p><p><strong>Political Control:</strong> IND/LAB/PC</p><p><strong>Seat Distribution (55 seats):</strong> Labour: 7, Conservative: 8, Lib Dem: 4, Green: 1, Reform UK: 2, Plaid Cymru: 8, Other: 25</p><p><a href='https://pollingdata.uk/local/conwy'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Betws-y-Coed and Trefriw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/betws-y-coed-and-trefriw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/betws-y-coed-and-trefriw#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Betws-y-Coed and Trefriw</category>
       <description>Betws-y-Coed and Trefriw ward projected shares: PC 27.2%, LAB 25.8%, REF 20.1%, CON 19.3%.</description>
       <content:encoded><![CDATA[<p><strong>Betws-y-Coed and Trefriw Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>27.2%</td></tr><tr><td>LAB</td><td>25.8%</td></tr><tr><td>REF</td><td>20.1%</td></tr><tr><td>CON</td><td>19.3%</td></tr><tr><td>GRN</td><td>4.8%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/betws-y-coed-and-trefriw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Betws-yn-Rhos Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/betws-yn-rhos</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/betws-yn-rhos#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Betws-yn-Rhos</category>
       <description>Betws-yn-Rhos ward projected shares: PC 26.2%, LAB 24.4%, CON 21.7%, REF 20.5%.</description>
       <content:encoded><![CDATA[<p><strong>Betws-yn-Rhos Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>26.2%</td></tr><tr><td>LAB</td><td>24.4%</td></tr><tr><td>CON</td><td>21.7%</td></tr><tr><td>REF</td><td>20.5%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/betws-yn-rhos'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bryn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/bryn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/bryn#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bryn</category>
       <description>Bryn ward projected shares: LAB 28.9%, PC 25.3%, REF 20.1%, CON 18.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bryn Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>28.9%</td></tr><tr><td>PC</td><td>25.3%</td></tr><tr><td>REF</td><td>20.1%</td></tr><tr><td>CON</td><td>18.0%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>LD</td><td>2.3%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/bryn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Caerhun Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/caerhun</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/caerhun#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Caerhun</category>
       <description>Caerhun ward projected shares: PC 26.4%, LAB 24.7%, CON 21.5%, REF 20.1%.</description>
       <content:encoded><![CDATA[<p><strong>Caerhun Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>26.4%</td></tr><tr><td>LAB</td><td>24.7%</td></tr><tr><td>CON</td><td>21.5%</td></tr><tr><td>REF</td><td>20.1%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/caerhun'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Colwyn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/colwyn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/colwyn#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Colwyn</category>
       <description>Colwyn ward projected shares: LAB 31.6%, CON 27.5%, REF 22.4%, PC 10.2%.</description>
       <content:encoded><![CDATA[<p><strong>Colwyn Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>31.6%</td></tr><tr><td>CON</td><td>27.5%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>PC</td><td>10.2%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>2.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/colwyn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Conwy Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/conwy</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/conwy#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Conwy</category>
       <description>Conwy ward projected shares: PC 27.0%, LAB 25.9%, REF 20.2%, CON 19.4%.</description>
       <content:encoded><![CDATA[<p><strong>Conwy Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>27.0%</td></tr><tr><td>LAB</td><td>25.9%</td></tr><tr><td>REF</td><td>20.2%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/conwy'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Craig-y-don Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/craig-y-don</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/craig-y-don#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Craig-y-don</category>
       <description>Craig-y-don ward projected shares: PC 26.9%, LAB 23.3%, CON 23.0%, REF 19.9%.</description>
       <content:encoded><![CDATA[<p><strong>Craig-y-don Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>26.9%</td></tr><tr><td>LAB</td><td>23.3%</td></tr><tr><td>CON</td><td>23.0%</td></tr><tr><td>REF</td><td>19.9%</td></tr><tr><td>GRN</td><td>4.2%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/craig-y-don'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Deganwy Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/deganwy</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/deganwy#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Deganwy</category>
       <description>Deganwy ward projected shares: PC 26.2%, CON 24.4%, LAB 23.1%, REF 19.4%.</description>
       <content:encoded><![CDATA[<p><strong>Deganwy Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>26.2%</td></tr><tr><td>CON</td><td>24.4%</td></tr><tr><td>LAB</td><td>23.1%</td></tr><tr><td>REF</td><td>19.4%</td></tr><tr><td>GRN</td><td>4.1%</td></tr><tr><td>LD</td><td>2.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/deganwy'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Eglwys-bach a Llangernyw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/eglwys-bach-a-llangernyw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/eglwys-bach-a-llangernyw#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Eglwys-bach a Llangernyw</category>
       <description>Eglwys-bach a Llangernyw ward projected shares: PC 27.6%, LAB 24.1%, CON 21.5%, REF 19.8%.</description>
       <content:encoded><![CDATA[<p><strong>Eglwys-bach a Llangernyw Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>27.6%</td></tr><tr><td>LAB</td><td>24.1%</td></tr><tr><td>CON</td><td>21.5%</td></tr><tr><td>REF</td><td>19.8%</td></tr><tr><td>GRN</td><td>4.3%</td></tr><tr><td>LD</td><td>2.2%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/eglwys-bach-a-llangernyw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Eirias Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/conwy/eirias</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/conwy/eirias#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Eirias</category>
       <description>Eirias ward projected shares: LAB 30.3%, CON 29.4%, REF 22.6%, PC 9.3%.</description>
       <content:encoded><![CDATA[<p><strong>Eirias Ward (Conwy)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>30.3%</td></tr><tr><td>CON</td><td>29.4%</td></tr><tr><td>REF</td><td>22.6%</td></tr><tr><td>PC</td><td>9.3%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/conwy/eirias'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

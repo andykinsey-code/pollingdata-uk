@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/pembrokeshire</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Pembrokeshire (59 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/pembrokeshire.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Pembrokeshire Council: IND/LAB/LD (60 Seats)</title>
       <link>https://pollingdata.uk/local/pembrokeshire</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Pembrokeshire Council status: IND/LAB/LD. Composition (60 total seats): Labour: 9, Conservative: 11, Lib Dem: 2, Reform UK: 1, Plaid Cymru: 3, Other: 34.</description>
       <content:encoded><![CDATA[<p><strong>Pembrokeshire Council (Wales)</strong></p><p><strong>Political Control:</strong> IND/LAB/LD</p><p><strong>Seat Distribution (60 seats):</strong> Labour: 9, Conservative: 11, Lib Dem: 2, Reform UK: 1, Plaid Cymru: 3, Other: 34</p><p><a href='https://pollingdata.uk/local/pembrokeshire'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Amroth and Saundersfoot North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/amroth-and-saundersfoot-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/amroth-and-saundersfoot-north#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Amroth and Saundersfoot North</category>
       <description>Amroth and Saundersfoot North ward projected shares: CON 32.4%, LAB 27.1%, REF 22.5%, PC 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Amroth and Saundersfoot North Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.4%</td></tr><tr><td>LAB</td><td>27.1%</td></tr><tr><td>REF</td><td>22.5%</td></tr><tr><td>PC</td><td>8.5%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/amroth-and-saundersfoot-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Boncath and Clydau Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/boncath-and-clydau</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/boncath-and-clydau#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Boncath and Clydau</category>
       <description>Boncath and Clydau ward projected shares: PC 50.8%, REF 16.5%, LD 10.9%, CON 9.2%.</description>
       <content:encoded><![CDATA[<p><strong>Boncath and Clydau Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>50.8%</td></tr><tr><td>REF</td><td>16.5%</td></tr><tr><td>LD</td><td>10.9%</td></tr><tr><td>CON</td><td>9.2%</td></tr><tr><td>LAB</td><td>7.1%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/boncath-and-clydau'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Bro Gwaun Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/bro-gwaun</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/bro-gwaun#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Bro Gwaun</category>
       <description>Bro Gwaun ward projected shares: PC 51.7%, REF 16.3%, LD 10.4%, CON 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>Bro Gwaun Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>51.7%</td></tr><tr><td>REF</td><td>16.3%</td></tr><tr><td>LD</td><td>10.4%</td></tr><tr><td>CON</td><td>8.3%</td></tr><tr><td>LAB</td><td>7.6%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/bro-gwaun'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Burton Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/burton</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/burton#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Burton</category>
       <description>Burton ward projected shares: CON 31.0%, LAB 28.5%, REF 21.9%, PC 8.4%.</description>
       <content:encoded><![CDATA[<p><strong>Burton Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.0%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>REF</td><td>21.9%</td></tr><tr><td>PC</td><td>8.4%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/burton'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Camrose Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/camrose</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/camrose#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Camrose</category>
       <description>Camrose ward projected shares: CON 33.3%, LAB 26.4%, REF 22.4%, PC 8.4%.</description>
       <content:encoded><![CDATA[<p><strong>Camrose Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>33.3%</td></tr><tr><td>LAB</td><td>26.4%</td></tr><tr><td>REF</td><td>22.4%</td></tr><tr><td>PC</td><td>8.4%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/camrose'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Carew and Jeffreyston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/carew-and-jeffreyston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/carew-and-jeffreyston#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Carew and Jeffreyston</category>
       <description>Carew and Jeffreyston ward projected shares: CON 31.3%, LAB 27.5%, REF 22.8%, PC 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Carew and Jeffreyston Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.3%</td></tr><tr><td>LAB</td><td>27.5%</td></tr><tr><td>REF</td><td>22.8%</td></tr><tr><td>PC</td><td>8.5%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/carew-and-jeffreyston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Cilgerran and Eglwyswrw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/cilgerran-and-eglwyswrw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/cilgerran-and-eglwyswrw#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Cilgerran and Eglwyswrw</category>
       <description>Cilgerran and Eglwyswrw ward projected shares: PC 50.4%, REF 15.3%, LD 11.5%, CON 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>Cilgerran and Eglwyswrw Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>50.4%</td></tr><tr><td>REF</td><td>15.3%</td></tr><tr><td>LD</td><td>11.5%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>LAB</td><td>8.4%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/cilgerran-and-eglwyswrw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Crymych and Mynachlog-ddu Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/crymych-and-mynachlog-ddu</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/crymych-and-mynachlog-ddu#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Crymych and Mynachlog-ddu</category>
       <description>Crymych and Mynachlog-ddu ward projected shares: PC 50.8%, REF 16.1%, LD 10.8%, CON 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>Crymych and Mynachlog-ddu Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>50.8%</td></tr><tr><td>REF</td><td>16.1%</td></tr><tr><td>LD</td><td>10.8%</td></tr><tr><td>CON</td><td>8.7%</td></tr><tr><td>LAB</td><td>7.9%</td></tr><tr><td>GRN</td><td>5.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/crymych-and-mynachlog-ddu'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>East Williamston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/east-williamston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/east-williamston#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: East Williamston</category>
       <description>East Williamston ward projected shares: CON 32.1%, LAB 27.0%, REF 23.0%, PC 8.3%.</description>
       <content:encoded><![CDATA[<p><strong>East Williamston Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.1%</td></tr><tr><td>LAB</td><td>27.0%</td></tr><tr><td>REF</td><td>23.0%</td></tr><tr><td>PC</td><td>8.3%</td></tr><tr><td>GRN</td><td>5.3%</td></tr><tr><td>LD</td><td>3.7%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/east-williamston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Fishguard: North East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/pembrokeshire/fishguard-north-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/pembrokeshire/fishguard-north-east#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Fishguard: North East</category>
       <description>Fishguard: North East ward projected shares: PC 48.7%, REF 16.6%, LD 11.3%, CON 9.9%.</description>
       <content:encoded><![CDATA[<p><strong>Fishguard: North East Ward (Pembrokeshire)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>PC</td><td>48.7%</td></tr><tr><td>REF</td><td>16.6%</td></tr><tr><td>LD</td><td>11.3%</td></tr><tr><td>CON</td><td>9.9%</td></tr><tr><td>LAB</td><td>8.0%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/pembrokeshire/fishguard-north-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

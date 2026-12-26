@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/aberdeen-north</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Aberdeen North (Scotland).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/aberdeen-north.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Aberdeen North: SNP HOLD: Projected to retain Aberdeen North with 36.5% (range 33.7–38.7%), ahead of LAB (25.1%) by 11.4 pts.</title>
       <link>https://pollingdata.uk/constituency/aberdeen-north</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/aberdeen-north#projection-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/aberdeen-north#projection-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>SNP HOLD: Projected to retain Aberdeen North with 36.5% (range 33.7–38.7%), ahead of LAB (25.1%) by 11.4 pts.</description>
       <content:encoded><![CDATA[<p><strong>SNP HOLD: Projected to retain Aberdeen North with 36.5% (range 33.7–38.7%), ahead of LAB (25.1%) by 11.4 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>SNP</strong></td><td>36.5%</td><td>33.7% – 38.7%</td></tr><tr><td><strong>LAB</strong></td><td>25.1%</td><td>23.5% – 26.7%</td></tr><tr><td><strong>REF</strong></td><td>14.2%</td><td>11.8% – 17.6%</td></tr><tr><td><strong>CON</strong></td><td>12.8%</td><td>11.0% – 14.4%</td></tr><tr><td><strong>GRN</strong></td><td>5.2%</td><td>3.1% – 8.0%</td></tr><tr><td><strong>LD</strong></td><td>4.6%</td><td>2.4% – 6.5%</td></tr><tr><td><strong>OTH</strong></td><td>1.3%</td><td>0.0% – 3.3%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/aberdeen-north'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: LAB needs a 5.7% swing to challenge SNP in Aberdeen North</title>
       <link>https://pollingdata.uk/constituency/aberdeen-north</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/aberdeen-north#tactical-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/aberdeen-north#tactical-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>In Aberdeen North, SNP leads on 36.5% followed by LAB on 25.1%. A swing of 5.7% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Aberdeen North, SNP leads on 36.5% followed by LAB on 25.1%. A swing of 5.7% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/aberdeen-north'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

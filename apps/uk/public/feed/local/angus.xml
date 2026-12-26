@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/angus</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Angus (8 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/angus.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Angus Council: CON/IND/LAB (28 Seats)</title>
       <link>https://pollingdata.uk/local/angus</link>
-      <guid isPermaLink="false">https://pollingdata.uk/local/angus#control-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/local/angus#control-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <description>Angus Council status: CON/IND/LAB. Composition (28 total seats): Labour: 1, Conservative: 8, SNP: 11, Other: 8.</description>
       <content:encoded><![CDATA[<p><strong>Angus Council (Scotland)</strong></p><p><strong>Political Control:</strong> CON/IND/LAB</p><p><strong>Seat Distribution (28 seats):</strong> Labour: 1, Conservative: 8, SNP: 11, Other: 8</p><p><a href='https://pollingdata.uk/local/angus'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Arbroath East and Lunan Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/arbroath-east-and-lunan</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/arbroath-east-and-lunan#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Arbroath East and Lunan</category>
       <description>Arbroath East and Lunan ward projected shares: SNP 40.3%, LAB 27.4%, REF 14.4%, CON 12.7%.</description>
       <content:encoded><![CDATA[<p><strong>Arbroath East and Lunan Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>40.3%</td></tr><tr><td>LAB</td><td>27.4%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>CON</td><td>12.7%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/arbroath-east-and-lunan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Arbroath West, Letham and Friockheim Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/arbroath-west-letham-and-friockheim</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/arbroath-west-letham-and-friockheim#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Arbroath West, Letham and Friockheim</category>
       <description>Arbroath West, Letham and Friockheim ward projected shares: SNP 37.2%, LAB 27.8%, CON 15.0%, REF 14.0%.</description>
       <content:encoded><![CDATA[<p><strong>Arbroath West, Letham and Friockheim Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>37.2%</td></tr><tr><td>LAB</td><td>27.8%</td></tr><tr><td>CON</td><td>15.0%</td></tr><tr><td>REF</td><td>14.0%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/arbroath-west-letham-and-friockheim'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Brechin and Edzell Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/brechin-and-edzell</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/brechin-and-edzell#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Brechin and Edzell</category>
       <description>Brechin and Edzell ward projected shares: SNP 42.9%, CON 27.8%, REF 11.2%, LAB 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Brechin and Edzell Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>42.9%</td></tr><tr><td>CON</td><td>27.8%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>LAB</td><td>11.1%</td></tr><tr><td>LD</td><td>5.2%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/brechin-and-edzell'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Carnoustie and District Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/carnoustie-and-district</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/carnoustie-and-district#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Carnoustie and District</category>
       <description>Carnoustie and District ward projected shares: SNP 35.4%, LAB 29.6%, CON 15.8%, REF 13.3%.</description>
       <content:encoded><![CDATA[<p><strong>Carnoustie and District Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>35.4%</td></tr><tr><td>LAB</td><td>29.6%</td></tr><tr><td>CON</td><td>15.8%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/carnoustie-and-district'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Forfar and District Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/forfar-and-district</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/forfar-and-district#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Forfar and District</category>
       <description>Forfar and District ward projected shares: SNP 40.6%, CON 29.7%, LAB 11.5%, REF 11.2%.</description>
       <content:encoded><![CDATA[<p><strong>Forfar and District Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>40.6%</td></tr><tr><td>CON</td><td>29.7%</td></tr><tr><td>LAB</td><td>11.5%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>LD</td><td>5.1%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/forfar-and-district'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Kirriemuir and Dean Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/kirriemuir-and-dean</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/kirriemuir-and-dean#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Kirriemuir and Dean</category>
       <description>Kirriemuir and Dean ward projected shares: SNP 42.2%, CON 29.2%, REF 10.8%, LAB 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Kirriemuir and Dean Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>42.2%</td></tr><tr><td>CON</td><td>29.2%</td></tr><tr><td>REF</td><td>10.8%</td></tr><tr><td>LAB</td><td>10.7%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/kirriemuir-and-dean'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Monifieth and Sidlaw Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/monifieth-and-sidlaw</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/monifieth-and-sidlaw#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Monifieth and Sidlaw</category>
       <description>Monifieth and Sidlaw ward projected shares: SNP 36.5%, LAB 24.3%, CON 20.0%, REF 12.3%.</description>
       <content:encoded><![CDATA[<p><strong>Monifieth and Sidlaw Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>36.5%</td></tr><tr><td>LAB</td><td>24.3%</td></tr><tr><td>CON</td><td>20.0%</td></tr><tr><td>REF</td><td>12.3%</td></tr><tr><td>LD</td><td>4.7%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/monifieth-and-sidlaw'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Montrose and District Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/angus/montrose-and-district</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/angus/montrose-and-district#projection</guid>
-      <pubDate>Fri, 25 Dec 2026 18:38:58 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
       <category>Ward: Montrose and District</category>
       <description>Montrose and District ward projected shares: SNP 45.3%, CON 25.6%, REF 11.2%, LAB 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Montrose and District Ward (Angus)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>45.3%</td></tr><tr><td>CON</td><td>25.6%</td></tr><tr><td>REF</td><td>11.2%</td></tr><tr><td>LAB</td><td>11.1%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>GRN</td><td>1.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/angus/montrose-and-district'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
