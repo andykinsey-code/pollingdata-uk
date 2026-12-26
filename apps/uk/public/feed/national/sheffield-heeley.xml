@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/sheffield-heeley</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Sheffield Heeley (Yorkshire and The Humber).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/sheffield-heeley.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sheffield Heeley: LAB HOLD: Projected to retain Sheffield Heeley with 49.4% (range 47.5–51.8%), ahead of GRN (23.2%) by 26.2 pts.</title>
       <link>https://pollingdata.uk/constituency/sheffield-heeley</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/sheffield-heeley#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Sheffield Heeley with 49.4% (range 47.5–51.8%), ahead of GRN (23.2%) by 26.2 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Sheffield Heeley with 49.4% (range 47.5–51.8%), ahead of GRN (23.2%) by 26.2 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>49.4%</td><td>47.5% – 51.8%</td></tr><tr><td><strong>GRN</strong></td><td>23.2%</td><td>17.6% – 26.7%</td></tr><tr><td><strong>CON</strong></td><td>13.0%</td><td>10.6% – 15.0%</td></tr><tr><td><strong>LD</strong></td><td>8.4%</td><td>6.4% – 10.2%</td></tr><tr><td><strong>OTH</strong></td><td>3.4%</td><td>1.5% – 5.1%</td></tr><tr><td><strong>REF</strong></td><td>2.3%</td><td>0.0% – 8.5%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/sheffield-heeley'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: GRN needs a 13.1% swing to challenge LAB in Sheffield Heeley</title>
       <link>https://pollingdata.uk/constituency/sheffield-heeley</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/sheffield-heeley#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Sheffield Heeley, LAB leads on 49.4% followed by GRN on 23.2%. A swing of 13.1% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Sheffield Heeley, LAB leads on 49.4% followed by GRN on 23.2%. A swing of 13.1% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/sheffield-heeley'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

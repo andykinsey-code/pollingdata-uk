@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/rutland-and-stamford</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Rutland and Stamford (East Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/rutland-and-stamford.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rutland and Stamford: CON HOLD: Projected to retain Rutland and Stamford with 41.0% (range 39.0–43.4%), ahead of REF (21.3%) by 19.7 pts.</title>
       <link>https://pollingdata.uk/constituency/rutland-and-stamford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/rutland-and-stamford#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>CON HOLD: Projected to retain Rutland and Stamford with 41.0% (range 39.0–43.4%), ahead of REF (21.3%) by 19.7 pts.</description>
       <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain Rutland and Stamford with 41.0% (range 39.0–43.4%), ahead of REF (21.3%) by 19.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>41.0%</td><td>39.0% – 43.4%</td></tr><tr><td><strong>REF</strong></td><td>21.3%</td><td>19.8% – 22.8%</td></tr><tr><td><strong>LAB</strong></td><td>17.9%</td><td>15.1% – 20.0%</td></tr><tr><td><strong>LD</strong></td><td>10.4%</td><td>8.9% – 12.0%</td></tr><tr><td><strong>GRN</strong></td><td>8.9%</td><td>7.3% – 10.6%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/rutland-and-stamford'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 9.8% swing to challenge CON in Rutland and Stamford</title>
       <link>https://pollingdata.uk/constituency/rutland-and-stamford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/rutland-and-stamford#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Rutland and Stamford, CON leads on 41.0% followed by REF on 21.3%. A swing of 9.8% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Rutland and Stamford, CON leads on 41.0% followed by REF on 21.3%. A swing of 9.8% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/rutland-and-stamford'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

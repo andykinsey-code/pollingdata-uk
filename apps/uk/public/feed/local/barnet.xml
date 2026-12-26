@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/barnet</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Barnet (24 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/barnet.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Barnet Council: LAB min (63 Seats)</title>
       <link>https://pollingdata.uk/local/barnet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet#control-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>Barnet Council status: LAB min. Composition (63 total seats): Labour: 31, Conservative: 31, Green: 1.</description>
       <content:encoded><![CDATA[<p><strong>Barnet Council (London)</strong></p><p><strong>Political Control:</strong> LAB min</p><p><strong>Seat Distribution (63 seats):</strong> Labour: 31, Conservative: 31, Green: 1</p><p><a href='https://pollingdata.uk/local/barnet'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Barnet Vale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/barnet-vale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/barnet-vale#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Barnet Vale</category>
       <description>Barnet Vale ward projected shares: LAB 37.5%, CON 34.5%, REF 12.5%, GRN 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>Barnet Vale Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.5%</td></tr><tr><td>CON</td><td>34.5%</td></tr><tr><td>REF</td><td>12.5%</td></tr><tr><td>GRN</td><td>10.6%</td></tr><tr><td>LD</td><td>4.2%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/barnet-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Brunswick Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/brunswick-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/brunswick-park#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Brunswick Park</category>
       <description>Brunswick Park ward projected shares: LAB 36.2%, CON 36.0%, REF 13.1%, GRN 9.8%.</description>
       <content:encoded><![CDATA[<p><strong>Brunswick Park Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>CON</td><td>36.0%</td></tr><tr><td>REF</td><td>13.1%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/brunswick-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Burnt Oak Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/burnt-oak</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/burnt-oak#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Burnt Oak</category>
       <description>Burnt Oak ward projected shares: CON 36.7%, LAB 33.3%, REF 12.8%, GRN 10.2%.</description>
       <content:encoded><![CDATA[<p><strong>Burnt Oak Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.7%</td></tr><tr><td>LAB</td><td>33.3%</td></tr><tr><td>REF</td><td>12.8%</td></tr><tr><td>GRN</td><td>10.2%</td></tr><tr><td>OTH</td><td>3.5%</td></tr><tr><td>LD</td><td>3.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/burnt-oak'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Childs Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/childs-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/childs-hill#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Childs Hill</category>
       <description>Childs Hill ward projected shares: LAB 41.0%, CON 32.8%, GRN 10.1%, REF 9.1%.</description>
       <content:encoded><![CDATA[<p><strong>Childs Hill Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.0%</td></tr><tr><td>CON</td><td>32.8%</td></tr><tr><td>GRN</td><td>10.1%</td></tr><tr><td>REF</td><td>9.1%</td></tr><tr><td>LD</td><td>5.8%</td></tr><tr><td>OTH</td><td>1.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/childs-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Colindale North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/colindale-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/colindale-north#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Colindale North</category>
       <description>Colindale North ward projected shares: LAB 39.0%, CON 30.3%, REF 12.3%, GRN 11.3%.</description>
       <content:encoded><![CDATA[<p><strong>Colindale North Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>39.0%</td></tr><tr><td>CON</td><td>30.3%</td></tr><tr><td>REF</td><td>12.3%</td></tr><tr><td>GRN</td><td>11.3%</td></tr><tr><td>OTH</td><td>3.5%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/colindale-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Colindale South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/colindale-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/colindale-south#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Colindale South</category>
       <description>Colindale South ward projected shares: LAB 37.2%, CON 31.7%, GRN 11.9%, REF 11.4%.</description>
       <content:encoded><![CDATA[<p><strong>Colindale South Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.2%</td></tr><tr><td>CON</td><td>31.7%</td></tr><tr><td>GRN</td><td>11.9%</td></tr><tr><td>REF</td><td>11.4%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>3.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/colindale-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Cricklewood Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/cricklewood</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/cricklewood#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Cricklewood</category>
       <description>Cricklewood ward projected shares: LAB 43.7%, CON 27.1%, GRN 11.8%, REF 10.0%.</description>
       <content:encoded><![CDATA[<p><strong>Cricklewood Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>43.7%</td></tr><tr><td>CON</td><td>27.1%</td></tr><tr><td>GRN</td><td>11.8%</td></tr><tr><td>REF</td><td>10.0%</td></tr><tr><td>LD</td><td>5.4%</td></tr><tr><td>OTH</td><td>1.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/cricklewood'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>East Barnet Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/east-barnet</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/east-barnet#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: East Barnet</category>
       <description>East Barnet ward projected shares: LAB 37.1%, CON 34.2%, REF 13.3%, GRN 10.8%.</description>
       <content:encoded><![CDATA[<p><strong>East Barnet Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>37.1%</td></tr><tr><td>CON</td><td>34.2%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>GRN</td><td>10.8%</td></tr><tr><td>LD</td><td>4.0%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/east-barnet'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>East Finchley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/east-finchley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/east-finchley#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: East Finchley</category>
       <description>East Finchley ward projected shares: LAB 41.9%, CON 32.0%, GRN 9.6%, REF 9.4%.</description>
       <content:encoded><![CDATA[<p><strong>East Finchley Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>41.9%</td></tr><tr><td>CON</td><td>32.0%</td></tr><tr><td>GRN</td><td>9.6%</td></tr><tr><td>REF</td><td>9.4%</td></tr><tr><td>LD</td><td>6.0%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/east-finchley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Edgware Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/barnet/edgware</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/barnet/edgware#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Edgware</category>
       <description>Edgware ward projected shares: CON 43.7%, LAB 29.9%, REF 11.5%, GRN 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Edgware Ward (Barnet)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>43.7%</td></tr><tr><td>LAB</td><td>29.9%</td></tr><tr><td>REF</td><td>11.5%</td></tr><tr><td>GRN</td><td>8.5%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>OTH</td><td>2.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/barnet/edgware'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

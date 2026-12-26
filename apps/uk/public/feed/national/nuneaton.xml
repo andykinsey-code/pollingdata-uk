@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/nuneaton</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Nuneaton (West Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/nuneaton.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Nuneaton: REF GAIN from LAB: Projected to win Nuneaton with 30.5% (range 27.7–32.7%) vs LAB on 30.1%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</title>
       <link>https://pollingdata.uk/constituency/nuneaton</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/nuneaton#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>REF GAIN from LAB: Projected to win Nuneaton with 30.5% (range 27.7–32.7%) vs LAB on 30.1%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</description>
       <content:encoded><![CDATA[<p><strong>REF GAIN from LAB: Projected to win Nuneaton with 30.5% (range 27.7–32.7%) vs LAB on 30.1%. Battleground alert: models diverge (UNS: LAB, RPS: REF, DEM: REF).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>REF</strong></td><td>30.5%</td><td>27.7% – 32.7%</td></tr><tr><td><strong>LAB</strong></td><td>30.1%</td><td>27.9% – 33.1%</td></tr><tr><td><strong>CON</strong></td><td>25.9%</td><td>23.8% – 28.6%</td></tr><tr><td><strong>GRN</strong></td><td>10.4%</td><td>8.8% – 12.0%</td></tr><tr><td><strong>LD</strong></td><td>2.0%</td><td>0.0% – 4.0%</td></tr><tr><td><strong>OTH</strong></td><td>0.9%</td><td>0.0% – 2.8%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/nuneaton'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: LAB needs a 0.2% swing to challenge REF in Nuneaton</title>
       <link>https://pollingdata.uk/constituency/nuneaton</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/nuneaton#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Nuneaton, REF leads on 30.5% followed by LAB on 30.1%. A swing of 0.2% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Nuneaton, REF leads on 30.5% followed by LAB on 30.1%. A swing of 0.2% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/nuneaton'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

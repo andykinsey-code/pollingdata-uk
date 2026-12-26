@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/north-cotswolds</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for North Cotswolds (South West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/north-cotswolds.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>North Cotswolds: CON HOLD: Projected to retain North Cotswolds with 32.8% (range 31.2–34.4%), ahead of LD (23.9%) by 8.9 pts.</title>
       <link>https://pollingdata.uk/constituency/north-cotswolds</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/north-cotswolds#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>CON HOLD: Projected to retain North Cotswolds with 32.8% (range 31.2–34.4%), ahead of LD (23.9%) by 8.9 pts.</description>
       <content:encoded><![CDATA[<p><strong>CON HOLD: Projected to retain North Cotswolds with 32.8% (range 31.2–34.4%), ahead of LD (23.9%) by 8.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>CON</strong></td><td>32.8%</td><td>31.2% – 34.4%</td></tr><tr><td><strong>LD</strong></td><td>23.9%</td><td>21.6% – 27.1%</td></tr><tr><td><strong>REF</strong></td><td>19.6%</td><td>18.0% – 21.3%</td></tr><tr><td><strong>LAB</strong></td><td>13.4%</td><td>9.9% – 15.9%</td></tr><tr><td><strong>GRN</strong></td><td>9.8%</td><td>8.2% – 11.4%</td></tr><tr><td><strong>OTH</strong></td><td>0.3%</td><td>0.0% – 2.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/north-cotswolds'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: LD needs a 4.4% swing to challenge CON in North Cotswolds</title>
       <link>https://pollingdata.uk/constituency/north-cotswolds</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/north-cotswolds#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In North Cotswolds, CON leads on 32.8% followed by LD on 23.9%. A swing of 4.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In North Cotswolds, CON leads on 32.8% followed by LD on 23.9%. A swing of 4.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/north-cotswolds'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

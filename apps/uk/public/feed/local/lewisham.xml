@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/lewisham</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Lewisham (19 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/lewisham.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Lewisham Council: GRN Mayor (54 Seats)</title>
       <link>https://pollingdata.uk/local/lewisham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham#control-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>Lewisham Council status: GRN Mayor. Composition (54 total seats): Labour: 14, Green: 39, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Lewisham Council (London)</strong></p><p><strong>Political Control:</strong> GRN Mayor</p><p><strong>Seat Distribution (54 seats):</strong> Labour: 14, Green: 39, Other: 1</p><p><a href='https://pollingdata.uk/local/lewisham'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bellingham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/bellingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/bellingham#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Bellingham</category>
       <description>Bellingham ward projected shares: LAB 52.5%, GRN 20.6%, REF 13.3%, CON 8.5%.</description>
       <content:encoded><![CDATA[<p><strong>Bellingham Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.5%</td></tr><tr><td>GRN</td><td>20.6%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>CON</td><td>8.5%</td></tr><tr><td>LD</td><td>3.6%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/bellingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Blackheath Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/blackheath</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/blackheath#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Blackheath</category>
       <description>Blackheath ward projected shares: LAB 48.0%, GRN 29.8%, REF 8.4%, LD 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Blackheath Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>48.0%</td></tr><tr><td>GRN</td><td>29.8%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>LD</td><td>6.5%</td></tr><tr><td>CON</td><td>6.4%</td></tr><tr><td>OTH</td><td>0.8%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/blackheath'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Brockley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/brockley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/brockley#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Brockley</category>
       <description>Brockley ward projected shares: LAB 50.3%, GRN 29.4%, REF 7.6%, LD 6.7%.</description>
       <content:encoded><![CDATA[<p><strong>Brockley Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.3%</td></tr><tr><td>GRN</td><td>29.4%</td></tr><tr><td>REF</td><td>7.6%</td></tr><tr><td>LD</td><td>6.7%</td></tr><tr><td>CON</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/brockley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Catford South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/catford-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/catford-south#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Catford South</category>
       <description>Catford South ward projected shares: LAB 50.3%, GRN 18.2%, REF 13.2%, CON 11.7%.</description>
       <content:encoded><![CDATA[<p><strong>Catford South Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.3%</td></tr><tr><td>GRN</td><td>18.2%</td></tr><tr><td>REF</td><td>13.2%</td></tr><tr><td>CON</td><td>11.7%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>OTH</td><td>1.5%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/catford-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Crofton Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/crofton-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/crofton-park#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Crofton Park</category>
       <description>Crofton Park ward projected shares: LAB 52.0%, GRN 26.3%, REF 8.1%, CON 6.7%.</description>
       <content:encoded><![CDATA[<p><strong>Crofton Park Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>52.0%</td></tr><tr><td>GRN</td><td>26.3%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>CON</td><td>6.7%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/crofton-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Deptford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/deptford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/deptford#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Deptford</category>
       <description>Deptford ward projected shares: LAB 55.3%, GRN 26.0%, REF 7.8%, LD 5.0%.</description>
       <content:encoded><![CDATA[<p><strong>Deptford Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>55.3%</td></tr><tr><td>GRN</td><td>26.0%</td></tr><tr><td>REF</td><td>7.8%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>CON</td><td>4.6%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/deptford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Downham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/downham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/downham#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Downham</category>
       <description>Downham ward projected shares: LAB 50.9%, GRN 18.0%, REF 14.6%, CON 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>Downham Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.9%</td></tr><tr><td>GRN</td><td>18.0%</td></tr><tr><td>REF</td><td>14.6%</td></tr><tr><td>CON</td><td>10.6%</td></tr><tr><td>LD</td><td>4.3%</td></tr><tr><td>OTH</td><td>1.3%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/downham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Evelyn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/evelyn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/evelyn#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Evelyn</category>
       <description>Evelyn ward projected shares: LAB 44.4%, GRN 37.3%, REF 7.6%, LD 5.0%.</description>
       <content:encoded><![CDATA[<p><strong>Evelyn Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>44.4%</td></tr><tr><td>GRN</td><td>37.3%</td></tr><tr><td>REF</td><td>7.6%</td></tr><tr><td>LD</td><td>5.0%</td></tr><tr><td>CON</td><td>4.4%</td></tr><tr><td>OTH</td><td>1.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/evelyn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Forest Hill Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/forest-hill</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/forest-hill#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Forest Hill</category>
       <description>Forest Hill ward projected shares: LAB 53.3%, GRN 25.5%, REF 8.0%, CON 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Forest Hill Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>53.3%</td></tr><tr><td>GRN</td><td>25.5%</td></tr><tr><td>REF</td><td>8.0%</td></tr><tr><td>CON</td><td>6.5%</td></tr><tr><td>LD</td><td>5.9%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/forest-hill'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Grove Park Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/lewisham/grove-park</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/lewisham/grove-park#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Grove Park</category>
       <description>Grove Park ward projected shares: LAB 50.3%, GRN 19.4%, REF 13.6%, CON 10.6%.</description>
       <content:encoded><![CDATA[<p><strong>Grove Park Ward (Lewisham)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>50.3%</td></tr><tr><td>GRN</td><td>19.4%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>CON</td><td>10.6%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>OTH</td><td>1.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/lewisham/grove-park'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

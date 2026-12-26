@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/melksham-and-devizes</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Melksham and Devizes (South West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/melksham-and-devizes.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Melksham and Devizes: LD HOLD: Projected to retain Melksham and Devizes with 33.9% (range 31.1–37.9%), ahead of CON (32.7%) by 1.2 pts. Battleground alert: models diverge (UNS: LD, RPS: CON, DEM: CON).</title>
       <link>https://pollingdata.uk/constituency/melksham-and-devizes</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/melksham-and-devizes#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>LD HOLD: Projected to retain Melksham and Devizes with 33.9% (range 31.1–37.9%), ahead of CON (32.7%) by 1.2 pts. Battleground alert: models diverge (UNS: LD, RPS: CON, DEM: CON).</description>
       <content:encoded><![CDATA[<p><strong>LD HOLD: Projected to retain Melksham and Devizes with 33.9% (range 31.1–37.9%), ahead of CON (32.7%) by 1.2 pts. Battleground alert: models diverge (UNS: LD, RPS: CON, DEM: CON).</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LD</strong></td><td>33.9%</td><td>31.1% – 37.9%</td></tr><tr><td><strong>CON</strong></td><td>32.7%</td><td>30.8% – 34.4%</td></tr><tr><td><strong>REF</strong></td><td>19.9%</td><td>18.3% – 21.5%</td></tr><tr><td><strong>GRN</strong></td><td>7.1%</td><td>5.3% – 9.2%</td></tr><tr><td><strong>LAB</strong></td><td>6.2%</td><td>1.7% – 9.2%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.0%</td><td>0.0% – 1.5%</td></tr></table><p><a href='https://pollingdata.uk/constituency/melksham-and-devizes'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 0.6% swing to challenge LD in Melksham and Devizes</title>
       <link>https://pollingdata.uk/constituency/melksham-and-devizes</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/melksham-and-devizes#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Melksham and Devizes, LD leads on 33.9% followed by CON on 32.7%. A swing of 0.6% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Melksham and Devizes, LD leads on 33.9% followed by CON on 32.7%. A swing of 0.6% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/melksham-and-devizes'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/dumfries-and-galloway</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Dumfries and Galloway (12 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/dumfries-and-galloway.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Dumfries and Galloway Council: SNP/LAB/IND/LD (43 Seats)</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway#control-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>Dumfries and Galloway Council status: SNP/LAB/IND/LD. Composition (43 total seats): Labour: 8, Conservative: 10, Lib Dem: 1, SNP: 11, Other: 13.</description>
       <content:encoded><![CDATA[<p><strong>Dumfries and Galloway Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP/LAB/IND/LD</p><p><strong>Seat Distribution (43 seats):</strong> Labour: 8, Conservative: 10, Lib Dem: 1, SNP: 11, Other: 13</p><p><a href='https://pollingdata.uk/local/dumfries-and-galloway'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Abbey Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/abbey</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/abbey#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Abbey</category>
       <description>Abbey ward projected shares: SNP 27.8%, CON 27.2%, LAB 23.4%, REF 13.5%.</description>
       <content:encoded><![CDATA[<p><strong>Abbey Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>27.8%</td></tr><tr><td>CON</td><td>27.2%</td></tr><tr><td>LAB</td><td>23.4%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>GRN</td><td>4.4%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/abbey'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Annandale East and Eskdale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/annandale-east-and-eskdale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/annandale-east-and-eskdale#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Annandale East and Eskdale</category>
       <description>Annandale East and Eskdale ward projected shares: CON 36.0%, SNP 24.0%, LAB 17.1%, REF 13.3%.</description>
       <content:encoded><![CDATA[<p><strong>Annandale East and Eskdale Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>36.0%</td></tr><tr><td>SNP</td><td>24.0%</td></tr><tr><td>LAB</td><td>17.1%</td></tr><tr><td>REF</td><td>13.3%</td></tr><tr><td>GRN</td><td>4.9%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/annandale-east-and-eskdale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Annandale North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/annandale-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/annandale-north#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Annandale North</category>
       <description>Annandale North ward projected shares: CON 31.7%, SNP 25.2%, LAB 19.4%, REF 13.5%.</description>
       <content:encoded><![CDATA[<p><strong>Annandale North Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>31.7%</td></tr><tr><td>SNP</td><td>25.2%</td></tr><tr><td>LAB</td><td>19.4%</td></tr><tr><td>REF</td><td>13.5%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LD</td><td>4.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/annandale-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Annandale South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/annandale-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/annandale-south#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Annandale South</category>
       <description>Annandale South ward projected shares: CON 32.3%, SNP 25.7%, LAB 17.7%, REF 14.3%.</description>
       <content:encoded><![CDATA[<p><strong>Annandale South Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>32.3%</td></tr><tr><td>SNP</td><td>25.7%</td></tr><tr><td>LAB</td><td>17.7%</td></tr><tr><td>REF</td><td>14.3%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>4.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/annandale-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Castle Douglas and Crocketford Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/castle-douglas-and-crocketford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/castle-douglas-and-crocketford#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Castle Douglas and Crocketford</category>
       <description>Castle Douglas and Crocketford ward projected shares: CON 30.6%, SNP 26.8%, LAB 20.5%, REF 13.9%.</description>
       <content:encoded><![CDATA[<p><strong>Castle Douglas and Crocketford Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.6%</td></tr><tr><td>SNP</td><td>26.8%</td></tr><tr><td>LAB</td><td>20.5%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/castle-douglas-and-crocketford'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Dee and Glenkens Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/dee-and-glenkens</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/dee-and-glenkens#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Dee and Glenkens</category>
       <description>Dee and Glenkens ward projected shares: CON 29.1%, SNP 28.3%, LAB 21.0%, REF 13.4%.</description>
       <content:encoded><![CDATA[<p><strong>Dee and Glenkens Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.1%</td></tr><tr><td>SNP</td><td>28.3%</td></tr><tr><td>LAB</td><td>21.0%</td></tr><tr><td>REF</td><td>13.4%</td></tr><tr><td>GRN</td><td>4.5%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/dee-and-glenkens'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Lochar Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/lochar</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/lochar#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Lochar</category>
       <description>Lochar ward projected shares: CON 28.1%, SNP 26.7%, LAB 22.2%, REF 13.6%.</description>
       <content:encoded><![CDATA[<p><strong>Lochar Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>28.1%</td></tr><tr><td>SNP</td><td>26.7%</td></tr><tr><td>LAB</td><td>22.2%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/lochar'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Mid and Upper Nithsdale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/mid-and-upper-nithsdale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/mid-and-upper-nithsdale#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Mid and Upper Nithsdale</category>
       <description>Mid and Upper Nithsdale ward projected shares: CON 30.6%, SNP 26.3%, LAB 19.3%, REF 13.8%.</description>
       <content:encoded><![CDATA[<p><strong>Mid and Upper Nithsdale Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>30.6%</td></tr><tr><td>SNP</td><td>26.3%</td></tr><tr><td>LAB</td><td>19.3%</td></tr><tr><td>REF</td><td>13.8%</td></tr><tr><td>GRN</td><td>5.2%</td></tr><tr><td>LD</td><td>4.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/mid-and-upper-nithsdale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Mid Galloway and Wigtown West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/mid-galloway-and-wigtown-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/mid-galloway-and-wigtown-west#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Mid Galloway and Wigtown West</category>
       <description>Mid Galloway and Wigtown West ward projected shares: CON 29.6%, SNP 28.1%, LAB 19.2%, REF 15.1%.</description>
       <content:encoded><![CDATA[<p><strong>Mid Galloway and Wigtown West Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>29.6%</td></tr><tr><td>SNP</td><td>28.1%</td></tr><tr><td>LAB</td><td>19.2%</td></tr><tr><td>REF</td><td>15.1%</td></tr><tr><td>GRN</td><td>4.6%</td></tr><tr><td>LD</td><td>3.1%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/mid-galloway-and-wigtown-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Nith Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/dumfries-and-galloway/nith</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/dumfries-and-galloway/nith#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Nith</category>
       <description>Nith ward projected shares: SNP 28.8%, CON 27.4%, LAB 21.7%, REF 13.6%.</description>
       <content:encoded><![CDATA[<p><strong>Nith Ward (Dumfries and Galloway)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>28.8%</td></tr><tr><td>CON</td><td>27.4%</td></tr><tr><td>LAB</td><td>21.7%</td></tr><tr><td>REF</td><td>13.6%</td></tr><tr><td>GRN</td><td>4.7%</td></tr><tr><td>LD</td><td>3.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/dumfries-and-galloway/nith'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/camborne-and-redruth</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Camborne and Redruth (South West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/camborne-and-redruth.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Camborne and Redruth: LAB HOLD: Projected to retain Camborne and Redruth with 33.9% (range 31.8–36.6%), ahead of REF (26.9%) by 7.0 pts.</title>
       <link>https://pollingdata.uk/constituency/camborne-and-redruth</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/camborne-and-redruth#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Camborne and Redruth with 33.9% (range 31.8–36.6%), ahead of REF (26.9%) by 7.0 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Camborne and Redruth with 33.9% (range 31.8–36.6%), ahead of REF (26.9%) by 7.0 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>33.9%</td><td>31.8% – 36.6%</td></tr><tr><td><strong>REF</strong></td><td>26.9%</td><td>24.3% – 29.0%</td></tr><tr><td><strong>CON</strong></td><td>22.4%</td><td>20.7% – 24.2%</td></tr><tr><td><strong>GRN</strong></td><td>9.1%</td><td>7.5% – 10.9%</td></tr><tr><td><strong>LD</strong></td><td>6.7%</td><td>4.9% – 8.4%</td></tr><tr><td><strong>OTH</strong></td><td>0.8%</td><td>0.0% – 2.7%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/camborne-and-redruth'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 3.5% swing to challenge LAB in Camborne and Redruth</title>
       <link>https://pollingdata.uk/constituency/camborne-and-redruth</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/camborne-and-redruth#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Camborne and Redruth, LAB leads on 33.9% followed by REF on 26.9%. A swing of 3.5% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Camborne and Redruth, LAB leads on 33.9% followed by REF on 26.9%. A swing of 3.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/camborne-and-redruth'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

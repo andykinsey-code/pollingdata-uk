@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk</link>
     <description>Daily rolling polling average, seat projections across all 650 Westminster constituencies, latest opinion polls, and macro election commentary.</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:00 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Projected Outcome: Labour Majority (333 of 650 seats, overall majority of 8).</title>
       <link>https://pollingdata.uk/</link>
-      <guid isPermaLink="false">https://pollingdata.uk/#macro-202612260538</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:00 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/#macro-202612261737</guid>
+      <pubDate>Sat, 26 Dec 2026 17:37:00 +0000</pubDate>
       <description>Following the latest Find Out Now survey (23 Dec), our rolling polling average and Combo Consensus model put Labour on 28.0% (333 seats), Conservatives on 22.0% (137 seats), Reform UK on 21.2% (62 seats), Lib Dems on 9.9% (68 seats), and Greens on 9.8% (6 seats). Projected Outcome: Labour Majority (333 of 650 seats, overall majority of 8).</description>
       <content:encoded><![CDATA[<p><strong>Projected Outcome: Labour Majority (333 of 650 seats, overall majority of 8).</strong></p><p>Following the latest Find Out Now survey (23 Dec), our rolling polling average and Combo Consensus model put Labour on 28.0% (333 seats), Conservatives on 22.0% (137 seats), Reform UK on 21.2% (62 seats), Lib Dems on 9.9% (68 seats), and Greens on 9.8% (6 seats). Projected Outcome: Labour Majority (333 of 650 seats, overall majority of 8).</p><h3>Polling Average &amp; Projected Seats</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Vote Share</th><th>Projected Seats</th></tr><tr><td><strong>LAB</strong></td><td>28.0%</td><td>0</td></tr><tr><td><strong>CON</strong></td><td>22.0%</td><td>0</td></tr><tr><td><strong>REF</strong></td><td>21.2%</td><td>0</td></tr><tr><td><strong>LD</strong></td><td>9.9%</td><td>0</td></tr><tr><td><strong>GRN</strong></td><td>9.8%</td><td>0</td></tr><tr><td><strong>SNP</strong></td><td>2.7%</td><td>0</td></tr><tr><td><strong>PC</strong></td><td>1.1%</td><td>0</td></tr><tr><td><strong>OTH</strong></td><td>3.8%</td><td>0</td></tr></table><p><a href='https://pollingdata.uk'>View interactive constituency maps, multi-model ranges, and seat simulator on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -179,7 +179,7 @@
       <title>2025 By-election: Runcorn And Helsby</title>
       <link>https://pollingdata.uk/constituency/runcorn-and-helsby</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/runcorn-and-helsby</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:00 +0000</pubDate>
       <description>Result/Update: Winner RFM. Vote shares: LAB 38.7%, CON 7.2%, REF 38.7%, LD 2.9%, GRN 7.1%, OTH 5.4%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner RFM. Vote shares: LAB 38.7%, CON 7.2%, REF 38.7%, LD 2.9%, GRN 7.1%, OTH 5.4%.</p><p><a href='https://pollingdata.uk/constituency/runcorn-and-helsby'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -187,7 +187,7 @@
       <title>2026 By-election: Gorton And Denton</title>
       <link>https://pollingdata.uk/constituency/gorton-and-denton</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/gorton-and-denton</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:00 +0000</pubDate>
       <description>Result/Update: Winner GRN. Vote shares: LAB 25.4%, CON 1.9%, REF 28.7%, LD 1.8%, GRN 40.7%, OTH 1.4%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner GRN. Vote shares: LAB 25.4%, CON 1.9%, REF 28.7%, LD 1.8%, GRN 40.7%, OTH 1.4%.</p><p><a href='https://pollingdata.uk/constituency/gorton-and-denton'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -195,7 +195,7 @@
       <title>2026 By-election: Makerfield</title>
       <link>https://pollingdata.uk/constituency/makerfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/makerfield</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:00 +0000</pubDate>
       <description>Result/Update: Winner LAB. Vote shares: LAB 54.8%, CON 2.2%, REF 34.5%, LD 0.4%, GRN 0.7%, OTH 7.4%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner LAB. Vote shares: LAB 54.8%, CON 2.2%, REF 34.5%, LD 0.4%, GRN 0.7%, OTH 7.4%.</p><p><a href='https://pollingdata.uk/constituency/makerfield'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -203,7 +203,7 @@
       <title>2026 By-election: Aberdeen South</title>
       <link>https://pollingdata.uk/constituency/aberdeen-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/aberdeen-south</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:00 +0000</pubDate>
       <description>Result/Update: Winner CON. Vote shares: LAB 5.4%, CON 49.5%, REF 8.6%, LD 4.4%, GRN 3.4%, SNP 28.6%, OTH 0.2%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner CON. Vote shares: LAB 5.4%, CON 49.5%, REF 8.6%, LD 4.4%, GRN 3.4%, SNP 28.6%, OTH 0.2%.</p><p><a href='https://pollingdata.uk/constituency/aberdeen-south'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>
@@ -211,7 +211,7 @@
       <title>2026 By-election: Arbroath And Broughty Ferry</title>
       <link>https://pollingdata.uk/constituency/arbroath-and-broughty-ferry</link>
       <guid isPermaLink="false">https://pollingdata.uk/byelection/arbroath-and-broughty-ferry</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:00 +0000</pubDate>
       <description>Result/Update: Winner SNP. Vote shares: LAB 15.4%, CON 19.0%, REF 18.3%, LD 6.1%, SNP 41.2%.</description>
       <content:encoded><![CDATA[<p>Result/Update: Winner SNP. Vote shares: LAB 15.4%, CON 19.0%, REF 18.3%, LD 6.1%, SNP 41.2%.</p><p><a href='https://pollingdata.uk/constituency/arbroath-and-broughty-ferry'>View Constituency Breakdown</a></p>]]></content:encoded>
     </item>

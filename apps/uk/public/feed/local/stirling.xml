@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/stirling</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Stirling (7 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/stirling.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Stirling Council: SNP min (23 Seats)</title>
       <link>https://pollingdata.uk/local/stirling</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling#control-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>Stirling Council status: SNP min. Composition (23 total seats): Labour: 4, Conservative: 7, SNP: 10, Green: 1, Other: 1.</description>
       <content:encoded><![CDATA[<p><strong>Stirling Council (Scotland)</strong></p><p><strong>Political Control:</strong> SNP min</p><p><strong>Seat Distribution (23 seats):</strong> Labour: 4, Conservative: 7, SNP: 10, Green: 1, Other: 1</p><p><a href='https://pollingdata.uk/local/stirling'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Bannockburn Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/stirling/bannockburn</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling/bannockburn#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Bannockburn</category>
       <description>Bannockburn ward projected shares: SNP 33.0%, LAB 28.0%, CON 17.4%, REF 12.0%.</description>
       <content:encoded><![CDATA[<p><strong>Bannockburn Ward (Stirling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>33.0%</td></tr><tr><td>LAB</td><td>28.0%</td></tr><tr><td>CON</td><td>17.4%</td></tr><tr><td>REF</td><td>12.0%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>3.0%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stirling/bannockburn'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Dunblane and Bridge of Allan Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/stirling/dunblane-and-bridge-of-allan</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling/dunblane-and-bridge-of-allan#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Dunblane and Bridge of Allan</category>
       <description>Dunblane and Bridge of Allan ward projected shares: SNP 31.4%, LAB 27.4%, CON 20.2%, REF 9.6%.</description>
       <content:encoded><![CDATA[<p><strong>Dunblane and Bridge of Allan Ward (Stirling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>31.4%</td></tr><tr><td>LAB</td><td>27.4%</td></tr><tr><td>CON</td><td>20.2%</td></tr><tr><td>REF</td><td>9.6%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stirling/dunblane-and-bridge-of-allan'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Forth and Endrick Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/stirling/forth-and-endrick</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling/forth-and-endrick#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Forth and Endrick</category>
       <description>Forth and Endrick ward projected shares: SNP 31.2%, LAB 28.5%, CON 19.7%, REF 10.3%.</description>
       <content:encoded><![CDATA[<p><strong>Forth and Endrick Ward (Stirling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>31.2%</td></tr><tr><td>LAB</td><td>28.5%</td></tr><tr><td>CON</td><td>19.7%</td></tr><tr><td>REF</td><td>10.3%</td></tr><tr><td>GRN</td><td>6.3%</td></tr><tr><td>LD</td><td>3.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stirling/forth-and-endrick'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Stirling East Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/stirling/stirling-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling/stirling-east#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Stirling East</category>
       <description>Stirling East ward projected shares: SNP 32.9%, LAB 30.6%, CON 16.0%, REF 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Stirling East Ward (Stirling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>32.9%</td></tr><tr><td>LAB</td><td>30.6%</td></tr><tr><td>CON</td><td>16.0%</td></tr><tr><td>REF</td><td>10.7%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LD</td><td>3.2%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stirling/stirling-east'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Stirling North Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/stirling/stirling-north</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling/stirling-north#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Stirling North</category>
       <description>Stirling North ward projected shares: SNP 34.8%, LAB 32.2%, CON 11.3%, REF 8.9%.</description>
       <content:encoded><![CDATA[<p><strong>Stirling North Ward (Stirling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>34.8%</td></tr><tr><td>LAB</td><td>32.2%</td></tr><tr><td>CON</td><td>11.3%</td></tr><tr><td>REF</td><td>8.9%</td></tr><tr><td>GRN</td><td>8.6%</td></tr><tr><td>LD</td><td>4.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stirling/stirling-north'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Stirling West Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/stirling/stirling-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling/stirling-west#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Stirling West</category>
       <description>Stirling West ward projected shares: SNP 32.2%, LAB 27.5%, CON 19.0%, REF 10.3%.</description>
       <content:encoded><![CDATA[<p><strong>Stirling West Ward (Stirling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>32.2%</td></tr><tr><td>LAB</td><td>27.5%</td></tr><tr><td>CON</td><td>19.0%</td></tr><tr><td>REF</td><td>10.3%</td></tr><tr><td>GRN</td><td>7.1%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stirling/stirling-west'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Trossachs and Teith Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/stirling/trossachs-and-teith</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/stirling/trossachs-and-teith#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Trossachs and Teith</category>
       <description>Trossachs and Teith ward projected shares: SNP 32.6%, LAB 26.8%, CON 19.4%, REF 10.7%.</description>
       <content:encoded><![CDATA[<p><strong>Trossachs and Teith Ward (Stirling)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>32.6%</td></tr><tr><td>LAB</td><td>26.8%</td></tr><tr><td>CON</td><td>19.4%</td></tr><tr><td>REF</td><td>10.7%</td></tr><tr><td>GRN</td><td>6.7%</td></tr><tr><td>LD</td><td>3.8%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/stirling/trossachs-and-teith'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

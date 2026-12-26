@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/warwick-and-leamington</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Warwick and Leamington (West Midlands).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/warwick-and-leamington.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Warwick and Leamington: LAB HOLD: Projected to retain Warwick and Leamington with 41.7% (range 39.7–44.2%), ahead of CON (22.0%) by 19.7 pts.</title>
       <link>https://pollingdata.uk/constituency/warwick-and-leamington</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/warwick-and-leamington#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Warwick and Leamington with 41.7% (range 39.7–44.2%), ahead of CON (22.0%) by 19.7 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Warwick and Leamington with 41.7% (range 39.7–44.2%), ahead of CON (22.0%) by 19.7 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>41.7%</td><td>39.7% – 44.2%</td></tr><tr><td><strong>CON</strong></td><td>22.0%</td><td>20.1% – 23.7%</td></tr><tr><td><strong>REF</strong></td><td>16.3%</td><td>14.3% – 18.7%</td></tr><tr><td><strong>GRN</strong></td><td>13.6%</td><td>10.9% – 15.7%</td></tr><tr><td><strong>LD</strong></td><td>6.2%</td><td>4.0% – 8.0%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/warwick-and-leamington'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 9.9% swing to challenge LAB in Warwick and Leamington</title>
       <link>https://pollingdata.uk/constituency/warwick-and-leamington</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/warwick-and-leamington#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Warwick and Leamington, LAB leads on 41.7% followed by CON on 22.0%. A swing of 9.9% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Warwick and Leamington, LAB leads on 41.7% followed by CON on 22.0%. A swing of 9.9% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/warwick-and-leamington'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

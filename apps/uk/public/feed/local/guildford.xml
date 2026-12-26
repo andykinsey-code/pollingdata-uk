@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/guildford</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for Guildford (21 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/guildford.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Guildford Council: LD min (48 Seats)</title>
       <link>https://pollingdata.uk/local/guildford</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford#control-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>Guildford Council status: LD min. Composition (48 total seats): Labour: 3, Conservative: 10, Lib Dem: 25, Other: 10.</description>
       <content:encoded><![CDATA[<p><strong>Guildford Council (South East)</strong></p><p><strong>Political Control:</strong> LD min</p><p><strong>Seat Distribution (48 seats):</strong> Labour: 3, Conservative: 10, Lib Dem: 25, Other: 10</p><p><a href='https://pollingdata.uk/local/guildford'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Ash South Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/ash-south</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/ash-south#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Ash South</category>
       <description>Ash South ward projected shares: OTH 46.9%, LD 34.0%, CON 19.1%.</description>
       <content:encoded><![CDATA[<p><strong>Ash South Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>46.9%</td></tr><tr><td>LD</td><td>34.0%</td></tr><tr><td>CON</td><td>19.1%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/ash-south'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>Ash Vale Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/ash-vale</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/ash-vale#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Ash Vale</category>
       <description>Ash Vale ward projected shares: CON 42.0%, LD 35.5%, REF 13.9%, GRN 5.1%.</description>
       <content:encoded><![CDATA[<p><strong>Ash Vale Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>42.0%</td></tr><tr><td>LD</td><td>35.5%</td></tr><tr><td>REF</td><td>13.9%</td></tr><tr><td>GRN</td><td>5.1%</td></tr><tr><td>LAB</td><td>3.1%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/ash-vale'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Ash Wharf Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/ash-wharf</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/ash-wharf#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Ash Wharf</category>
       <description>Ash Wharf ward projected shares: CON 41.5%, LD 34.9%, REF 15.2%, GRN 5.0%.</description>
       <content:encoded><![CDATA[<p><strong>Ash Wharf Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>41.5%</td></tr><tr><td>LD</td><td>34.9%</td></tr><tr><td>REF</td><td>15.2%</td></tr><tr><td>GRN</td><td>5.0%</td></tr><tr><td>LAB</td><td>3.0%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr><tr><td>OTH</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/ash-wharf'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Bellfields &amp; Slyfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/bellfields-and-slyfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/bellfields-and-slyfield#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Bellfields &amp; Slyfield</category>
       <description>Bellfields &amp; Slyfield ward projected shares: LAB 36.1%, CON 25.8%, LD 24.2%, OTH 13.9%.</description>
       <content:encoded><![CDATA[<p><strong>Bellfields &amp; Slyfield Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.1%</td></tr><tr><td>CON</td><td>25.8%</td></tr><tr><td>LD</td><td>24.2%</td></tr><tr><td>OTH</td><td>13.9%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/bellfields-and-slyfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Burpham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/burpham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/burpham#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Burpham</category>
       <description>Burpham ward projected shares: LD 41.1%, CON 30.5%, REF 15.0%, GRN 7.2%.</description>
       <content:encoded><![CDATA[<p><strong>Burpham Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>41.1%</td></tr><tr><td>CON</td><td>30.5%</td></tr><tr><td>REF</td><td>15.0%</td></tr><tr><td>GRN</td><td>7.2%</td></tr><tr><td>LAB</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/burpham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Castle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/castle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/castle#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Castle</category>
       <description>Castle ward projected shares: OTH 36.4%, CON 34.1%, LD 18.1%, LAB 11.4%.</description>
       <content:encoded><![CDATA[<p><strong>Castle Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>OTH</td><td>36.4%</td></tr><tr><td>CON</td><td>34.1%</td></tr><tr><td>LD</td><td>18.1%</td></tr><tr><td>LAB</td><td>11.4%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/castle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Clandon &amp; Horsley Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/clandon-and-horsley</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/clandon-and-horsley#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Clandon &amp; Horsley</category>
       <description>Clandon &amp; Horsley ward projected shares: LD 37.9%, CON 36.9%, REF 14.4%, GRN 5.8%.</description>
       <content:encoded><![CDATA[<p><strong>Clandon &amp; Horsley Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>37.9%</td></tr><tr><td>CON</td><td>36.9%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>5.8%</td></tr><tr><td>LAB</td><td>4.6%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/clandon-and-horsley'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Effingham Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/effingham</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/effingham#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Effingham</category>
       <description>Effingham ward projected shares: LD 38.5%, CON 35.3%, REF 14.9%, GRN 6.1%.</description>
       <content:encoded><![CDATA[<p><strong>Effingham Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>38.5%</td></tr><tr><td>CON</td><td>35.3%</td></tr><tr><td>REF</td><td>14.9%</td></tr><tr><td>GRN</td><td>6.1%</td></tr><tr><td>LAB</td><td>4.7%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/effingham'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Merrow Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/merrow</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/merrow#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Merrow</category>
       <description>Merrow ward projected shares: LD 40.7%, CON 32.6%, REF 14.4%, GRN 6.5%.</description>
       <content:encoded><![CDATA[<p><strong>Merrow Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>40.7%</td></tr><tr><td>CON</td><td>32.6%</td></tr><tr><td>REF</td><td>14.4%</td></tr><tr><td>GRN</td><td>6.5%</td></tr><tr><td>LAB</td><td>5.4%</td></tr><tr><td>OTH</td><td>0.2%</td></tr><tr><td>SNP</td><td>0.1%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/merrow'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Normandy &amp; Pirbright Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/guildford/normandy-and-pirbright</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/guildford/normandy-and-pirbright#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Normandy &amp; Pirbright</category>
       <description>Normandy &amp; Pirbright ward projected shares: CON 58.9%, OTH 20.4%, LD 11.3%, LAB 9.3%.</description>
       <content:encoded><![CDATA[<p><strong>Normandy &amp; Pirbright Ward (Guildford)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>CON</td><td>58.9%</td></tr><tr><td>OTH</td><td>20.4%</td></tr><tr><td>LD</td><td>11.3%</td></tr><tr><td>LAB</td><td>9.3%</td></tr></table><p><a href='https://pollingdata.uk/local/guildford/normandy-and-pirbright'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

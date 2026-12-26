@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/local/city-of-edinburgh</link>
     <description>Local council majority status, ward projections, by-election results, and May local election updates for City of Edinburgh (17 wards).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/local/city-of-edinburgh.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>City of Edinburgh Council: No overall control (0 Seats)</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh#control-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>City of Edinburgh Council status: No overall control. Composition (0 total seats): .</description>
       <content:encoded><![CDATA[<p><strong>City of Edinburgh Council (Scotland)</strong></p><p><strong>Political Control:</strong> No overall control</p><p><strong>Seat Distribution (0 seats):</strong> </p><p><a href='https://pollingdata.uk/local/city-of-edinburgh'>View full borough demographics, ward maps, and upcoming local elections</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Almond Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/almond</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/almond#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Almond</category>
       <description>Almond ward projected shares: LD 41.1%, SNP 23.8%, LAB 13.6%, REF 8.0%.</description>
       <content:encoded><![CDATA[<p><strong>Almond Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>41.1%</td></tr><tr><td>SNP</td><td>23.8%</td></tr><tr><td>LAB</td><td>13.6%</td></tr><tr><td>REF</td><td>8.0%</td></tr><tr><td>GRN</td><td>7.9%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/almond'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -28,7 +28,7 @@
       <title>City Centre Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/city-centre</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/city-centre#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: City Centre</category>
       <description>City Centre ward projected shares: LAB 35.5%, SNP 30.1%, GRN 14.9%, LD 8.7%.</description>
       <content:encoded><![CDATA[<p><strong>City Centre Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>35.5%</td></tr><tr><td>SNP</td><td>30.1%</td></tr><tr><td>GRN</td><td>14.9%</td></tr><tr><td>LD</td><td>8.7%</td></tr><tr><td>REF</td><td>6.2%</td></tr><tr><td>CON</td><td>3.9%</td></tr><tr><td>OTH</td><td>0.5%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/city-centre'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -37,7 +37,7 @@
       <title>Colinton/Fairmilehead Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/colinton-fairmilehead</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/colinton-fairmilehead#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Colinton/Fairmilehead</category>
       <description>Colinton/Fairmilehead ward projected shares: LAB 40.8%, SNP 23.4%, CON 12.5%, GRN 9.8%.</description>
       <content:encoded><![CDATA[<p><strong>Colinton/Fairmilehead Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>40.8%</td></tr><tr><td>SNP</td><td>23.4%</td></tr><tr><td>CON</td><td>12.5%</td></tr><tr><td>GRN</td><td>9.8%</td></tr><tr><td>REF</td><td>8.2%</td></tr><tr><td>LD</td><td>4.9%</td></tr><tr><td>OTH</td><td>0.4%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/colinton-fairmilehead'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -46,7 +46,7 @@
       <title>Corstorphine/Murrayfield Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/corstorphine-murrayfield</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/corstorphine-murrayfield#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Corstorphine/Murrayfield</category>
       <description>Corstorphine/Murrayfield ward projected shares: LD 47.3%, SNP 20.3%, LAB 12.1%, REF 7.7%.</description>
       <content:encoded><![CDATA[<p><strong>Corstorphine/Murrayfield Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>47.3%</td></tr><tr><td>SNP</td><td>20.3%</td></tr><tr><td>LAB</td><td>12.1%</td></tr><tr><td>REF</td><td>7.7%</td></tr><tr><td>GRN</td><td>6.2%</td></tr><tr><td>CON</td><td>5.8%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/corstorphine-murrayfield'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -55,7 +55,7 @@
       <title>Craigentinny/Duddingston Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/craigentinny-duddingston</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/craigentinny-duddingston#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Craigentinny/Duddingston</category>
       <description>Craigentinny/Duddingston ward projected shares: SNP 35.4%, LAB 34.2%, GRN 13.1%, REF 8.4%.</description>
       <content:encoded><![CDATA[<p><strong>Craigentinny/Duddingston Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>SNP</td><td>35.4%</td></tr><tr><td>LAB</td><td>34.2%</td></tr><tr><td>GRN</td><td>13.1%</td></tr><tr><td>REF</td><td>8.4%</td></tr><tr><td>CON</td><td>5.5%</td></tr><tr><td>LD</td><td>2.9%</td></tr><tr><td>OTH</td><td>0.3%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/craigentinny-duddingston'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -64,7 +64,7 @@
       <title>Drum Brae/Gyle Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/drum-brae-gyle</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/drum-brae-gyle#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Drum Brae/Gyle</category>
       <description>Drum Brae/Gyle ward projected shares: LD 44.8%, SNP 21.2%, LAB 12.5%, REF 8.1%.</description>
       <content:encoded><![CDATA[<p><strong>Drum Brae/Gyle Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>44.8%</td></tr><tr><td>SNP</td><td>21.2%</td></tr><tr><td>LAB</td><td>12.5%</td></tr><tr><td>REF</td><td>8.1%</td></tr><tr><td>GRN</td><td>6.8%</td></tr><tr><td>CON</td><td>5.7%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/drum-brae-gyle'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -73,7 +73,7 @@
       <title>Forth Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/forth</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/forth#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Forth</category>
       <description>Forth ward projected shares: LAB 34.6%, SNP 28.7%, GRN 16.0%, REF 7.4%.</description>
       <content:encoded><![CDATA[<p><strong>Forth Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>34.6%</td></tr><tr><td>SNP</td><td>28.7%</td></tr><tr><td>GRN</td><td>16.0%</td></tr><tr><td>REF</td><td>7.4%</td></tr><tr><td>CON</td><td>6.6%</td></tr><tr><td>LD</td><td>6.1%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/forth'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -82,7 +82,7 @@
       <title>Fountainbridge/Craiglockhart Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/fountainbridge-craiglockhart</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/fountainbridge-craiglockhart#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Fountainbridge/Craiglockhart</category>
       <description>Fountainbridge/Craiglockhart ward projected shares: LAB 36.2%, SNP 29.0%, GRN 11.7%, CON 9.8%.</description>
       <content:encoded><![CDATA[<p><strong>Fountainbridge/Craiglockhart Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>SNP</td><td>29.0%</td></tr><tr><td>GRN</td><td>11.7%</td></tr><tr><td>CON</td><td>9.8%</td></tr><tr><td>REF</td><td>7.1%</td></tr><tr><td>LD</td><td>5.6%</td></tr><tr><td>OTH</td><td>0.6%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/fountainbridge-craiglockhart'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -91,7 +91,7 @@
       <title>Inverleith Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/inverleith</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/inverleith#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Inverleith</category>
       <description>Inverleith ward projected shares: LD 26.9%, LAB 24.3%, SNP 23.8%, GRN 11.1%.</description>
       <content:encoded><![CDATA[<p><strong>Inverleith Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LD</td><td>26.9%</td></tr><tr><td>LAB</td><td>24.3%</td></tr><tr><td>SNP</td><td>23.8%</td></tr><tr><td>GRN</td><td>11.1%</td></tr><tr><td>REF</td><td>6.8%</td></tr><tr><td>CON</td><td>6.1%</td></tr><tr><td>OTH</td><td>0.9%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/inverleith'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>
@@ -100,7 +100,7 @@
       <title>Leith Ward: Local Election Forecast</title>
       <link>https://pollingdata.uk/local/city-of-edinburgh/leith</link>
       <guid isPermaLink="false">https://pollingdata.uk/local/city-of-edinburgh/leith#projection</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <category>Ward: Leith</category>
       <description>Leith ward projected shares: LAB 36.2%, SNP 31.1%, GRN 14.3%, REF 7.1%.</description>
       <content:encoded><![CDATA[<p><strong>Leith Ward (City of Edinburgh)</strong></p><table border='1' cellpadding='4' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Share</th></tr><tr><td>LAB</td><td>36.2%</td></tr><tr><td>SNP</td><td>31.1%</td></tr><tr><td>GRN</td><td>14.3%</td></tr><tr><td>REF</td><td>7.1%</td></tr><tr><td>LD</td><td>5.5%</td></tr><tr><td>CON</td><td>5.1%</td></tr><tr><td>OTH</td><td>0.7%</td></tr><tr><td>PC</td><td>0.1%</td></tr></table><p><a href='https://pollingdata.uk/local/city-of-edinburgh/leith'>View complete ward demographic profile, history, and candidates</a></p>]]></content:encoded>

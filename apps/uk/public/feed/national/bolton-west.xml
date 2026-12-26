@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/bolton-west</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Bolton West (North West).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/bolton-west.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bolton West: LAB HOLD: Projected to retain Bolton West with 31.6% (range 29.4–34.5%), ahead of REF (26.7%) by 4.9 pts.</title>
       <link>https://pollingdata.uk/constituency/bolton-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/bolton-west#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Bolton West with 31.6% (range 29.4–34.5%), ahead of REF (26.7%) by 4.9 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Bolton West with 31.6% (range 29.4–34.5%), ahead of REF (26.7%) by 4.9 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>31.6%</td><td>29.4% – 34.5%</td></tr><tr><td><strong>REF</strong></td><td>26.7%</td><td>24.3% – 28.6%</td></tr><tr><td><strong>CON</strong></td><td>25.1%</td><td>23.2% – 27.4%</td></tr><tr><td><strong>GRN</strong></td><td>13.3%</td><td>11.1% – 15.1%</td></tr><tr><td><strong>LD</strong></td><td>3.0%</td><td>0.6% – 4.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.2%</td><td>0.0% – 1.8%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/bolton-west'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 2.5% swing to challenge LAB in Bolton West</title>
       <link>https://pollingdata.uk/constituency/bolton-west</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/bolton-west#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Bolton West, LAB leads on 31.6% followed by REF on 26.7%. A swing of 2.5% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Bolton West, LAB leads on 31.6% followed by REF on 26.7%. A swing of 2.5% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/bolton-west'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

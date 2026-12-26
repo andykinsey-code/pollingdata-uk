@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/watford</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Watford (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/watford.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Watford: LAB HOLD: Projected to retain Watford with 30.7% (range 28.6–32.5%), ahead of CON (23.9%) by 6.8 pts.</title>
       <link>https://pollingdata.uk/constituency/watford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/watford#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Watford with 30.7% (range 28.6–32.5%), ahead of CON (23.9%) by 6.8 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Watford with 30.7% (range 28.6–32.5%), ahead of CON (23.9%) by 6.8 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>30.7%</td><td>28.6% – 32.5%</td></tr><tr><td><strong>CON</strong></td><td>23.9%</td><td>21.9% – 25.7%</td></tr><tr><td><strong>REF</strong></td><td>17.7%</td><td>15.9% – 19.8%</td></tr><tr><td><strong>LD</strong></td><td>14.7%</td><td>13.1% – 16.5%</td></tr><tr><td><strong>GRN</strong></td><td>8.9%</td><td>7.3% – 10.5%</td></tr><tr><td><strong>OTH</strong></td><td>3.8%</td><td>2.2% – 5.4%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/watford'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: CON needs a 3.4% swing to challenge LAB in Watford</title>
       <link>https://pollingdata.uk/constituency/watford</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/watford#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Watford, LAB leads on 30.7% followed by CON on 23.9%. A swing of 3.4% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Watford, LAB leads on 30.7% followed by CON on 23.9%. A swing of 3.4% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/watford'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>

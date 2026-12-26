@@ -5,13 +5,13 @@
     <link>https://pollingdata.uk/constituency/bradford-east</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Bradford East (Yorkshire and The Humber).</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:37:11 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/bradford-east.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bradford East: LAB HOLD: Projected to retain Bradford East with 34.0% (range 31.2–36.2%), ahead of REF (21.4%) by 12.6 pts.</title>
       <link>https://pollingdata.uk/constituency/bradford-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/bradford-east#projection-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Bradford East with 34.0% (range 31.2–36.2%), ahead of REF (21.4%) by 12.6 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Bradford East with 34.0% (range 31.2–36.2%), ahead of REF (21.4%) by 12.6 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>34.0%</td><td>31.2% – 36.2%</td></tr><tr><td><strong>REF</strong></td><td>21.4%</td><td>19.0% – 23.3%</td></tr><tr><td><strong>OTH</strong></td><td>20.2%</td><td>16.2% – 26.7%</td></tr><tr><td><strong>GRN</strong></td><td>11.3%</td><td>9.0% – 13.2%</td></tr><tr><td><strong>CON</strong></td><td>8.9%</td><td>6.2% – 11.0%</td></tr><tr><td><strong>LD</strong></td><td>4.0%</td><td>1.4% – 6.1%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr></table><p><a href='https://pollingdata.uk/constituency/bradford-east'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
@@ -19,7 +19,7 @@
       <title>Tactical Focus: REF needs a 6.3% swing to challenge LAB in Bradford East</title>
       <link>https://pollingdata.uk/constituency/bradford-east</link>
       <guid isPermaLink="false">https://pollingdata.uk/constituency/bradford-east#tactical-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 05:38:13 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 17:37:11 +0000</pubDate>
       <description>In Bradford East, LAB leads on 34.0% followed by REF on 21.4%. A swing of 6.3% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Bradford East, LAB leads on 34.0% followed by REF on 21.4%. A swing of 6.3% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/bradford-east'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
