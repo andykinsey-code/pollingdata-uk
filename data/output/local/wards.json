@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:26:32.423Z",
+  "updated_at": "2026-12-28T15:07:14.515Z",
   "total_wards": 8396,
   "wards": [
     {
@@ -259,43 +259,8 @@
       "candidates": [
         {
           "name": "Akila Kanthaswamy",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-02-23"
-        },
-        {
-          "name": "Amy-Marie Stratton",
-          "party": "Scottish Family Party",
-          "election_date": "2023-02-23"
-        },
-        {
-          "name": "Charlie Abel",
-          "party": "Alba Party",
-          "election_date": "2023-02-23"
-        },
-        {
-          "name": "Graeme Stephen Lawrence",
-          "party": "Labour Party",
-          "election_date": "2023-02-23"
-        },
-        {
-          "name": "Mevrick Renson Fernandes",
-          "party": "Liberal Democrats",
-          "election_date": "2023-02-23"
-        },
-        {
-          "name": "Simon McLean",
-          "party": "Independent",
-          "election_date": "2023-02-23"
-        },
-        {
-          "name": "Sylvia Hardie",
-          "party": "Scottish Green Party",
-          "election_date": "2023-02-23"
-        },
-        {
-          "name": "Tomasz Brzezinski",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2023-02-23"
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -381,49 +346,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Aamir Azeem",
-          "party": "Independent",
-          "election_date": "2026-06-25"
-        },
-        {
           "name": "Charlotte Horne",
           "party": "Scottish Green Party",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Edward Obi",
-          "party": "Labour Party",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Fred Bayer",
-          "party": "Trade Unionist and Socialist Coalition",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Jordan Brown",
-          "party": "Reform UK",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Konrad Rekas",
-          "party": "Alliance to Liberate Scotland",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Leon Marwick",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Luke Eveling",
-          "party": "Liberal Democrats",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Marco Oosthuizen",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-06-25"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -509,39 +434,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Becky Rafferty",
-          "party": "Scottish Green Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Jennifer Stewart",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "John Cooke",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Ken McLeod",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Lars Frevert",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Martin Greig",
-          "party": "Liberal Democrats",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Mohamed Abdul Mosobbir",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
+          "name": "John McLeod",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -627,39 +522,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Deena Tissera",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Freddie John",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Hazel Cameron",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Jakub Tomasz Kurpanik",
-          "party": "Scottish Family Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Neil Cameron Copland",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Peter Kennedy",
-          "party": "Scottish Green Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Sam Petchey",
-          "party": "Liberal Democrats",
-          "election_date": "2022-05-05"
+          "name": "Piotr Gawrysiak",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -1109,44 +974,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Freddie John",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-10-08"
-        },
-        {
-          "name": "Jeff Diack",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2026-10-08"
-        },
-        {
-          "name": "John McLeod",
-          "party": "Reform UK",
-          "election_date": "2026-10-08"
-        },
-        {
-          "name": "Kusum Singal",
-          "party": "Independent",
-          "election_date": "2026-10-08"
-        },
-        {
           "name": "Lauren Bird",
           "party": "Scottish Green Party",
-          "election_date": "2026-10-08"
-        },
-        {
-          "name": "Sandy Stephen",
-          "party": "Liberal Democrats",
-          "election_date": "2026-10-08"
-        },
-        {
-          "name": "Simon McLean",
-          "party": "Independent",
-          "election_date": "2026-10-08"
-        },
-        {
-          "name": "Willie Young",
-          "party": "Labour Party",
-          "election_date": "2026-10-08"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -1232,49 +1062,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Ciarán McRae",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "David Maitland",
-          "party": "Alba Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Donna Clark",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Gordon Graham",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Graeme Stephen Lawrence",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Louise McCafferty",
-          "party": "Scottish Green Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Lucas Grant",
-          "party": "Trade Unionist and Socialist Coalition",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Nestor Carlsen-Devereux",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Sam Forman",
-          "party": "Liberal Democrats",
-          "election_date": "2022-05-05"
+          "name": "John Spencer",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -1493,54 +1283,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Brian Allan",
-          "party": "Alba Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Christian Allard",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Esme Houston",
-          "party": "Scottish Green Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Gregor McAbery",
-          "party": "Liberal Democrats",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Lee Fairfull",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Michael Kusznir",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Oren Katz",
-          "party": "Scottish Libertarian Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Paul Dawson",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Simon McLean",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Simon Peter Watson",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
+          "name": "James Wyllie",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -1827,44 +1572,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Glen Reynolds",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Iain Ronald McLachlan Cameron",
-          "party": "Alba Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "James Andrew Low",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "John Cox",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Mike Roy",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Neil Woodward",
+          "name": "Simon Andrew Scott",
           "party": "Scottish Green Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Sandy Leslie",
-          "party": "Liberal Democrats",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Stewart Adams",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -3126,44 +2836,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alan Turner",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Dawn Black",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Dennis Robertson",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Ma Simpson",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
           "name": "Rachel Shanks",
           "party": "Scottish Green Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Raymond James Christie",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Sarah Dickinson",
-          "party": "Liberal Democrats",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Wendy Agnew",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -3343,34 +3018,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alastair Forsyth",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Anne Stirling",
-          "party": "Liberal Democrats",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Gordon Lang",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Iain Taylor",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Kathryn Louise Vincent",
+          "name": "Katie Vincent",
           "party": "Scottish Green Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Susan DuBois",
-          "party": "Scottish National Party (SNP)",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -36511,32 +36161,7 @@
         {
           "name": "Andrew McCallum",
           "party": "Reform UK",
-          "election_date": "2025-07-10"
-        },
-        {
-          "name": "Margaret Hamilton",
-          "party": "Green Party",
-          "election_date": "2025-07-10"
-        },
-        {
-          "name": "Mark Gordon Watson",
-          "party": "Independent",
-          "election_date": "2025-07-10"
-        },
-        {
-          "name": "Owen John Griffin",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2025-07-10"
-        },
-        {
-          "name": "Rhona Michelle Collins",
-          "party": "Labour Party",
-          "election_date": "2025-07-10"
-        },
-        {
-          "name": "Simon Andrew Russell",
-          "party": "Liberal Democrats",
-          "election_date": "2025-07-10"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -37458,34 +37083,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Clayton Tindle",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "John Charles Shephard",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Josie Potts",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Ryan Anthony Penty-Williams",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Stephen Mark Evans",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Yvonne Yvette Evans",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
+          "name": "Phillip Little",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -63420,34 +63020,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "John Walsh",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Lee Thorne",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Pete Hopkinson",
-          "party": "Independent",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Phil Warren",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Ryan Bailey",
+          "name": "John Hennigan",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Sarita Chohan",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -63838,39 +63413,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Andrew John Tonge",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Champak Mistry",
-          "party": "Independent",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Nadeem Ayub",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Philip Kochitty",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Rees Gibbon",
+          "name": "Jeff Armstrong",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Ryan Cain",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Sandra Baker",
-          "party": "Farnworth and Kearsley First Party",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": null
@@ -63898,34 +63443,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "David Wright",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Jennifer Louise Tonge",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Julie Pattison",
+          "name": "Sharon Ann Whitworth",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Kubbar Alom",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Paul Sanders",
-          "party": "Farnworth and Kearsley First Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Wesley McArdle",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": null
@@ -64164,29 +63684,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alexander James Rostron",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Anne Barbara Galloway",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Hetan Ajwani",
+          "name": "Wendy Parkinson",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Paul Martin",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Salim Quereshi",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": null
@@ -64343,29 +63843,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alan Johnson",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Derek Bullock",
+          "name": "Hetan Ajwani",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Emma Julia Schofield",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Linda Christine Maher",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Shafi Patel",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -64446,39 +63926,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "David Charles Tyas Cooper",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "George Butler",
-          "party": "Labour and Co-operative Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Glenys Ratcliffe",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Jack Tebay",
-          "party": "Advance UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Roger Pedley",
+          "name": "Alan Taylor",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Tony Peers",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Tracey Wilkinson",
-          "party": "Farnworth and Kearsley First Party",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -64559,34 +64009,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Ben Dolata",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "David Michael Meehan",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Derek Wunderley",
+          "name": "Rees Gibbon",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Fin Cozens-Stott",
-          "party": "Trade Unionist and Socialist Coalition",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Rach Gilmour",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Susan Mary Martin",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -64840,29 +64265,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Elora Hunt",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Liam O'Callaghan",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Raymond Ndokwo",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
           "name": "Simon Roscoe",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Sue Priest",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -64943,29 +64348,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Gaynor Margaret Richards",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Hafiz Tahir-Mahmood Butt",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Nick Peel",
-          "party": "Labour and Co-operative Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Rebecca Forrest",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Trevor Jones",
+          "name": "Mairi Da Silva Lobo",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -65042,29 +64427,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "David Lewis",
-          "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Louise Warburton",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
           "name": "Martin Tighe",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Neil Maher",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Paul Leslie Saunders",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": null
@@ -85678,39 +85043,14 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Cheryl Pickering",
+          "name": "Lisa Louise Lewis",
           "party": "Independent",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Eugene Lewis Phillip Caparros",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Kay Louise Rowlands",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Philip Donald Pickering",
+          "name": "Steve Winkley",
           "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Rebekah Fudge",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Simon John Griffiths",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Yasmin Zahra",
-          "party": "Plaid Cymru - The Party of Wales",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -85800,22 +85140,7 @@
         {
           "name": "Mark Payn",
           "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Philippa Richards",
-          "party": "Plaid Cymru - The Party of Wales",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Tyler Walsh",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "William Kendall",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -85903,19 +85228,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Aniello Angelo Pucella",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Johanna Ellen Elizabeth Llewellyn-Hopkins",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Lisa Louise Lewis",
+          "name": "Steve Hughes",
           "party": "Independent",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -86003,19 +85318,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Francesca Sullivan",
+          "name": "Katie Hoy",
           "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "John Charles Spanswick",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Martin Keith Hughes",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -86103,29 +85408,19 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Ceri Evans",
-          "party": "Labour Party",
-          "election_date": "2022-08-11"
-        },
-        {
-          "name": "Edward Benjamin Curran",
-          "party": "Liberal Democrats",
-          "election_date": "2022-08-11"
-        },
-        {
-          "name": "Paul Hopkin John",
-          "party": "Green Party",
-          "election_date": "2022-08-11"
-        },
-        {
           "name": "Steven Easterbrook",
           "party": "Independent",
-          "election_date": "2022-08-11"
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Thomas Joseph Dwyer",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-08-11"
+          "name": "Steven James Bletsoe",
+          "party": "Independent",
+          "election_date": "2027-05-06"
+        },
+        {
+          "name": "Tim Wood",
+          "party": "Independent",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -86473,29 +85768,14 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Charles Emrys Smith",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "David Terry Harrison",
+          "name": "Clair Webster",
           "party": "Independent",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Gillian Muriel Bird",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Jon-Paul Blundell",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Joshua Paul Davies Kumar Chohan",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
+          "name": "Mike Smith",
+          "party": "Independent",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -86583,49 +85863,19 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alan Wathan",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
           "name": "Amanda Jayne Williams",
           "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Claire Lewis",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Jamie Henderson",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         },
         {
           "name": "Martin John Williams",
           "party": "Independent",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Melissa Jayne Humphreys",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Robert Thomas",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Samuel Ofunwa",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Zoe Christine Mary Blundell",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
+          "name": "Peter Robinson",
+          "party": "Independent",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -86838,39 +86088,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Angela Melanie Voisey",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Ben Alan George Lewis",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Heather Griffiths",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "John Peter Coles",
+          "name": "Francesca Sullivan",
           "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Martyn Jones",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Maxine Lewis",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "William Anthony Esmond",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -87286,14 +86506,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Rhys Goode",
-          "party": "Labour and Co-operative Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Shaun Daniel Jones",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
+          "name": "Dai Jones",
+          "party": "Independent",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -87692,34 +86907,14 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Angela Morelli",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
           "name": "Freya Dorothy Bletsoe",
           "party": "Independent",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         },
         {
           "name": "Ian Williams",
           "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Martin Smidman",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Matthew Colin Voisey",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Paul Kumar Chohan",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -88270,6 +87465,11 @@
           "name": "Owain Clatworthy",
           "party": "Restore Britain",
           "election_date": "2027-05-06"
+        },
+        {
+          "name": "Rhys Watkins",
+          "party": "Independent",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -88452,49 +87652,19 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Carley Elizabeth May Winter",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Gary Thomas",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Leanne Teahan-Dyer",
-          "party": "Independent",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Linda Beatrice Edger",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Mark Anthony Galvin",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
-        },
-        {
           "name": "Mark Richard John",
           "party": "Independent",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Michele Crackett",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2022-05-05"
-        },
-        {
-          "name": "Paula Ford",
-          "party": "Labour Party",
-          "election_date": "2022-05-05"
+          "name": "Shaun Morgan",
+          "party": "Independent",
+          "election_date": "2027-05-06"
         },
         {
           "name": "Tim Thomas",
           "party": "Independent",
-          "election_date": "2022-05-05"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -88883,34 +88053,19 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Glenn Kelly",
-          "party": "Trade Unionist and Socialist Coalition",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Kim Marie Leyland-Walker",
-          "party": "Liberal Democrats",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Louis Bird",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Luke Willmoth",
-          "party": "Reform UK",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Nadia Barton Ahmad",
-          "party": "Green Party",
-          "election_date": "2026-06-25"
-        },
-        {
-          "name": "Philip Berman",
+          "name": "Faiza Baghoth",
           "party": "Labour Party",
-          "election_date": "2026-06-25"
+          "election_date": "2027-05-06"
+        },
+        {
+          "name": "Lucy Titmus",
+          "party": "Labour Party",
+          "election_date": "2027-05-06"
+        },
+        {
+          "name": "Trevor Muten",
+          "party": "Labour Party",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -88992,58 +88147,18 @@
       "candidates": [
         {
           "name": "Amanda Grimshaw",
-          "party": "Labour and Co-operative Party",
-          "election_date": "2023-05-04"
+          "party": "Labour Party",
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Andrew James Coleman",
-          "party": "Green Party",
-          "election_date": "2023-05-04"
+          "name": "Karen Barford",
+          "party": "Labour Party",
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Dawn Barnett",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Faiza Baghoth",
-          "party": "Labour and Co-operative Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Ian Patrick Harris",
-          "party": "Reform UK",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Jamie Rutherford Gillespie",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "John Patrick Hewitt",
-          "party": "Labour and Co-operative Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Nick Lewry",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Nigel Tart",
-          "party": "Green Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Sarah Fitzgerald",
-          "party": "Green Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Tim Hodges",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
+          "name": "Will Mendoza",
+          "party": "Labour Party",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -89790,29 +88905,14 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "John Shepherd",
-          "party": "Reform UK",
-          "election_date": "2026-09-24"
-        },
-        {
-          "name": "Mark Strong",
-          "party": "Green Party",
-          "election_date": "2026-09-24"
-        },
-        {
-          "name": "Rudi Dikty-Daudiyan",
-          "party": "Liberal Democrats",
-          "election_date": "2026-09-24"
-        },
-        {
-          "name": "Stefan Sönke Speckesser",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-09-24"
+          "name": "Helena Whittingham",
+          "party": "Labour Party",
+          "election_date": "2027-05-06"
         },
         {
           "name": "Steve Gladwin",
           "party": "Labour Party",
-          "election_date": "2026-09-24"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": null
@@ -90447,47 +89547,12 @@
         {
           "name": "Bella Sankey",
           "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Benjamin James Franks",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Georgia Arabella McKinley Fitch",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Guy Davidson",
-          "party": "Green Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "John Malcolm Gartside",
-          "party": "UK Independence Party (UKIP)",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Paul Francis Tanner",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
+          "election_date": "2027-05-06"
         },
         {
           "name": "Paul Nann",
           "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Sharon Gail Teresa Hamlin",
-          "party": "Green Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Stamati Crook",
-          "party": "Liberal Democrats",
-          "election_date": "2023-05-04"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -145970,29 +145035,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alistair Paul Duffy",
-          "party": "Liberal Democrats",
-          "election_date": "2024-10-31"
-        },
-        {
-          "name": "Kaisra Manzur Khan",
-          "party": "Labour Party",
-          "election_date": "2024-10-31"
-        },
-        {
-          "name": "Pete Morris",
+          "name": "Thomas Jardine",
           "party": "Reform UK",
-          "election_date": "2024-10-31"
-        },
-        {
-          "name": "Steve Bellamy",
-          "party": "Green Party",
-          "election_date": "2024-10-31"
-        },
-        {
-          "name": "Sue Gerrard",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2024-10-31"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": null
@@ -146344,29 +145389,14 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Hamzah Irfan Sheikh",
-          "party": "Green Party",
-          "election_date": "2026-09-17"
-        },
-        {
-          "name": "James Mark Poland",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-09-17"
-        },
-        {
-          "name": "Jay Dyas",
-          "party": "Labour Party",
-          "election_date": "2026-09-17"
+          "name": "Chris Gibson",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         },
         {
           "name": "Michael Kenneth Slade",
           "party": "Reform UK",
-          "election_date": "2026-09-17"
-        },
-        {
-          "name": "Murray Alexander Sinclair",
-          "party": "Liberal Democrats",
-          "election_date": "2026-09-17"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": null
@@ -204294,7 +203324,7 @@
           "election_date": "2022-05-05"
         },
         {
-          "name": "Oliver Joseph Dorgan",
+          "name": "Oliver Dorgan",
           "party": "Conservative and Unionist Party",
           "election_date": "2022-05-05"
         },
@@ -208004,39 +207034,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alan Dickson",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Amanda Elizabeth Pollard",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
           "name": "Belinda Ann Williams",
           "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Colette Wyatt-Lowe",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "David Egerton",
-          "party": "Liberal Democrats",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Deborah Curtis-England",
-          "party": "Liberal Democrats",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Saba Poursaeedi",
-          "party": "Reform UK",
-          "election_date": "2023-05-04"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -222902,7 +221902,12 @@
           "election_date": "2027-01-21"
         },
         {
-          "name": "Una Mary Christopher",
+          "name": "Samantha Foot",
+          "party": "Labour Party",
+          "election_date": "2027-01-21"
+        },
+        {
+          "name": "Una Christopher",
           "party": "Conservative and Unionist Party",
           "election_date": "2027-01-21"
         }
@@ -272907,6 +271912,11 @@
       "councillors": [],
       "candidates": [
         {
+          "name": "Neil Stevens",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
+        },
+        {
           "name": "Yvonne Atkinson",
           "party": "Labour Party",
           "election_date": "2027-05-06"
@@ -272990,29 +272000,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "David John Hodge",
+          "name": "David Hodge",
           "party": "Reform UK",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Jonathan Michael Hawke",
-          "party": "Labour Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Kevin Mitchell",
-          "party": "Liberal Democrats",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Mithat Ishakoglu",
-          "party": "Green Party",
-          "election_date": "2026-05-07"
-        },
-        {
-          "name": "Sebastian Stanwell-Wise",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2026-05-07"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -273092,6 +272082,11 @@
       "byelections": [],
       "councillors": [],
       "candidates": [
+        {
+          "name": "Greg Adamiw",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
+        },
         {
           "name": "Rose Alexandra Lelliott",
           "party": "Labour Party",
@@ -273686,6 +272681,11 @@
       "councillors": [],
       "candidates": [
         {
+          "name": "James Moore",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
+        },
+        {
           "name": "Paula Black",
           "party": "Labour Party",
           "election_date": "2027-05-06"
@@ -273977,6 +272977,11 @@
         {
           "name": "Alexa Manning",
           "party": "Labour Party",
+          "election_date": "2027-05-06"
+        },
+        {
+          "name": "Lois Diamond",
+          "party": "Reform UK",
           "election_date": "2027-05-06"
         }
       ],
@@ -316640,7 +315645,7 @@
           "election_date": "2027-01-21"
         },
         {
-          "name": "Jess Webb",
+          "name": "Jessica Webb",
           "party": "Labour Party",
           "election_date": "2027-01-21"
         },
@@ -429483,24 +428488,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Chris Gray",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-11-02"
-        },
-        {
-          "name": "Issy Taylor",
-          "party": "Green Party",
-          "election_date": "2023-11-02"
-        },
-        {
-          "name": "Margaret Clay",
-          "party": "Labour Party",
-          "election_date": "2023-11-02"
-        },
-        {
-          "name": "Peter Faulkner",
-          "party": "Independent",
-          "election_date": "2023-11-02"
+          "name": "Steve Carter",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -429581,19 +428571,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Donald James Pritchett",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Jim Mason",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Morgan Lawrence Platts Kilburn",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
+          "name": "David Johnson",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -430051,29 +429031,14 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Ian Atherton",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
+          "name": "Andy Hansen",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         },
         {
-          "name": "Jeanne Douglas",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Lee Thomas Freer",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Sharon Brown",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Tim Litt",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
+          "name": "Sandra Ford",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -430154,49 +429119,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alastair McQuillan",
-          "party": "Green Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Chris Gray",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Isabelle Jane Taylor",
-          "party": "Green Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Julian Lockwood",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Marilyn Mary Gordon",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Pat Cumbers",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Sarah Anne Cox",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Simon James Thompson",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Tracy Lorraine Beaken",
-          "party": "Independent",
-          "election_date": "2023-05-04"
+          "name": "Daniel Burrows",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -430385,39 +429310,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Bruce Christopher Midgley",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Margaret Glancy",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Rebecca Smith",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Rob Bindloss",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Simon Roy Lumley",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Timothy Webster",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Vanessa Jane Jackson",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
+          "name": "Andrew Colin Gordon Innes",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -430616,24 +429511,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alison Freer-Jones",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Allen Thwaites",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Sam Ellis",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Susan Caroline Hammond",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
+          "name": "Duncan Shelley",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -430807,19 +429687,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Hamish Joseph Cameron McAuley",
-          "party": "Liberal Democrats",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Leigh Higgins",
-          "party": "Independent",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Vimbi Taruvinga",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
+          "name": "Rachel Barrington",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -430900,14 +429770,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Ben Townley",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Richard Stuart Sharp",
-          "party": "Independent",
-          "election_date": "2023-05-04"
+          "name": "Howard Thomas",
+          "party": "Reform UK",
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -492474,29 +491339,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alex Savva",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2025-05-01"
-        },
-        {
-          "name": "Beverley Seaward",
-          "party": "Reform UK",
-          "election_date": "2025-05-01"
-        },
-        {
           "name": "Connor Benjamin Rouse",
           "party": "Liberal Democrats",
-          "election_date": "2025-05-01"
-        },
-        {
-          "name": "Fiona Hayward",
-          "party": "Labour Party",
-          "election_date": "2025-05-01"
-        },
-        {
-          "name": "Simon David Russell",
-          "party": "Green Party",
-          "election_date": "2025-05-01"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -524186,29 +523031,9 @@
       "councillors": [],
       "candidates": [
         {
-          "name": "Alfred Stephen Pryor",
-          "party": "Conservative and Unionist Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Faith Gakanje-Ajala",
+          "name": "Feyisetan Asedeko",
           "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Helen Louise Kalsi",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Liz Morgan-Danvers",
-          "party": "Liberal Democrats",
-          "election_date": "2023-05-04"
-        },
-        {
-          "name": "Sam Harris",
-          "party": "Labour Party",
-          "election_date": "2023-05-04"
+          "election_date": "2027-05-06"
         }
       ],
       "ge_2024_estimate": {
@@ -811072,6 +809897,16 @@
         {
           "name": "Bertie Ballinger",
           "party": "Conservative and Unionist Party",
+          "election_date": "2027-01-21"
+        },
+        {
+          "name": "Liam O'Brien Porter",
+          "party": "Reform UK",
+          "election_date": "2027-01-21"
+        },
+        {
+          "name": "Merrick Sidney Whitehouse Feast",
+          "party": "Restore Britain",
           "election_date": "2027-01-21"
         },
         {
