@@ -5,21 +5,21 @@
     <link>https://pollingdata.uk/constituency/stevenage</link>
     <description>Electoral projections, multi-model vote share ranges, tactical voting metrics, and MP profile for Stevenage (East of England).</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:45:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:30:43 +0000</lastBuildDate>
     <atom:link href="https://pollingdata.uk/feed/national/stevenage.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Stevenage: LAB HOLD: Projected to retain Stevenage with 34.6% (range 32.6–37.0%), ahead of REF (25.3%) by 9.3 pts.</title>
       <link>https://pollingdata.uk/constituency/stevenage</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/stevenage#projection-20261231</guid>
-      <pubDate>Thu, 31 Dec 2026 19:45:03 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/stevenage#projection-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:43 +0000</pubDate>
       <description>LAB HOLD: Projected to retain Stevenage with 34.6% (range 32.6–37.0%), ahead of REF (25.3%) by 9.3 pts.</description>
       <content:encoded><![CDATA[<p><strong>LAB HOLD: Projected to retain Stevenage with 34.6% (range 32.6–37.0%), ahead of REF (25.3%) by 9.3 pts.</strong></p><h3>Consensus Model Vote Shares &amp; Uncertainty Ranges</h3><table border='1' cellpadding='5' cellspacing='0' style='border-collapse:collapse;'><tr><th>Party</th><th>Projected Share</th><th>Range</th></tr><tr><td><strong>LAB</strong></td><td>34.6%</td><td>32.6% – 37.0%</td></tr><tr><td><strong>REF</strong></td><td>25.3%</td><td>22.8% – 27.3%</td></tr><tr><td><strong>CON</strong></td><td>23.9%</td><td>22.3% – 25.6%</td></tr><tr><td><strong>GRN</strong></td><td>9.4%</td><td>7.9% – 11.0%</td></tr><tr><td><strong>LD</strong></td><td>6.5%</td><td>4.5% – 8.2%</td></tr><tr><td><strong>SNP</strong></td><td>0.1%</td><td>0.0% – 1.8%</td></tr><tr><td><strong>PC</strong></td><td>0.1%</td><td>0.0% – 1.9%</td></tr><tr><td><strong>OTH</strong></td><td>0.1%</td><td>0.0% – 1.7%</td></tr></table><p><a href='https://pollingdata.uk/constituency/stevenage'>View interactive constituency forecast, historical results (1964–2024), and MP profile on PollingData.uk</a></p>]]></content:encoded>
     </item>
     <item>
       <title>Tactical Focus: REF needs a 4.7% swing to challenge LAB in Stevenage</title>
       <link>https://pollingdata.uk/constituency/stevenage</link>
-      <guid isPermaLink="false">https://pollingdata.uk/constituency/stevenage#tactical-20261231</guid>
-      <pubDate>Thu, 31 Dec 2026 19:45:03 +0000</pubDate>
+      <guid isPermaLink="false">https://pollingdata.uk/constituency/stevenage#tactical-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:43 +0000</pubDate>
       <description>In Stevenage, LAB leads on 34.6% followed by REF on 25.3%. A swing of 4.7% is needed to change the outcome.</description>
       <content:encoded><![CDATA[<p>In Stevenage, LAB leads on 34.6% followed by REF on 25.3%. A swing of 4.7% is needed to change the outcome.</p><p><a href='https://pollingdata.uk/constituency/stevenage'>Explore the full multi-model simulator and tactical breakdown</a></p>]]></content:encoded>
     </item>
